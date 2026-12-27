@@ -1,6 +1,11 @@
-# Maktaba Hazrat Mufti Syed Mukhtaruddin Shah Sahib — v2.0 (4-Language TOC + Full Unicode Text + WebP + Production Web App)
+# Maktaba Hazrat Mufti Syed Mukhtaruddin Shah Sahib (Rahmatullahi Alayh) — v2.0 (4-Language TOC + Full Unicode Text + WebP + Production Web App)
 
 Production-ready digital library dataset and audited single-file HTML5 web application containing **19 verified books**, **3,627 optimized WebP pages**, **3,558 Unicode OCR/text pages (4,881,697 characters)** across all 19 books, and **1,077 visually verified Table of Contents headings** translated into **all 4 languages (Urdu, English, Arabic, Roman Urdu)**.
+
+## Live Hosting & Repository
+- **Live Web App (GitHub Pages):** [https://yasinullah.github.io/muftiSB/](https://yasinullah.github.io/muftiSB/)
+- **GitHub Repository:** [https://github.com/yasinULLAH/muftiSB](https://github.com/yasinULLAH/muftiSB)
+- **Hosted Dataset Base URL:** `https://yasinullah.github.io/muftiSB/maktaba`
 
 ## Folder Structure
 

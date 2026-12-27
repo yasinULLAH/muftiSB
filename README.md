@@ -1,5 +1,5 @@
-# 📚 Maktaba Hazrat Mufti Syed Mukhtaruddin Shah Sahib — Digital Library Web App
-# مکتبہ حضرت مفتی سید مختار الدین شاہ صاحب دامت برکاتہم — ڈیجیٹل لائبریری ویب ایپ
+# 📚 Maktaba Hazrat Mufti Syed Mukhtaruddin Shah Sahib (Rahmatullahi Alayh) — Digital Library Web App
+# مکتبہ حضرت مفتی سید مختار الدین شاہ صاحب رحمۃ اللہ علیہ — ڈیجیٹل لائبریری ویب ایپ
 
 <div align="center">
 
@@ -7,6 +7,9 @@
 **موبائل فرسٹ، چار زبانوں میں مکمل اسلامی ڈیجیٹل لائبریری اور تحقیقی پلیٹ فارم**
 
 `19 Verified Books` · `3,627 WebP Pages` · `3,558 Unicode Text Pages (4.88M+ Chars)` · `1,077 4-Language TOC Headings` · `100% Client-Side & Offline-Capable`
+
+🌐 **Live Web App (GitHub Pages):** [https://yasinullah.github.io/muftiSB/](https://yasinullah.github.io/muftiSB/)  
+💻 **GitHub Repository:** [https://github.com/yasinULLAH/muftiSB](https://github.com/yasinULLAH/muftiSB)
 
 </div>
 
@@ -37,7 +40,7 @@
 ## 1. Overview / تعارف
 
 ### English
-**Maktaba Hazrat Mufti Syed Mukhtaruddin Shah Sahib** is a self-contained, single-file HTML5 digital library and research application built to modern Material-3 and mobile-first (React-Native-like on mobile) UX standards. It provides instant access to **19 verified works** of Hazrat Mufti Syed Mukhtaruddin Shah Sahib (Damat Barakatuhum), pairing **3,627 high-speed WebP scanned pages** with **3,558 pages of full Unicode text (4,881,697 characters)** and **1,077 Table of Contents (TOC) entries translated into all 4 languages**: Urdu, English, Arabic, and pure-ASCII Roman Urdu.
+**Maktaba Hazrat Mufti Syed Mukhtaruddin Shah Sahib** is a self-contained, single-file HTML5 digital library and research application built to modern Material-3 and mobile-first (React-Native-like on mobile) UX standards. It provides instant access to **19 verified works** of Hazrat Mufti Syed Mukhtaruddin Shah Sahib (Rahmatullahi Alayh), pairing **3,627 high-speed WebP scanned pages** with **3,558 pages of full Unicode text (4,881,697 characters)** and **1,077 Table of Contents (TOC) entries translated into all 4 languages**: Urdu, English, Arabic, and pure-ASCII Roman Urdu.
 
 The application runs **100% client-side** with zero backend server required. It works immediately as a standalone file (embedded catalog, covers, 4-language TOC, and excerpts) and seamlessly unlocks full scanned WebP pages and full-book Unicode text via its **3-Tier Asset Resolver**:
 1. **Local Folder Mount** (works offline from `file://` or any browser via folder picker),
@@ -45,7 +48,7 @@ The application runs **100% client-side** with zero backend server required. It 
 3. **Custom Remote Base URL** (CDN, GitHub Pages, Cloudflare R2, or static hosting).
 
 ### اردو تعارف
-**مکتبہ حضرت مفتی سید مختار الدین شاہ صاحب دامت برکاتہم** ایک مکمل، جدید، اور موبائل فرسٹ ڈیجیٹل لائبریری ویب ایپلیکیشن ہے جو موبائل پر بالکل ایک نیٹو ایپ (React Native کی طرح) اور کمپیوٹر پر ایک پیشہ ورانہ ریسرچ پورٹل کی طرح کام کرتی ہے۔ اس میں حضرت مفتی صاحب کی **19 مستند کتب**، **3,627 تیز رفتار ویب پی (WebP) اسکین صفحات**، **3,558 یونیکوڈ متن کے صفحات (48 لاکھ 81 ہزار سے زائد حروف)**، اور **1,077 عناوین کی فہرست** شامل ہے جو بیک وقت **چار زبانوں** (اردو، انگریزی، عربی، اور رومن اردو) میں دستیاب ہے۔
+**مکتبہ حضرت مفتی سید مختار الدین شاہ صاحب رحمۃ اللہ علیہ** ایک مکمل، جدید، اور موبائل فرسٹ ڈیجیٹل لائبریری ویب ایپلیکیشن ہے جو موبائل پر بالکل ایک نیٹو ایپ (React Native کی طرح) اور کمپیوٹر پر ایک پیشہ ورانہ ریسرچ پورٹل کی طرح کام کرتی ہے۔ اس میں حضرت مفتی صاحب کی **19 مستند کتب**، **3,627 تیز رفتار ویب پی (WebP) اسکین صفحات**، **3,558 یونیکوڈ متن کے صفحات (48 لاکھ 81 ہزار سے زائد حروف)**، اور **1,077 عناوین کی فہرست** شامل ہے جو بیک وقت **چار زبانوں** (اردو، انگریزی، عربی، اور رومن اردو) میں دستیاب ہے۔
 
 یہ ایپ مکمل طور پر براؤزر میں چلتی ہے اور اسے کسی پیچیدہ سرور یا ڈیٹابیس کی ضرورت نہیں۔ آپ اسے آف لائن اپنے کمپیوٹر یا موبائل سے فولڈر منسلک (Mount Folder) کر کے بھی چلا سکتے ہیں اور کسی بھی ویب ہوسٹنگ پر اپلوڈ کر کے آن لائن بھی استعمال کر سکتے ہیں۔
 
@@ -260,6 +263,19 @@ maktaba-release/
 ---
 
 ## 8. Deployment & Usage Guide / استعمال اور ہوسٹنگ کا طریقہ
+
+### Option 0 — Instant Live Online Access (GitHub Pages)
+Open the live hosted library directly in any mobile or desktop browser with zero setup:
+- **Live App:** [https://yasinullah.github.io/muftiSB/](https://yasinullah.github.io/muftiSB/)
+- **Source Repository:** [https://github.com/yasinULLAH/muftiSB](https://github.com/yasinULLAH/muftiSB)
+- **Hosted Dataset Base URL:** `https://yasinullah.github.io/muftiSB/maktaba` (also available via the one-click **Use GitHub Pages** button in **Data & Settings** when running `index.html` locally).
+
+To clone locally:
+```bash
+git clone https://github.com/yasinULLAH/muftiSB.git
+cd muftiSB
+python3 -m http.server 8080
+```
 
 ### Option A — Instant Offline Use (Zero Installation)
 1. Unzip `maktaba_mufti_mukhtaruddin_final_complete.zip`.
