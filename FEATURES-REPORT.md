@@ -1,5 +1,7 @@
 # 📚 Maktaba Hazrat Mufti Syed Mukhtaruddin Shah Sahib (Rahmatullahi Alayh) — Comprehensive Feature Report
 
+> 📱 **Apps:** This app is also automatically built as an **Android APK** (offline & live variants) and a **portable Windows EXE** on every commit — direct download links in the [latest release](https://github.com/yasinULLAH/muftiSB/releases/latest) and in the main [README](https://github.com/yasinULLAH/muftiSB#-download--install-apk-and-exe).
+
 🌐 **Live App (GitHub Pages):** [https://yasinullah.github.io/muftiSB/](https://yasinullah.github.io/muftiSB/) · 💻 **GitHub Repo:** [https://github.com/yasinULLAH/muftiSB](https://github.com/yasinULLAH/muftiSB)
 
 | 📋 Module & Features | ✨ Key Capabilities | 🛡️ Reliability, Privacy & UX |

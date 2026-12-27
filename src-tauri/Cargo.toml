@@ -1,0 +1,21 @@
+[package]
+name = "maktaba"
+version = "1.0.0"
+edition = "2021"
+
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+
+[profile.release]
+opt-level = 3
+codegen-units = 16
+lto = false
+panic = "abort"
+strip = true

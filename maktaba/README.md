@@ -2,6 +2,8 @@
 
 Production-ready digital library package containing **19 verified books** (**3,627 pages**, **1,077 visually verified TOC headings**).
 
+> 📱 This dataset is bundled inside the release **Offline APK** and **Portable EXE** (both fully offline), and served live on GitHub Pages for the **Live APK** — download links: [releases/latest](https://github.com/yasinULLAH/muftiSB/releases/latest).
+
 ## Folder Structure
 
 ```text

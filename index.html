@@ -6,6 +6,8 @@
   <meta name="theme-color" content="#0f766e" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <link rel="icon" type="image/png" href="./icon-192.png" />
+  <link rel="manifest" href="./manifest.json" />
   <title>Maktaba Hazrat Mufti Syed Mukhtaruddin Shah Sahib</title>
   <meta name="description" content="Maktaba Hazrat Mufti Syed Mukhtaruddin Shah Sahib — 19 verified Islamic books, 3,627 WebP pages, 4.88M+ Unicode text characters, and 1,077 4-language TOC entries." />
   <link rel="canonical" href="https://yasinullah.github.io/muftiSB/" />
@@ -89,6 +91,20 @@
       font-family: var(--font-urdu);
       line-height: var(--urdu-lh);
     }
+    /* Google Material-3 optical typography & proportional sizing across mobile, tablet & desktop */
+    html { font-size: 15px; }
+    @media (min-width: 1024px) { html { font-size: 16px; } }
+    html[dir="rtl"] .text-xs { font-size: 0.8125rem; line-height: 1.55; }
+    html[dir="rtl"] .text-sm { font-size: 0.9375rem; line-height: 1.65; }
+    html[dir="rtl"] .text-base { font-size: 1.05rem; line-height: 1.65; }
+    html[dir="rtl"] .text-lg { font-size: 1.2rem; line-height: 1.6; }
+    html[dir="rtl"] .text-xl { font-size: 1.375rem; line-height: 1.55; }
+    #topBar button, #topBar select { min-height: 36px; }
+    #mobileBottomNav button { min-height: 48px; }
+    .tab-pill { min-height: 34px; display: inline-flex; align-items: center; }
+    .book-card .book-cover-wrap { max-height: 270px; }
+    .line-clamp-1 { display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
+    .line-clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
     .font-arabic {
       font-family: 'Noto Naskh Arabic', 'Amiri', serif;
       line-height: 1.78;
@@ -154,6 +170,7 @@
     .reader-immersive .reader-chrome-top { transform: translateY(-100%); opacity: 0; pointer-events: none; position: absolute; top: 0; left: 0; right: 0; }
     .reader-immersive .reader-chrome-bottom { transform: translateY(100%); opacity: 0; pointer-events: none; position: absolute; bottom: 0; left: 0; right: 0; }
   </style>
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
 </head>
 <body>
   <div id="app" class="app-shell">
@@ -166,7 +183,7 @@
           </div>
           <div class="brand-text min-w-0">
             <div class="text-sm font-bold leading-tight truncate ink-primary">Maktaba Mufti</div>
-            <div class="text-[11px] truncate ink-muted">Mukhtaruddin Shah</div>
+            <div class="text-xs truncate ink-muted">Mukhtaruddin Shah</div>
           </div>
         </div>
         <button id="btnCollapseSidebar" type="button" title="Toggle sidebar" class="p-1.5 rounded-lg hover:opacity-80 ink-muted">
@@ -208,7 +225,7 @@
     <!-- Main Content Column -->
     <div class="flex-1 flex flex-col min-w-0 h-full overflow-hidden">
       <!-- Sticky Top App Bar -->
-      <header id="topBar" class="surface border-b h-14 px-3 sm:px-5 flex items-center justify-between gap-2 shrink-0 z-10">
+      <header id="topBar" class="surface border-b h-[60px] px-3 sm:px-5 flex items-center justify-between gap-2 shrink-0 z-10">
         <div class="flex items-center gap-2 min-w-0">
           <button id="btnTopBack" type="button" class="hidden p-2 -ml-1 rounded-xl hover:opacity-80 ink-primary" aria-label="Go back">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5L3 12m0 0l7.5-7.5M3 12h18"/></svg>
@@ -241,11 +258,11 @@
       <!-- Scrollable Viewport -->
       <main id="mainScroll" class="flex-1 overflow-y-auto overscroll-contain">
         <!-- VIEW 1: LIBRARY -->
-        <section id="viewLibrary" class="max-w-6xl mx-auto px-3 sm:px-6 py-4 space-y-4 pb-24 lg:pb-8">
+        <section id="viewLibrary" class="max-w-7xl mx-auto px-3 sm:px-5 lg:px-6 py-3 sm:py-4 space-y-3.5 pb-20 lg:pb-6">
           <!-- Hero Banner -->
           <div class="rounded-2xl p-4 sm:p-5 border surface shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div class="space-y-1">
-              <div class="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider px-2.5 py-0.5 rounded-full accent-soft border">
+              <div class="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider px-2.5 py-0.5 rounded-full accent-soft border">
                 <span>Digital Library</span>
                 <span>&bull;</span>
                 <span>4-Language Index</span>
@@ -253,18 +270,18 @@
               <h2 class="text-lg sm:text-xl font-bold ink-primary">Maktaba Hazrat Mufti Syed Mukhtaruddin Shah Sahib</h2>
               <p class="font-urdu text-sm sm:text-base ink-secondary" dir="rtl">مکتبہ حضرت مفتی سید مختار الدین شاہ صاحب رحمۃ اللہ علیہ</p>
             </div>
-            <div class="grid grid-cols-3 gap-2 shrink-0 text-center">
+            <div class="grid grid-cols-3 gap-2 shrink-0 text-center min-w-[240px]">
               <div class="rounded-xl px-3 py-2 elevated">
                 <div id="statBooks" class="text-base sm:text-lg font-bold ink-primary">19</div>
-                <div class="text-[11px] ink-muted">Books</div>
+                <div class="text-xs ink-muted">Books</div>
               </div>
               <div class="rounded-xl px-3 py-2 elevated">
                 <div id="statPages" class="text-base sm:text-lg font-bold ink-primary">3,627</div>
-                <div class="text-[11px] ink-muted">Pages</div>
+                <div class="text-xs ink-muted">Pages</div>
               </div>
               <div class="rounded-xl px-3 py-2 elevated">
                 <div id="statToc" class="text-base sm:text-lg font-bold ink-primary">1,077</div>
-                <div class="text-[11px] ink-muted">4-Lang TOC</div>
+                <div class="text-xs ink-muted">4-Lang TOC</div>
               </div>
             </div>
           </div>
@@ -309,12 +326,12 @@
           </div>
 
           <!-- Books Container -->
-          <div id="booksGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-5 gap-3 sm:gap-4"></div>
+          <div id="booksGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-5 2xl:grid-cols-6 gap-3 sm:gap-4"></div>
         </section>
 
         <!-- VIEW 2: 4-LANGUAGE INTELLIGENT SEARCH -->
-        <section id="viewSearch" class="hidden max-w-4xl mx-auto px-3 sm:px-6 py-4 space-y-3 pb-24 lg:pb-8">
-          <div class="sticky top-0 z-10 pt-1 pb-2" style="background:var(--bg-app)">
+        <section id="viewSearch" class="hidden max-w-7xl mx-auto px-3 sm:px-5 lg:px-6 py-3 sm:py-4 space-y-3 pb-20 lg:pb-6">
+          <div class="pt-1 pb-2">
             <div class="relative">
               <svg class="w-5 h-5 absolute left-3.5 top-1/2 -translate-y-1/2 ink-muted pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z"/></svg>
               <input id="globalSearchInput" type="search" placeholder="Search in اردو, English, العربية, or Roman Urdu (e.g. talaq, طلاق, tawhid, zikr, nikah)..." class="w-full pl-11 pr-10 py-3 text-sm rounded-2xl border surface ink-primary shadow-sm focus:outline-none focus:ring-2 focus:ring-teal-500/40" />
@@ -340,14 +357,14 @@
             <div id="searchMeta" class="text-xs ink-muted mt-2 flex items-center justify-between flex-wrap gap-2"></div>
           </div>
 
-          <div id="searchResults" class="space-y-2"></div>
+          <div id="searchResults" class="grid grid-cols-1 lg:grid-cols-2 gap-2.5"></div>
         </section>
 
         <!-- VIEW 3: BOOK DETAIL & 4-LANG TOC -->
-        <section id="viewBookDetail" class="hidden max-w-4xl mx-auto px-3 sm:px-6 py-4 space-y-4 pb-24 lg:pb-8"></section>
+        <section id="viewBookDetail" class="hidden max-w-7xl mx-auto px-3 sm:px-5 lg:px-6 py-3 sm:py-4 space-y-4 pb-20 lg:pb-6"></section>
 
         <!-- VIEW 4: SAVED, NOTES & HISTORY -->
-        <section id="viewSaved" class="hidden max-w-4xl mx-auto px-3 sm:px-6 py-4 space-y-4 pb-24 lg:pb-8">
+        <section id="viewSaved" class="hidden max-w-7xl mx-auto px-3 sm:px-5 lg:px-6 py-3 sm:py-4 space-y-3.5 pb-20 lg:pb-6">
           <div id="savedStatsBar" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5"></div>
           <div class="grid grid-cols-2 sm:grid-cols-4 gap-1 p-1 rounded-xl elevated">
             <button type="button" data-saved-tab="books" class="saved-tab-btn py-2 px-2 text-xs font-semibold rounded-lg transition-all">Bookmarked Books</button>
@@ -355,18 +372,18 @@
             <button type="button" data-saved-tab="notes" class="saved-tab-btn py-2 px-2 text-xs font-semibold rounded-lg transition-all">Study Notes</button>
             <button type="button" data-saved-tab="history" class="saved-tab-btn py-2 px-2 text-xs font-semibold rounded-lg transition-all">History</button>
           </div>
-          <div id="savedList" class="space-y-2.5"></div>
+          <div id="savedList" class="grid grid-cols-1 lg:grid-cols-2 gap-3"></div>
         </section>
 
         <!-- VIEW 5: SETTINGS & DATA CONNECTION -->
-        <section id="viewSettings" class="hidden max-w-3xl mx-auto px-3 sm:px-6 py-4 space-y-4 pb-24 lg:pb-8">
+        <section id="viewSettings" class="hidden max-w-7xl mx-auto px-3 sm:px-5 lg:px-6 py-3 sm:py-4 grid grid-cols-1 lg:grid-cols-2 gap-4 items-start pb-20 lg:pb-6">
           <div class="rounded-2xl p-4 sm:p-5 border surface space-y-3">
             <div class="flex items-start justify-between gap-3">
               <div>
                 <h2 class="text-base font-bold ink-primary">Connect Extracted Maktaba Folder (WebP + Full Unicode Text)</h2>
                 <p class="text-xs ink-secondary mt-1">Select your extracted <code class="px-1 py-0.5 rounded elevated">maktaba</code> folder to unlock all 3,627 crisp WebP page scans and full-text search across 4.88M Unicode characters offline. When hosted over HTTP alongside <code class="px-1 py-0.5 rounded elevated">./maktaba/</code>, files load automatically.</p>
               </div>
-              <span id="settingsFolderStatus" class="text-[11px] font-semibold px-2.5 py-1 rounded-full elevated ink-muted shrink-0">Not Connected</span>
+              <span id="settingsFolderStatus" class="text-xs font-semibold px-2.5 py-1 rounded-full elevated ink-muted shrink-0">Not Connected</span>
             </div>
             <div class="flex flex-wrap gap-2">
               <button id="btnSettingsPickFolder" type="button" class="px-4 py-2.5 rounded-xl text-xs font-semibold accent-bg flex items-center gap-2">
@@ -376,6 +393,22 @@
               <button id="btnClearLocalFolder" type="button" class="hidden px-3.5 py-2.5 rounded-xl text-xs font-semibold border surface ink-secondary">Disconnect</button>
             </div>
             <div id="folderStatsDetail" class="text-xs ink-muted hidden"></div>
+          </div>
+
+          <div id="offlineCacheCard" class="hidden rounded-2xl p-4 sm:p-5 border surface space-y-3">
+            <div class="flex items-start justify-between gap-3">
+              <div>
+                <h2 class="text-base font-bold ink-primary">Keep the Whole Library Offline</h2>
+                <p class="text-xs ink-secondary mt-1">Download every page scan and book file once, so the complete library keeps working with no internet at all. About 390 MB of free storage is needed. Pages you open are always saved automatically.</p>
+              </div>
+              <span id="offlineCacheStatus" class="text-xs font-semibold px-2.5 py-1 rounded-full elevated ink-muted shrink-0">Idle</span>
+            </div>
+            <div class="h-2 rounded-full elevated overflow-hidden"><div id="offlineCacheBar" class="h-full accent-bg" style="width:0%"></div></div>
+            <div class="flex flex-wrap gap-2">
+              <button id="btnOfflineCacheStart" type="button" class="px-4 py-2.5 rounded-xl text-xs font-semibold accent-bg">Download Everything for Offline Use</button>
+              <button id="btnOfflineCacheStop" type="button" class="hidden px-3.5 py-2.5 rounded-xl text-xs font-semibold border surface ink-secondary">Stop</button>
+            </div>
+            <div id="offlineCacheDetail" class="text-xs ink-muted"></div>
           </div>
 
           <div class="rounded-2xl p-4 sm:p-5 border surface space-y-3">
@@ -482,26 +515,26 @@
                 <span>GitHub Repository</span>
               </a>
             </div>
-            <div class="text-[11px] ink-muted pt-1">Developed by Yasin Ullah — Bannu Software Solutions (WhatsApp: 0336-1593533)</div>
+            <div class="text-xs ink-muted pt-1">Developed by Yasin Ullah — Bannu Software Solutions (WhatsApp: 0336-1593533)</div>
           </div>
         </section>
       </main>
 
       <!-- Mobile Bottom Tab Bar (React-Native-like) -->
       <nav id="mobileBottomNav" class="lg:hidden surface border-t flex items-center justify-around px-2 pt-1.5 safe-bottom shrink-0 z-20">
-        <button type="button" data-nav="library" class="m-nav-btn flex flex-col items-center gap-0.5 py-1 px-3 rounded-xl text-[11px] font-medium">
+        <button type="button" data-nav="library" class="m-nav-btn flex flex-col items-center gap-0.5 py-1 px-3 rounded-xl text-xs font-medium">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25"/></svg>
           <span>Library</span>
         </button>
-        <button type="button" data-nav="search" class="m-nav-btn flex flex-col items-center gap-0.5 py-1 px-3 rounded-xl text-[11px] font-medium">
+        <button type="button" data-nav="search" class="m-nav-btn flex flex-col items-center gap-0.5 py-1 px-3 rounded-xl text-xs font-medium">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z"/></svg>
           <span>Search</span>
         </button>
-        <button type="button" data-nav="saved" class="m-nav-btn flex flex-col items-center gap-0.5 py-1 px-3 rounded-xl text-[11px] font-medium">
+        <button type="button" data-nav="saved" class="m-nav-btn flex flex-col items-center gap-0.5 py-1 px-3 rounded-xl text-xs font-medium">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.593 3.322c1.1.128 1.907 1.077 1.907 2.185V21L12 17.25 4.5 21V5.507c0-1.108.806-2.057 1.907-2.185a48.507 48.507 0 0111.186 0z"/></svg>
           <span>Saved</span>
         </button>
-        <button type="button" data-nav="settings" class="m-nav-btn flex flex-col items-center gap-0.5 py-1 px-3 rounded-xl text-[11px] font-medium">
+        <button type="button" data-nav="settings" class="m-nav-btn flex flex-col items-center gap-0.5 py-1 px-3 rounded-xl text-xs font-medium">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.594 3.94c.09-.542.56-.94 1.11-.94h2.593c.55 0 1.02.398 1.11.94l.213 1.281c.063.374.313.686.645.87.074.04.147.083.22.127.324.196.72.257 1.075.124l1.217-.456a1.125 1.125 0 011.37.49l1.296 2.247a1.125 1.125 0 01-.26 1.431l-1.003.827c-.293.24-.438.613-.431.992a6.759 6.759 0 010 .255c-.007.378.138.75.43.99l1.005.828c.424.35.534.954.26 1.43l-1.298 2.247a1.125 1.125 0 01-1.369.491l-1.217-.456c-.355-.133-.75-.072-1.076.124a6.57 6.57 0 01-.22.128c-.331.183-.581.495-.644.869l-.213 1.28c-.09.543-.56.941-1.11.941h-2.594c-.55 0-1.02-.398-1.11-.94l-.213-1.281c-.062-.374-.312-.686-.644-.87a6.52 6.52 0 01-.22-.127c-.325-.196-.72-.257-1.076-.124l-1.217.456a1.125 1.125 0 01-1.369-.49l-1.297-2.247a1.125 1.125 0 01.26-1.431l1.004-.827c.292-.24.437-.613.43-.992a6.932 6.932 0 010-.255c.007-.378-.138-.75-.43-.99l-1.004-.828a1.125 1.125 0 01-.26-1.43l1.297-2.247a1.125 1.125 0 011.37-.491l1.216.456c.356.133.751.072 1.076-.124.072-.044.146-.087.22-.128.332-.183.582-.495.644-.869l.214-1.281z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
           <span>Settings</span>
         </button>
@@ -518,7 +551,7 @@
           </button>
           <div class="min-w-0">
             <div id="readerTitle" class="text-sm font-bold truncate ink-primary"></div>
-            <div id="readerSub" class="text-[11px] truncate ink-muted"></div>
+            <div id="readerSub" class="text-xs truncate ink-muted"></div>
           </div>
         </div>
         <div class="flex items-center gap-1 sm:gap-1.5 shrink-0">
@@ -591,7 +624,7 @@
           </button>
           <div class="flex-1 flex flex-col gap-1">
             <input id="pageScrubber" type="range" min="1" max="1" value="1" class="w-full accent-teal-600" aria-label="Page number" />
-            <div class="flex items-center justify-between text-[11px] ink-muted">
+            <div class="flex items-center justify-between text-xs ink-muted">
               <button id="btnOpenPageJump" type="button" class="font-semibold underline decoration-dotted hover:opacity-80 ink-primary" title="Jump to PDF or Book page">
                 <span id="scrubberPageInfo">Page 1 / 1</span>
               </button>
@@ -664,7 +697,7 @@
           <button id="btnJumpTypeBook" type="button" class="flex-1 py-1.5 rounded-lg">Printed Book Page</button>
         </div>
         <input id="jumpPageInput" type="number" min="1" class="w-full px-3 py-2 text-sm rounded-xl border surface ink-primary focus:outline-none focus:ring-2 focus:ring-teal-500/40" />
-        <div id="jumpPageHint" class="text-[11px] ink-muted"></div>
+        <div id="jumpPageHint" class="text-xs ink-muted"></div>
         <div class="flex justify-end gap-2">
           <button id="btnCancelJump" type="button" class="px-3.5 py-2 rounded-xl text-xs font-semibold border surface ink-secondary">Cancel</button>
           <button id="btnConfirmJump" type="button" class="px-4 py-2 rounded-xl text-xs font-semibold accent-bg">Go</button>
@@ -1202,11 +1235,11 @@
               <div class="rounded-2xl p-3.5 border surface shadow-sm flex items-center gap-3.5">
                 <img src="${APP_DATA.covers[slug]}" alt="${escHtml(b.title_english)}" class="w-12 h-16 object-cover rounded-lg border shrink-0" style="border-color:var(--border-subtle)" />
                 <div class="flex-1 min-w-0">
-                  <div class="text-[11px] font-semibold uppercase tracking-wide" style="color:var(--accent)">Continue Reading</div>
+                  <div class="text-xs font-semibold uppercase tracking-wide" style="color:var(--accent)">Continue Reading</div>
                   <div class="text-sm font-bold truncate ink-primary ${fontClassForLang(state.displayLang)}" dir="${isRtlLang(state.displayLang) ? 'rtl' : 'ltr'}">${escHtml(getBookTitle(b))}</div>
                   <div class="flex items-center gap-2 mt-1.5">
                     <div class="flex-1 h-1.5 rounded-full elevated overflow-hidden"><div class="h-full rounded-full accent-bg" style="width:${pct}%"></div></div>
-                    <span class="text-[11px] ink-muted shrink-0">p. ${info.page} / ${b.page_count} (${pct}%)</span>
+                    <span class="text-xs ink-muted shrink-0">p. ${info.page} / ${b.page_count} (${pct}%)</span>
                   </div>
                 </div>
                 <button type="button" data-resume-slug="${slug}" class="px-3.5 py-2 rounded-xl text-xs font-semibold accent-bg shrink-0">Resume</button>
@@ -1269,7 +1302,7 @@
         const grid = document.getElementById('booksGrid');
         grid.className = state.libLayout === 'list'
           ? 'grid grid-cols-1 md:grid-cols-2 gap-3'
-          : 'grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-5 gap-3 sm:gap-4';
+          : 'grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-5 2xl:grid-cols-6 gap-3 sm:gap-4';
 
         if (!filtered.length) {
           grid.innerHTML = `<div class="col-span-full text-center py-12 rounded-2xl border surface text-sm ink-muted">No books match your filters. Try searching inside the 1,077 4-language TOC headings.</div>`;
@@ -1287,12 +1320,12 @@
                 <img src="${APP_DATA.covers[b.slug]}" alt="${escHtml(b.title_english)}" class="w-16 h-22 aspect-[3/4] object-cover rounded-xl border shrink-0" style="border-color:var(--border-subtle)" loading="lazy" />
                 <div class="flex-1 min-w-0 space-y-1">
                   <div class="flex items-center justify-between gap-2">
-                    <span class="text-[10px] font-semibold uppercase tracking-wide truncate" style="color:var(--accent)">${escHtml(b.category)}</span>
-                    <span class="text-[10px] font-bold px-1.5 py-0.5 rounded elevated ink-secondary">${b.language === 'en' ? 'EN' : 'اردو'}</span>
+                    <span class="text-xs font-semibold uppercase tracking-wide truncate" style="color:var(--accent)">${escHtml(b.category)}</span>
+                    <span class="text-xs font-bold px-1.5 py-0.5 rounded elevated ink-secondary">${b.language === 'en' ? 'EN' : 'اردو'}</span>
                   </div>
                   <h3 class="text-sm font-bold leading-snug truncate ink-primary ${fontClassForLang(state.displayLang)}" dir="${dir}">${escHtml(getBookTitle(b))}</h3>
                   <div class="text-xs ink-muted truncate">${escHtml(getBookSecondaryTitle(b))}</div>
-                  <div class="flex items-center gap-3 text-[11px] ink-muted pt-0.5">
+                  <div class="flex items-center gap-3 text-xs ink-muted pt-0.5">
                     <span>${b.page_count} ${state.uiLang === 'ur' ? 'صفحات' : 'pages'}</span>
                     <span>&bull;</span>
                     <span>${b.toc_count} ${state.uiLang === 'ur' ? 'عنوانات' : 'TOC'}</span>
@@ -1314,7 +1347,7 @@
               <article class="book-card rounded-2xl overflow-hidden flex flex-col cursor-pointer" data-open-book="${b.slug}">
                 <div class="relative aspect-[3/4] elevated overflow-hidden">
                   <img src="${APP_DATA.covers[b.slug]}" alt="${escHtml(b.title_english)}" class="w-full h-full object-cover" loading="lazy" />
-                  <span class="absolute top-2 left-2 text-[10px] font-bold px-2 py-0.5 rounded-md bg-slate-900/75 text-white uppercase">${b.language === 'en' ? 'EN' : 'اردو'}</span>
+                  <span class="absolute top-2 left-2 text-xs font-bold px-2 py-0.5 rounded-md bg-slate-900/75 text-white uppercase">${b.language === 'en' ? 'EN' : 'اردو'}</span>
                   <button type="button" data-bm-book="${b.slug}" aria-label="Bookmark book" class="absolute top-2 right-2 w-7 h-7 rounded-full bg-white/90 text-slate-800 flex items-center justify-center shadow-sm">
                     <svg class="w-4 h-4" fill="${isBm ? '#0f766e' : 'none'}" stroke="${isBm ? '#0f766e' : 'currentColor'}" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.593 3.322c1.1.128 1.907 1.077 1.907 2.185V21L12 17.25 4.5 21V5.507c0-1.108.806-2.057 1.907-2.185a48.507 48.507 0 0111.186 0z"/></svg>
                   </button>
@@ -1322,11 +1355,11 @@
                 </div>
                 <div class="p-3 flex-1 flex flex-col justify-between gap-2">
                   <div>
-                    <div class="text-[10px] font-semibold uppercase tracking-wide truncate" style="color:var(--accent)">${escHtml(b.category)}</div>
+                    <div class="text-xs font-semibold uppercase tracking-wide truncate" style="color:var(--accent)">${escHtml(b.category)}</div>
                     <h3 class="text-sm font-bold leading-snug line-clamp-2 mt-0.5 ink-primary ${fontClassForLang(state.displayLang)}" dir="${dir}">${escHtml(getBookTitle(b))}</h3>
-                    <div class="text-[11px] ink-muted truncate mt-0.5">${escHtml(getBookSecondaryTitle(b))}</div>
+                    <div class="text-xs ink-muted truncate mt-0.5">${escHtml(getBookSecondaryTitle(b))}</div>
                   </div>
-                  <div class="flex items-center justify-between text-[11px] ink-muted pt-2 border-t" style="border-color:var(--border-subtle)">
+                  <div class="flex items-center justify-between text-xs ink-muted pt-2 border-t" style="border-color:var(--border-subtle)">
                     <span>${b.page_count} ${state.uiLang === 'ur' ? 'صفحات' : 'pages'}</span>
                     <span>${b.toc_count} ${state.uiLang === 'ur' ? 'عنوانات' : 'TOC'}</span>
                   </div>
@@ -1358,8 +1391,8 @@
       function renderSearch() {
         // Quick topics
         const qtWrap = document.getElementById('quickTopicsWrap');
-        qtWrap.innerHTML = `<span class="text-[11px] font-semibold ink-muted shrink-0">Topics:</span>` + QUICK_TOPICS.map(t => `
-          <button type="button" data-qtopic="${escHtml(t.q)}" class="px-2.5 py-1 rounded-full text-[11px] font-medium border surface ink-secondary hover:border-teal-400 shrink-0">${escHtml(t.label)}</button>
+        qtWrap.innerHTML = `<span class="text-xs font-semibold ink-muted shrink-0">Topics:</span>` + QUICK_TOPICS.map(t => `
+          <button type="button" data-qtopic="${escHtml(t.q)}" class="px-2.5 py-1 rounded-full text-xs font-medium border surface ink-secondary hover:border-teal-400 shrink-0">${escHtml(t.label)}</button>
         `).join('');
         qtWrap.querySelectorAll('[data-qtopic]').forEach(btn => {
           btn.addEventListener('click', () => {
@@ -1375,9 +1408,9 @@
         const rsWrap = document.getElementById('recentSearchesWrap');
         if (state.recentSearches.length) {
           rsWrap.classList.remove('hidden');
-          rsWrap.innerHTML = `<span class="text-[11px] font-semibold ink-muted shrink-0">Recent:</span>` + state.recentSearches.map(r => `
-            <button type="button" data-qrecent="${escHtml(r)}" class="px-2.5 py-0.5 rounded-full text-[11px] elevated ink-secondary shrink-0">${escHtml(r)}</button>
-          `).join('') + `<button id="btnClearRecent" type="button" class="text-[11px] ink-muted underline ml-1 shrink-0">Clear</button>`;
+          rsWrap.innerHTML = `<span class="text-xs font-semibold ink-muted shrink-0">Recent:</span>` + state.recentSearches.map(r => `
+            <button type="button" data-qrecent="${escHtml(r)}" class="px-2.5 py-0.5 rounded-full text-xs elevated ink-secondary shrink-0">${escHtml(r)}</button>
+          `).join('') + `<button id="btnClearRecent" type="button" class="text-xs ink-muted underline ml-1 shrink-0">Clear</button>`;
           rsWrap.querySelectorAll('[data-qrecent]').forEach(btn => {
             btn.addEventListener('click', () => {
               state.searchQuery = btn.dataset.qrecent;
@@ -1472,7 +1505,7 @@
             const b = booksBySlug[m.slug];
             return `
               <button type="button" data-jump-slug="${m.slug}" data-jump-page="${m.page}" data-jump-mode="text" class="w-full text-left rounded-xl p-3 border surface hover:border-teal-400 transition-colors block">
-                <div class="flex items-center justify-between gap-2 text-[11px]">
+                <div class="flex items-center justify-between gap-2 text-xs">
                   <span class="font-semibold" style="color:var(--accent)">${escHtml(getBookTitle(b))}</span>
                   <span class="px-2 py-0.5 rounded-md elevated ink-muted">PDF p. ${m.page}</span>
                 </div>
@@ -1494,15 +1527,15 @@
             return `
               <button type="button" data-jump-slug="${t.slug}" data-jump-page="${t.pdf || 1}" class="w-full text-left rounded-xl p-3.5 border surface hover:border-teal-400 transition-colors block space-y-1.5">
                 <div class="flex items-center justify-between gap-2">
-                  <span class="text-[11px] font-semibold truncate" style="color:var(--accent)">${escHtml(b.title_english)} &bull; ${escHtml(b.title_urdu)}</span>
-                  <span class="text-[11px] font-semibold px-2 py-0.5 rounded-md elevated ink-secondary shrink-0">p. ${t.pdf || 1}</span>
+                  <span class="text-xs font-semibold truncate" style="color:var(--accent)">${escHtml(b.title_english)} &bull; ${escHtml(b.title_urdu)}</span>
+                  <span class="text-xs font-semibold px-2 py-0.5 rounded-md elevated ink-secondary shrink-0">p. ${t.pdf || 1}</span>
                 </div>
                 <div class="font-urdu text-sm sm:text-base font-bold ink-primary" dir="rtl">${highlightMatch(t.ur, qRaw)}</div>
                 <div class="grid sm:grid-cols-2 gap-1 text-xs">
-                  <div class="ink-secondary"><span class="text-[10px] font-bold uppercase ink-muted mr-1">EN</span>${highlightMatch(t.en, qRaw)}</div>
-                  <div class="ink-secondary"><span class="text-[10px] font-bold uppercase ink-muted mr-1">RU</span>${highlightMatch(t.ru, qRaw)}</div>
+                  <div class="ink-secondary"><span class="text-xs font-bold uppercase ink-muted mr-1">EN</span>${highlightMatch(t.en, qRaw)}</div>
+                  <div class="ink-secondary"><span class="text-xs font-bold uppercase ink-muted mr-1">RU</span>${highlightMatch(t.ru, qRaw)}</div>
                 </div>
-                <div class="font-arabic text-xs ink-muted" dir="rtl"><span class="text-[10px] font-sans font-bold uppercase ml-1.5">AR</span>${highlightMatch(t.ar, qRaw)}</div>
+                <div class="font-arabic text-xs ink-muted" dir="rtl"><span class="text-xs font-sans font-bold uppercase ml-1.5">AR</span>${highlightMatch(t.ar, qRaw)}</div>
               </button>
             `;
           }).join('');
@@ -1533,10 +1566,10 @@
             <img src="${APP_DATA.covers[b.slug]}" alt="${escHtml(b.title_english)}" class="w-32 sm:w-40 aspect-[3/4] object-cover rounded-xl border shadow-sm mx-auto sm:mx-0 shrink-0" style="border-color:var(--border-subtle)" />
             <div class="flex-1 min-w-0 space-y-2.5">
               <div class="flex flex-wrap items-center gap-1.5">
-                <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full accent-soft border">${escHtml(b.category)}</span>
-                <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full elevated ink-secondary">${b.page_count} Pages</span>
-                <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full elevated ink-secondary">${b.toc_count} ${state.uiLang === 'ur' ? 'عنوانات' : 'TOC'}</span>
-                <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full elevated ink-secondary">${b.total_webp_mb} MB WebP</span>
+                <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full accent-soft border">${escHtml(b.category)}</span>
+                <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full elevated ink-secondary">${b.page_count} Pages</span>
+                <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full elevated ink-secondary">${b.toc_count} ${state.uiLang === 'ur' ? 'عنوانات' : 'TOC'}</span>
+                <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full elevated ink-secondary">${b.total_webp_mb} MB WebP</span>
               </div>
               <h2 class="font-urdu text-xl sm:text-2xl font-bold ink-primary" dir="rtl">${escHtml(b.title_urdu)}</h2>
               <div class="text-base font-bold ink-primary">${escHtml(b.title_english)}</div>
@@ -1587,15 +1620,15 @@
               <div class="flex-1 min-w-0 space-y-1">
                 <div class="font-urdu text-sm font-bold ink-primary" dir="rtl">${escHtml(t.ur)}</div>
                 <div class="text-xs ink-secondary">${escHtml(t.en)}</div>
-                <div class="flex flex-wrap gap-x-3 gap-y-0.5 text-[11px] ink-muted">
+                <div class="flex flex-wrap gap-x-3 gap-y-0.5 text-xs ink-muted">
                   <span>${escHtml(t.ru)}</span>
                   <span>&bull;</span>
                   <span class="font-arabic" dir="rtl">${escHtml(t.ar)}</span>
                 </div>
               </div>
               <div class="text-right shrink-0">
-                <span class="inline-block text-[11px] font-semibold px-2 py-0.5 rounded-md elevated ink-primary">p. ${t.pdf || 1}</span>
-                ${t.printed != null ? `<div class="text-[10px] ink-muted mt-0.5">Book ${t.printed}</div>` : ''}
+                <span class="inline-block text-xs font-semibold px-2 py-0.5 rounded-md elevated ink-primary">p. ${t.pdf || 1}</span>
+                ${t.printed != null ? `<div class="text-xs ink-muted mt-0.5">Book ${t.printed}</div>` : ''}
               </div>
             </button>
           `).join('');
@@ -1612,10 +1645,10 @@
         const notesArr = Object.values(state.notes).sort((a, b) => b.ts - a.ts);
         const histArr = Object.entries(state.history).sort((a, b) => b[1].ts - a[1].ts);
         document.getElementById('savedStatsBar').innerHTML = `
-          <div class="rounded-xl p-3 border surface text-center"><div class="text-base font-bold ink-primary">${state.bookmarkedBooks.length}</div><div class="text-[11px] ink-muted">Saved Books</div></div>
-          <div class="rounded-xl p-3 border surface text-center"><div class="text-base font-bold ink-primary">${state.bookmarkedPages.length}</div><div class="text-[11px] ink-muted">Saved Pages</div></div>
-          <div class="rounded-xl p-3 border surface text-center"><div class="text-base font-bold ink-primary">${notesArr.length}</div><div class="text-[11px] ink-muted">Study Notes</div></div>
-          <div class="rounded-xl p-3 border surface text-center"><div class="text-base font-bold ink-primary">${histArr.length} / ${APP_DATA.books.length}</div><div class="text-[11px] ink-muted">Books Opened</div></div>
+          <div class="rounded-xl p-3 border surface text-center"><div class="text-base font-bold ink-primary">${state.bookmarkedBooks.length}</div><div class="text-xs ink-muted">Saved Books</div></div>
+          <div class="rounded-xl p-3 border surface text-center"><div class="text-base font-bold ink-primary">${state.bookmarkedPages.length}</div><div class="text-xs ink-muted">Saved Pages</div></div>
+          <div class="rounded-xl p-3 border surface text-center"><div class="text-base font-bold ink-primary">${notesArr.length}</div><div class="text-xs ink-muted">Study Notes</div></div>
+          <div class="rounded-xl p-3 border surface text-center"><div class="text-base font-bold ink-primary">${histArr.length} / ${APP_DATA.books.length}</div><div class="text-xs ink-muted">Books Opened</div></div>
         `;
 
         document.querySelectorAll('.saved-tab-btn').forEach(btn => {
@@ -1679,7 +1712,7 @@
                 <div class="flex items-center justify-between gap-2">
                   <button type="button" data-note-open-slug="${n.slug}" data-note-open-page="${n.page}" class="text-left min-w-0">
                     <span class="text-xs font-bold" style="color:var(--accent)">${escHtml(getBookTitle(b))}</span>
-                    <span class="text-[11px] ink-muted ml-2">PDF p. ${n.page}</span>
+                    <span class="text-xs ink-muted ml-2">PDF p. ${n.page}</span>
                   </button>
                   <button type="button" data-note-del="${escHtml(key)}" class="text-xs ink-muted hover:text-red-600">Delete</button>
                 </div>
@@ -1727,13 +1760,13 @@
         const discBtn = document.getElementById('btnClearLocalFolder');
         if (localFiles.connected) {
           statusBadge.textContent = 'Connected';
-          statusBadge.className = 'text-[11px] font-semibold px-2.5 py-1 rounded-full accent-soft border shrink-0';
+          statusBadge.className = 'text-xs font-semibold px-2.5 py-1 rounded-full accent-soft border shrink-0';
           detail.textContent = `Mounted ${localFiles.pageCount.toLocaleString()} WebP pages and ${localFiles.indexedJsonCount}/${localFiles.jsonCount} full book.json files indexed in memory.`;
           detail.classList.remove('hidden');
           discBtn.classList.remove('hidden');
         } else {
           statusBadge.textContent = canUseRelativeHttp ? 'Auto HTTP Ready' : 'Not Connected';
-          statusBadge.className = 'text-[11px] font-semibold px-2.5 py-1 rounded-full elevated ink-muted shrink-0';
+          statusBadge.className = 'text-xs font-semibold px-2.5 py-1 rounded-full elevated ink-muted shrink-0';
           detail.classList.add('hidden');
           discBtn.classList.add('hidden');
         }
@@ -1880,7 +1913,7 @@
             const widthPct = Math.max(50, Math.min(200, state.readerZoom));
             const invCls = state.readerNightInvert ? 'scan-night-invert' : '';
             stage.innerHTML = `
-              <div class="w-full max-w-3xl flex flex-col items-center">
+              <div class="w-full max-w-4xl flex flex-col items-center">
                 <img id="readerPageImg" src="${imgUrl}" alt="Page ${pnum}" class="rounded-xl shadow-md border max-w-full h-auto cursor-pointer ${invCls}" style="width:${widthPct}%;border-color:var(--border-subtle)" />
               </div>
             `;
@@ -1906,7 +1939,7 @@
           const textFontCls = b.direction === 'rtl' ? (state.readerTextFont === 'nastaliq' ? 'font-urdu text-right' : 'font-arabic text-right') : 'text-left';
           const headingsHere = bookToc.filter(t => t.pdf === pnum);
           stage.innerHTML = `
-            <div class="max-w-3xl w-full rounded-2xl border p-5 sm:p-8 shadow-sm space-y-4 ${paperCls}" style="border-color:var(--border-subtle)">
+            <div class="max-w-4xl w-full rounded-2xl border p-5 sm:p-8 shadow-sm space-y-4 ${paperCls}" style="border-color:var(--border-subtle)">
               ${headingsHere.length ? `
                 <div class="pb-3 border-b space-y-1" style="border-color:var(--border-subtle)">
                   ${headingsHere.map(h => `
@@ -1916,9 +1949,13 @@
                 </div>
               ` : ''}
               ${pageText ? `
+                <div class="flex items-start gap-2 rounded-lg px-3 py-2 text-xs leading-relaxed" style="background:rgba(217,119,6,.10);border:1px solid rgba(217,119,6,.28);color:inherit" role="note">
+                  <svg class="w-4 h-4 shrink-0 mt-0.5" style="color:#d97706" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m0 3.75h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                  <span class="opacity-90"><b>Beta:</b> this text is AI-generated and still a work in progress, so it may not be 100% correct. Please refer to the original book (Scan mode) for verification and accuracy. <span class="font-urdu" dir="rtl">یہ متن تجرباتی (بیٹا) اور مصنوعی ذہانت سے تیار کردہ ہے، مکمل درست ہونا ضروری نہیں۔ تصدیق اور درستگی کے لیے اصل کتاب (اسکین موڈ) سے رجوع کریں۔</span></span>
+                </div>
                 <div class="flex items-center justify-end gap-2">
-                  <button id="btnCopyPageText" type="button" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold border opacity-80 hover:opacity-100">Copy Text</button>
-                  <button id="btnDownloadPageText" type="button" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold border opacity-80 hover:opacity-100">Download .txt</button>
+                  <button id="btnCopyPageText" type="button" class="px-2.5 py-1 rounded-lg text-xs font-semibold border opacity-80 hover:opacity-100">Copy Text</button>
+                  <button id="btnDownloadPageText" type="button" class="px-2.5 py-1 rounded-lg text-xs font-semibold border opacity-80 hover:opacity-100">Download .txt</button>
                 </div>
                 <div class="whitespace-pre-wrap leading-loose ${textFontCls}" dir="${b.direction}" style="font-size:${fontSizePx}px">${escHtml(pageText)}</div>
               ` : `
@@ -1964,6 +2001,9 @@
       }
 
       function downloadBlob(filename, content, mime) {
+        if (window.MaktabaApp && typeof window.MaktabaApp.saveFile === 'function') {
+          try { window.MaktabaApp.saveFile(filename, mime || 'text/plain', String(content)); return; } catch (e) {}
+        }
         const blob = new Blob([content], { type: mime });
         const url = URL.createObjectURL(blob);
         const a = document.createElement('a');
@@ -2039,7 +2079,7 @@
           <div class="p-3 rounded-xl elevated space-y-1.5">
             <div class="flex items-center justify-between">
               <span class="font-bold ink-muted">${c.label}</span>
-              <button type="button" data-copy-cite="${i}" class="px-2.5 py-1 rounded-lg accent-bg text-[11px] font-semibold">Copy</button>
+              <button type="button" data-copy-cite="${i}" class="px-2.5 py-1 rounded-lg accent-bg text-xs font-semibold">Copy</button>
             </div>
             <p class="${c.cls} ink-primary" dir="${c.dir}">${escHtml(c.text)}</p>
           </div>
@@ -2092,10 +2132,10 @@
             <button type="button" data-dr-page="${t.pdf || 1}" class="w-full text-left px-3 py-2.5 rounded-xl hover:opacity-90 flex items-start justify-between gap-2 ${t.pdf === state.readerPage ? 'accent-soft border' : ''}">
               <div class="min-w-0 flex-1">
                 <div class="font-urdu text-xs font-bold ink-primary" dir="rtl">${escHtml(t.ur)}</div>
-                <div class="text-[11px] ink-secondary truncate">${escHtml(t.en)}</div>
-                <div class="text-[10px] ink-muted truncate">${escHtml(t.ru)}</div>
+                <div class="text-xs ink-secondary truncate">${escHtml(t.en)}</div>
+                <div class="text-xs ink-muted truncate">${escHtml(t.ru)}</div>
               </div>
-              <span class="text-[11px] font-semibold px-2 py-0.5 rounded-md elevated ink-primary shrink-0">${t.pdf || 1}</span>
+              <span class="text-xs font-semibold px-2 py-0.5 rounded-md elevated ink-primary shrink-0">${t.pdf || 1}</span>
             </button>
           `).join('');
           list.querySelectorAll('[data-dr-page]').forEach(btn => {
@@ -2449,7 +2489,99 @@
       applyUiLang();
       applySidebar();
       setView('library');
+
+
+
+      (function () {
+      var card = document.getElementById('offlineCacheCard');
+      if (!card || !('serviceWorker' in navigator) || !/\.github\.io$/.test(location.hostname)) return;
+      card.classList.remove('hidden');
+      var start = document.getElementById('btnOfflineCacheStart');
+      var stop = document.getElementById('btnOfflineCacheStop');
+      var statusEl = document.getElementById('offlineCacheStatus');
+      var bar = document.getElementById('offlineCacheBar');
+      var detail = document.getElementById('offlineCacheDetail');
+      var running = false;
+      var cancelled = false;
+
+      function pad(n) { return String(n).padStart(4, '0'); }
+
+      function buildList() {
+        var list = [];
+        APP_DATA.books.forEach(function (b) {
+          list.push('./maktaba/books/' + b.slug + '/book.json');
+          if (b.cover_image) list.push('./maktaba/' + b.cover_image);
+          for (var i = 1; i <= (b.page_count || 0); i++) list.push('./maktaba/books/' + b.slug + '/pages/page-' + pad(i) + '.webp');
+        });
+        return list;
+      }
+
+      async function isCached(url) {
+        try { return !!(await caches.match(new URL(url, location.href).href, { ignoreSearch: true })); } catch (e) { return false; }
+      }
+
+      async function run() {
+        if (running) return;
+        if (!navigator.serviceWorker.controller) {
+          detail.textContent = 'Offline engine is still starting. Close and reopen the app once, then try again.';
+          return;
+        }
+        running = true;
+        cancelled = false;
+        start.classList.add('hidden');
+        stop.classList.remove('hidden');
+        var list = buildList();
+        var done = 0;
+        var failed = 0;
+        var idx = 0;
+        function render() {
+          var pct = list.length ? Math.round(done * 100 / list.length) : 100;
+          bar.style.width = pct + '%';
+          statusEl.textContent = pct + '%';
+          detail.textContent = done.toLocaleString() + ' / ' + list.length.toLocaleString() + ' files saved' + (failed ? ' (' + failed + ' failed, will retry next time)' : '');
+        }
+        async function worker() {
+          while (!cancelled && idx < list.length) {
+            var u = list[idx++];
+            try {
+              if (!(await isCached(u))) {
+                var r = await fetch(u);
+                if (!r.ok) failed++;
+                else await r.arrayBuffer();
+              }
+            } catch (e) { failed++; }
+            done++;
+            if (done % 8 === 0 || done === list.length) render();
+          }
+        }
+        render();
+        var workers = [];
+        for (var w = 0; w < 6; w++) workers.push(worker());
+        await Promise.all(workers);
+        render();
+        running = false;
+        start.classList.remove('hidden');
+        stop.classList.add('hidden');
+        if (cancelled) {
+          statusEl.textContent = 'Paused';
+        } else if (failed) {
+          statusEl.textContent = 'Incomplete';
+          start.textContent = 'Retry Missing Files';
+        } else {
+          statusEl.textContent = 'Complete';
+          showToast('The whole library is now available offline');
+        }
+        try {
+          var est = await navigator.storage.estimate();
+          detail.textContent += ' - using ' + Math.round(est.usage / 1048576) + ' MB of browser storage';
+        } catch (e) {}
+      }
+
+      start.addEventListener('click', run);
+      stop.addEventListener('click', function () { cancelled = true; });
+    })();
     })();
   </script>
+<script src="./pwa-register.js" defer></script>
 </body>
 </html>

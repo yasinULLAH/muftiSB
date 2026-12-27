@@ -6,9 +6,27 @@
 > **[https://yasinullah.github.io/muftiSB/](https://yasinullah.github.io/muftiSB/)**  
 > *(پروجیکٹ کا آن لائن ریکارڈ: [https://github.com/yasinULLAH/muftiSB](https://github.com/yasinULLAH/muftiSB))*
 
+<!-- DOWNLOADS:START -->
+## 📥 ایپ ڈاؤن لوڈ کریں
+
+Latest release: [all versions](https://github.com/yasinULLAH/muftiSB/releases)
+
+| ڈاؤن لوڈ | پلیٹ فارم | تفصیل |
+|---|---|---|
+| [**Offline APK (latest release)**](https://github.com/yasinULLAH/muftiSB/releases/latest) | اینڈرائیڈ | **آف لائن APK** - پوری ایپ اور تمام 19 کتابیں فائل کے اندر ہیں۔ انٹرنیٹ کے بغیر ہمیشہ چلتی ہے۔ نیا ورژن اسی کے اوپر انسٹال کریں، آپ کا ڈیٹا محفوظ رہتا ہے۔ |
+| [**Maktaba-live.apk**](https://github.com/yasinULLAH/muftiSB/releases/latest/download/Maktaba-live.apk) | اینڈرائیڈ | **لائیو APK** - ایک بار انسٹال کریں اور بھول جائیں۔ صرف پہلی بار انٹرنیٹ چاہیے، پھر خود اپ ڈیٹ ہوتی رہتی ہے۔ **روزانہ استعمال کے لیے بہترین۔** |
+| [**Maktaba-portable.exe**](https://github.com/yasinULLAH/muftiSB/releases/latest/download/Maktaba-portable.exe) | ونڈوز 10 / 11 | **پورٹیبل EXE** - صرف ایک فائل، انسٹال کی ضرورت نہیں، انٹرنیٹ کے بغیر چلتی ہے، USB سے بھی چلتی ہے۔ |
+| [**براؤزر میں کھولیں (PWA)**](https://yasinullah.github.io/muftiSB/) | ہر ڈیوائس | ویب ایپ کھول کر *Install app* یا *Add to Home screen* دبائیں۔ پہلی وزٹ کے بعد انٹرنیٹ کے بغیر بھی چلتی ہے۔ |
+
+- لائیو APK میں *سیٹنگز* کھول کر *Download Everything for Offline Use* دبائیں تو تمام 3,627 صفحات بھی موبائل میں محفوظ ہو جاتے ہیں (تقریباً 390 MB)۔
+- لائیو APK ایک الگ اینڈرائیڈ ایپ ہے، اس کا ڈیٹا آف لائن APK سے الگ ہوتا ہے۔ نوٹس اور بک مارکس منتقل کرنے کے لیے ایپ کا *Backup / Restore* استعمال کریں۔
+- اگر انسٹال کے دوران "Installing..." پر رک جائے تو انسٹال کے وقت کچھ دیر کے لیے Play Protect بند کر دیں۔
+<!-- DOWNLOADS:END -->
+
 ---
 
 ## 📑 فہرستِ مضامین
+
 
 1. [یہ ایپ کیا ہے اور اس کا مقصد کیا ہے؟](#1-یہ-ایپ-کیا-ہے-اور-اس-کا-مقصد-کیا-ہے)
 2. [اس ایپ کے بڑے فوائد](#2-اس-ایپ-کے-بڑے-فوائد)

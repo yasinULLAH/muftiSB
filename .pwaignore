@@ -1,0 +1,11 @@
+maktaba/books/*/pages/*
+maktaba/books/*/full_text.txt
+whatsapp_message.txt
+social-preview.png
+logo.png
+logo-maskable.png
+*.md
+android/*
+src-tauri/*
+www/*
+CLIENT-README.md

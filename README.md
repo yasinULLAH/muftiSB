@@ -3,6 +3,10 @@
 
 <div align="center">
 
+[![Latest Release](https://img.shields.io/github/v/release/yasinULLAH/muftiSB?display_name=tag&logo=github&label=release)](https://github.com/yasinULLAH/muftiSB/releases/latest)
+[![Build & Release](https://github.com/yasinULLAH/muftiSB/actions/workflows/release.yml/badge.svg?branch=main)](https://github.com/yasinULLAH/muftiSB/actions/workflows/release.yml)
+[![Platforms](https://img.shields.io/badge/platform-Android%20APK%20%7C%20Windows%20EXE-0f766e)](https://github.com/yasinULLAH/muftiSB/releases/latest)
+
 **Production-Ready, Mobile-First, 4-Language Islamic Digital Library & Research Platform**  
 **موبائل فرسٹ، چار زبانوں میں مکمل اسلامی ڈیجیٹل لائبریری اور تحقیقی پلیٹ فارم**
 
@@ -13,10 +17,34 @@
 
 </div>
 
+<!-- DOWNLOADS:START -->
+## 📥 Download the App / ایپ ڈاؤن لوڈ کریں
+
+Latest release: [all versions](https://github.com/yasinULLAH/muftiSB/releases)
+
+| Download | Platform | What it is |
+|---|---|---|
+| [**Offline APK (latest release)**](https://github.com/yasinULLAH/muftiSB/releases/latest) | Android | **Offline APK** - the full app and all 19 books are inside the file. Works with no internet, ever. Install the newer APK to update (your data is kept). |
+| [**Maktaba-live.apk**](https://github.com/yasinULLAH/muftiSB/releases/latest/download/Maktaba-live.apk) | Android | **Live APK** - install once and forget. Needs internet only for the first launch, then updates itself from the web. **Recommended for daily use.** |
+| [**Maktaba-portable.exe**](https://github.com/yasinULLAH/muftiSB/releases/latest/download/Maktaba-portable.exe) | Windows 10 / 11 | **Portable EXE** - a single file, no installer, works offline, runs from a USB stick. |
+| [**Open in browser (PWA)**](https://yasinullah.github.io/muftiSB/) | Any device | Open the live web app, then use *Install app* / *Add to Home screen*. Works offline after the first visit. |
+| [SHA256SUMS.txt](https://github.com/yasinULLAH/muftiSB/releases/latest) | All | SHA-256 checksums to verify your download. |
+
+**Which one should I pick?**
+
+- **Live APK** is the best daily driver. After the first launch with internet, its service worker caches the app so it keeps working offline, and every new version arrives automatically on the next launch. Open *Data & Settings* and tap *Download Everything for Offline Use* to keep all 3,627 page scans on the phone as well (about 390 MB).
+- **Offline APK** is a frozen copy for archives and for phones that will never see the internet. To update it, install the newer offline APK over the old one.
+- Both APKs are signed with the same permanent release key, so each one installs over its own older versions without uninstalling and without losing data. The Live APK is a **separate Android app** (package `.live`): its data is not shared with the Offline APK, so use *Backup / Restore* in the app to move your notes and bookmarks between them.
+- If an update is not visible yet, GitHub Pages may need about 10 minutes - fully close and reopen the app once.
+- If an Android installer (for example Infinix XOS) hangs on *Installing...*, temporarily turn **Play Protect off** while installing.
+- Windows SmartScreen may warn about the unsigned EXE: click *More info*, then *Run anyway*.
+<!-- DOWNLOADS:END -->
+
 ---
 
 ## 📑 Table of Contents / فہرستِ مضامین
 
+0. [Download & Install (APK / EXE)](#-download-the-app--ایپ-ڈاؤن-لوڈ-کریں)
 1. [Overview (English & Urdu) / تعارف](#1-overview--تعارف)
 2. [Complete Library Catalog (All 19 Books) / مکمل فہرستِ کتب](#2-complete-library-catalog-all-19-books--مکمل-فہرستِ-کتب)
 3. [Architecture & Core Highlights / بنیادی خصوصیات اور ساخت](#3-architecture--core-highlights--بنیادی-خصوصیات-اور-ساخت)

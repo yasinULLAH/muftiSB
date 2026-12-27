@@ -1,0 +1,79 @@
+﻿plugins {
+    id 'com.android.application'
+}
+
+def vc = (System.getenv("APP_VERSION_CODE") ?: "1").toInteger()
+def vn = System.getenv("APP_VERSION_NAME") ?: "1.0.0"
+
+def ksFile = System.getenv("KEYSTORE_FILE")
+def ksPass = System.getenv("KEYSTORE_PASSWORD")
+def ksAlias = System.getenv("KEY_ALIAS")
+def ksKeyPass = System.getenv("KEY_PASSWORD")
+
+android {
+    namespace 'com.yasinullah.maktaba'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.yasinullah.maktaba"
+        minSdk 24
+        targetSdk 34
+        versionCode vc
+        versionName vn
+    }
+
+    signingConfigs {
+        release {
+            if (ksFile != null) {
+                storeFile file(ksFile)
+                storePassword ksPass
+                keyAlias ksAlias
+                keyPassword ksKeyPass
+                enableV1Signing true
+                enableV2Signing true
+                enableV3Signing true
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            if (ksFile != null) {
+                signingConfig signingConfigs.release
+            } else {
+                signingConfig signingConfigs.debug
+            }
+        }
+    }
+
+    flavorDimensions "mode"
+    buildFeatures { buildConfig true }
+    productFlavors {
+        bundled {
+            dimension "mode"
+            applicationIdSuffix ""
+            manifestPlaceholders = [appLabel: "Maktaba"]
+            buildConfigField "String", "START_URL", '""'
+        }
+        live {
+            dimension "mode"
+            applicationIdSuffix ".live"
+            manifestPlaceholders = [appLabel: "Maktaba Live"]
+            buildConfigField "String", "START_URL", '"https://yasinullah.github.io/muftiSB/"'
+        }
+    }
+
+    androidResources {
+        noCompress 'webp'
+    }
+
+    lint {
+        checkReleaseBuilds false
+        abortOnError false
+    }
+}
+
+dependencies {
+}
+

@@ -1,0 +1,14 @@
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+src-tauri/target/
+src-tauri/gen/
+www/
+dist/
+android/app/src/bundled/
+*.keystore
+*.jks
+*.b64
+_chk.js
+whatsapp_message.txt
