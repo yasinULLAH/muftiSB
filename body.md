@@ -1,27 +1,22 @@
-## Maktaba v1.0.4
+## Maktaba v1.0.5
 
 Digital Islamic library of Hazrat Mufti Syed Mukhtaruddin Shah Sahib (RA): 19 books, 3,627 page scans, full Unicode text, 4-language search. Everything runs on the device, with no account and no tracking.
 
-**versionCode:** 104  |  **commit:** `08f25f6`  |  **built:** 2026-12-27 11:29 UTC
+**versionCode:** 105  |  **commit:** `851600e`  |  **built:** 2026-12-27 11:47 UTC
 
 ### Downloads
 
 | File | Platform | What it is |
 |---|---|---|
-| [Maktaba-v1.0.4-offline.apk](https://github.com/yasinULLAH/muftiSB/releases/download/v1.0.4/Maktaba-v1.0.4-offline.apk) | Android | **Offline APK**: the full app and all books are inside the file, works with no internet ever. Install the newer APK to update (your data is kept). |
+| [Maktaba-v1.0.5-offline.apk](https://github.com/yasinULLAH/muftiSB/releases/download/v1.0.5/Maktaba-v1.0.5-offline.apk) | Android | **Offline APK**: the full app and all books are inside the file, works with no internet ever. Install the newer APK to update (your data is kept). |
 | [Maktaba-live.apk](https://github.com/yasinULLAH/muftiSB/releases/latest/download/Maktaba-live.apk) | Android | **Live APK**: install once and forget. Needs internet only for the first launch, then updates itself from the web. |
 | [Maktaba-portable.exe](https://github.com/yasinULLAH/muftiSB/releases/latest/download/Maktaba-portable.exe) | Windows 10/11 | **Portable EXE**: one single file, no install, works offline, runs from a USB stick. |
-| [SHA256SUMS.txt](https://github.com/yasinULLAH/muftiSB/releases/download/v1.0.4/SHA256SUMS.txt) | All | SHA-256 checksums of every file above. |
+| [SHA256SUMS.txt](https://github.com/yasinULLAH/muftiSB/releases/download/v1.0.5/SHA256SUMS.txt) | All | SHA-256 checksums of every file above. |
 
 ### What's changed
 
-- fix(android): strip UTF-8 BOM from build.gradle and ic_launcher.xml (08f25f6)
-- ci: robust live APK reuse check when no release exists yet (d0c9b2b)
-- feat: offline APK + live APK + portable EXE via GitHub Actions, PWA, new logo, beta notice on Unicode text (ac8a2f6)
-- updates (fccb299)
-- updates (6c93c17)
-- updates (ecdd18e)
-- Initial commit (2369e97)
+- updates (851600e)
+- docs: download links for v1.0.4 (1e0c983)
 
 ### Which APK should I install?
 
