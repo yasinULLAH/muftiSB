@@ -1,0 +1,2629 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-27T10:02:05Z",
+  "slug": "kitab-ul-nikah",
+  "archive_item": "KitabUlNikahByMuftiMukhtarUlDeenShah",
+  "archive_basename": "Kitab-ul-Nikah",
+  "source_url": "https://archive.org/details/KitabUlNikahByMuftiMukhtarUlDeenShah",
+  "pdf_download_url": "https://archive.org/download/KitabUlNikahByMuftiMukhtarUlDeenShah/Kitab-ul-Nikah.pdf",
+  "title_urdu": "کتاب النکاح",
+  "title_english": "Kitab-ul-Nikah (The Book of Marriage)",
+  "subtitle_urdu": "جواہر الاسلام کا ایک حصہ",
+  "subtitle_english": "A part of Jawahir-ul-Islam",
+  "author_urdu": "مفتی سید مختار الدین شاہ صاحب",
+  "author_english": "Mufti Syed Mukhtaruddin Shah",
+  "publisher": "دارالایمان، جامعہ زکریا کربوغہ شریف، کوہاٹ (2013)",
+  "language": "ur",
+  "direction": "rtl",
+  "category": "Fiqh",
+  "description_urdu": "نکاح کے فضائل و فوائد، آداب، مسنون طریقہ، محرمات، کفائت، ولی، خیار بلوغ، مہر، متعہ کی حرمت اور ازدواجی زندگی کے شرعی مسائل پر مشتمل کتاب۔",
+  "description_english": "Comprehensive Urdu guide covering the virtues, etiquette, prophetic method, rules, prohibited degrees, Kafaa'at, Wali, Khiyar-ul-Bulugh, Mahr, prohibition of Mut'ah, and marital rights in Islamic jurisprudence.",
+  "page_count": 126,
+  "page_offset": 9,
+  "text_source": "hocr",
+  "text_pages_count": 0,
+  "total_webp_bytes": 16402226,
+  "cover_image": "cover.webp",
+  "toc_count": 39,
+  "toc": [
+    {
+      "id": "kitab-ul-nikah-toc-001",
+      "order": 1,
+      "level": 1,
+      "type": "chapter",
+      "title_urdu": "نکاح کا بیان",
+      "title_english": "",
+      "printed_page": 1,
+      "pdf_page": 10,
+      "image": "pages/page-0010.webp"
+    },
+    {
+      "id": "kitab-ul-nikah-toc-002",
+      "order": 2,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "نکاح کے فضائل و فوائد",
+      "title_english": "",
+      "printed_page": 2,
+      "pdf_page": 11,
+      "image": "pages/page-0011.webp"
+    },
+    {
+      "id": "kitab-ul-nikah-toc-003",
+      "order": 3,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "بے نکاح مردوں، عورتوں کی شادیوں میں رکاوٹیں",
+      "title_english": "",
+      "printed_page": 3,
+      "pdf_page": 12,
+      "image": "pages/page-0012.webp"
+    },
+    {
+      "id": "kitab-ul-nikah-toc-004",
+      "order": 4,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "نکاح سے رزق میں اضافہ ہوتا ہے",
+      "title_english": "",
+      "printed_page": 3,
+      "pdf_page": 12,
+      "image": "pages/page-0012.webp"
+    },
+    {
+      "id": "kitab-ul-nikah-toc-005",
+      "order": 5,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "حالت فقر میں نکاح",
+      "title_english": "",
+      "printed_page": 5,
+      "pdf_page": 14,
+      "image": "pages/page-0014.webp"
+    },
+    {
+      "id": "kitab-ul-nikah-toc-006",
+      "order": 6,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "نکاح نصف دین کی تکمیل ہے",
+      "title_english": "",
+      "printed_page": 6,
+      "pdf_page": 15,
+      "image": "pages/page-0015.webp"
+    },
+    {
+      "id": "kitab-ul-nikah-toc-007",
+      "order": 7,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "نکاح کیسی عورت سے کرنا چاہیے؟",
+      "title_english": "",
+      "printed_page": 8,
+      "pdf_page": 17,
+      "image": "pages/page-0017.webp"
+    },
+    {
+      "id": "kitab-ul-nikah-toc-008",
+      "order": 8,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "لڑکے میں کیا صفات دیکھنی چاہئیں؟",
+      "title_english": "",
+      "printed_page": 9,
+      "pdf_page": 18,
+      "image": "pages/page-0018.webp"
+    },
+    {
+      "id": "kitab-ul-nikah-toc-009",
+      "order": 9,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "نکاح پہلے سے مخطوبہ کو دیکھنا",
+      "title_english": "",
+      "printed_page": 11,
+      "pdf_page": 20,
+      "image": "pages/page-0020.webp"
+    },
+    {
+      "id": "kitab-ul-nikah-toc-010",
+      "order": 10,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "نکاح میں مہر ضروری ہے",
+      "title_english": "",
+      "printed_page": 15,
+      "pdf_page": 24,
+      "image": "pages/page-0024.webp"
+    },
+    {
+      "id": "kitab-ul-nikah-toc-011",
+      "order": 11,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "متعہ کا بیان، تعریف اور اس کے متعلق علماء و فقہاء کے اقوال",
+      "title_english": "",
+      "printed_page": 21,
+      "pdf_page": 30,
+      "image": "pages/page-0030.webp"
+    },
+    {
+      "id": "kitab-ul-nikah-toc-012",
+      "order": 12,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "نکاحِ مؤبد اور نکاحِ مؤقت",
+      "title_english": "",
+      "printed_page": 29,
+      "pdf_page": 38,
+      "image": "pages/page-0038.webp"
+    },
+    {
+      "id": "kitab-ul-nikah-toc-013",
+      "order": 13,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "متعہ بمعنی نکاحِ مؤقت قطعی حرام ہے",
+      "title_english": "",
+      "printed_page": 39,
+      "pdf_page": 48,
+      "image": "pages/page-0048.webp"
+    },
+    {
+      "id": "kitab-ul-nikah-toc-014",
+      "order": 14,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "نکاحِ متعہ کی حرمت پر امتِ مسلمہ کا اجماع ہے",
+      "title_english": "",
+      "printed_page": 42,
+      "pdf_page": 51,
+      "image": "pages/page-0051.webp"
+    },
+    {
+      "id": "kitab-ul-nikah-toc-015",
+      "order": 15,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "نکاح اعلانیہ ہونا چاہیے",
+      "title_english": "",
+      "printed_page": 44,
+      "pdf_page": 53,
+      "image": "pages/page-0053.webp"
+    },
+    {
+      "id": "kitab-ul-nikah-toc-016",
+      "order": 16,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "نکاح اور رخصتی کے وقت ولیمہ",
+      "title_english": "",
+      "printed_page": 45,
+      "pdf_page": 54,
+      "image": "pages/page-0054.webp"
+    },
+    {
+      "id": "kitab-ul-nikah-toc-017",
+      "order": 17,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "مروجہ جہیز ایک بری رسم اور ہندوانہ رواج ہے",
+      "title_english": "",
+      "printed_page": 50,
+      "pdf_page": 59,
+      "image": "pages/page-0059.webp"
+    },
+    {
+      "id": "kitab-ul-nikah-toc-018",
+      "order": 18,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "رسمِ جہیز کا علاج",
+      "title_english": "",
+      "printed_page": 52,
+      "pdf_page": 61,
+      "image": "pages/page-0061.webp"
+    },
+    {
+      "id": "kitab-ul-nikah-toc-019",
+      "order": 19,
+      "level": 1,
+      "type": "chapter",
+      "title_urdu": "نکاح کے مسائل اور نکاح کی شرعی حیثیت",
+      "title_english": "",
+      "printed_page": 57,
+      "pdf_page": 66,
+      "image": "pages/page-0066.webp"
+    },
+    {
+      "id": "kitab-ul-nikah-toc-020",
+      "order": 20,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "محرمات یعنی وہ عورتیں جن سے نکاح حرام ہے",
+      "title_english": "",
+      "printed_page": 58,
+      "pdf_page": 67,
+      "image": "pages/page-0067.webp"
+    },
+    {
+      "id": "kitab-ul-nikah-toc-021",
+      "order": 21,
+      "level": 3,
+      "type": "subheading",
+      "title_urdu": "محرماتِ ابدیہ (نسب، مصاہرت، رضاعت)",
+      "title_english": "",
+      "printed_page": 58,
+      "pdf_page": 67,
+      "image": "pages/page-0067.webp"
+    },
+    {
+      "id": "kitab-ul-nikah-toc-022",
+      "order": 22,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "وہ محرمات جن کی حرمت ہمیشہ کے لئے نہیں بلکہ کسی وقت تک ہے",
+      "title_english": "",
+      "printed_page": 64,
+      "pdf_page": 73,
+      "image": "pages/page-0073.webp"
+    },
+    {
+      "id": "kitab-ul-nikah-toc-023",
+      "order": 23,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "کن اہلِ کتاب عورتوں کے ساتھ نکاح جائز ہے؟",
+      "title_english": "",
+      "printed_page": 67,
+      "pdf_page": 76,
+      "image": "pages/page-0076.webp"
+    },
+    {
+      "id": "kitab-ul-nikah-toc-024",
+      "order": 24,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "نکاح کا مسنون اور مستحب طریقہ",
+      "title_english": "",
+      "printed_page": 74,
+      "pdf_page": 83,
+      "image": "pages/page-0083.webp"
+    },
+    {
+      "id": "kitab-ul-nikah-toc-025",
+      "order": 25,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "نکاح کے انعقاد اور صحیح ہونے کے لئے ضروری چیزیں (ایجاب و قبول)",
+      "title_english": "",
+      "printed_page": 75,
+      "pdf_page": 84,
+      "image": "pages/page-0084.webp"
+    },
+    {
+      "id": "kitab-ul-nikah-toc-026",
+      "order": 26,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "عقدِ نکاح میں گواہوں کی ضرورت",
+      "title_english": "",
+      "printed_page": 77,
+      "pdf_page": 86,
+      "image": "pages/page-0086.webp"
+    },
+    {
+      "id": "kitab-ul-nikah-toc-027",
+      "order": 27,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "وکیل کے ذریعے عقدِ نکاح کا طریقہ",
+      "title_english": "",
+      "printed_page": 80,
+      "pdf_page": 89,
+      "image": "pages/page-0089.webp"
+    },
+    {
+      "id": "kitab-ul-nikah-toc-028",
+      "order": 28,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "نکاح کے وقت زوجین میں برابری (کفاءت)",
+      "title_english": "",
+      "printed_page": 81,
+      "pdf_page": 90,
+      "image": "pages/page-0090.webp"
+    },
+    {
+      "id": "kitab-ul-nikah-toc-029",
+      "order": 29,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "نکاح میں ولی اور زوجین کے اختیارات",
+      "title_english": "",
+      "printed_page": 83,
+      "pdf_page": 92,
+      "image": "pages/page-0092.webp"
+    },
+    {
+      "id": "kitab-ul-nikah-toc-030",
+      "order": 30,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "اولیاء کی ترتیب",
+      "title_english": "",
+      "printed_page": 90,
+      "pdf_page": 99,
+      "image": "pages/page-0099.webp"
+    },
+    {
+      "id": "kitab-ul-nikah-toc-031",
+      "order": 31,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "نابالغہ لڑکی کا نکاح اور خیارِ بلوغ",
+      "title_english": "",
+      "printed_page": 91,
+      "pdf_page": 100,
+      "image": "pages/page-0100.webp"
+    },
+    {
+      "id": "kitab-ul-nikah-toc-032",
+      "order": 32,
+      "level": 1,
+      "type": "chapter",
+      "title_urdu": "مہر کا بیان",
+      "title_english": "",
+      "printed_page": 105,
+      "pdf_page": 114,
+      "image": "pages/page-0114.webp"
+    },
+    {
+      "id": "kitab-ul-nikah-toc-033",
+      "order": 33,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "مہر کی اقسام اور احکام",
+      "title_english": "",
+      "printed_page": 105,
+      "pdf_page": 114,
+      "image": "pages/page-0114.webp"
+    },
+    {
+      "id": "kitab-ul-nikah-toc-034",
+      "order": 34,
+      "level": 1,
+      "type": "chapter",
+      "title_urdu": "نکاحِ کافر کا بیان",
+      "title_english": "",
+      "printed_page": 107,
+      "pdf_page": 116,
+      "image": "pages/page-0116.webp"
+    },
+    {
+      "id": "kitab-ul-nikah-toc-035",
+      "order": 35,
+      "level": 1,
+      "type": "chapter",
+      "title_urdu": "نکاح اور شادی کے سنن و آداب",
+      "title_english": "",
+      "printed_page": 108,
+      "pdf_page": 117,
+      "image": "pages/page-0117.webp"
+    },
+    {
+      "id": "kitab-ul-nikah-toc-036",
+      "order": 36,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "عورت سے ملنے اور مباشرت کے متعلق ہدایات و احکام",
+      "title_english": "",
+      "printed_page": 109,
+      "pdf_page": 118,
+      "image": "pages/page-0118.webp"
+    },
+    {
+      "id": "kitab-ul-nikah-toc-037",
+      "order": 37,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "چار بیویوں تک نکاح میں رکھنے کی اجازت",
+      "title_english": "",
+      "printed_page": 111,
+      "pdf_page": 120,
+      "image": "pages/page-0120.webp"
+    },
+    {
+      "id": "kitab-ul-nikah-toc-038",
+      "order": 38,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "زوجات یعنی بیویوں میں برابری کا بیان",
+      "title_english": "",
+      "printed_page": 112,
+      "pdf_page": 121,
+      "image": "pages/page-0121.webp"
+    },
+    {
+      "id": "kitab-ul-nikah-toc-039",
+      "order": 39,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "میاں بیوی میں اختلاف کا بیان",
+      "title_english": "",
+      "printed_page": 114,
+      "pdf_page": 123,
+      "image": "pages/page-0123.webp"
+    }
+  ],
+  "headings_by_page": {
+    "10": [
+      {
+        "id": "kitab-ul-nikah-toc-001",
+        "level": 1,
+        "type": "chapter",
+        "title_urdu": "نکاح کا بیان",
+        "title_english": ""
+      }
+    ],
+    "11": [
+      {
+        "id": "kitab-ul-nikah-toc-002",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "نکاح کے فضائل و فوائد",
+        "title_english": ""
+      }
+    ],
+    "12": [
+      {
+        "id": "kitab-ul-nikah-toc-003",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "بے نکاح مردوں، عورتوں کی شادیوں میں رکاوٹیں",
+        "title_english": ""
+      },
+      {
+        "id": "kitab-ul-nikah-toc-004",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "نکاح سے رزق میں اضافہ ہوتا ہے",
+        "title_english": ""
+      }
+    ],
+    "14": [
+      {
+        "id": "kitab-ul-nikah-toc-005",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "حالت فقر میں نکاح",
+        "title_english": ""
+      }
+    ],
+    "15": [
+      {
+        "id": "kitab-ul-nikah-toc-006",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "نکاح نصف دین کی تکمیل ہے",
+        "title_english": ""
+      }
+    ],
+    "17": [
+      {
+        "id": "kitab-ul-nikah-toc-007",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "نکاح کیسی عورت سے کرنا چاہیے؟",
+        "title_english": ""
+      }
+    ],
+    "18": [
+      {
+        "id": "kitab-ul-nikah-toc-008",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "لڑکے میں کیا صفات دیکھنی چاہئیں؟",
+        "title_english": ""
+      }
+    ],
+    "20": [
+      {
+        "id": "kitab-ul-nikah-toc-009",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "نکاح پہلے سے مخطوبہ کو دیکھنا",
+        "title_english": ""
+      }
+    ],
+    "24": [
+      {
+        "id": "kitab-ul-nikah-toc-010",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "نکاح میں مہر ضروری ہے",
+        "title_english": ""
+      }
+    ],
+    "30": [
+      {
+        "id": "kitab-ul-nikah-toc-011",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "متعہ کا بیان، تعریف اور اس کے متعلق علماء و فقہاء کے اقوال",
+        "title_english": ""
+      }
+    ],
+    "38": [
+      {
+        "id": "kitab-ul-nikah-toc-012",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "نکاحِ مؤبد اور نکاحِ مؤقت",
+        "title_english": ""
+      }
+    ],
+    "48": [
+      {
+        "id": "kitab-ul-nikah-toc-013",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "متعہ بمعنی نکاحِ مؤقت قطعی حرام ہے",
+        "title_english": ""
+      }
+    ],
+    "51": [
+      {
+        "id": "kitab-ul-nikah-toc-014",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "نکاحِ متعہ کی حرمت پر امتِ مسلمہ کا اجماع ہے",
+        "title_english": ""
+      }
+    ],
+    "53": [
+      {
+        "id": "kitab-ul-nikah-toc-015",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "نکاح اعلانیہ ہونا چاہیے",
+        "title_english": ""
+      }
+    ],
+    "54": [
+      {
+        "id": "kitab-ul-nikah-toc-016",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "نکاح اور رخصتی کے وقت ولیمہ",
+        "title_english": ""
+      }
+    ],
+    "59": [
+      {
+        "id": "kitab-ul-nikah-toc-017",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "مروجہ جہیز ایک بری رسم اور ہندوانہ رواج ہے",
+        "title_english": ""
+      }
+    ],
+    "61": [
+      {
+        "id": "kitab-ul-nikah-toc-018",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "رسمِ جہیز کا علاج",
+        "title_english": ""
+      }
+    ],
+    "66": [
+      {
+        "id": "kitab-ul-nikah-toc-019",
+        "level": 1,
+        "type": "chapter",
+        "title_urdu": "نکاح کے مسائل اور نکاح کی شرعی حیثیت",
+        "title_english": ""
+      }
+    ],
+    "67": [
+      {
+        "id": "kitab-ul-nikah-toc-020",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "محرمات یعنی وہ عورتیں جن سے نکاح حرام ہے",
+        "title_english": ""
+      },
+      {
+        "id": "kitab-ul-nikah-toc-021",
+        "level": 3,
+        "type": "subheading",
+        "title_urdu": "محرماتِ ابدیہ (نسب، مصاہرت، رضاعت)",
+        "title_english": ""
+      }
+    ],
+    "73": [
+      {
+        "id": "kitab-ul-nikah-toc-022",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "وہ محرمات جن کی حرمت ہمیشہ کے لئے نہیں بلکہ کسی وقت تک ہے",
+        "title_english": ""
+      }
+    ],
+    "76": [
+      {
+        "id": "kitab-ul-nikah-toc-023",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "کن اہلِ کتاب عورتوں کے ساتھ نکاح جائز ہے؟",
+        "title_english": ""
+      }
+    ],
+    "83": [
+      {
+        "id": "kitab-ul-nikah-toc-024",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "نکاح کا مسنون اور مستحب طریقہ",
+        "title_english": ""
+      }
+    ],
+    "84": [
+      {
+        "id": "kitab-ul-nikah-toc-025",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "نکاح کے انعقاد اور صحیح ہونے کے لئے ضروری چیزیں (ایجاب و قبول)",
+        "title_english": ""
+      }
+    ],
+    "86": [
+      {
+        "id": "kitab-ul-nikah-toc-026",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "عقدِ نکاح میں گواہوں کی ضرورت",
+        "title_english": ""
+      }
+    ],
+    "89": [
+      {
+        "id": "kitab-ul-nikah-toc-027",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "وکیل کے ذریعے عقدِ نکاح کا طریقہ",
+        "title_english": ""
+      }
+    ],
+    "90": [
+      {
+        "id": "kitab-ul-nikah-toc-028",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "نکاح کے وقت زوجین میں برابری (کفاءت)",
+        "title_english": ""
+      }
+    ],
+    "92": [
+      {
+        "id": "kitab-ul-nikah-toc-029",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "نکاح میں ولی اور زوجین کے اختیارات",
+        "title_english": ""
+      }
+    ],
+    "99": [
+      {
+        "id": "kitab-ul-nikah-toc-030",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "اولیاء کی ترتیب",
+        "title_english": ""
+      }
+    ],
+    "100": [
+      {
+        "id": "kitab-ul-nikah-toc-031",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "نابالغہ لڑکی کا نکاح اور خیارِ بلوغ",
+        "title_english": ""
+      }
+    ],
+    "114": [
+      {
+        "id": "kitab-ul-nikah-toc-032",
+        "level": 1,
+        "type": "chapter",
+        "title_urdu": "مہر کا بیان",
+        "title_english": ""
+      },
+      {
+        "id": "kitab-ul-nikah-toc-033",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "مہر کی اقسام اور احکام",
+        "title_english": ""
+      }
+    ],
+    "116": [
+      {
+        "id": "kitab-ul-nikah-toc-034",
+        "level": 1,
+        "type": "chapter",
+        "title_urdu": "نکاحِ کافر کا بیان",
+        "title_english": ""
+      }
+    ],
+    "117": [
+      {
+        "id": "kitab-ul-nikah-toc-035",
+        "level": 1,
+        "type": "chapter",
+        "title_urdu": "نکاح اور شادی کے سنن و آداب",
+        "title_english": ""
+      }
+    ],
+    "118": [
+      {
+        "id": "kitab-ul-nikah-toc-036",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "عورت سے ملنے اور مباشرت کے متعلق ہدایات و احکام",
+        "title_english": ""
+      }
+    ],
+    "120": [
+      {
+        "id": "kitab-ul-nikah-toc-037",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "چار بیویوں تک نکاح میں رکھنے کی اجازت",
+        "title_english": ""
+      }
+    ],
+    "121": [
+      {
+        "id": "kitab-ul-nikah-toc-038",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "زوجات یعنی بیویوں میں برابری کا بیان",
+        "title_english": ""
+      }
+    ],
+    "123": [
+      {
+        "id": "kitab-ul-nikah-toc-039",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "میاں بیوی میں اختلاف کا بیان",
+        "title_english": ""
+      }
+    ]
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "printed_page": null,
+      "image": "pages/page-0001.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 77234,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 2,
+      "printed_page": null,
+      "image": "pages/page-0002.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 82816,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 3,
+      "printed_page": null,
+      "image": "pages/page-0003.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 90788,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 4,
+      "printed_page": null,
+      "image": "pages/page-0004.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 95262,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 5,
+      "printed_page": null,
+      "image": "pages/page-0005.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 93880,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 6,
+      "printed_page": null,
+      "image": "pages/page-0006.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 98598,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 7,
+      "printed_page": null,
+      "image": "pages/page-0007.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 99428,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 8,
+      "printed_page": null,
+      "image": "pages/page-0008.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 83452,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 9,
+      "printed_page": null,
+      "image": "pages/page-0009.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 65420,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 10,
+      "printed_page": null,
+      "image": "pages/page-0010.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 104438,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "kitab-ul-nikah-toc-001",
+          "level": 1,
+          "type": "chapter",
+          "title_urdu": "نکاح کا بیان",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 11,
+      "printed_page": null,
+      "image": "pages/page-0011.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 124978,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "kitab-ul-nikah-toc-002",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "نکاح کے فضائل و فوائد",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 12,
+      "printed_page": null,
+      "image": "pages/page-0012.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 123720,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "kitab-ul-nikah-toc-003",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "بے نکاح مردوں، عورتوں کی شادیوں میں رکاوٹیں",
+          "title_english": ""
+        },
+        {
+          "id": "kitab-ul-nikah-toc-004",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "نکاح سے رزق میں اضافہ ہوتا ہے",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 13,
+      "printed_page": null,
+      "image": "pages/page-0013.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 136744,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 14,
+      "printed_page": null,
+      "image": "pages/page-0014.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 112174,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "kitab-ul-nikah-toc-005",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "حالت فقر میں نکاح",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 15,
+      "printed_page": null,
+      "image": "pages/page-0015.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 149604,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "kitab-ul-nikah-toc-006",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "نکاح نصف دین کی تکمیل ہے",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 16,
+      "printed_page": null,
+      "image": "pages/page-0016.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 134878,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 17,
+      "printed_page": null,
+      "image": "pages/page-0017.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 131288,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "kitab-ul-nikah-toc-007",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "نکاح کیسی عورت سے کرنا چاہیے؟",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 18,
+      "printed_page": null,
+      "image": "pages/page-0018.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 141054,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "kitab-ul-nikah-toc-008",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "لڑکے میں کیا صفات دیکھنی چاہئیں؟",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 19,
+      "printed_page": null,
+      "image": "pages/page-0019.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 146330,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 20,
+      "printed_page": null,
+      "image": "pages/page-0020.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 158246,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "kitab-ul-nikah-toc-009",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "نکاح پہلے سے مخطوبہ کو دیکھنا",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 21,
+      "printed_page": null,
+      "image": "pages/page-0021.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 145606,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 22,
+      "printed_page": null,
+      "image": "pages/page-0022.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 150334,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 23,
+      "printed_page": null,
+      "image": "pages/page-0023.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 138726,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 24,
+      "printed_page": null,
+      "image": "pages/page-0024.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 129784,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "kitab-ul-nikah-toc-010",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "نکاح میں مہر ضروری ہے",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 25,
+      "printed_page": null,
+      "image": "pages/page-0025.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 142960,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 26,
+      "printed_page": null,
+      "image": "pages/page-0026.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 145086,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 27,
+      "printed_page": null,
+      "image": "pages/page-0027.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 140690,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 28,
+      "printed_page": null,
+      "image": "pages/page-0028.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 142812,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 29,
+      "printed_page": null,
+      "image": "pages/page-0029.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 147848,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 30,
+      "printed_page": null,
+      "image": "pages/page-0030.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 124346,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "kitab-ul-nikah-toc-011",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "متعہ کا بیان، تعریف اور اس کے متعلق علماء و فقہاء کے اقوال",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 31,
+      "printed_page": null,
+      "image": "pages/page-0031.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 126580,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 32,
+      "printed_page": null,
+      "image": "pages/page-0032.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 120860,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 33,
+      "printed_page": null,
+      "image": "pages/page-0033.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 121750,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 34,
+      "printed_page": null,
+      "image": "pages/page-0034.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 142342,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 35,
+      "printed_page": null,
+      "image": "pages/page-0035.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 124004,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 36,
+      "printed_page": null,
+      "image": "pages/page-0036.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 125996,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 37,
+      "printed_page": null,
+      "image": "pages/page-0037.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 133376,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 38,
+      "printed_page": null,
+      "image": "pages/page-0038.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 120202,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "kitab-ul-nikah-toc-012",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "نکاحِ مؤبد اور نکاحِ مؤقت",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 39,
+      "printed_page": null,
+      "image": "pages/page-0039.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 109326,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 40,
+      "printed_page": null,
+      "image": "pages/page-0040.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 151042,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 41,
+      "printed_page": null,
+      "image": "pages/page-0041.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 105756,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 42,
+      "printed_page": null,
+      "image": "pages/page-0042.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 116342,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 43,
+      "printed_page": null,
+      "image": "pages/page-0043.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 116596,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 44,
+      "printed_page": null,
+      "image": "pages/page-0044.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 126178,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 45,
+      "printed_page": null,
+      "image": "pages/page-0045.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 148278,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 46,
+      "printed_page": null,
+      "image": "pages/page-0046.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 128142,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 47,
+      "printed_page": null,
+      "image": "pages/page-0047.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 148144,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 48,
+      "printed_page": null,
+      "image": "pages/page-0048.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 167758,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "kitab-ul-nikah-toc-013",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "متعہ بمعنی نکاحِ مؤقت قطعی حرام ہے",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 49,
+      "printed_page": null,
+      "image": "pages/page-0049.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 105342,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 50,
+      "printed_page": null,
+      "image": "pages/page-0050.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 150118,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 51,
+      "printed_page": null,
+      "image": "pages/page-0051.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 151432,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "kitab-ul-nikah-toc-014",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "نکاحِ متعہ کی حرمت پر امتِ مسلمہ کا اجماع ہے",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 52,
+      "printed_page": null,
+      "image": "pages/page-0052.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 125630,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 53,
+      "printed_page": null,
+      "image": "pages/page-0053.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 161352,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "kitab-ul-nikah-toc-015",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "نکاح اعلانیہ ہونا چاہیے",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 54,
+      "printed_page": null,
+      "image": "pages/page-0054.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 127756,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "kitab-ul-nikah-toc-016",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "نکاح اور رخصتی کے وقت ولیمہ",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 55,
+      "printed_page": null,
+      "image": "pages/page-0055.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 135948,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 56,
+      "printed_page": null,
+      "image": "pages/page-0056.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 110308,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 57,
+      "printed_page": null,
+      "image": "pages/page-0057.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 103270,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 58,
+      "printed_page": null,
+      "image": "pages/page-0058.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 107014,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 59,
+      "printed_page": null,
+      "image": "pages/page-0059.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 106702,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "kitab-ul-nikah-toc-017",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "مروجہ جہیز ایک بری رسم اور ہندوانہ رواج ہے",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 60,
+      "printed_page": null,
+      "image": "pages/page-0060.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 143052,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 61,
+      "printed_page": null,
+      "image": "pages/page-0061.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 146886,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "kitab-ul-nikah-toc-018",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "رسمِ جہیز کا علاج",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 62,
+      "printed_page": null,
+      "image": "pages/page-0062.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 136860,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 63,
+      "printed_page": null,
+      "image": "pages/page-0063.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 126570,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 64,
+      "printed_page": null,
+      "image": "pages/page-0064.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 153880,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 65,
+      "printed_page": null,
+      "image": "pages/page-0065.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 156446,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 66,
+      "printed_page": null,
+      "image": "pages/page-0066.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 144444,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "kitab-ul-nikah-toc-019",
+          "level": 1,
+          "type": "chapter",
+          "title_urdu": "نکاح کے مسائل اور نکاح کی شرعی حیثیت",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 67,
+      "printed_page": null,
+      "image": "pages/page-0067.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 130344,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "kitab-ul-nikah-toc-020",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "محرمات یعنی وہ عورتیں جن سے نکاح حرام ہے",
+          "title_english": ""
+        },
+        {
+          "id": "kitab-ul-nikah-toc-021",
+          "level": 3,
+          "type": "subheading",
+          "title_urdu": "محرماتِ ابدیہ (نسب، مصاہرت، رضاعت)",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 68,
+      "printed_page": null,
+      "image": "pages/page-0068.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 132496,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 69,
+      "printed_page": null,
+      "image": "pages/page-0069.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 148220,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 70,
+      "printed_page": null,
+      "image": "pages/page-0070.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 166114,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 71,
+      "printed_page": null,
+      "image": "pages/page-0071.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 148432,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 72,
+      "printed_page": null,
+      "image": "pages/page-0072.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 146242,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 73,
+      "printed_page": null,
+      "image": "pages/page-0073.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 120848,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "kitab-ul-nikah-toc-022",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "وہ محرمات جن کی حرمت ہمیشہ کے لئے نہیں بلکہ کسی وقت تک ہے",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 74,
+      "printed_page": null,
+      "image": "pages/page-0074.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 128960,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 75,
+      "printed_page": null,
+      "image": "pages/page-0075.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 134314,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 76,
+      "printed_page": null,
+      "image": "pages/page-0076.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 124906,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "kitab-ul-nikah-toc-023",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "کن اہلِ کتاب عورتوں کے ساتھ نکاح جائز ہے؟",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 77,
+      "printed_page": null,
+      "image": "pages/page-0077.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 152770,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 78,
+      "printed_page": null,
+      "image": "pages/page-0078.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 134854,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 79,
+      "printed_page": null,
+      "image": "pages/page-0079.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 136484,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 80,
+      "printed_page": null,
+      "image": "pages/page-0080.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 132436,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 81,
+      "printed_page": null,
+      "image": "pages/page-0081.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 134210,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 82,
+      "printed_page": null,
+      "image": "pages/page-0082.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 152500,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 83,
+      "printed_page": null,
+      "image": "pages/page-0083.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 130986,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "kitab-ul-nikah-toc-024",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "نکاح کا مسنون اور مستحب طریقہ",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 84,
+      "printed_page": null,
+      "image": "pages/page-0084.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 128470,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "kitab-ul-nikah-toc-025",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "نکاح کے انعقاد اور صحیح ہونے کے لئے ضروری چیزیں (ایجاب و قبول)",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 85,
+      "printed_page": null,
+      "image": "pages/page-0085.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 139762,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 86,
+      "printed_page": null,
+      "image": "pages/page-0086.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 145838,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "kitab-ul-nikah-toc-026",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "عقدِ نکاح میں گواہوں کی ضرورت",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 87,
+      "printed_page": null,
+      "image": "pages/page-0087.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 131972,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 88,
+      "printed_page": null,
+      "image": "pages/page-0088.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 139886,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 89,
+      "printed_page": null,
+      "image": "pages/page-0089.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 134718,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "kitab-ul-nikah-toc-027",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "وکیل کے ذریعے عقدِ نکاح کا طریقہ",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 90,
+      "printed_page": null,
+      "image": "pages/page-0090.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 130376,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "kitab-ul-nikah-toc-028",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "نکاح کے وقت زوجین میں برابری (کفاءت)",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 91,
+      "printed_page": null,
+      "image": "pages/page-0091.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 128554,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 92,
+      "printed_page": null,
+      "image": "pages/page-0092.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 137940,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "kitab-ul-nikah-toc-029",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "نکاح میں ولی اور زوجین کے اختیارات",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 93,
+      "printed_page": null,
+      "image": "pages/page-0093.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 114542,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 94,
+      "printed_page": null,
+      "image": "pages/page-0094.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 127934,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 95,
+      "printed_page": null,
+      "image": "pages/page-0095.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 144042,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 96,
+      "printed_page": null,
+      "image": "pages/page-0096.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 132038,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 97,
+      "printed_page": null,
+      "image": "pages/page-0097.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 139344,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 98,
+      "printed_page": null,
+      "image": "pages/page-0098.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 146378,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 99,
+      "printed_page": null,
+      "image": "pages/page-0099.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 107474,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "kitab-ul-nikah-toc-030",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "اولیاء کی ترتیب",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 100,
+      "printed_page": null,
+      "image": "pages/page-0100.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 124960,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "kitab-ul-nikah-toc-031",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "نابالغہ لڑکی کا نکاح اور خیارِ بلوغ",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 101,
+      "printed_page": null,
+      "image": "pages/page-0101.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 130948,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 102,
+      "printed_page": null,
+      "image": "pages/page-0102.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 136838,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 103,
+      "printed_page": null,
+      "image": "pages/page-0103.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 123120,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 104,
+      "printed_page": null,
+      "image": "pages/page-0104.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 124776,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 105,
+      "printed_page": null,
+      "image": "pages/page-0105.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 126990,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 106,
+      "printed_page": null,
+      "image": "pages/page-0106.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 148390,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 107,
+      "printed_page": null,
+      "image": "pages/page-0107.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 134968,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 108,
+      "printed_page": null,
+      "image": "pages/page-0108.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 134024,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 109,
+      "printed_page": null,
+      "image": "pages/page-0109.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 129534,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 110,
+      "printed_page": null,
+      "image": "pages/page-0110.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 132600,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 111,
+      "printed_page": null,
+      "image": "pages/page-0111.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 140010,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 112,
+      "printed_page": null,
+      "image": "pages/page-0112.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 134502,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 113,
+      "printed_page": null,
+      "image": "pages/page-0113.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 139294,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 114,
+      "printed_page": null,
+      "image": "pages/page-0114.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 123412,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "kitab-ul-nikah-toc-032",
+          "level": 1,
+          "type": "chapter",
+          "title_urdu": "مہر کا بیان",
+          "title_english": ""
+        },
+        {
+          "id": "kitab-ul-nikah-toc-033",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "مہر کی اقسام اور احکام",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 115,
+      "printed_page": null,
+      "image": "pages/page-0115.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 145958,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 116,
+      "printed_page": null,
+      "image": "pages/page-0116.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 132214,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "kitab-ul-nikah-toc-034",
+          "level": 1,
+          "type": "chapter",
+          "title_urdu": "نکاحِ کافر کا بیان",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 117,
+      "printed_page": null,
+      "image": "pages/page-0117.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 132536,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "kitab-ul-nikah-toc-035",
+          "level": 1,
+          "type": "chapter",
+          "title_urdu": "نکاح اور شادی کے سنن و آداب",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 118,
+      "printed_page": null,
+      "image": "pages/page-0118.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 122630,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "kitab-ul-nikah-toc-036",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "عورت سے ملنے اور مباشرت کے متعلق ہدایات و احکام",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 119,
+      "printed_page": null,
+      "image": "pages/page-0119.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 124402,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 120,
+      "printed_page": null,
+      "image": "pages/page-0120.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 144424,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "kitab-ul-nikah-toc-037",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "چار بیویوں تک نکاح میں رکھنے کی اجازت",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 121,
+      "printed_page": null,
+      "image": "pages/page-0121.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 153132,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "kitab-ul-nikah-toc-038",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "زوجات یعنی بیویوں میں برابری کا بیان",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 122,
+      "printed_page": null,
+      "image": "pages/page-0122.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 113146,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 123,
+      "printed_page": null,
+      "image": "pages/page-0123.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 144408,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "kitab-ul-nikah-toc-039",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "میاں بیوی میں اختلاف کا بیان",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 124,
+      "printed_page": null,
+      "image": "pages/page-0124.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 124682,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 125,
+      "printed_page": null,
+      "image": "pages/page-0125.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 73358,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 126,
+      "printed_page": null,
+      "image": "pages/page-0126.webp",
+      "width": 1131,
+      "height": 1600,
+      "size_bytes": 138380,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    }
+  ]
+}

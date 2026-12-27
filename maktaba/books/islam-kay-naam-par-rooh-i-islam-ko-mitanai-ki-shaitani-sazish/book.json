@@ -1,0 +1,3822 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-27T10:02:05Z",
+  "slug": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish",
+  "archive_item": "Maktaba-Mufti-Syed-Mukhtaruddin-Shah",
+  "archive_basename": "Islam-Kay-Naam-Par-Rooh-i-Islam-Ko-Mitanai-Ki-Shaitani-Sazish",
+  "source_url": "https://archive.org/details/Maktaba-Mufti-Syed-Mukhtaruddin-Shah",
+  "pdf_download_url": "https://archive.org/download/Maktaba-Mufti-Syed-Mukhtaruddin-Shah/Islam-Kay-Naam-Par-Rooh-i-Islam-Ko-Mitanai-Ki-Shaitani-Sazish.pdf",
+  "title_urdu": "اسلام کے نام پر روحِ اسلام کو مٹانے کی شیطانی سازشیں",
+  "title_english": "Satanic Conspiracies to Erase the Spirit of Islam in the Name of Islam",
+  "subtitle_urdu": null,
+  "subtitle_english": null,
+  "author_urdu": "مفتی سید مختار الدین شاہ صاحب",
+  "author_english": "Mufti Syed Mukhtaruddin Shah",
+  "publisher": "دار الایمان، راولپنڈی",
+  "language": "ur",
+  "direction": "rtl",
+  "category": "Aqeedah",
+  "description_urdu": "اس رسالے میں مصنف نے نبی کریم ﷺ اور صحابہ کرامؓ سے محبت، ائمہ اربعہ کی تقلید، اور ذکرِ جہری و مجالسِ ذکر کے خلاف پیدا کیے جانے والے شکوک و شبہات اور شیطانی سازشوں کا دلائل کے ساتھ رد کیا ہے۔",
+  "description_english": "A concise Urdu treatise addressing misconceptions and conspiracies targeting love for the Prophet (peace be upon him) and the Companions, adherence to the four Imams (Taqleed), and vocal remembrance of Allah (Zikr-e-Jahri) and gatherings of Zikr.",
+  "page_count": 32,
+  "page_offset": 2,
+  "text_source": "hocr",
+  "text_pages_count": 32,
+  "total_webp_bytes": 3125372,
+  "cover_image": "cover.webp",
+  "toc_count": 38,
+  "toc": [
+    {
+      "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-001",
+      "order": 1,
+      "level": 1,
+      "type": "index",
+      "title_urdu": "فہرست مضامین",
+      "title_english": "",
+      "printed_page": 1,
+      "pdf_page": 3,
+      "image": "pages/page-0003.webp"
+    },
+    {
+      "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-002",
+      "order": 2,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "مسلمانوں کی اصل اور سب سے بڑی قوت",
+      "title_english": "",
+      "printed_page": 3,
+      "pdf_page": 5,
+      "image": "pages/page-0005.webp"
+    },
+    {
+      "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-003",
+      "order": 3,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "شیطان اور اس کے چیلوں کا اصل نشانہ",
+      "title_english": "",
+      "printed_page": 3,
+      "pdf_page": 5,
+      "image": "pages/page-0005.webp"
+    },
+    {
+      "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-004",
+      "order": 4,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "شیطان اور اس کے چیلوں کا طریقہ کار",
+      "title_english": "",
+      "printed_page": 3,
+      "pdf_page": 5,
+      "image": "pages/page-0005.webp"
+    },
+    {
+      "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-005",
+      "order": 5,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "نبی کریم صلی اللہ علیہ وسلم کی محبت ختم کرنے کا طریقہ",
+      "title_english": "",
+      "printed_page": 3,
+      "pdf_page": 5,
+      "image": "pages/page-0005.webp"
+    },
+    {
+      "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-006",
+      "order": 6,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "صحابہ کرامؓ کے بارے میں شیطان کا طریقہ واردات",
+      "title_english": "",
+      "printed_page": 5,
+      "pdf_page": 7,
+      "image": "pages/page-0007.webp"
+    },
+    {
+      "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-007",
+      "order": 7,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "اسلام کے ارکان اور احکامات کو کھلونا بنانے کی کوشش",
+      "title_english": "",
+      "printed_page": 6,
+      "pdf_page": 8,
+      "image": "pages/page-0008.webp"
+    },
+    {
+      "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-008",
+      "order": 8,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "حضرت امام ابوحنیفہ رحمۃ اللہ علیہ",
+      "title_english": "",
+      "printed_page": 7,
+      "pdf_page": 9,
+      "image": "pages/page-0009.webp"
+    },
+    {
+      "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-009",
+      "order": 9,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "کس کی حدیث زیادہ صحیح ہو سکتی ہے",
+      "title_english": "",
+      "printed_page": 8,
+      "pdf_page": 10,
+      "image": "pages/page-0010.webp"
+    },
+    {
+      "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-010",
+      "order": 10,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "حضرت امام ابوحنیفہؒ کے شاگردوں میں جلیل القدر محدثین",
+      "title_english": "",
+      "printed_page": 9,
+      "pdf_page": 11,
+      "image": "pages/page-0011.webp"
+    },
+    {
+      "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-011",
+      "order": 11,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "حضرت امام ابوحنیفہؒ کے شاگردوں میں جلیل القدر مجتہدین اور فقہاء",
+      "title_english": "",
+      "printed_page": 9,
+      "pdf_page": 11,
+      "image": "pages/page-0011.webp"
+    },
+    {
+      "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-012",
+      "order": 12,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "حضرت امام اعظمؒ کے متعلق ایک پیشنگوئی",
+      "title_english": "",
+      "printed_page": 10,
+      "pdf_page": 12,
+      "image": "pages/page-0012.webp"
+    },
+    {
+      "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-013",
+      "order": 13,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "حضرت امام مالک رحمۃ اللہ علیہ",
+      "title_english": "",
+      "printed_page": 11,
+      "pdf_page": 13,
+      "image": "pages/page-0013.webp"
+    },
+    {
+      "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-014",
+      "order": 14,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "حضرت امام مالک رحمۃ اللہ علیہ کے بارے میں پیشنگوئی",
+      "title_english": "",
+      "printed_page": 11,
+      "pdf_page": 13,
+      "image": "pages/page-0013.webp"
+    },
+    {
+      "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-015",
+      "order": 15,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "حضرت امام ابوحنیفہ اور حضرت امام مالک رحمہما اللہ",
+      "title_english": "",
+      "printed_page": 12,
+      "pdf_page": 14,
+      "image": "pages/page-0014.webp"
+    },
+    {
+      "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-016",
+      "order": 16,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "ائمہ اربعہ کی تعلیمات اور کتابوں میں دین اسلام محفوظ ہے",
+      "title_english": "",
+      "printed_page": 12,
+      "pdf_page": 14,
+      "image": "pages/page-0014.webp"
+    },
+    {
+      "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-017",
+      "order": 17,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "شیطان ائمہ اربعہ کے پیچھے کیوں لگا ہوا ہے؟",
+      "title_english": "",
+      "printed_page": 13,
+      "pdf_page": 15,
+      "image": "pages/page-0015.webp"
+    },
+    {
+      "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-018",
+      "order": 18,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "اہل حدیث یعنی غیر مقلدوں کا جائزہ",
+      "title_english": "",
+      "printed_page": 14,
+      "pdf_page": 16,
+      "image": "pages/page-0016.webp"
+    },
+    {
+      "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-019",
+      "order": 19,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "اہل حدیث یعنی غیر مقلدوں کی دھوکہ بازیاں",
+      "title_english": "",
+      "printed_page": 14,
+      "pdf_page": 16,
+      "image": "pages/page-0016.webp"
+    },
+    {
+      "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-020",
+      "order": 20,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "جماعۃ المسلمین یعنی مسعودی فرقہ",
+      "title_english": "",
+      "printed_page": 15,
+      "pdf_page": 17,
+      "image": "pages/page-0017.webp"
+    },
+    {
+      "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-021",
+      "order": 21,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "کیا جو اپنے آپ کو سنی حنفی کہے وہ غیر مسلم ہو گیا؟",
+      "title_english": "",
+      "printed_page": 15,
+      "pdf_page": 17,
+      "image": "pages/page-0017.webp"
+    },
+    {
+      "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-022",
+      "order": 22,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "نسبتی نام",
+      "title_english": "",
+      "printed_page": 15,
+      "pdf_page": 17,
+      "image": "pages/page-0017.webp"
+    },
+    {
+      "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-023",
+      "order": 23,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "غیر مقلدین کے جھوٹے پروپیگنڈے",
+      "title_english": "",
+      "printed_page": 16,
+      "pdf_page": 18,
+      "image": "pages/page-0018.webp"
+    },
+    {
+      "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-024",
+      "order": 24,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "تقلیدِ شخصی",
+      "title_english": "",
+      "printed_page": 17,
+      "pdf_page": 19,
+      "image": "pages/page-0019.webp"
+    },
+    {
+      "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-025",
+      "order": 25,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "ائمہ اربعہ کی خصوصیت",
+      "title_english": "",
+      "printed_page": 18,
+      "pdf_page": 20,
+      "image": "pages/page-0020.webp"
+    },
+    {
+      "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-026",
+      "order": 26,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "کیا تقلید شرک ہے؟",
+      "title_english": "",
+      "printed_page": 18,
+      "pdf_page": 20,
+      "image": "pages/page-0020.webp"
+    },
+    {
+      "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-027",
+      "order": 27,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "یادِ الٰہی سے غافل کرنے کے بارے میں شیطانی چالیں",
+      "title_english": "",
+      "printed_page": 19,
+      "pdf_page": 21,
+      "image": "pages/page-0021.webp"
+    },
+    {
+      "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-028",
+      "order": 28,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "عقیدت و محبت کے نام پر شرک",
+      "title_english": "",
+      "printed_page": 19,
+      "pdf_page": 21,
+      "image": "pages/page-0021.webp"
+    },
+    {
+      "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-029",
+      "order": 29,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "ذکرِ الٰہی سے غفلت میں ڈالنے کی ایک اور پرفریب شیطانی چال",
+      "title_english": "",
+      "printed_page": 20,
+      "pdf_page": 22,
+      "image": "pages/page-0022.webp"
+    },
+    {
+      "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-030",
+      "order": 30,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "ذکرِ جہر غیر مفرط سے روکنا",
+      "title_english": "",
+      "printed_page": 21,
+      "pdf_page": 23,
+      "image": "pages/page-0023.webp"
+    },
+    {
+      "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-031",
+      "order": 31,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "حضرت امام ابو حنیفہ رحمۃ اللہ علیہ پر افتراء",
+      "title_english": "",
+      "printed_page": 22,
+      "pdf_page": 24,
+      "image": "pages/page-0024.webp"
+    },
+    {
+      "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-032",
+      "order": 32,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "مجالسِ ذکر اور ان کے فوائد",
+      "title_english": "",
+      "printed_page": 22,
+      "pdf_page": 24,
+      "image": "pages/page-0024.webp"
+    },
+    {
+      "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-033",
+      "order": 33,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "مجالسِ ذکر کے مراکز (خانقاہیں) اور اسلامی تاریخ کی گواہی",
+      "title_english": "",
+      "printed_page": 22,
+      "pdf_page": 24,
+      "image": "pages/page-0024.webp"
+    },
+    {
+      "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-034",
+      "order": 34,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "مجالسِ ذکر کو ختم کرنے کیلئے شیطانی سازشیں",
+      "title_english": "",
+      "printed_page": 23,
+      "pdf_page": 25,
+      "image": "pages/page-0025.webp"
+    },
+    {
+      "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-035",
+      "order": 35,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "ذکرِ جہری اور مجالسِ ذکر جہری کے چند دلائل",
+      "title_english": "",
+      "printed_page": 23,
+      "pdf_page": 25,
+      "image": "pages/page-0025.webp"
+    },
+    {
+      "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-036",
+      "order": 36,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "ذکرِ جہری اور مجالسِ ذکر جہری کے بارے میں علماء اسلام کی آراء",
+      "title_english": "",
+      "printed_page": 26,
+      "pdf_page": 28,
+      "image": "pages/page-0028.webp"
+    },
+    {
+      "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-037",
+      "order": 37,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "بعض لوگوں پر افسوس",
+      "title_english": "",
+      "printed_page": 28,
+      "pdf_page": 30,
+      "image": "pages/page-0030.webp"
+    },
+    {
+      "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-038",
+      "order": 38,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "درخواست",
+      "title_english": "",
+      "printed_page": 30,
+      "pdf_page": 32,
+      "image": "pages/page-0032.webp"
+    }
+  ],
+  "headings_by_page": {
+    "3": [
+      {
+        "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-001",
+        "level": 1,
+        "type": "index",
+        "title_urdu": "فہرست مضامین",
+        "title_english": ""
+      }
+    ],
+    "5": [
+      {
+        "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-002",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "مسلمانوں کی اصل اور سب سے بڑی قوت",
+        "title_english": ""
+      },
+      {
+        "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-003",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "شیطان اور اس کے چیلوں کا اصل نشانہ",
+        "title_english": ""
+      },
+      {
+        "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-004",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "شیطان اور اس کے چیلوں کا طریقہ کار",
+        "title_english": ""
+      },
+      {
+        "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-005",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "نبی کریم صلی اللہ علیہ وسلم کی محبت ختم کرنے کا طریقہ",
+        "title_english": ""
+      }
+    ],
+    "7": [
+      {
+        "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-006",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "صحابہ کرامؓ کے بارے میں شیطان کا طریقہ واردات",
+        "title_english": ""
+      }
+    ],
+    "8": [
+      {
+        "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-007",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "اسلام کے ارکان اور احکامات کو کھلونا بنانے کی کوشش",
+        "title_english": ""
+      }
+    ],
+    "9": [
+      {
+        "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-008",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "حضرت امام ابوحنیفہ رحمۃ اللہ علیہ",
+        "title_english": ""
+      }
+    ],
+    "10": [
+      {
+        "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-009",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "کس کی حدیث زیادہ صحیح ہو سکتی ہے",
+        "title_english": ""
+      }
+    ],
+    "11": [
+      {
+        "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-010",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "حضرت امام ابوحنیفہؒ کے شاگردوں میں جلیل القدر محدثین",
+        "title_english": ""
+      },
+      {
+        "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-011",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "حضرت امام ابوحنیفہؒ کے شاگردوں میں جلیل القدر مجتہدین اور فقہاء",
+        "title_english": ""
+      }
+    ],
+    "12": [
+      {
+        "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-012",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "حضرت امام اعظمؒ کے متعلق ایک پیشنگوئی",
+        "title_english": ""
+      }
+    ],
+    "13": [
+      {
+        "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-013",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "حضرت امام مالک رحمۃ اللہ علیہ",
+        "title_english": ""
+      },
+      {
+        "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-014",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "حضرت امام مالک رحمۃ اللہ علیہ کے بارے میں پیشنگوئی",
+        "title_english": ""
+      }
+    ],
+    "14": [
+      {
+        "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-015",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "حضرت امام ابوحنیفہ اور حضرت امام مالک رحمہما اللہ",
+        "title_english": ""
+      },
+      {
+        "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-016",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "ائمہ اربعہ کی تعلیمات اور کتابوں میں دین اسلام محفوظ ہے",
+        "title_english": ""
+      }
+    ],
+    "15": [
+      {
+        "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-017",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "شیطان ائمہ اربعہ کے پیچھے کیوں لگا ہوا ہے؟",
+        "title_english": ""
+      }
+    ],
+    "16": [
+      {
+        "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-018",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "اہل حدیث یعنی غیر مقلدوں کا جائزہ",
+        "title_english": ""
+      },
+      {
+        "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-019",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "اہل حدیث یعنی غیر مقلدوں کی دھوکہ بازیاں",
+        "title_english": ""
+      }
+    ],
+    "17": [
+      {
+        "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-020",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "جماعۃ المسلمین یعنی مسعودی فرقہ",
+        "title_english": ""
+      },
+      {
+        "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-021",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "کیا جو اپنے آپ کو سنی حنفی کہے وہ غیر مسلم ہو گیا؟",
+        "title_english": ""
+      },
+      {
+        "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-022",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "نسبتی نام",
+        "title_english": ""
+      }
+    ],
+    "18": [
+      {
+        "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-023",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "غیر مقلدین کے جھوٹے پروپیگنڈے",
+        "title_english": ""
+      }
+    ],
+    "19": [
+      {
+        "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-024",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "تقلیدِ شخصی",
+        "title_english": ""
+      }
+    ],
+    "20": [
+      {
+        "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-025",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "ائمہ اربعہ کی خصوصیت",
+        "title_english": ""
+      },
+      {
+        "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-026",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "کیا تقلید شرک ہے؟",
+        "title_english": ""
+      }
+    ],
+    "21": [
+      {
+        "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-027",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "یادِ الٰہی سے غافل کرنے کے بارے میں شیطانی چالیں",
+        "title_english": ""
+      },
+      {
+        "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-028",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "عقیدت و محبت کے نام پر شرک",
+        "title_english": ""
+      }
+    ],
+    "22": [
+      {
+        "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-029",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "ذکرِ الٰہی سے غفلت میں ڈالنے کی ایک اور پرفریب شیطانی چال",
+        "title_english": ""
+      }
+    ],
+    "23": [
+      {
+        "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-030",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "ذکرِ جہر غیر مفرط سے روکنا",
+        "title_english": ""
+      }
+    ],
+    "24": [
+      {
+        "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-031",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "حضرت امام ابو حنیفہ رحمۃ اللہ علیہ پر افتراء",
+        "title_english": ""
+      },
+      {
+        "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-032",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "مجالسِ ذکر اور ان کے فوائد",
+        "title_english": ""
+      },
+      {
+        "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-033",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "مجالسِ ذکر کے مراکز (خانقاہیں) اور اسلامی تاریخ کی گواہی",
+        "title_english": ""
+      }
+    ],
+    "25": [
+      {
+        "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-034",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "مجالسِ ذکر کو ختم کرنے کیلئے شیطانی سازشیں",
+        "title_english": ""
+      },
+      {
+        "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-035",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "ذکرِ جہری اور مجالسِ ذکر جہری کے چند دلائل",
+        "title_english": ""
+      }
+    ],
+    "28": [
+      {
+        "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-036",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "ذکرِ جہری اور مجالسِ ذکر جہری کے بارے میں علماء اسلام کی آراء",
+        "title_english": ""
+      }
+    ],
+    "30": [
+      {
+        "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-037",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "بعض لوگوں پر افسوس",
+        "title_english": ""
+      }
+    ],
+    "32": [
+      {
+        "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-038",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "درخواست",
+        "title_english": ""
+      }
+    ]
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "printed_page": null,
+      "image": "pages/page-0001.webp",
+      "width": 1222,
+      "height": 1172,
+      "size_bytes": 31516,
+      "text_source": "hocr",
+      "text": ".الام کے نام پ\nروں اسلام\nکومنا ن ےکی ۱\nشیطا نی سازہیں\nحضر تو اص تی یمھارا ا کے وا\nیز ارتا سو(فرازل\nََرَالَمَركَتا\nالا",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "روں اسلام",
+          "bbox": [
+            920,
+            568,
+            1540,
+            845
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کومنا ن ےکی ۱",
+          "bbox": [
+            1035,
+            893,
+            1425,
+            1086
+          ]
+        },
+        {
+          "level": 1,
+          "text": "شیطا نی سازہیں",
+          "bbox": [
+            815,
+            1119,
+            1660,
+            1383
+          ]
+        },
+        {
+          "level": 1,
+          "text": "الا",
+          "bbox": [
+            1180,
+            1971,
+            1384,
+            2236
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 2,
+      "printed_page": null,
+      "image": "pages/page-0002.webp",
+      "width": 1222,
+      "height": 1156,
+      "size_bytes": 53094,
+      "text_source": "hocr",
+      "text": "ا۔دارالا یمان خزدمسچبدصد لق اکبرالہآپادوشی رج 3 راوپنڑی\n051-0 -- 0321-2032856\n٢ری‏ رایہپازارراوپنڑی\n٣‏ ۔ جا مت زکریادارالا ما نک بوڈ شرف تەگر 25-662313ون\n۴۔جائع مد یکن صا جزادہگل روڈباڑہ ٹاپ صدریڈاور\n03006- - 9\n۵۔ادارہاسلامیات انارگی اردوپاڑارلا ہور\n٦سکتہدثاردوپاڑاراا‏ ور\nےیکت السلام عم مارکی ٹل وکرارپزی 03331-372",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "۴۔جائع مد یکن صا جزادہگل روڈباڑہ ٹاپ صدریڈاور",
+          "bbox": [
+            933,
+            1794,
+            1708,
+            1874
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ےیکت السلام عم مارکی ٹل وکرارپزی 03331-372",
+          "bbox": [
+            756,
+            2077,
+            1715,
+            2173
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 3,
+      "printed_page": null,
+      "image": "pages/page-0003.webp",
+      "width": 1222,
+      "height": 1156,
+      "size_bytes": 52886,
+      "text_source": "hocr",
+      "text": "فبرشار\n1\nبم یں \"ھط بجصس یی ٴبہحات_ ه۹\nجہ حہ جہ جہٛ جہ\nہہ\" جہ کہ ر۲ سط\n15\n16\n17\nنادیر ررح اسلاھ کو سازر کی شیطانی سازشیں\n٠\nوت مضما مین‎\nعوان‎\nمساراوںں اص اورسب سے بڑ یت‎\nخیطاان اوراس کے چاو ںکا اص ل نشانہ‎\nحیطائن اورااس کے چاو کا ط ربق کار‎\nیکرممپکی عتش خرن ےکا ریقہ‎\nصحا بک را کے بارے میں شمیطا نکا رر بیقدداردات‎\nالام کے ارکان اوراکابا کوکھلونا نان ےک یک‎\nحضرت امام ا بوطیف رح الامعلیہ‎\nسک حدریث زیاد ہا ہوک ہے‎\nرت ارام ابوطزیف کے شاکردوں می پیل القد رح ٹین‎\nرت امام ا وعل یف کے شا اگردوں می ںیل النقررچچھ بن اورفقہاء‎\nحرینں!)م کشم کےکتتاق ایک پک کی‎\nححفرت امام ماک مت انڈعلیہ‎\nحقرت امام ما تک رمنۃ ال علیہ کے بارے میں پیشگ وی‎\nحقرت امام ابوطیفہ او رتحخرت امام ما تک رک الد‎\nائ ار ہہک تل مات او رکتپوں یس دن اسلام قوط ہے‎\nشیطان ۱تار کے چ یں لاہراے؟_‎\nاہ حریثىشنی ظیرمقلرو ںکا چائاہ‎\n٦‏ صں رت دو بت لٹ 0 اح نت ز0 ف\nجج جج ج.- سج .- ہے جہ\nںی مجہه ہک “کم ت ح دىےی ×ط",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "بم یں \"ھط بجصس یی ٴبہحات_ ه۹",
+          "bbox": [
+            1848,
+            861,
+            1882,
+            1549
+          ]
+        },
+        {
+          "level": 1,
+          "text": "جہ حہ جہ جہٛ جہ",
+          "bbox": [
+            1829,
+            1611,
+            1851,
+            2029
+          ]
+        },
+        {
+          "level": 1,
+          "text": "ہہ\" جہ کہ ر۲ سط",
+          "bbox": [
+            1851,
+            1612,
+            1881,
+            2029
+          ]
+        },
+        {
+          "level": 2,
+          "text": "وت مضما مین‎",
+          "bbox": [
+            1140,
+            491,
+            1528,
+            602
+          ]
+        },
+        {
+          "level": 2,
+          "text": "سک حدریث زیاد ہا ہوک ہے‎",
+          "bbox": [
+            1345,
+            1380,
+            1740,
+            1471
+          ]
+        },
+        {
+          "level": 2,
+          "text": "رت امام ا وعل یف کے شا اگردوں می ںیل النقررچچھ بن اورفقہاء‎",
+          "bbox": [
+            952,
+            1564,
+            1781,
+            1667
+          ]
+        },
+        {
+          "level": 2,
+          "text": "حرینں!)م کشم کےکتتاق ایک پک کی‎",
+          "bbox": [
+            1275,
+            1671,
+            1779,
+            1763
+          ]
+        },
+        {
+          "level": 2,
+          "text": "حقرت امام ما تک رمنۃ ال علیہ کے بارے میں پیشگ وی‎",
+          "bbox": [
+            1092,
+            1859,
+            1776,
+            1954
+          ]
+        },
+        {
+          "level": 1,
+          "text": "٦‏ صں رت دو بت لٹ 0 اح نت ز0 ف",
+          "bbox": [
+            765,
+            623,
+            830,
+            1622
+          ]
+        },
+        {
+          "level": 1,
+          "text": "جج جج ج.- سج .- ہے جہ",
+          "bbox": [
+            747,
+            1689,
+            772,
+            2290
+          ]
+        },
+        {
+          "level": 1,
+          "text": "ںی مجہه ہک “کم ت ح دىےی ×ط",
+          "bbox": [
+            769,
+            1690,
+            802,
+            2290
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-001",
+          "level": 1,
+          "type": "index",
+          "title_urdu": "فہرست مضامین",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 4,
+      "printed_page": null,
+      "image": "pages/page-0004.webp",
+      "width": 1222,
+      "height": 1164,
+      "size_bytes": 52676,
+      "text_source": "hocr",
+      "text": "ابی عدیث شش خی رمقلدو لک دوگ بازیاں\nجماث سی نک سعودی پرۃ\nکیاج اپ ےآ نف سی دو خی سلم مدگیا؟\nتتق؛م\nخیبرمقلدین کےےکجھوے پردیگنڑڈے\nلی ری\nاار بے یخضوصیت\nکیا قلیرشل ے؟\nدای سے فا لک نے کے بارے میس شیطانی ای\nعقیرت دحبت کے نام پنرک\nذک رای سے فلت ٹس ڈا لٹ ےکا ایک اور پرفریب شیطانی ال\nدک جب رف مخرط ےروکزا\nطخرت امام ابوعذیفہ رتمنۃ اق دعلیہ پر اشزاء\nمالس ذکراوران کے فور\nمالس ذک کے م رکز( غانقا ہیں ) اوراسلائی تار ںن کگواہی\nول ڈ کرک مرن ےکیلے خیدالی سانش\nکر جمریااد امس ذکہ ہچ کی کے چندد ال\nفک ہرک او ماس ذک جرتی کے بارے یں علاءاسلا مک یرام\nسض کڑگوں پراضنوں\nورظواست\n14\n15\n15\n15\n16\n۹7\n18\n۹186\n19\n19\n20\n21\n22\n22\n22\n23\n23\n26\n28\n30",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "جماث سی نک سعودی پرۃ",
+          "bbox": [
+            1284,
+            385,
+            1679,
+            480
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کیاج اپ ےآ نف سی دو خی سلم مدگیا؟",
+          "bbox": [
+            1085,
+            498,
+            1681,
+            582
+          ]
+        },
+        {
+          "level": 2,
+          "text": "تتق؛م",
+          "bbox": [
+            1573,
+            583,
+            1683,
+            670
+          ]
+        },
+        {
+          "level": 2,
+          "text": "لی ری",
+          "bbox": [
+            1566,
+            770,
+            1686,
+            853
+          ]
+        },
+        {
+          "level": 2,
+          "text": "دای سے فا لک نے کے بارے میس شیطانی ای",
+          "bbox": [
+            1010,
+            1058,
+            1693,
+            1155
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ذک رای سے فلت ٹس ڈا لٹ ےکا ایک اور پرفریب شیطانی ال",
+          "bbox": [
+            906,
+            1255,
+            1697,
+            1352
+          ]
+        },
+        {
+          "level": 2,
+          "text": "مالس ذک کے م رکز( غانقا ہیں ) اوراسلائی تار ںن کگواہی",
+          "bbox": [
+            957,
+            1631,
+            1704,
+            1715
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ول ڈ کرک مرن ےکیلے خیدالی سانش",
+          "bbox": [
+            1154,
+            1730,
+            1706,
+            1814
+          ]
+        },
+        {
+          "level": 2,
+          "text": "فک ہرک او ماس ذک جرتی کے بارے یں علاءاسلا مک یرام",
+          "bbox": [
+            920,
+            1922,
+            1713,
+            2020
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 5,
+      "printed_page": null,
+      "image": "pages/page-0005.webp",
+      "width": 1222,
+      "height": 1172,
+      "size_bytes": 74638,
+      "text_source": "hocr",
+      "text": "۰ : ۱ ۱\n* وت یی ا و اہ\nو سافن کی سشیغانی رگا ھ4\nاساتھ نے نام برروح اسلاھ کے\nبسم اللہ الرحمن الرحیم\nمسامانو ںکی ا٣ل‏ او رسب سے مکی قوت\nالحمد لله وکفیٰ والصلوٰة والسلام علی عبادہ الذین اصطفیٰ\nنا عدمسلرانو ںکی اصل اورسب سے بڑئیافوت بی ےکرالع کے ووں می ال تھا\nکی شدیوعحبت وخثیت اورا کی یادہواوراس کے رسول می کرس اور پک کے ساب\nکےساتھ والہا یخقیرت وحبت ہو ج بتک مسلمانوں کے اندر ریقوت پور طرح موچودرتی\nمسارائتوں ہے اچتا گی وچوواو رج رکا یراز وگفونا اور بنرعا رپااور جب سے ا سقوات میں فو ر7\nگیا ذ مسلمانو ںکا شی راز جراچ گیا۔اسی وج ےق رآئن وحد بیث نے الن اسیاب پ بہت زور\nدیاڑ ےج نکی وج سے اد تھاٹیٰ ےشقن دحبت اورا سکی یاداورال کےرسول می کر لپ سے\nعبت می تزتی ہواکرنی کر\nشیطان اوراس کے پچیاو ں کا اصل نشانہ\nاس لے خیطان اورال کے چیاول یہورونوراورتمنازن اسا مکا اگ لنشانہ ہہ کہ\nمسائوںکی ای قو کون مککردیا جاۓ تا کرمسلمافو ںکا اجا تی وجودوجیرے چان ہوگرر یہ\nرہ ×اچاے۔\nشیطان اورا کے یلا لکا ط ربق گار\nان خیطا فو کال ویقہکار یر کہ دہ ا قو کین مرن ےکی ان اسباب\nاین مکرنا جا تے ہیں جک نک یرے ہت بداو ہے اوران ین ری ہوئی\nٹ یکر مدکی ححعب تن مکمر ےکا ط ربق\nون یکر بلک یع تک خمککرن ےکی مندررجرذیل امو رکواخقیارکرتے یا-",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "مسامانو ںکی ا٣ل‏ او رسب سے مکی قوت",
+          "bbox": [
+            962,
+            610,
+            1725,
+            711
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کی شدیوعحبت وخثیت اورا کی یادہواوراس کے رسول می کرس اور پک کے ساب",
+          "bbox": [
+            740,
+            875,
+            1936,
+            967
+          ]
+        },
+        {
+          "level": 2,
+          "text": "دیاڑ ےج نکی وج سے اد تھاٹیٰ ےشقن دحبت اورا سکی یاداورال کےرسول می کر لپ سے",
+          "bbox": [
+            729,
+            1182,
+            1929,
+            1287
+          ]
+        },
+        {
+          "level": 2,
+          "text": "شیطان اوراس کے پچیاو ں کا اصل نشانہ",
+          "bbox": [
+            1227,
+            1367,
+            1923,
+            1463
+          ]
+        },
+        {
+          "level": 2,
+          "text": "شیطان اورا کے یلا لکا ط ربق گار",
+          "bbox": [
+            1273,
+            1712,
+            1921,
+            1814
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ان خیطا فو کال ویقہکار یر کہ دہ ا قو کین مرن ےکی ان اسباب",
+          "bbox": [
+            720,
+            1805,
+            1795,
+            1900
+          ]
+        },
+        {
+          "level": 2,
+          "text": "این مکرنا جا تے ہیں جک نک یرے ہت بداو ہے اوران ین ری ہوئی",
+          "bbox": [
+            719,
+            1888,
+            1879,
+            2005
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ٹ یکر مدکی ححعب تن مکمر ےکا ط ربق",
+          "bbox": [
+            1179,
+            2083,
+            1910,
+            2192
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-002",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "مسلمانوں کی اصل اور سب سے بڑی قوت",
+          "title_english": ""
+        },
+        {
+          "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-003",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "شیطان اور اس کے چیلوں کا اصل نشانہ",
+          "title_english": ""
+        },
+        {
+          "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-004",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "شیطان اور اس کے چیلوں کا طریقہ کار",
+          "title_english": ""
+        },
+        {
+          "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-005",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "نبی کریم صلی اللہ علیہ وسلم کی محبت ختم کرنے کا طریقہ",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 6,
+      "printed_page": null,
+      "image": "pages/page-0006.webp",
+      "width": 1222,
+      "height": 1156,
+      "size_bytes": 110162,
+      "text_source": "hocr",
+      "text": ". زیت 4 کو سے وڈ نی\nےھ کو 2ت کی شیعانیٰ سازشیںی\nیڑریی اوروہصرف ایک پناح رہان تے تعیہ اکر خط جچیانے واڑا ہوتا ے اور\nآ کپ یا اجار صر فآ پکنٹ کے ہدک محدددکرتے یں اور ید ولگ ہیں\nجوقرآن یلد کے نام پر تو دق رآن وحد بی کا ا لکارکرتے ہیں\nغیطان کےحوحضش یل دہ ہدتے ہیں جن یک رپپ کی روز ازرظادا\nکمالات اورجزا تکا کا رکرتے ہیں اور یکر لگ کی دای مد کے بیان سے\nہمز ہو ہیں اوروہ یکر مم ھی شان میس ا بے الفاط کت یں جو دہ این\nپیڈدول اوراپے پڑوں کے بارے می بھی پرداہش تنا کر سکت۔ یبد ہلوگ ہیں جھ\nند حیدکے نام پر ین اخیاء ( الما تو پیک رم پا ین بی نکرتے یں ‌ان\nکے ولوں میں ن یکرمم پل و نس چچھپا موا ہوا ے اوران کے ہم نی کا بل ی\nات\nرپپ کی عبت سے خالی ہو جا جاے۔\nجا کے بلاواسط شاگرداورآ پل کے سای ہیں کو بدنامکرتے ہیں اوراس\nمر دہ یک الہ گی ت عبت پیکن ئن یکرت ہیں ا نکا اص ل ضس م یکر مه\nکے ات ہوتا ےکن وو اپچے ا انح ضکوسھا ہکرام کےسراتھ تح رئے میں نظا ہر\nکرت ہیں ۔(تفی لکل مگو+ص۵۵)۔\nآب ٹپ کے بارے میں بے جاک نہ الفاظہ یگتے ہیں ال عکو اڈ تل کی اس عنبیہ سے\nکش ینا جا نے جس میں بیکرمم نپ کی شان ذدہ برا متا ی و بے ادن یکو\nجبط انال ( جک کافروں اورمش ری نکی ہوتاہے کا ویدسنا یگئی ہے ۔کہا نک\nڈگ شہہوگا اوران کے اعمال بر بادہوں گے( قجرات:٣)۔‏\nیحض کوک بی ریم میا گی گھوڑی +وئی نھانیوں ادرتریکا تکا اق اڑاتے ہیں\nحالالہان چچیزو ںکودرگرولوں ا دی ہوکی چنگاری کرک اش ے\nارآ پک گی بجی عبت اتال کی رمتوں اورتھرقوں کے نزو لکا سب تی سے\nای ل ےت رآئن چیا نے بھی ال ںکواہمیت دکیاہے اور ناک ا ٹھی مقامات مم ادا\nبے جاتے ]ںا ج ہمارے اسلاف اور تخرت ابرائیم علیہ السلام او رآپ کے اط",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "یڑریی اوروہصرف ایک پناح رہان تے تعیہ اکر خط جچیانے واڑا ہوتا ے اور",
+          "bbox": [
+            629,
+            280,
+            1682,
+            382
+          ]
+        },
+        {
+          "level": 2,
+          "text": "آ کپ یا اجار صر فآ پکنٹ کے ہدک محدددکرتے یں اور ید ولگ ہیں",
+          "bbox": [
+            629,
+            358,
+            1684,
+            458
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ہمز ہو ہیں اوروہ یکر مم ھی شان میس ا بے الفاط کت یں جو دہ این",
+          "bbox": [
+            637,
+            674,
+            1696,
+            776
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ند حیدکے نام پر ین اخیاء ( الما تو پیک رم پا ین بی نکرتے یں ‌ان",
+          "bbox": [
+            645,
+            836,
+            1696,
+            936
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کے ولوں میں ن یکرمم پل و نس چچھپا موا ہوا ے اوران کے ہم نی کا بل ی",
+          "bbox": [
+            647,
+            909,
+            1704,
+            1010
+          ]
+        },
+        {
+          "level": 2,
+          "text": "رپپ کی عبت سے خالی ہو جا جاے۔",
+          "bbox": [
+            1169,
+            982,
+            1699,
+            1078
+          ]
+        },
+        {
+          "level": 2,
+          "text": "جا کے بلاواسط شاگرداورآ پل کے سای ہیں کو بدنامکرتے ہیں اوراس",
+          "bbox": [
+            654,
+            1142,
+            1706,
+            1241
+          ]
+        },
+        {
+          "level": 2,
+          "text": "مر دہ یک الہ گی ت عبت پیکن ئن یکرت ہیں ا نکا اص ل ضس م یکر مه",
+          "bbox": [
+            656,
+            1221,
+            1707,
+            1318
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ارآ پک گی بجی عبت اتال کی رمتوں اورتھرقوں کے نزو لکا سب تی سے",
+          "bbox": [
+            676,
+            2002,
+            1725,
+            2100
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 7,
+      "printed_page": "00",
+      "image": "pages/page-0007.webp",
+      "width": 1222,
+      "height": 1164,
+      "size_bytes": 106258,
+      "text_source": "hocr",
+      "text": "\" کے نام پر روح اسلام کر سائے\nبجی کی تبانج لک یادگا رم جٴں او رما پرکرام ن یک رپ کی بی ہہوکی چزوں\nاور پگ کے ناشن اورموۓ مار ککوفو اکر تے تھے اور وہ ا ناکود تا کی تام\nروں سے زیادحوب رکھتے جے او رما پرکرامٴ ما کلپ کے مو مبار کو بای\nمیں پلاگراورٴ کل کے چپکوھوکر اپ مر اچوس 2 اللہ\n2 پیینم ہار ککواہتے عطروں میں ملاتے تھے( بقر:: ۱۲۵۔۲۲۸ء بنار یکتاب\nالو باری ذس مکناب اع دفیرہ۔\n٦‏ سید ورووشریف جس کامم ق رن مجید مس بہت کید کے ساتھ بیان ہواے اور\nعرڈل یں اس کے ببہت سے د نیدی دأخروکی ٹوا بیائنع ہھوئۓے ہیں اورا ںکو ایک\nار پڑ نال تال کی طرف سے دی پاردرودوسلام نا زگ ہہونے اورا رتا یا دل\nرئؤوں کے زول اورؤں درجات بلنرہوے اورو ںگاہو کی معاثیٰ نی دخبرہ\nکا بب بتایا ے۔ درودشریف میں نو حیر پاری تما یٰکا ور اورا کا اظہار ےکہ\nیرم ا تعاٹی کے بنرے ہیں ادر وہ ال تال کی رتوں اورعناتوں کے\nختارج ہیں اس کےسبب م یکریم مل کے اتل بڑجھ جا ا ہے نون درودشریف\nکے پست ےف دہ نان اس کے پاوجھ ئل لوگ ای بھی میں درب طرا\nکےکیلوں ببانوں سےموام کے دلوں می درو دشر ین کی ابی تکوکھاتے ہیں بلاشبہ\nبی رم یل کے لے ارد تما ی ےدعا ےت پیکریم\nلق بر ول سے درودشریف پڑت سکتا سے جم ںکا یرم کی ابدکی نبوت و\nرسالت پر ایمان ہواور جو دین اسلام اوراس کے تن رٹ یکریم جپ کے ساتھ\nالا عبت رگتا ہواورمناف یش ٹیک رم یک محبت اوران پرورودشریف سے\nزار اورتنئ رر ےگا ا لے اش تما یٰ ہے نے درودشری فاعم صرف مولنوں اور\nصاحب ابا لوگو لکو(یا ایھا الذین امنو صلوا عليه وسلموا تسلیما) ے\nالفاظ سے دیا ے(الا7اب)۔\nصحاپرکراغ کے بارے میں شیطا کا ر ایق واردات\nصحا .کرام\" اور ابلل ببی تک عحبت وعقیر تک مکرنےکیلنے شیطا ن کا ایک ط رق\nوارراات بی ےک دق ران یر ے وع فی اور م یکرمللگہ دا ارشادات کا ٣‏\nروا نظ رانا زک کے وشمنان اسلا مکیاکھی ہوقی باان ےئ لک ہوقی ما نکی ملاک ہوکمن\nکی ضمطانی سازشیں",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "میں پلاگراورٴ کل کے چپکوھوکر اپ مر اچوس 2 اللہ",
+          "bbox": [
+            757,
+            423,
+            1806,
+            554
+          ]
+        },
+        {
+          "level": 2,
+          "text": "2 پیینم ہار ککواہتے عطروں میں ملاتے تھے( بقر:: ۱۲۵۔۲۲۸ء بنار یکتاب",
+          "bbox": [
+            760,
+            537,
+            1805,
+            635
+          ]
+        },
+        {
+          "level": 2,
+          "text": "٦‏ سید ورووشریف جس کامم ق رن مجید مس بہت کید کے ساتھ بیان ہواے اور",
+          "bbox": [
+            760,
+            690,
+            1955,
+            793
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ار پڑ نال تال کی طرف سے دی پاردرودوسلام نا زگ ہہونے اورا رتا یا دل",
+          "bbox": [
+            758,
+            863,
+            1804,
+            961
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کے پست ےف دہ نان اس کے پاوجھ ئل لوگ ای بھی میں درب طرا",
+          "bbox": [
+            755,
+            1232,
+            1800,
+            1332
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کےکیلوں ببانوں سےموام کے دلوں می درو دشر ین کی ابی تکوکھاتے ہیں بلاشبہ",
+          "bbox": [
+            751,
+            1327,
+            1804,
+            1441
+          ]
+        },
+        {
+          "level": 2,
+          "text": "بی رم یل کے لے ارد تما ی ےدعا ےت پیکریم",
+          "bbox": [
+            754,
+            1363,
+            1800,
+            1486
+          ]
+        },
+        {
+          "level": 2,
+          "text": "لق بر ول سے درودشریف پڑت سکتا سے جم ںکا یرم کی ابدکی نبوت و",
+          "bbox": [
+            752,
+            1463,
+            1801,
+            1572
+          ]
+        },
+        {
+          "level": 2,
+          "text": "زار اورتنئ رر ےگا ا لے اش تما یٰ ہے نے درودشری فاعم صرف مولنوں اور",
+          "bbox": [
+            751,
+            1708,
+            1796,
+            1811
+          ]
+        },
+        {
+          "level": 2,
+          "text": "صحاپرکراغ کے بارے میں شیطا کا ر ایق واردات",
+          "bbox": [
+            1010,
+            1973,
+            1944,
+            2077
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-006",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "صحابہ کرامؓ کے بارے میں شیطان کا طریقہ واردات",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 8,
+      "printed_page": "1",
+      "image": "pages/page-0008.webp",
+      "width": 1222,
+      "height": 1156,
+      "size_bytes": 114170,
+      "text_source": "hocr",
+      "text": "سے\n3\nگی\n00\nھت افمائوں اور روایو لکا نہارا ےک رصحا کرام اور اہ بی ٹلوتقیرا کا نشاشہ بٹاتا\nہے۔ھالانکف ران پیر اورحاد یٹ ب مکوصھا ہکرام کے منفقہرمسائل میں انواع اور دئی اعم\nدتے ہیں اور ج ان کے اج گی وانقاقی ممائل سے روگرداٹ یرتا ہے ا کو منا فی اور نہ یمک ریم\nجک مخالف قراررےکرا ںیشن مکی دحیدسناتے ہیں (الشماء:۱۱۵)۔ :\n۱ ححا کر اغادرائل وی تگرا مکی عحبت وختقید تکرش مکرنے اور ن یکر مکی تیارکردہ\nپاریی جما مت سے اناد ان کیل شیطان دہ پارٹال بناج ہے اور دوسا کرام کے درمیان\nبھی دو الک الگ جھائمں بٹاتا ہ ےکہ ایک سحاہ گرا مکی اعت ری ال بی ٹکیا\nجماعمتں۔ یھ روونوں اعت ںکوایک دوسرے کے متقائل ولف پاو رگ راتا ے ایک جمائٹ\nسحاہکراش کی عقیرت ومعحبت کے نام پرائل جیب تکرام پرکت ہین یکری ہے اورا نکواہپنے سب و\nتم لن تی را تکا نشان بنالی ہے اوردوسری جماعت ال بب تکرا مکی محبت وعقیر تکلآڑ\nنےکرصحا ہکرام کواپے سب وشقم جن ومن اور قیرا تکا نشانہبناتی ہے۔ دشمنان اسلام\nہود وہئور اور شٔیطان کے چاوںکی اس طر عی سانش ںی پر تی لکورم ار فک\nکتا بحقیدرہ وققیرت اور جھاہرالاسلام کے باب اتال کی محبت اور باب حب الرسو لقِلل\nاودباب ابی پڑھ مج\nاسلام کےا ران اورا کا ما کوکھلونا بنا ےک یکوششل\nشیطا نکیا رکشل یہ ہ ےک کسی شرسی رجح اللہ تھی کے دبین اسلا مکی رو کا\nخاتکرے وہ جن ططر اس کے نا تھے کیل صا ہکراخ اورابلل ببیت نحصوصا جن نات کے\nداسط ےٹ رآن ‏ ی رونا ہوا کہےانع یہ سے اعخاداُٹھان ےک حقت پچھاگ دو ڑکرتا ےکیولہ\nجنب اس مقر جماعت اور ٹہ یکلہ بر ا رون سے اعخادأنجھ جا لو ور\nنو وق رن مجر پر ےبھی اع داٹھ جات ۓگا جوان میس ہستو ںکی وساطت سے لیا ہے ای\nرخ شیطا نک یکیشنل ہگ ہ ےکمہالن حا کرش کے شاگردول اوران 0 0\nبھی اعنادانٹھائۓ جن کے ذر یچ باقی امم تکود بن اسلام کے اہک مات دہدایا کشر او ری\nضر کے ری مین اوران پر سے اعادآنٹھ جانے کے بعد پرکوئی اجکام ای میسن ما ی شروںع\nےگا جم اما زی یہی ہوگا اکر اسلام کے ارکان اوراحکام الہ لوگوں کے درمیا نکھلونا بین\nکردہ چانمیں گے اورلوگ دبن الام کے بانۓےمن مانے طر یٹوں پر اسلا حکا یل ارام\nپچیلا میں گے_\n09207",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "پاریی جما مت سے اناد ان کیل شیطان دہ پارٹال بناج ہے اور دوسا کرام کے درمیان",
+          "bbox": [
+            623,
+            591,
+            1824,
+            686
+          ]
+        },
+        {
+          "level": 2,
+          "text": "نےکرصحا ہکرام کواپے سب وشقم جن ومن اور قیرا تکا نشانہبناتی ہے۔ دشمنان اسلام",
+          "bbox": [
+            629,
+            978,
+            1834,
+            1080
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اسلام کےا ران اورا کا ما کوکھلونا بنا ےک یکوششل",
+          "bbox": [
+            901,
+            1305,
+            1833,
+            1406
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کردہ چانمیں گے اورلوگ دبن الام کے بانۓےمن مانے طر یٹوں پر اسلا حکا یل ارام",
+          "bbox": [
+            649,
+            2107,
+            1844,
+            2209
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-007",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "اسلام کے ارکان اور احکامات کو کھلونا بنانے کی کوشش",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 9,
+      "printed_page": "2",
+      "image": "pages/page-0009.webp",
+      "width": 1222,
+      "height": 1164,
+      "size_bytes": 123998,
+      "text_source": "hocr",
+      "text": "21 ق۹\nحظرت امام ا وحطیفہ رحمت ال علیہ\nرت امام ابوحفیفگوفہ مس پیرا ہوۓ او ریپ اوران کے دور می سکوفزیلم و\nہدابیت اوک ف ےکا سب سے بڑا مرک اورزن تھا۔ ریش رخر تک رفاروقی ن ےآبادکیاتھا۔ ہی\nنومسلم اف را دکامسکن تھااس لے حعفری عم فذارو نے اس می لیم ور بی کی طر ف تی وج\nدای اورائس میں صھا کر اش کی کی ندادگو بسایا تھا یہا لک کک ہسھا نیس سب سے قب حا یا\nعفر تک پرالڈ رین سو\" کووہاں مل ہک ربھاا وا لکوف سے فر ما کرد ہآ پک اققرا رک بی۔\nچنا عفر عبدارکرمن سوب خری بر کلونرش نر ےاورا سں شک ضُ ور یث اور\nفقہ ےمم ردیا اور یہا یآپ نے ا ہے شاگردد ںکی ایک بڑی جماعت تار جودن راتگم\nکیتصبیل ون رلیں میں مشٹول رنینھی اورا نکی تر بت سے جہوعاماء تار ہو ا نکی تحراد\nعلام زاہ راڈ بی نے نصب الرابہ کے متقدمہ بیس پارہزرار جا کی سے پھ تفر تعبداڈ جن“ سوڈ\nکے ہڑا وہک یلفبنض ڈو ۔ ے متا ابر ہی ںآ اکر مٹیم ہو جے جن میس سےححفرت حر من ا\nوظاح منرت ابو موی اش ری ء طرت طرش مکی اك رت سلران فاریأء تفر تما رن\nا نر تعیدالش بن ال وڈ اورخرتعبدائ بن المارث بن الج لور ما تقائل ذکر ہیں\nان کے علاد مز یانگٹڑوں صھاکوفرشی مر ہے بیہا تم کفکہکوف کو وشن بنانے دا لے ساب گر اخ\nکی تعداداداما تی نے دروسو بتائی ہے اس تحداد یس دوصھا شائ لیس ہیں جو عارشی طور پہ\nکوف ہے وب ہیں اویل ب سے ظاہر ےک حا گیا اتی دی نتندادی موجدگی اس\nش رم ٤لم‏ وف ل کا اکیاج چا ہواہوگا۔ چنا ھت ےکوفیکواپنادارا لاف بنایاتووہا ںعم بل\nکا تج چا د کوک بہت مس ور ہوۓ اورف ما اکیرالڈتھائی خبداڈب نم“ ہو رر فرماۓ انہوںی نے\nو اس شک :2 ےگجھردیاے او رتحخر ت گی یش رر فآ ور کے بروڈی می اورشرت ٹل\nاور اص بسچ0ھھ0 القد راب گرام میں سے ہیں جب ففقریت امن سس مور کے ات\nنر ت بھی ل گے یں ےکوفکا خی ما تا مہشروں ے بل رز ہوگیا یوک می روحرات\nصعا کرام کےعلو مکا خلاصہ تھے ا نکی گنول اورکوششو کا تہ واکہکوذہ ک ےگ رگن می یمم د\nحعدریث کے نے اورمنل مخ یلم دحدی ٹک دی ںگاد ین جنکا تھا اورتخرت امام اب وین نے\nاس ھی اورفنبی مرکز میس پروش پائی اور یہاں کے شیو ےلم حاصس لکیا آپ کے ناس\nاخادروں میں ووحعضرا بھی شائل ہیس نہیں این کے دورمیپعل مکا تو نع چا جانا تھا۔منن\nمس سے ایک حعضرت عام من اق لمع ہیں ۔حضرت عام شیع نے ار سوصحابہ سے لم",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "حظرت امام ا وحطیفہ رحمت ال علیہ",
+          "bbox": [
+            1057,
+            306,
+            1637,
+            403
+          ]
+        },
+        {
+          "level": 2,
+          "text": "چنا عفر عبدارکرمن سوب خری بر کلونرش نر ےاورا سں شک ضُ ور یث اور",
+          "bbox": [
+            758,
+            787,
+            1840,
+            880
+          ]
+        },
+        {
+          "level": 2,
+          "text": "فقہ ےمم ردیا اور یہا یآپ نے ا ہے شاگردد ںکی ایک بڑی جماعت تار جودن راتگم",
+          "bbox": [
+            746,
+            862,
+            1903,
+            956
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کوف ہے وب ہیں اویل ب سے ظاہر ےک حا گیا اتی دی نتندادی موجدگی اس",
+          "bbox": [
+            742,
+            1486,
+            1938,
+            1580
+          ]
+        },
+        {
+          "level": 2,
+          "text": "و اس شک :2 ےگجھردیاے او رتحخر ت گی یش رر فآ ور کے بروڈی می اورشرت ٹل",
+          "bbox": [
+            742,
+            1720,
+            1935,
+            1819
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اور اص بسچ0ھھ0 القد راب گرام میں سے ہیں جب ففقریت امن سس مور کے ات",
+          "bbox": [
+            737,
+            1789,
+            1935,
+            1892
+          ]
+        },
+        {
+          "level": 2,
+          "text": "نر ت بھی ل گے یں ےکوفکا خی ما تا مہشروں ے بل رز ہوگیا یوک می روحرات",
+          "bbox": [
+            739,
+            1880,
+            1932,
+            1970
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اس ھی اورفنبی مرکز میس پروش پائی اور یہاں کے شیو ےلم حاصس لکیا آپ کے ناس",
+          "bbox": [
+            737,
+            2118,
+            1931,
+            2208
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-008",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "حضرت امام ابوحنیفہ رحمۃ اللہ علیہ",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 10,
+      "printed_page": "3",
+      "image": "pages/page-0010.webp",
+      "width": 1222,
+      "height": 1164,
+      "size_bytes": 105678,
+      "text_source": "hocr",
+      "text": "776 ٣\nحدیث عال لکیا۔ ان کے تخل حضرم تم بدرااڈر بج نے فمر ای 7ے‎\nنزوات میں شا گل دباہوں سان ںی اروا تکا سے ریا دہ ے۔‎\nصحفرت خطیب بداو نے ححقرت لی بن المد تی کاقو لن لکیا ےک حفرتعبدالڈ\nمن وڈ کے علوم عانقء اسودہ حارہث+ تھرواورعیرہ ئن ٭ نی تر 2 ہیں اوران سب کے علوم دو\nدیو یسپ ہے ایک ابرا یی ادردوسرے عام می دفو جقرات امام علینڑے\nاتاد یں ھآپ کے دوسرےتص وی استاوضخرت حاد بن سمالً یں برتحخرت عپد الد بی\nمو کےعلوم کے حا فظ کھت جاتے ہیں ۔ان ہیں نے حنقرت ال ؛مظرت ز رن وہب سعیر\nان این پ گرم ااووال +ابرا یی اورعیدال بن بریدہ سے علوم حاصل سے تھے اورا نکو\nبانفاتی حدبیث اورفقکا اءام اناگیاے۔\nحرت امام صاحب کے تیسرے خائص استاد ابد اسا یع ہیں جنہوں نے اڑنمیں\nصا .کرام عم حاصس لکیاادرابد داد ط ام کےقول کے مطاقی وہ اعم الس بح بیٹ این\nمسعوڈ دی ہیں ان کے علاو و خرت اواخم انم کے استنادوں میں ایرا خی مت یء اسم ینگ وہ\nناء طاوس ب نان عخطا بن ای ربا ءعمرد بن د ینان بص َء امام شیبان سلیمان کن\nشش ہم ال تھا لی جی یلیل القدرامیان اض فتوحدیث داتل ہیں\nا کے ہکتی ے:\nدہ ایل کے بح نع ری نکرام خو دفو رکرمی اگ راام بارق ا ورام سم یرہ\nصخرت امام اوح کے استادوں ےکئی واسطوں ےکوئی حد یٹیأف لکرتے ہوں۔ دوچ\nہے اور نظرت امام نشم صا انی رات سے بلاواسطہ ن یکرممم پگ کے ارشادات و\nشیا تکوفو ےکر لیت ہیں ا نکوشیف ترار دیاجانا ے بلاخبانصا فک بات گیا ےکہ\nحضرت امام کی لمات اورا نکی ائی ہوک اورٹوطکی ہوئی عدیث یم زیاد وی یلق\nے( تخب لکیلعه بج در ز زی جلراول اورعاا ٦‏ اگ ی کاب سیرة الععماع اورکقو دا نان\nور ۔کیونکہ بفارکی ڈسعم وشیرہ میس واسطو ںک یمکثزت سے پھر بعد کے راوییں کے سا\nروای کا پورامنظربھی موجی یں اس کے بیس حضرت امام ا ا رداشزن میس تحضربا ت ساب\nکراحاورآ پ کے استادوں ادا وی نی و رہ کےا ایک بادوداسے ہیں ۔",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "حدیث عال لکیا۔ ان کے تخل حضرم تم بدرااڈر بج نے فمر ای 7ے‎",
+          "bbox": [
+            647,
+            243,
+            1845,
+            382
+          ]
+        },
+        {
+          "level": 2,
+          "text": "دیو یسپ ہے ایک ابرا یی ادردوسرے عام می دفو جقرات امام علینڑے",
+          "bbox": [
+            655,
+            620,
+            1850,
+            736
+          ]
+        },
+        {
+          "level": 2,
+          "text": "مو کےعلوم کے حا فظ کھت جاتے ہیں ۔ان ہیں نے حنقرت ال ؛مظرت ز رن وہب سعیر",
+          "bbox": [
+            647,
+            796,
+            1850,
+            890
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ان این پ گرم ااووال +ابرا یی اورعیدال بن بریدہ سے علوم حاصل سے تھے اورا نکو",
+          "bbox": [
+            644,
+            863,
+            1851,
+            966
+          ]
+        },
+        {
+          "level": 2,
+          "text": "صا .کرام عم حاصس لکیاادرابد داد ط ام کےقول کے مطاقی وہ اعم الس بح بیٹ این",
+          "bbox": [
+            655,
+            1126,
+            1854,
+            1218
+          ]
+        },
+        {
+          "level": 2,
+          "text": "شش ہم ال تھا لی جی یلیل القدرامیان اض فتوحدیث داتل ہیں",
+          "bbox": [
+            970,
+            1352,
+            1859,
+            1450
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ا کے ہکتی ے:",
+          "bbox": [
+            1212,
+            1464,
+            1775,
+            1586
+          ]
+        },
+        {
+          "level": 2,
+          "text": "دہ ایل کے بح نع ری نکرام خو دفو رکرمی اگ راام بارق ا ورام سم یرہ",
+          "bbox": [
+            663,
+            1596,
+            1755,
+            1691
+          ]
+        },
+        {
+          "level": 2,
+          "text": "حضرت امام کی لمات اورا نکی ائی ہوک اورٹوطکی ہوئی عدیث یم زیاد وی یلق",
+          "bbox": [
+            667,
+            1904,
+            1863,
+            2020
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-009",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "کس کی حدیث زیادہ صحیح ہو سکتی ہے",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 11,
+      "printed_page": "4",
+      "image": "pages/page-0011.webp",
+      "width": 1222,
+      "height": 1172,
+      "size_bytes": 93614,
+      "text_source": "hocr",
+      "text": "5پ َ- رت ۰9 5۰\nحطرت امام ابوعطیضہ کے شا اگ ردوں میں کیل النقد رح رشن:\nہریت امام صاحب عٹزن میں بڑے پڑے امہ عد یی گفررے ہیں الع\nخصیغا اون یس ہدابع مپارک اورجر ولحم ر0 کے مہو امام کی نسعرالتطا اور\nححفرت امام شاف کے استاد زان ول بن الج اح بھی شائل ہیں اس کے علاو؛ مچورمح رین مش\nس ےکی بن ارائیجمء بی جن ہارون ہنس بن فیا انی سی بن زگ یا بن ای زاکدہ مس من\nکرام اپ اص ایل رقاسم ینعم بھی بن اھر نل بن دیبع بدالر اق بن ھا یگیل\nلنشین نے امام ابوحفیگی شاگمردی اخقیا رک یھی (سی رت الصعمان ددرت نرک جلداول )۔\nحقرت امام کے ش اگردوں می سکیل اق ریچ من اورفتہا ۶\nححقرت امام ابوعفیفہ کے شاگردوں میں بہت ےیل اق رفقہاء جرگ نبھی ول\nہیں اورجو ہا راو مل ری نآپ کے س اتد وین فقہیس شائل تھے النا کے نام می ٹیں۔\n. تقائ یمام ابو ایس تار دن ۱۳۳ھ با ے اح تار دنات۱۸۲د-\n7 ما مھ بن بصن الال تار پاش ۳۵ء٦‏ رت ونات ۸۹ اشن کے خاصص\nشاگرووں یں امام شاتقٗ بھی شال ہیں اورامام شال خودبھی اما ش کی خباامت\nعز کرت تھے جفرت امام شا فی کا قول ہ ےکی ن ےق رن جمیدکاعایم امام مہ\nسے بے تک رکڑیں د ھا ۔\nبہت ام و ارت پیلش۰اا داورونات ۱۵۸ء-\nکت مم تن بےعدیثٹ اورڈ دولول مل ماہراور کال تھے او رع بیت میں اینانظیر\nنہیں رھت جھے. 1ی نخس ہے آپ سے لی اکآپ فق مت دیولں کے امام\nٹیں۔ان رو ںظو می ںآپ ےزیادہ دن کون ے؟ و ناب اکروانڈرامام اإوطیفہ\nگیا ایکت رن لفن ع جبیت پہ بھاریی ےکن دفات ۵ےاد\n.ےد میم نال رتس وات ۱۸۹ھ ۱\nعافیہ ین یز بد\nادن نگروک دنات ۱۸۸ھ\nہیں چ امام پان بن یل یکن وفات٢ےاھ‏\nسس امام ان کے پھائی امام مندرل من ىلی وفات ۱۹2ھ",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "حطرت امام ابوعطیضہ کے شا اگ ردوں میں کیل النقد رح رشن:",
+          "bbox": [
+            925,
+            304,
+            1958,
+            426
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ہریت امام صاحب عٹزن میں بڑے پڑے امہ عد یی گفررے ہیں الع",
+          "bbox": [
+            818,
+            414,
+            1855,
+            505
+          ]
+        },
+        {
+          "level": 2,
+          "text": "س ےکی بن ارائیجمء بی جن ہارون ہنس بن فیا انی سی بن زگ یا بن ای زاکدہ مس من",
+          "bbox": [
+            761,
+            634,
+            1955,
+            740
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کرام اپ اص ایل رقاسم ینعم بھی بن اھر نل بن دیبع بدالر اق بن ھا یگیل",
+          "bbox": [
+            760,
+            721,
+            1955,
+            818
+          ]
+        },
+        {
+          "level": 1,
+          "text": "حقرت امام کے ش اگردوں می سکیل اق ریچ من اورفتہا ۶",
+          "bbox": [
+            886,
+            879,
+            1951,
+            1008
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ححقرت امام ابوعفیفہ کے شاگردوں میں بہت ےیل اق رفقہاء جرگ نبھی ول",
+          "bbox": [
+            757,
+            991,
+            1847,
+            1087
+          ]
+        },
+        {
+          "level": 2,
+          "text": "7 ما مھ بن بصن الال تار پاش ۳۵ء٦‏ رت ونات ۸۹ اشن کے خاصص",
+          "bbox": [
+            754,
+            1226,
+            1949,
+            1322
+          ]
+        },
+        {
+          "level": 2,
+          "text": "شاگرووں یں امام شاتقٗ بھی شال ہیں اورامام شال خودبھی اما ش کی خباامت",
+          "bbox": [
+            770,
+            1306,
+            1798,
+            1398
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کت مم تن بےعدیثٹ اورڈ دولول مل ماہراور کال تھے او رع بیت میں اینانظیر",
+          "bbox": [
+            742,
+            1614,
+            1945,
+            1712
+          ]
+        },
+        {
+          "level": 2,
+          "text": "نہیں رھت جھے. 1ی نخس ہے آپ سے لی اکآپ فق مت دیولں کے امام",
+          "bbox": [
+            750,
+            1696,
+            1796,
+            1788
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-010",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "حضرت امام ابوحنیفہؒ کے شاگردوں میں جلیل القدر محدثین",
+          "title_english": ""
+        },
+        {
+          "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-011",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "حضرت امام ابوحنیفہؒ کے شاگردوں میں جلیل القدر مجتہدین اور فقہاء",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 12,
+      "printed_page": "5",
+      "image": "pages/page-0012.webp",
+      "width": 1222,
+      "height": 1164,
+      "size_bytes": 114554,
+      "text_source": "hocr",
+      "text": "00 0020\nکش امام ون بن الج راع وفات ۶ھ رحظرت امام خائ اورامام احمرای نعل 2ت\nاستاد ہیں اورامام ام نشی کوا نکی شاگمردی رت رت تی لکیلے دب (امام\nنلم ابوطفی اد رسیرۃ ا مان )\nرو یناہ ۹ 9\nرت امام صا ہے تلق ایک کپچ کی :\nااشبرانرتھالیٰ نے امام ا یف رم انشرعلی سے بہت بی بڑ اکا مل یاکران کے ذدر بی\nاشقا یٰ نے د یں اسلام کے احکامات ولقلیما تک تو ےکرایا اور اپ بنلدوں تک کے اور\nپچھیلان ےکیلئ بہت رین صلاجتوں وانےش اگردو ںکی ایک نماصی تحدادعنابیت فرمائی اد رآپ دا\nیکرم ہیل کی اس پشنک ئی کے مصداق ہو سیت ہیں جن سکیافصیل یر ےک\nحضرتسلمان اری” اوردوص ‏ ے صا کرام ایک مریتٹ یکرمم 9 کےس ات بیٹھے\nہو ے ےک وق کی ایقدائ یآ تتیں نال ہ میں جن یں صھا کر شی ایڈدتنای کے لی ضل\nواحما نکود پرلی گیا ے اورا نآتوں میس ای لوگوں بھی ادڈتھا لی کے ظی نل داحسا نکو\nوا نکیاگی\"اے جوا بتک صا برک راغ کے ساتککیں لے تے ال نکا تن کرد اڈد دای نے ال الشاظ\nمیں فر ایا ے؛ وآخرین منھم لما یلحقوا بهھم :اور دوسروں کے ل بھی ان میں سے چھ\nابھی ان (صعھا راخ میس شائ لیس ہوۓ ( امم :٣)۔‏\nنکی ووسرے لوگوں ےو لن یں چوان آٹوںلں کے مزول سے وشت\nموجو یں جھے بللہ بعد می سکنقریب صا گرا کے مانے ٹیس الام لانے والو ںکیاصف مل\nشالکی ہونے وانے تھ با پیدا ہونے وانے تھے ۔آبیت کے اک یگکڑے کے پاارے می اہ\nکراسنے بیکریم کل سے پچ اکہ یارسول اولد حلگکہ دوکون لوک ہیں جوابھ ینک نیس\nلے ؟ تن یکریم جال نے ححضرتسلرائن فا اپنا تق مارک رکوکرف رما کہ :لس وکسسان\nالایسمان بالغریا لنا لہ رجال من ہو لا ء:اگرا یمان شیا ستارے پیجھی ہوتا تو لا شی ہا ںکوان\n(یچتی ابلش فاریس )یس سےکئی مردحاص٥‏ لکرتے (باری سم )۔\nجس روایتوں می اہناء فاریس ءشڑنی ابل فار کی فرع بھی موجودے نی زی روانتوں\nمیں ایمان کے ہا دن اویلم مرکور ہے اورس بکامطلب بچی ہےکہفارس کےکئی مروقنق یب\nپرا ہو گے جودبین یلم اورا سک یمگبرائو ںکو پالاش کے اورا کوئفوکہ ہیی کے اس میں اگ چہ\nبہت ہسے دہ ال ارس شائل یں جو تحار رام کے وورشل پا ہو ۓ اورانہول نے ھا کرام\nکے پان جود یع تھا سکو این اندرسبیٹ لیا زتخعبیل کے لئ وک ہخاری یک زاب اسغی رو",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "کش امام ون بن الج راع وفات ۶ھ رحظرت امام خائ اورامام احمرای نعل 2ت",
+          "bbox": [
+            628,
+            312,
+            1831,
+            405
+          ]
+        },
+        {
+          "level": 2,
+          "text": "رت امام صا ہے تلق ایک کپچ کی :",
+          "bbox": [
+            1020,
+            554,
+            1826,
+            668
+          ]
+        },
+        {
+          "level": 2,
+          "text": "حضرتسلمان اری” اوردوص ‏ ے صا کرام ایک مریتٹ یکرمم 9 کےس ات بیٹھے",
+          "bbox": [
+            619,
+            974,
+            1723,
+            1059
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ہو ے ےک وق کی ایقدائ یآ تتیں نال ہ میں جن یں صھا کر شی ایڈدتنای کے لی ضل",
+          "bbox": [
+            619,
+            1049,
+            1824,
+            1136
+          ]
+        },
+        {
+          "level": 2,
+          "text": "میں فر ایا ے؛ وآخرین منھم لما یلحقوا بهھم :اور دوسروں کے ل بھی ان میں سے چھ",
+          "bbox": [
+            615,
+            1290,
+            1823,
+            1375
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کراسنے بیکریم کل سے پچ اکہ یارسول اولد حلگکہ دوکون لوک ہیں جوابھ ینک نیس",
+          "bbox": [
+            620,
+            1681,
+            1819,
+            1766
+          ]
+        },
+        {
+          "level": 2,
+          "text": "میں ایمان کے ہا دن اویلم مرکور ہے اورس بکامطلب بچی ہےکہفارس کےکئی مروقنق یب",
+          "bbox": [
+            618,
+            2072,
+            1821,
+            2161
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-012",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "حضرت امام اعظمؒ کے متعلق ایک پیشنگوئی",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 13,
+      "printed_page": null,
+      "image": "pages/page-0013.webp",
+      "width": 1222,
+      "height": 1164,
+      "size_bytes": 98530,
+      "text_source": "hocr",
+      "text": "۱ سے 2 سح 7\nوت دو سانے 1 طا\nکی شيطا\n5\nمسا زاب الخ انل مواردالظٹما ن٣‏ ےن رمکھکو : بحوال تن ری باب جا الا قب)-\nکین ا عدیث کا اون مصراقی حطرت امام الوطین ہی ہو سک ہی ںکہانہوں نے\nفا کے ن پیل التقد رھ بین او رتا تن ےلم دی نکوسیکھا اورا سک یھ اوہ حاص لک\nجنہوں نے ساب رام خصور حضرتبلناورحضرتع برادڈبین س وڈ سے ا سکوحاص لک یا تھا اور\nرصفرت امام ااوطین ہی ہیں جنہوں نے دوڑ مو پک کے ان رات یکم اود دی نکی بتھ\nوچ ص٥‏ لک اوران سک یگ رایوں کک یچ اورپ نے ج ہہ حا لکیا ان سب ہد اپنے\nاگردوں کے رات لکرکفو وک رلیا ادن دن کےا متتنداورتطو ظا تین سر ما ہاور ےت رہکواست\nمل کےسا خے رکودیا۔ : ۱\nشرت امام ما کک رحمت ال علیہ\nححفریت امام مالک ۹۳ تی ںعلم حدبیٹ وف اورلَك یی کے مع رکز یرد ورو یل یراو\nےً اوروپژں‌رے اور یع ضودہ میس ۱۸۹م میں وفات پا گے اور بیدمنورہ کےقرتان جنت\nبجع میں پک قیرا بک موجود ہے ۔حفرت امام مالک سج ربا کےاام ےا نہوں نے\nالیل ال رجالین سے لم وص لکیا جم حدىیث وفقہ کےامام تھے۔ ان کے استادول میں\nاامذبِ او الاسولٗء ایب اسیا فی :گی ین سعید الا نار عشام مجن ع رون اود عام مت\nعمپر یڈہ بن ز ی ویر دشنائل ہیں اورآپ کے شا اکر دوں میں حطر تعپدال جن مبارک کیا مکنا\nیی انی بی نگ اط کی ینیقی اوراپوسحصب زہیرکی دخی رہ مالتحا\nجیےکلبل القد رح دنین وفتباءواقل ہس ( تی لکیلئ کے اوجز السا لک جلەاول وجزکرہ\nانا ؛اجلراول )۔\nحضرت امام ما کن یمشبورومتروف عری ٹک یکتاب موطاامام ما لگ سے ج وکا بتک\nدی یں کے زصاب می شال ہے اوریچ بقاری سے پل بھی قرآن میرک بعر تن\nتنا ب گی جا یھا۔\nححقرت امام ما کے بارے می شک وکی:\nپاش تفر ت امام ما کو ہشخصیت ہی ںجنہوں نے اب مر ینہ کےکیل التقدرتا نع سے\n۱ علوم حاصل کے اوران کےعلو ھی خی رالتترون میں مز ون ہو گے ہیں اورآ پک فضیل تکیلی\nھمکورحدیث اشارہد ٹا بے-\nہے تما تیم\nیَ رس با",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "رصفرت امام ااوطین ہی ہیں جنہوں نے دوڑ مو پک کے ان رات یکم اود دی نکی بتھ",
+          "bbox": [
+            771,
+            558,
+            1966,
+            671
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ےً اوروپژں‌رے اور یع ضودہ میس ۱۸۹م میں وفات پا گے اور بیدمنورہ کےقرتان جنت",
+          "bbox": [
+            749,
+            1075,
+            1948,
+            1181
+          ]
+        },
+        {
+          "level": 2,
+          "text": "جیےکلبل القد رح دنین وفتباءواقل ہس ( تی لکیلئ کے اوجز السا لک جلەاول وجزکرہ",
+          "bbox": [
+            736,
+            1558,
+            1933,
+            1673
+          ]
+        },
+        {
+          "level": 2,
+          "text": "دی یں کے زصاب می شال ہے اوریچ بقاری سے پل بھی قرآن میرک بعر تن",
+          "bbox": [
+            729,
+            1796,
+            1925,
+            1908
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ححقرت امام ما کے بارے می شک وکی:",
+          "bbox": [
+            1147,
+            1975,
+            1919,
+            2105
+          ]
+        },
+        {
+          "level": 2,
+          "text": "پاش تفر ت امام ما کو ہشخصیت ہی ںجنہوں نے اب مر ینہ کےکیل التقدرتا نع سے",
+          "bbox": [
+            717,
+            2066,
+            1816,
+            2180
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-013",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "حضرت امام مالک رحمۃ اللہ علیہ",
+          "title_english": ""
+        },
+        {
+          "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-014",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "حضرت امام مالک رحمۃ اللہ علیہ کے بارے میں پیشنگوئی",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 14,
+      "printed_page": null,
+      "image": "pages/page-0014.webp",
+      "width": 1222,
+      "height": 1156,
+      "size_bytes": 111882,
+      "text_source": "hocr",
+      "text": "2-0-0000 8\nسن دہ زمانقریب سے چپ لو ک_لم حاص لکرن کیل اونوں کے کر پھاڑ\n۱ الیں کین مین کے عا م ےڈیادہ ءا عا لم یکوئیں 0 ا\n(ز ری مو ت کت باعل اأفصل ران )\nحظرت امام اپوعطیفاورشخرت امام ما لف\nحرت امام ابوطذیفہ اور رت امام ما لیک او رحثرت امام ابوعط یذ کے شا اگروضترت\nمام ابو یسف وحخرت اما حم وہ ایک ىی وت کے جچلربین ہیں اورخریت امام شال و\nححظرت امام امب چان کے شاگمردو کی فپرست یی 1 تے ہیں اگ رتا رر اوران حقرات\nےآنتاروں اورخار ون پرنظردوائی جانۓ فو انی چاراماموںکی فنرٹش بی کرم یل کی\nتقلیدات اورآپ یل کی سنت اورسحا بک را سے ماصل شروعلو م1 کے ہیں تحصور] ضر\nامام الوعزیفاورحخرت امام مالک دونوں چرالترون کے وہ مج رین ہیں جن گ٤‏ ٹراروںڈیل\nالقررختہاءم رشع شاگرداس خی رالترون شس پیدرا ہوے۔ اس لئ ان دووں کےعلوم اورق وی\nرالترونی ٹل رولنی ہو گے تے اوران پان ےگنن نے انی و ےکا شروں\nکیا تھا۔ اس لئ ان روثروں کےعلوم اورفأ وی میںکوئی نیادی اوراصو می اختا فنیں تھا۔ بللہ\nووفروگی اتل مجن کپتعلق نلصرنفل کے سا تھا ددان میں زیاد شف نظرآتے ہیں۔ شا\nدوڈوںگرر پہرے بعررح ایر سن کے نال نے اورت دہ ۱ پر سن اکمرے جۓاورووٹوں\nمرک نمازوں بیس امام کے تی سور فا تمہ پڑ نے کے ا لیس اور دووں سور ة فاتجہ کے سا تع\nجرامم ار ای الربی میں بڑھاکرے تے۔اگرچران کے ورمیان تن کی نا ٹن\nاختلانی پایاجاتا ےکن وہ کپ تم ہے عالائمہ ای کف الکن مرکز ین سے اوردوسر ےکا\nتلق مرک کو سے سے کلریھی اس قد مآ ہگی اس یہ یکمردفدل نے براہ راست ال نشننل\nالقرر تا تن فقہاء و رین یلم حاصس لکیا 2 اورا نک نمازول روغ وجود وب ر کو و یلما\nجنہوں نے براہ راست تحعا برا مکی نمازو ںکو دیکھا تھا اور اع ھا کر اخ ے عاص لکیا\nماج حا بکراخغ کے وور ہی یں دوسرے عام صا گرا عم اورجا جن کے مفظیراء اور نوا اور\nلیک ا نکی طرف مسائل میں رج کر اکر تے تے۔\nہار ہعہکی نلممات او رکا پوں یس دبع اسلا تفوظط ہے\nبہرحعالل حفرت امام ابدعفیفہراوران کے شاگردامام ابد اوس تاور اما اوران کے بعد",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "۱ الیں کین مین کے عا م ےڈیادہ ءا عا لم یکوئیں 0 ا",
+          "bbox": [
+            794,
+            308,
+            1722,
+            398
+          ]
+        },
+        {
+          "level": 2,
+          "text": "حظرت امام اپوعطیفاورشخرت امام ما لف",
+          "bbox": [
+            870,
+            477,
+            1613,
+            585
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ححظرت امام امب چان کے شاگمردو کی فپرست یی 1 تے ہیں اگ رتا رر اوران حقرات",
+          "bbox": [
+            648,
+            738,
+            1848,
+            828
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ےآنتاروں اورخار ون پرنظردوائی جانۓ فو انی چاراماموںکی فنرٹش بی کرم یل کی",
+          "bbox": [
+            647,
+            820,
+            1847,
+            909
+          ]
+        },
+        {
+          "level": 2,
+          "text": "جرامم ار ای الربی میں بڑھاکرے تے۔اگرچران کے ورمیان تن کی نا ٹن",
+          "bbox": [
+            649,
+            1538,
+            1850,
+            1629
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اختلانی پایاجاتا ےکن وہ کپ تم ہے عالائمہ ای کف الکن مرکز ین سے اوردوسر ےکا",
+          "bbox": [
+            645,
+            1620,
+            1851,
+            1714
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ہار ہعہکی نلممات او رکا پوں یس دبع اسلا تفوظط ہے",
+          "bbox": [
+            824,
+            2115,
+            1852,
+            2222
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-015",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "حضرت امام ابوحنیفہ اور حضرت امام مالک رحمہما اللہ",
+          "title_english": ""
+        },
+        {
+          "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-016",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "ائمہ اربعہ کی تعلیمات اور کتابوں میں دین اسلام محفوظ ہے",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 15,
+      "printed_page": null,
+      "image": "pages/page-0015.webp",
+      "width": 1222,
+      "height": 1164,
+      "size_bytes": 116138,
+      "text_source": "hocr",
+      "text": "1[ 9 ×0\" ح ۳ص )\nام شاف اوران کے بعد امام اھ بی نشم کےعلوم وفراوئی اورا نکی حاص لکردد لمات :\nابقراوہی سےتفوط می ےآ ر ہے ہیں اوران کے بی وکاروں نے ا نک ی ابو ں کی تفاظ تک اور\nجارں کے ہردوریس ان پکا مکرتے رہے۔ ال لے کہ رج مت مسلم کے پائس انخمہ ارب دک\nکب اورا نک تفلا تکا دوس ما راد ذ خر ہحفوط ےجس کے اندرد بین اسلا مگیا نیما ت و\nہرایا ت مفوظط ہو گگئ اور ہردور ٹیش لوک اع حا کی تقلمات اور ان کےعلوم ہے\nاستفادہکرتے رتچ ہیں۔\nشطان ائمرار ہعہ کے تی ھکبوں لگا ہواہے؟\nکہ ات اریعرادران کے پچ دکاروں کے پا ش اوت مط ہر ہکی پگی دستاوزات اور\nلمات موجود ہیں ال لے خیطاان جوانسا نکاازکی وشن ہے اٹھی اماموں کے تیچیچے لگا ہواہے\nاوران لوگوں کےا وکو ان ےکسلی ےم کش کر ہا ےتصوصا] وو رت امام اب ویف ہاور\nان کے پروکاروں ےخت ٹالال ےکیوکلہ اتاپ نے احناف سے بہت کا م لیا ہے اورالت\nکے ڈر ہے ومن اسلام کی اشاعت پیری دنا ہوری ہے۔ بکرم ہل نے سد وحن دی\nشی یش نگوئیبھی ف میتی (نسائی ام ) ہن میس احاف نے ااکھو ںاخ رو ںکویسلدا نکیا\nایر ووس بقفی جھ اورتقرپآ ایک بٹرارسمال اس میک والو ںکی ہن میں اسڑائی علومت تائم\nری اورکناب وسنت بی فی اس مم ککا قانون رجی اگ رآ بھی دتیا رفظ ڈیہ فو بجی\nاحا فگا انیس وین کے فروغ اور دی نکی بقاءاوراس کےتذ کی خدمات امام دے رتا\nیں اور جک پراروں م رشین اور اکھوں فا ا ورکروڑ ہا عوام فقہھٹی کے مطا بی اکا اسلام ۱\nاواکرتے ہیں اورصد بی تک بی فی شی تین ش رین اورتمام اسسلائی دنائیس بلاشرکت شی ربھور\nاسلائی تمانون نافز رجی ے اسلے شیطا نکوزیادوخصرااف پر ہیآ را سے اور بمیشالن ے\nخلاف لوگو ںکو کس رہا ےن جب ہنروتان میں گر آیا اوراا سکی عکومت قائم ہوئی\nاور نی احناف اس کےساظھ پیر پیار ہو ئے ذ شیطان اوراس کے چیوں یبودوہتودکو موق لا\nتو انہوں نے خودسری خواہشات یآ زادکی خرہ بک ات ریک چلائی اوراس کے لے وین کے\nنام رشن نا وین سے ما اکا قرآکن وا حدیث ونبرہ چنا نآ زاد یکا ای ذبنیت نے\nمسارانو ںکوڈدئی طور کک ےکی ےکیاءم زا تا بای نے شپوت کا یو یکر کے سلما نول کےسادہ\nعو مکوگھ را کہ کے اشت ضالہ بنائی ( کین مولا نا مین خی رمقل رکا رسا اشاوۃ الت ص۲۵۵\nاورخیمقلرو ںکا“جورسال نان دای ل٢۲٢)-‏\nشیطانیٰ سازشیں",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "ام شاف اوران کے بعد امام اھ بی نشم کےعلوم وفراوئی اورا نکی حاص لکردد لمات :",
+          "bbox": [
+            748,
+            247,
+            1956,
+            339
+          ]
+        },
+        {
+          "level": 2,
+          "text": "جارں کے ہردوریس ان پکا مکرتے رہے۔ ال لے کہ رج مت مسلم کے پائس انخمہ ارب دک",
+          "bbox": [
+            762,
+            397,
+            1953,
+            487
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ہرایا ت مفوظط ہو گگئ اور ہردور ٹیش لوک اع حا کی تقلمات اور ان کےعلوم ہے",
+          "bbox": [
+            758,
+            558,
+            1954,
+            651
+          ]
+        },
+        {
+          "level": 2,
+          "text": "شطان ائمرار ہعہ کے تی ھکبوں لگا ہواہے؟",
+          "bbox": [
+            1169,
+            730,
+            1945,
+            837
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اوران لوگوں کےا وکو ان ےکسلی ےم کش کر ہا ےتصوصا] وو رت امام اب ویف ہاور",
+          "bbox": [
+            756,
+            986,
+            1943,
+            1076
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کے ڈر ہے ومن اسلام کی اشاعت پیری دنا ہوری ہے۔ بکرم ہل نے سد وحن دی",
+          "bbox": [
+            747,
+            1136,
+            1940,
+            1234
+          ]
+        },
+        {
+          "level": 2,
+          "text": "خلاف لوگو ںکو کس رہا ےن جب ہنروتان میں گر آیا اوراا سکی عکومت قائم ہوئی",
+          "bbox": [
+            733,
+            1757,
+            1927,
+            1856
+          ]
+        },
+        {
+          "level": 2,
+          "text": "نام رشن نا وین سے ما اکا قرآکن وا حدیث ونبرہ چنا نآ زاد یکا ای ذبنیت نے",
+          "bbox": [
+            722,
+            2002,
+            1923,
+            2096
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-017",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "شیطان ائمہ اربعہ کے پیچھے کیوں لگا ہوا ہے؟",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 16,
+      "printed_page": null,
+      "image": "pages/page-0016.webp",
+      "width": 1222,
+      "height": 1164,
+      "size_bytes": 113052,
+      "text_source": "hocr",
+      "text": "تھے سطانے سازاشت\nہے سس فئ اکر جن\nاوراپلی ق رن کے نام پر پیراشدوفر تے نے قرآن کے نام پر تو دق رن وسن تکا اکا رکیا\nاور اسلائی احکابا تکا ماق ایا اورٹھن لوگوں نے حدربیث کے نام پرفر رن ون تکی غلاف\nورزیی شرو ع کی اورائسی ارب خحصوص] رت امام ابوحی قاورآپ کے مقل دب نکوکفروشر کا\nنثانہ نایا برا مگمراوف رق ےکس یکی اصلاع وترہیت اور یکاف رومسلران بنانے سذ عاجز\nرے وگال یکا من بی مسرائوں کے اندرشرادڈالنا تھا او ری ایج ڑگیاء اوج سکود :. کیطرف\nال دیکھا ا ںکواینا کیٹ رامک گرا کیا جدی اک خودش رین بڑالوی خی رمقل کے ہیں ؛” اوراں\nکے مو نا خلاصہ بد ےک جولوک نک ےسب یچ ملق اورمطاق تار کتقلی دجن جاتے\nہیں وآ شراسلام جیکوسلا مکر یٹ ہیں ان میں شع عویساکی ہوجاتے ہیں اوھ امرب جھ\nکردی نکا پابن نیش رہتا اوراحکام ش ریت ےنت وفروع ذ ا ںآ زاد یکا ادلی ٹیہ ےکفر\nدارم اد کے اسیاب دا ری بھی اور“ اب رت و ود ہی ںگھرویٹراروں' کابے شی ان رف\nآقلیر بڑا پواری سبب ہے( کاب القوحید انہب )۱۰١‏ چونک محر رن حد مث او رقادیا غیت\nوی رہکیگمرادی اورکٹ یر امت مل ہمد ہوگی ہے اورا نک یکفروضلال تبھی وا ہے اس لے\nیہاں اختقمار کے ساقامحد بیثٹ شی خی رمقدو کا جائزہ نے ہیں\nال سحق يُمقلروں کا چا ۲\nبش حریٹلڑنی خیبرمقلروں کے پا سکوئی شبت اش کی ا نکا متصدصرف ضرف\nصلرائوں ہے ائرروسوںڈالتا ے اورعد مث کےنام ے لوگوں وو لود یتا ے اور چت رگا دائٰ\nاعمال (ماز وغیر) کے فردگی اختلائی مال میں جن نکی ہفیاد پر دہگردہ بندی بنا ڈا لئے ہإں-\nاس میس کی کہ اگگرہ: کے دو رکف گی سلمائوں کے درمریائن ا اق مال مل بٹو\nمناظرے ہوتے ر ےم ن کسی نے مقلدکولیرکی بناء پر شر کی سکہا تھا فردئی ما لک وج\nنے اکومشٹرک او رکا فرقراردیا ین جب اگر یز کے نم ہندوستان یں مم کے تو اس ٹرتے\nنے اپنی شی نہ ما والوں بر طرح طرحع کے فھھر ےگس دہیے اور طرع رح سے\nپردپیگنڑے ےعا مملوکوں وا اریت ےم کیا-\nاہک حدرىیثأی خی رمقلدو لک دلو کہ بازیال :\nچنانچردہ ان پیردکارو ںکو کے ہی ںک ہم ابلِ عدیث ہیں اور سب سای ائل عد مث\nتھے جب سح یت ال وشت سے ال و یں کےفضائل اپن اہ چچہپاں",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "کے مو نا خلاصہ بد ےک جولوک نک ےسب یچ ملق اورمطاق تار کتقلی دجن جاتے",
+          "bbox": [
+            669,
+            698,
+            1872,
+            789
+          ]
+        },
+        {
+          "level": 2,
+          "text": "دارم اد کے اسیاب دا ری بھی اور“ اب رت و ود ہی ںگھرویٹراروں' کابے شی ان رف",
+          "bbox": [
+            663,
+            930,
+            1871,
+            1019
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ال سحق يُمقلروں کا چا ۲",
+          "bbox": [
+            938,
+            1252,
+            1596,
+            1358
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اہک حدرىیثأی خی رمقلدو لک دلو کہ بازیال :",
+          "bbox": [
+            1033,
+            2032,
+            1864,
+            2131
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-018",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "اہل حدیث یعنی غیر مقلدوں کا جائزہ",
+          "title_english": ""
+        },
+        {
+          "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-019",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "اہل حدیث یعنی غیر مقلدوں کی دھوکہ بازیاں",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 17,
+      "printed_page": null,
+      "image": "pages/page-0017.webp",
+      "width": 1222,
+      "height": 1164,
+      "size_bytes": 104786,
+      "text_source": "hocr",
+      "text": "اسلام اکر اھ پر ررح اسلاھ 5\nکرت ہیں اود سی دہ پردپیگنڑہ سے جوان کے تز فی یافتد فرقہ اہلل قرآ نکرتے ہیں۔ اب\nقرآن پزناے میں حافظ اور ماہ رق رآ نک وکیا جاتا ا انگ ربز کے دو یل مگ رب حد یرٹ و\nسش تکا نام ائ شر ان گیا جواک راف ہے اوراس مقر نام سے لوگو ںکو ومک دے را\nہے اسع رح اسسلائیعلوتوں یی ائي حد بیث مہ رن حد بیث او رح خ٠‏ نکوکہا جج تھا او رح رشن\nسندی مین کرت رہ ےمان ان ریز کے دو رم الد بث مگرفقہکوکہاجانے گا\nبی عں ملین لچ سعودی ر3 :\nان غیرمقلدو کا ایک ترٹی یافنفر تہ مسعودی فرقہ سے ج٘ سکی بنیاسوداصد نے ای\nہےاورمسحودام ے۳اج ےئ لغ باءابل عدبیٹ کےفر تے کا فردتھاادرائل نے پا کی بنانے\nکے بعدیئمولیت خی رمقلد ین سے تام مسلمانو ںکوکاغر ومش رک قراردیا ہے۔ ال کے نز ویک\nصرف وت مسلمان ہے جو ال لک امار تک مانے چوکنہ ال نے اپنے غرتے کا نام جاعت\nسکمین رکھا ہے اس لے اب دولوکو ںکو کے رجے ہیں کہ جو اس فرتے بیس داقل ہو جافے نے\nووکلران ورتکافروشرک سے بلاشیہجونحیس رک وف رکا اختیار اپ ہاتھ مل ےےاورجواں\nکےف نے اورال لک با تکوش مانے ا ںکوکا خر ومشرک کے وو شود بہت ڑا کا فراورسحئ رل ہوتا\nےکرددعلای و7امء برع ت ءکفردشر ککااخیار اہین فبض قررت داخقیارٹل مات ے۔\nآي یک ملان ہس سخ کوک جاا تھا جو یڈہ تا یکا فرمانبردار ہواورائسں سم ذرتے\nمی مسلران وہ ہے جو خی رمقلد ہواورسحودی فر تے کا پبردکار ہیل مکالفظا ہکا خرول اورخیم\nون کے متا لیے میں استعا لکیا جاتا اراس می فرتے مسحودی ومن یس اب سے و\nاجماعت کے پالتظائل وی وشا فی می او نی کےخلاف استعمال بہونے لگا\nیم ہےہہ*٭ ۰ سے\nکیاجھاچئۓآ پ نی کے وہ خی سلم ہدگیا؟\nمسوری فرز وانے لوگو ںکو ےجا دہیے ہی سک چم ملمان ہی ںکیوککہ ہم ےا\nبما عم تکا امم سن رکھا ہ ےگو بالگ اسلام لکل گے ےکیونکہ دد اپ ےآ پک لین ہیں کے\nپایک بہت ڈاظوئہے۔ _\nتی نام:\nکیڑئہ نام تارف واقیازاور یپا نکیلنے ہوتا ہے اگ رآپ لا ہور کے رہپنے والے ہیں اور\nممجودکی عرب کے گے او کی تک باامرانی ےآ پک ملاقات ہو جائے اورد ہپ سے ہہ تھے",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "بی عں ملین لچ سعودی ر3 :",
+          "bbox": [
+            1221,
+            626,
+            1859,
+            750
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اجماعت کے پالتظائل وی وشا فی می او نی کےخلاف استعمال بہونے لگا",
+          "bbox": [
+            861,
+            1614,
+            1868,
+            1705
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کیاجھاچئۓآ پ نی کے وہ خی سلم ہدگیا؟",
+          "bbox": [
+            1021,
+            1699,
+            1868,
+            1820
+          ]
+        },
+        {
+          "level": 2,
+          "text": "مسوری فرز وانے لوگو ںکو ےجا دہیے ہی سک چم ملمان ہی ںکیوککہ ہم ےا",
+          "bbox": [
+            673,
+            1811,
+            1764,
+            1903
+          ]
+        },
+        {
+          "level": 2,
+          "text": "تی نام:",
+          "bbox": [
+            1694,
+            2046,
+            1871,
+            2162
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-020",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "جماعۃ المسلمین یعنی مسعودی فرقہ",
+          "title_english": ""
+        },
+        {
+          "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-021",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "کیا جو اپنے آپ کو سنی حنفی کہے وہ غیر مسلم ہو گیا؟",
+          "title_english": ""
+        },
+        {
+          "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-022",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "نسبتی نام",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 18,
+      "printed_page": null,
+      "image": "pages/page-0018.webp",
+      "width": 1222,
+      "height": 1164,
+      "size_bytes": 117154,
+      "text_source": "hocr",
+      "text": "اسااھ کر ام پر روح اسلاھ کز مناتے کی شبطانی سازشیں\nہآ پکہالی کے رہتے دانے ہیں نے آ پکا جواب یی وگاکہ پ اتا لی...... یلکن اکر پاکستان\nکے کرای می سپ ےکوئی پو یئ ھک ہآ پکہاں کے ر بے دالے ہیں نآ پکا جواب می ہوگا\nکلاہو رکا اوريلائی رگ ہلا پور لکہا لرۓے ہیں نو آپ کا جوابپ ہہ وکا اٹلا ںہلخا\nچو گی ویر ...اسر اگ رہم ےکوئی خی لم پک ےکیتہارادی نکیا ے؟ ہ ہیں\nےک اسلام کی .اورپ مسلمان ہیں اگررفضی پا مسحودی فرتے والا پچ :ہیں کے\nک..۔اوداگ رخ رمقلد پش پاکوئی یہ پچ ےک مس فقہکے مطال نم لکرتے ہونو ہ ہیں\nری پیں جس طر حکوئی پاکستانی اکر ابے ساتقھ لا ہوریککھتا ہے دہ پاکتتان ے مار\nنیس ہوتا بلنہاورزیادہ پکا ھک پاکستانی شا رکیا جانا ےکا کا فذ پوداتارف اور پند موجودے\nاہی طرں سن تی وغیرہ پر جومسلمانوں کے تی نام ہیں ج نکیوجہ سے ال فرقوں سے ا نک اتیاز\nبیتا ےکوی اسلام سے نار نی ہوتا۔اگ رآ کول نی جماعت أُشھتی ہے وہ اپنا نام جماعت ٠‏\nلن رو لی سے پا اعت ا سکمین تی ہے یاخودسحودی فرقگکڑیوں میس یٹ جانا ہے\nاپنی جداح تکام جن س کی ےکر ےگا۔ بہرحال مہ جاہلانہادد احتاشہ بقل ہیں ءہجن سے صرف\nچا بی دجو کھا سکم ے۔\nغُرمقلد بی کے چھوئے رو پان نے\nخی رمقلدمین امت مل میں شلولک وخجہات پر اکھرن کیل مل فغ مک وسوسم\nاندازیاں پیداکرتے ہیں اوراس مق کو حاص لک رن ےکی دہ چُمفریب پرو پیگنڑ ےکرتے\nہیں۔ خلا وہ کے ہی ںکراحاف کے ساتمد نو حديیث رسو ل کی تما صرف اوحین سے اقوال\nہوتے ہیں اوردہئھی حدبیث کے غلاف - گرا نکوحد یث سنائی جاۓ فو فور کے نل لے\nمیں ہے اوردہ عام لوگو ںکوى کے ہی ںک تی از غلط ہے بج قی مز ب کی ما نیس مارے\nساتقھ ٹھ کی نماز ہ ےم فی الظد ای ادد اس کے رسو لکونییس مات ہیں دغیبرہ دیبرہ بی د ہگ راباشہ\nمنافقانہ پردپیگنڑے اور ببتاان تراشیاں ہیں ج شیطان کے چچیاوں بودوجنود کے سکھائۓے\nہو ہیں اور یراع پرسادولوں مسلمانو لکول اتے رت ہیں-\nقمام ال سن داہجراح کا عقرب ےکہ ہرمسلران پردراصل الڈدتھالی ا ورای کے رسول\nشی اعت نیش سے پک رسول ال لیطعت بھی اس لئ خر ہے کىآبپ چلہ\nت امام ال گی ت جمانی اورنشرع اور ا سکی میٹ یکی بندگی کے طوروط رت سکھائے اور\nتچھاۓ لاہ رسلا نکیل ضروریی ہ ےکہ وق رآنع وسشت کے اکا مکی اطاعحم تکرمے ورتہ",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "ےک اسلام کی .اورپ مسلمان ہیں اگررفضی پا مسحودی فرتے والا پچ :ہیں کے",
+          "bbox": [
+            703,
+            548,
+            1904,
+            640
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ری پیں جس طر حکوئی پاکستانی اکر ابے ساتقھ لا ہوریککھتا ہے دہ پاکتتان ے مار",
+          "bbox": [
+            701,
+            711,
+            1904,
+            800
+          ]
+        },
+        {
+          "level": 2,
+          "text": "لن رو لی سے پا اعت ا سکمین تی ہے یاخودسحودی فرقگکڑیوں میس یٹ جانا ہے",
+          "bbox": [
+            701,
+            1013,
+            1906,
+            1120
+          ]
+        },
+        {
+          "level": 2,
+          "text": "غُرمقلد بی کے چھوئے رو پان نے",
+          "bbox": [
+            1219,
+            1269,
+            1906,
+            1375
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-023",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "غیر مقلدین کے جھوٹے پروپیگنڈے",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 19,
+      "printed_page": null,
+      "image": "pages/page-0019.webp",
+      "width": 1222,
+      "height": 1164,
+      "size_bytes": 109582,
+      "text_source": "hocr",
+      "text": "اچ\nسے اف تر سے ہی ر٣۴‏\nمل بالات جن سک اطاعح تک جاۓ دہ اتال کے سواکوئیکڑیں...... لیا ن ق ران وسقت\nمیں پش سام اریہ ہیں جنویںمعموی پڑھاکھا آد یبچجھرسکنا ہے ان می ںکوئی ابہام داجمال یا\nتھا لکیں ہے جک ائمہ ارہ ہک یکتابوں می ابھی رع محفوظط ہیں ۔ جیا کہ گان نما زکی\nفرضبت لاہ اور وی ردکی فرضیت یا زنا :وٹ :خیبتء بچتان ت ای ؛ شراب ٹوگی اور چوری\nدب ركکی مت ے۔\nین ق ران وسنت میں ٹین احکا ما یے ہیں جن مس اجمالل یا بہام ین کے ول میں\nظا تار اورنک را پیا جاتا ے اب اہر ج ےکی رآ دحدیے سے احکام ٹالنا آسا نکا میں\nاذا ا کا ایک ع یقن یہ ےک ہم ابی ےک ناکرا اضم کے اکام میس فی ہکرنےگئیں\nاوران ائمہ کے ٹیعملو ںکوفظراندا زکردمیں جنپوں نے صحا راغ کے شاگردول سے پراو رات\nسے تھے با بے تھے۔\nدوسرا لبق یہ ہوگا کم ان عیل القدد اسلاف پر اعخپادکر کے ان کے فیصلوں کے\nمطاب یگ لک میں اوراس دوسرےط ری ہکوتقلی رما جاتا ہے اہر ےکہ یدوس ار اط اور\nتحفوظط ہے اور پہلال ربق خط ناک ہے۔ اودتالی نےبھی خ آنن ججیر میس ہ مو یتعلیم و رایت\nفرمائی ےک جول کگبری نظ شی نکی قابلی نیس رھت نیس اع اتناطاظتباء دمجتدری نکی\nرف رجو ںکرنا جا (الضمام :٢ے‏ الاخیا نے اورالۃب,:٣۳٥)-_‏\nاور ہی بات تل دخ رباورمشاہرہ سےبھی خاہت ہ ےکہ ہراپ مفن اود راہ مکا مم سے\nوانے ما ہشن وہر رک رف رج کرت ہیں ۔آخرائمہار وص امام ابوعطیف کون زیادہ\nفقرادرعد بی ث کا ماہ رہوگا جنہوں نے براوراست فی صا برکرام ےئیل القدر ماہر نلم عدیٹ\nوفنڑا ا کے کم ما اص لکیااورا کات مہ کے اتی ںکردیا۔\nتل ری\n. محابکراغم کے زماشہشس جہاں اہتچادکی بہت سی منالی سلتی ہیں وہ ںتقییمطلق اور\nخی بھی ببت بڑی مشالی لق ہیں۔ عالانکہمحابہکراش عرب کو جات تھے اوروہ ابی زبان\nکے اہراورادی گی تے نان اس کے بادجود یکر یمج نے ىہ ہدایت د کت ران مرکو\nعبدادڈر بن مسحود وسالم موی ال عذربیہادرالی بی نکحب ومواذ بن ٹیل ریشی ابف ہم ےسیکھو\n2 پخیاری :اہ ۵٣۳۱:‏ ءن نکی :٣ص:۲٢۲)‏ اور تفر گر ارول نے لوگو ںکوخی رف لس\nاورفقہگی معلومات حاصس لکن ےکی ما رمتاز حا رکرا کی طرف رجو کن ےکا ہدات\nاسلام کے نام پر روح اسلام کو انرم کی شہطانی سازشیں",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "ین ق ران وسنت میں ٹین احکا ما یے ہیں جن مس اجمالل یا بہام ین کے ول میں",
+          "bbox": [
+            637,
+            643,
+            1723,
+            740
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ظا تار اورنک را پیا جاتا ے اب اہر ج ےکی رآ دحدیے سے احکام ٹالنا آسا نکا میں",
+          "bbox": [
+            632,
+            720,
+            1833,
+            829
+          ]
+        },
+        {
+          "level": 2,
+          "text": "دوسرا لبق یہ ہوگا کم ان عیل القدد اسلاف پر اعخپادکر کے ان کے فیصلوں کے",
+          "bbox": [
+            642,
+            1035,
+            1732,
+            1126
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اور ہی بات تل دخ رباورمشاہرہ سےبھی خاہت ہ ےکہ ہراپ مفن اود راہ مکا مم سے",
+          "bbox": [
+            643,
+            1428,
+            1738,
+            1519
+          ]
+        },
+        {
+          "level": 2,
+          "text": "وانے ما ہشن وہر رک رف رج کرت ہیں ۔آخرائمہار وص امام ابوعطیف کون زیادہ",
+          "bbox": [
+            646,
+            1500,
+            1845,
+            1591
+          ]
+        },
+        {
+          "level": 2,
+          "text": "وفنڑا ا کے کم ما اص لکیااورا کات مہ کے اتی ںکردیا۔",
+          "bbox": [
+            902,
+            1660,
+            1847,
+            1763
+          ]
+        },
+        {
+          "level": 2,
+          "text": "تل ری",
+          "bbox": [
+            1160,
+            1760,
+            1330,
+            1863
+          ]
+        },
+        {
+          "level": 2,
+          "text": "خی بھی ببت بڑی مشالی لق ہیں۔ عالانکہمحابہکراش عرب کو جات تھے اوروہ ابی زبان",
+          "bbox": [
+            655,
+            1930,
+            1850,
+            2026
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کے اہراورادی گی تے نان اس کے بادجود یکر یمج نے ىہ ہدایت د کت ران مرکو",
+          "bbox": [
+            649,
+            2008,
+            1852,
+            2098
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-024",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "تقلیدِ شخصی",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 20,
+      "printed_page": null,
+      "image": "pages/page-0020.webp",
+      "width": 1222,
+      "height": 1164,
+      "size_bytes": 110566,
+      "text_source": "hocr",
+      "text": "(نمائی: رج ٢ب‏ ۵ایض الدارگق:\nرج :ا مگش:۵۳)۔ بہت سے اپ ریت چوخودا ہناد کے ال نے و مائل یں حفضرت زیرمین\nغاب ٹک یتفایرکیامرتے تے اوردوسروں کےقول کے متقا لے میس ان کےقو لکو جت بکنتے جے\nر بخماری)۔ نز یکریم مل نے سحا ہکرام ٹس سے ایک بڑےنقی ای معاذ بناج\nکو چنا اورا نوعلم وی و اکم ب نکر اي نکی طرف کیا اک دہ ا نکی ات اء اور اجاغ\nرم( جع بخارگی:خ: یل:۹۹ءت نی دالوداؤر)۔\n۱ تار تی صومیےں:\nاس میس می کی ںک مل بین ہہ تگفررے ہیں صحاہکرا !می بھی اورجالتین می سبھی\nاور بح تن رب و اور بعد کے ادوا ری ںگگی گن ار لع کے علاوہ دہرول کے\nٹأوئی رون ٹئگل می ںتفوطا رہ کے اوران حعرا کی فص لکتائیں مان ہن اوران کے\nخرہب کےعلاء ا جاتے ہی نکیوکلہ اسلاف کے اقوال اودفماوی پراعخاداس وق تکیا جا کتا\nسے تپ 20 اورڑشہو رکتاہوں یس بوسن) خر کن تج ھپ کک یی میں زیر\nکےعلاء نے ال کین رج ون یھ یی نج نکی بی ےوتف سے پارے ڈُل ایہا\nکام شہہوا ہداس پر اخ وکرنا خق بھی درس ت کی اور تفاظت جعارے ز مانے بی ائہ ار عہ\nکےس واکی خرجب م ںنڑیں پائی جاقی کیونکہ راہب ار اع کےاماموں کےاقوا لک یتش رج یل\nیں علما ےت نکی ای فکیٹ رتحداد ہرز مانے یس مصروف درہی ہے اس لے ان کے خراہب پل\nکرنے می ںکوئی خط رڈیل اور جہال مہ بات نہ ہو بی مھ کے اکا دک اقوال لے ہوں وہاں\nراہ یکا خقت اندلیشہ ‏ ےکیوکہ لوک جنچلہکیا با تکا مال ضا اپنائک ای سےمکن مانے ضا\nلیس کے یزخوابشارییٹٹس سے مغلوب علاۓ سوء اب ےکس یئ یکوسلف ےی ش ہورع مکی\nطرف نو بکردیسل ک ےک یہ بات فلا لی کےقول سے ثایت ہسے۔\nکیا تقلیشٹرک ے:\nذکورہ الا بث سے ہہ بات واسع ہو یکتفلی رکا مطلب ہرگز یئ سک امام یا ج رک\nبات خودواجب الاطاعح ت برا کی اتا کی جاے بلیشصووق ق رآن وسن تک پروی ے\nناما مک یتر وتیرپراعتادکیا جار پاے دوق رآن وسن تک یتر حمرنے والا ہے ار اور\nش راج ساز ہرگ یں مقلد این اما مکوماخزش ربج تن ںبکھتا بللہ ریہبج کرس لکرتا ےکہ چوللہ",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "ر بخماری)۔ نز یکریم مل نے سحا ہکرام ٹس سے ایک بڑےنقی ای معاذ بناج",
+          "bbox": [
+            723,
+            462,
+            1927,
+            557
+          ]
+        },
+        {
+          "level": 2,
+          "text": "۱ تار تی صومیےں:",
+          "bbox": [
+            1501,
+            706,
+            1926,
+            812
+          ]
+        },
+        {
+          "level": 2,
+          "text": "سے تپ 20 اورڑشہو رکتاہوں یس بوسن) خر کن تج ھپ کک یی میں زیر",
+          "bbox": [
+            720,
+            1118,
+            1926,
+            1212
+          ]
+        },
+        {
+          "level": 2,
+          "text": "لیس کے یزخوابشارییٹٹس سے مغلوب علاۓ سوء اب ےکس یئ یکوسلف ےی ش ہورع مکی",
+          "bbox": [
+            723,
+            1671,
+            1926,
+            1755
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ناما مک یتر وتیرپراعتادکیا جار پاے دوق رآن وسن تک یتر حمرنے والا ہے ار اور",
+          "bbox": [
+            722,
+            2094,
+            1926,
+            2181
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-025",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "ائمہ اربعہ کی خصوصیت",
+          "title_english": ""
+        },
+        {
+          "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-026",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "کیا تقلید شرک ہے؟",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 21,
+      "printed_page": null,
+      "image": "pages/page-0021.webp",
+      "width": 1222,
+      "height": 1164,
+      "size_bytes": 115726,
+      "text_source": "hocr",
+      "text": "لی\nای کے ا جار رج ممیت تھی یراہ اھ مہوت سی سا\nدوش ران وسنت کےعلوم پر پوری بصیرت کھتنا سے اس لے ال سکیتشر زیادہ ڈائل اعاد ہے اور\nاس پگ لکرنے سے ہ رق رآن وسن تک فطاء بر طود پش لک سے ہیں۔ می جکہاجا تا ےکن\nفمازاا کا مطل ببھی بچی ہہوتا ےکن یکر نکی ما کی جوف وم اما مابوعنینرنے نی ے\nہانہوں نے صا کرام کے شاگردوں جا لن ے پراو راس تما خ اورچرالرون کے\nزاکھوں مسلرانو کی نماز ان کے سا ھی انوں نے ان سے پھ مک یکریم یل کی جفاز\nپچیائی دہ ال سکاب میں تفوظہ ہے بالیوں کے ہی ںکہ فہیٹی می موجود ہے جی امہ مککھتے ہیں\nیہار کی حد بیث یا ماش ماق رات ہ کیا ا لکا مطلب بی ہوتا ہ ےکردہحد حیٹ جھ بفارگی نے\nشود ہائی با دق رآت جو اعم پرتر کی یااس نے بنائی بلک ین ط رح ا کا مطلب ی ہوتا ےکہ\nبین یکرنم ین کی ددعدبیث ہے جواام جار نے روا تک ہے امیر نما نی ماف یکا\nمطل ب بھی بجی ہوتا ے کہ بیرددنمازیادەفخڈدے جھظ رآن وسشت سےامام اب وحیڈنے کاپی ہے\nیرم بکی سے ۔تفلی رکی پودیتشرحع کیلیے د بت ےکنا ب تی رکی شی حیڈیتہ الام المفیر ٹْ\nاات انقلیر ءتظلیرائی اور مقام امام ابوعلیقہء اتناداورتقلی تخل رتشھیء توم لحنء دارالحن\nبواب معیارانناوروہمضاشن جوجام ہج رالمراری مثتان کے رسالہ ارم جنپ یں\nاور جیے رج ہیں۔ یزاس موضوع تلق رام الحرو فک یزاب عقیرہ او رحقیرت اور\nجا ہرالاسلا کا باب عد بی کیشرگی یت اور باب شرک فا الاطاعع مگ بڑھ جج -\nدای سے خائخ لکمر نے کے بارے میس شیطا نکی جال\nشطا نع دووڈگرا ئ اورا را ی اھ یا ےکفلت یس ڈا لے اوظغفلت ین رک کے\nلے ط رح طر حعک یکششیں اود ایس اغقیارکرنا ہے ان یس ےپ دہ ہیں جود بن کے نام پہھ\nکھت ہے انی چالوں یس سے بیہاں چندرف‌ لکیا جا ا ہے۔\nعقیرت دحبت کے نام پرش رک :\nدو انام السلام اوراولیاء انڈرتصوص] سینا دمول نا وعدین مم رمحطفی جلل کے ساخحد\nعبت دتقیر تک یآنڑ بش رکی تاد اورشرکیرافعا لکوپچھیلاتا ہے دداوراس کے پچ لوکو ںکو ہے\nپاورکراتے ہی لک کا مات نخ ونتصا کا اخیارا تما یٰ ےاچے ان ہنرو ںکوگی دڑاے\nجنہوں نے اہی ےآ پکوالڈ تا کیا رضاء وویشفودی مل ماد ا ہے ۔ اب ددلوگو ںکی حاجا تک\nپوراکھر سک ہیں اور مشکلا تکوت لک سیت ہیں اس لئ الد تالی کے ہجاۓے ا سے باہو",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "اس پگ لکرنے سے ہ رق رآن وسن تک فطاء بر طود پش لک سے ہیں۔ می جکہاجا تا ےکن",
+          "bbox": [
+            620,
+            355,
+            1816,
+            448
+          ]
+        },
+        {
+          "level": 2,
+          "text": "فمازاا کا مطل ببھی بچی ہہوتا ےکن یکر نکی ما کی جوف وم اما مابوعنینرنے نی ے",
+          "bbox": [
+            620,
+            429,
+            1816,
+            523
+          ]
+        },
+        {
+          "level": 2,
+          "text": "زاکھوں مسلرانو کی نماز ان کے سا ھی انوں نے ان سے پھ مک یکریم یل کی جفاز",
+          "bbox": [
+            619,
+            591,
+            1816,
+            681
+          ]
+        },
+        {
+          "level": 2,
+          "text": "بین یکرنم ین کی ددعدبیث ہے جواام جار نے روا تک ہے امیر نما نی ماف یکا",
+          "bbox": [
+            617,
+            909,
+            1819,
+            999
+          ]
+        },
+        {
+          "level": 2,
+          "text": "بواب معیارانناوروہمضاشن جوجام ہج رالمراری مثتان کے رسالہ ارم جنپ یں",
+          "bbox": [
+            619,
+            1217,
+            1817,
+            1306
+          ]
+        },
+        {
+          "level": 2,
+          "text": "جا ہرالاسلا کا باب عد بی کیشرگی یت اور باب شرک فا الاطاعع مگ بڑھ جج -",
+          "bbox": [
+            735,
+            1380,
+            1815,
+            1478
+          ]
+        },
+        {
+          "level": 2,
+          "text": "دای سے خائخ لکمر نے کے بارے میس شیطا نکی جال",
+          "bbox": [
+            703,
+            1454,
+            1731,
+            1568
+          ]
+        },
+        {
+          "level": 2,
+          "text": "عقیرت دحبت کے نام پرش رک :",
+          "bbox": [
+            1242,
+            1831,
+            1813,
+            1935
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-027",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "یادِ الٰہی سے غافل کرنے کے بارے میں شیطانی چالیں",
+          "title_english": ""
+        },
+        {
+          "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-028",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "عقیدت و محبت کے نام پر شرک",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 22,
+      "printed_page": null,
+      "image": "pages/page-0022.webp",
+      "width": 1222,
+      "height": 1164,
+      "size_bytes": 112666,
+      "text_source": "hocr",
+      "text": "97070 70-7 27\nہے ہہ یکو یکارنامفیرے۔\nاہر ہےکہ جب لوگ اپے حوارکع اور ملا کال اورنخ مان کا لک داظار\nبلدولں کے پاکھوں یں مان لیے میں ون کے دل سے ال تھا کشم وخشبت او رت نگل\nانی ہے اورا نکی تھام لچ پیاں الڈدتھا کیا جا ائلدتعالی کے بندوں کے ساتھ ہو جاتی ہیں\nاوران کے ول الد تھا یک یاد کے جاۓ برا راس نو قکی یاد میں مشخول ہو جات ہیں\nحالائ لعل یم اورفطرت ہک رو سے اورقرآن کی رو سے یہ بات پالکل سور سے\nزیادەرشن ےکیٹ ونقتصان عزت وزات ہرز کا اخقیارصرف اورصرف ارتا ٰیٰ کے قبضبے\nقدرت میس ہے یبھیقلو قکو پور یکاننات می لح وفقصا نکاذڑہبرابراخارحاص ل نی اور\nتما مقلوق فر مت انسان دغیرہ الش تال کےخناع ہیں۔قائ کی درگی اورا سکی پور ینیل\nکے لئ رام لو فک یکتب دبریت سے اسلام تک ہمقیدوادزقیدت ہآ یرایان او جھاجر\nالاہلا ککا باب ناپ العقا کو یڑھ مج ۔\nس ےفلت میس ڈا ےکی ا ایک اورپ فر یب شیطا نی ال :\nاللتھاٹٰی کی محبت پیدارنے اوراس ٹم ت تی اورایماٹی ثو تکو بڑھان کا ایک ام اور\nبہت بڑاسبب الگ تھالی کے کرک یکشرزت ہے اس کے بارے میں شیطان بہت بی مکارگی کے\nساخجھلوگو ںکوذکرکی اع سے پہیکا تا ہے۔ وی لوگو کو یہ پاو رک راتا ہے کزان اد د لک\nیادے۔ نہان ے اللتعا یکا ام لیناھئیل وج غاب وفت ہے۔ ا یس شی کی ںکہ الد\nتال کی با دکاعلقی ول سے یلین الد تھا یکی مہ بادا ون یچھلق ذکر شفل سے واصل ہوتا ے\nاورارواشفال سے ائں شی ہوئی رئئی ے اگر ياوراد اوراشقال نہ ہوں نو ال عا ٰیٰ کے\nساتوڈہی رہذاد پاٹ ہوجائی ےجس کے بحدانسان ال تعالی کے ہیا اتی خواہشاتکا\nنرہ مین جات ہے(مم:۵۹)۔\nیی وج ےک ال دقالی نے نماز ویر وی صصورت مل اوراوواؤکارزخل واج غوزی\nقراردپے ہیں اورفمازے نار نج بھ یمکنثزت ذک رکا حم خر مایا در یج مپھی ف ما کہ اڈ دای کے نا\nما کرک میں اورالل کے نا مک یت کر میں ججی اک اس پرق رن یرک یکتنکزو لآ ہیی ںگواہ ہیں اور\nعدی ٹکیکتایں اس سے پہ ہیں بلاشیہ جوا طرح کے شوتے با لکرلوگو ںکوذکر ال سے\nروکۓج میں ویثرآن دعدمش‌روول 8ھ گراوراسلام ے غارن ہیلا۔-",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "ہے ہہ یکو یکارنامفیرے۔",
+          "bbox": [
+            989,
+            317,
+            1777,
+            407
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اہر ہےکہ جب لوگ اپے حوارکع اور ملا کال اورنخ مان کا لک داظار",
+          "bbox": [
+            708,
+            373,
+            1810,
+            480
+          ]
+        },
+        {
+          "level": 2,
+          "text": "بلدولں کے پاکھوں یں مان لیے میں ون کے دل سے ال تھا کشم وخشبت او رت نگل",
+          "bbox": [
+            711,
+            454,
+            1918,
+            557
+          ]
+        },
+        {
+          "level": 2,
+          "text": "حالائ لعل یم اورفطرت ہک رو سے اورقرآن کی رو سے یہ بات پالکل سور سے",
+          "bbox": [
+            708,
+            695,
+            1916,
+            815
+          ]
+        },
+        {
+          "level": 2,
+          "text": "قدرت میس ہے یبھیقلو قکو پور یکاننات می لح وفقصا نکاذڑہبرابراخارحاص ل نی اور",
+          "bbox": [
+            711,
+            857,
+            1917,
+            962
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کے لئ رام لو فک یکتب دبریت سے اسلام تک ہمقیدوادزقیدت ہآ یرایان او جھاجر",
+          "bbox": [
+            709,
+            1037,
+            1922,
+            1155
+          ]
+        },
+        {
+          "level": 2,
+          "text": "الاہلا ککا باب ناپ العقا کو یڑھ مج ۔",
+          "bbox": [
+            1331,
+            1120,
+            1918,
+            1216
+          ]
+        },
+        {
+          "level": 1,
+          "text": "س ےفلت میس ڈا ےکی ا ایک اورپ فر یب شیطا نی ال :",
+          "bbox": [
+            757,
+            1152,
+            1918,
+            1314
+          ]
+        },
+        {
+          "level": 2,
+          "text": "یادے۔ نہان ے اللتعا یکا ام لیناھئیل وج غاب وفت ہے۔ ا یس شی کی ںکہ الد",
+          "bbox": [
+            711,
+            1551,
+            1920,
+            1641
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ساتوڈہی رہذاد پاٹ ہوجائی ےجس کے بحدانسان ال تعالی کے ہیا اتی خواہشاتکا",
+          "bbox": [
+            720,
+            1786,
+            1920,
+            1899
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-029",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "ذکرِ الٰہی سے غفلت میں ڈالنے کی ایک اور پرفریب شیطانی چال",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 23,
+      "printed_page": null,
+      "image": "pages/page-0023.webp",
+      "width": 1222,
+      "height": 1164,
+      "size_bytes": 114276,
+      "text_source": "hocr",
+      "text": "کر ے ول روا ہہ\nتب\n7 رخ رمفرط سے روکڑا:\nقرآن میرک یکینگڑو ںآیات اون یکریم مل ینزو ں ارشادات ‏ سکشزت ذک رکا\n21 اور/ تیب مو جمدےاور با اںصضورت مل را ہکم سے ےہ ڈک ری ماع صورت مصصورت\nس 0 سس 0۳0ھ ےکی انان ایافظطرت بی ےکردہ جب ایک\nحعالت ےتیک ہ+وچاتا ےو ای کو دوس ری صورت اورحالت میں شوی ے پور اک رسکتا ے۔\nپمروکری ہرصصورتے کے ھڑوا ند ہوتے ہیں جو دوس ری صورت می سکم عاصصل ہوتے ہیں خلا\nڈرچر ری سے ول کے کان وک رک ی٦‏ وازکی طط فکھڑے ہوجاۓ ں اورول یزار جاتاے!\nسے نینداورفلت دورہوحائی سے اوردوسرو کو لکی خیب ہو جاٹی ہے وغیرددغیرہ-\nمین خیطان سے چو ںکا میق داردات بر ےک ددلوگو ںکو جج رمعتترل ےبھی طرح\nطرح سے ملوں ہا وں سے رو کے اوران میں نف لوگکو ںکوا مس پر ڈال دے یں کہ\nوہ مر لکوناجائزقراردمیں۔ چناج بچلردداپینے عدعا کی تا خی ودل شل......وادعو ربکم\nتضرٔعاً وخفیة ول اس واذ کر ربک فی نفسک تضرعا و حفیة و دون الجھر\nمن القول (ثآن) ....۔اور......اربعوا علی انفسکم 7 (حدریث )کوٹ لکرتے ہیں-\nلاہ تام د لال تو خدجم رمعم لکواب تکرتے ہیں بلاشی ہاگ یلوگ ا نآ ول کے سیاقی و\nسباق پتورکرتے اور تحفضرعاأ“ کے عسی می اور ندون الجھر“ اور اربھو ا“ کےمعول میں\nخور ولگ رےکام گت اور پگ رث ر7 لن وستت کے دوسرے نو سے ال کو ماتۓے تے و لوک مان\nمستملہ تزیز بکا شکارنہہدتے اورترا کاٹ / اکن دحوریثے کےنصنں مگ راو ظا ف ظ٦‏ 2\nنیز اگروو ش رجت مہ رہ کے اکا مات اور ات سے خابت شمدہ اعم لکوسا ے رھت جن نکا\nزائدحصہذکر جمرکی ھی ہو رر لوک قطم ا طرح کی ران تام شر تے۔ پچ رت ران یکا بات بے\nےک استنظاء کے موقعہ پہ چرکیا دھانمیں ماگ جائی ہیں اورلوگ یی ےآ ۳ن سکنتے ہیں او رخ\nرن اوردسرے اقاعات کے انام لی بای دعا میں لوڈ یکپ ماگی عای میں\nرتشن شریشی نکی مساج یدارا ماو سج دی حلا وت اود لبیک وظی رہ کےاذکر ےکوی اتی\nہیں اود رمفمائن ال ارک می عم القرآن کے موق پرخماز کے اندددعانشیں مانگی جاقی ہیں اورۃکر\nری کے مگ رین خودچھی ؛جما گی دعاوں میں جمأدھا گے ہیں روہ یےآیت (او رکم نا\nفی ) جو دھا کے بارے میں ص رت ور اک وا ٌ ےکوذکر ری مات می سس طرح\nمی ںکرتے ہیں",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "7 رخ رمفرط سے روکڑا:",
+          "bbox": [
+            1371,
+            257,
+            1854,
+            386
+          ]
+        },
+        {
+          "level": 2,
+          "text": "قرآن میرک یکینگڑو ںآیات اون یکریم مل ینزو ں ارشادات ‏ سکشزت ذک رکا",
+          "bbox": [
+            654,
+            383,
+            1748,
+            487
+          ]
+        },
+        {
+          "level": 2,
+          "text": "21 اور/ تیب مو جمدےاور با اںصضورت مل را ہکم سے ےہ ڈک ری ماع صورت مصصورت",
+          "bbox": [
+            657,
+            462,
+            1856,
+            558
+          ]
+        },
+        {
+          "level": 2,
+          "text": "س 0 سس 0۳0ھ ےکی انان ایافظطرت بی ےکردہ جب ایک",
+          "bbox": [
+            657,
+            527,
+            1857,
+            625
+          ]
+        },
+        {
+          "level": 2,
+          "text": "رن اوردسرے اقاعات کے انام لی بای دعا میں لوڈ یکپ ماگی عای میں",
+          "bbox": [
+            652,
+            1857,
+            1851,
+            1971
+          ]
+        },
+        {
+          "level": 2,
+          "text": "رتشن شریشی نکی مساج یدارا ماو سج دی حلا وت اود لبیک وظی رہ کےاذکر ےکوی اتی",
+          "bbox": [
+            656,
+            1943,
+            1852,
+            2054
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ری کے مگ رین خودچھی ؛جما گی دعاوں میں جمأدھا گے ہیں روہ یےآیت (او رکم نا",
+          "bbox": [
+            658,
+            2092,
+            1851,
+            2202
+          ]
+        },
+        {
+          "level": 2,
+          "text": "فی ) جو دھا کے بارے میں ص رت ور اک وا ٌ ےکوذکر ری مات می سس طرح",
+          "bbox": [
+            656,
+            2187,
+            1851,
+            2314
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-030",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "ذکرِ جہر غیر مفرط سے روکنا",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 24,
+      "printed_page": null,
+      "image": "pages/page-0024.webp",
+      "width": 1222,
+      "height": 1164,
+      "size_bytes": 109580,
+      "text_source": "hocr",
+      "text": "2\nخخرت امام ااوحطیفہرحمی ااڈرعلیہ پراشزاء:\nرت امام اوپی کی طرف ‏ بات مطسود بک جائی ےک ائن کے نز دیک ڈگ چجر\nبدعت باکردہ ہے عالانکہ ی تعقرت امام یہ پرافراماور نان ے اورحشخرت اما کووا ناو\nقرآن وعد یٹک مخالف بتایا جا ا ہے اوراس رح احا فکو عم اتا یھی طبق یں بدنام\nکن ےک یکوشت کی جائی ہے حالائہ حخرت امام ابوحنیف تصرف ای چ کو بدعت کے ہیں جھ\nناکرمم مل سے بلا جرخابت ہولج سی موق پر نم یکرم حول ےکوکی دک رن منقول ہوججیا\nکیعیدالفط کے موقمہ پان جج رمنقول نہ ہو ای موق پر با ‌قریت وذ اب جج رکوکرودفرمایا\nہے تہ دوسرے ائمہ او رخ وحیت اما مم کے شاگردامام ابو وف ادراما سم کے ذ ویک یہ چجر\nبھی بلاکراہت چائز ہے او ریمضتقی تقو ل بھی احاف کے خزدیک می ہے( رو المعائی :ع:٦ا:‏\nص۲ ااورڈرأاوگی رشیرپ ن۷ص ۵۹۵)-\nمیالنس ذکراورانع کے ٹاک :\nذکرالشری مالس ودقیام بہت خی مبارک ہے ان مواٹس سے دلو ںکآبیاری ہولی ے اور\nببردعالی اود ایال تز تی کا ذ ریہ نے ہیں ا نکبوجہ ےتلوب اوردٹل الد تھا یکی طرف انل اور\nموجہ ہو تے یں ا نکی وج ےگم جھتو ںکیہتیں ہڑھ بائیٰ ژں اورصاحب ول لوگوں 079\nاورروعائیٰ وجول یں خال لوکو ںکوھی ا تھاٹ کی یاداورد لکی بیراری ال ہوئی ہے اور\nتس ذکر سے دوسرے للوگو ںکوکی ذکر ال یک ترغیب+وجالٰ ےاورا نکی 7ٹت8۲. 4\nانام تعیب ہولی ہے ائی ط رع اس ٹیل اورشی بہت سے فائکدے ہیں شیطائن اوراس کے\nیلان فان دکود چوک رجاٹس ذک سے جز مز ہوتے ہیں اس لے ا نکی اشنا یکو یہ وی ےک\nتی ای پہانے سے با اوران قلعو ںکشقم کیاجاۓ جن یں انساضی تک تفاظت اورفجات\nولزاں‌ٗے۔\nمجالاس ذکر کے مر اکز انا ہیں اوراسلائی تار کی گوابی :\nاعلائی تار گواو ےکرممسلرائوں کے روحالی تمس لکی حطاظت اور بقاء اور اف راد کے\nاعمال وا خلا یکا کیریجاٹس ذگراوعکم واصلاع کے مرا اک دی عراش اور خانقاہوں می ہواے\nاوران ماکز سے دین اسلام کے ہرشع می کا مکرنے والویں نے ایمان و ینہ اغلاقی و\nمان تلق مع الد او کی بی زگار کی رو ںکو حاص لکیا چناخجہ نے مجردبین امت اور\nکی نچ پیا کرو تید\nکی شسطانیٰ سازشیں\nکت\n۴756ی یی 27",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "خخرت امام ااوحطیفہرحمی ااڈرعلیہ پراشزاء:",
+          "bbox": [
+            1133,
+            326,
+            1887,
+            418
+          ]
+        },
+        {
+          "level": 2,
+          "text": "قرآن وعد یٹک مخالف بتایا جا ا ہے اوراس رح احا فکو عم اتا یھی طبق یں بدنام",
+          "bbox": [
+            689,
+            575,
+            1892,
+            663
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ناکرمم مل سے بلا جرخابت ہولج سی موق پر نم یکرم حول ےکوکی دک رن منقول ہوججیا",
+          "bbox": [
+            689,
+            727,
+            1894,
+            817
+          ]
+        },
+        {
+          "level": 2,
+          "text": "تس ذکر سے دوسرے للوگو ںکوکی ذکر ال یک ترغیب+وجالٰ ےاورا نکی 7ٹت8۲. 4",
+          "bbox": [
+            699,
+            1538,
+            1906,
+            1628
+          ]
+        },
+        {
+          "level": 2,
+          "text": "تی ای پہانے سے با اوران قلعو ںکشقم کیاجاۓ جن یں انساضی تک تفاظت اورفجات",
+          "bbox": [
+            703,
+            1772,
+            1909,
+            1869
+          ]
+        },
+        {
+          "level": 2,
+          "text": "مجالاس ذکر کے مر اکز انا ہیں اوراسلائی تار کی گوابی :",
+          "bbox": [
+            879,
+            1944,
+            1906,
+            2043
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-031",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "حضرت امام ابو حنیفہ رحمۃ اللہ علیہ پر افتراء",
+          "title_english": ""
+        },
+        {
+          "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-032",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "مجالسِ ذکر اور ان کے فوائد",
+          "title_english": ""
+        },
+        {
+          "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-033",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "مجالسِ ذکر کے مراکز (خانقاہیں) اور اسلامی تاریخ کی گواہی",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 25,
+      "printed_page": null,
+      "image": "pages/page-0025.webp",
+      "width": 1222,
+      "height": 1164,
+      "size_bytes": 114784,
+      "text_source": "hocr",
+      "text": "ای پا ا کے 21\n2 کوں رہ ھا -\nو ھمائےۓے کی کر ار ہا 6\nنل نکوی رت مت کے سب انی ع راک اور نمانقاہوں کے مت اق خےاورآ جکھی\n3 صتتوں میں جوحرات کر وشٹرک کے چروارول پور و پنورا ورائگ رہوں کے خلا فکرڑ نے\nہیں دہمچیا لیک ہیں جواٹھی مرک کےت بیت یافۃ ہیں ۔خلاصہ یک یی ممااس ذکر یم کے ماکز\nاور خانقائیں ہیں جو شیطان اوراس کے چھلوں یبودو جنود وغی کی آگھدوں می سکلکتے ہیں اور\nنہوں نے اس دا کو پالیا ےک اصلاً می دہ پادر پوس ہیں جچہاں سے اسلام کے بے ام اور\nسرفروشازن اسلام ساہی تیار ہوتے ہیں جھ بڑیی سے بی قربانی بھی کھ برک رکے دے دیا\nکرت ہیں اس لئے شیطان کے یل دشمنان اسلام اپنے انٹول کے ذر بیج انی ھ راک اور\nمیلس وک دیکم اوران دی ںگا ہو ںکوٹ کر ےک کون کرت میں جوعداریش اور در گا ہیں ان\nیا ور ہاسوںل اور مُاناہوںل ے وابہع ہإں اوران او نے نا کک نشانہ لگایاے اورسب\nسے زیادہ برو پیگنڈ توف صوفیاۓےکرام اوراٹچی مالس وک کے مرک اور مانظاہوں اوران\nداش کے پارے می سکم ارت ہیں جن سے شبیطائن اد راس کے نیل پیر یجان ہیں۔\n1 ۰ ۵\nمیلس ذک رکون مرن ےککیلنے شمیطالی سا نہیں :\nمیلس ذکر اور مانظاہو ںکش مرن ےکیلئ شحیطائن اور ال کے ج لے رع رک\nسازشی ںکرتے ہیں اورمسلرانوں کے اندرتیلوں بہاتوں سے کر او مالس وکر سےمتحلق\nشلوں دافپام پذاک زی یل اورخیطان کے دا میں سے ایک دا بینگی ہوتا ےک وکیا\nیمم ددایت سے ا وضو رواےت کے ذر بے لوگو ںکواشرتعاٹیٰ ےکی رااے ہٹادتا\nے ان رواخوں من ایک نم یا وضو وہ روابیی گی ے جوحضرے خپرارڈر بن مس عو کی\nطرف موب کی مال ہے اورعد یٹ کے پورےذتترے میں دہ ایل روایت الک ہے ہس\nکویمااس وک کے خلاف لطور پرو پیکنڈ و استعا لکیا جانا ہے۔ عا لالہ مہ ایک موقوف شیف\nاور روایت ہ ےج سک ق رآنن یز اوراحاد یٹ پچ کے مقاللہ می کوئی حیشی ت ہیں خودآپ\nکے اڑول بھی اس دوابی تکگی تر د یکر کے نر ماتے ہی ںکی 2بی جو لوگ لوگ رت ہیں\nبداو ین مس وڈ وک ر( تی ذکر چججر) ےش عک اکر تے تھے ھالامکہ شش جب اع کے سا تھ\nکسی مجلس میں بیٹ نے وہ بیشہ وکر (شجنی دکر جم ر) کرت تھے (جاٹس کر ججری\nعص:٭۹ء ولف حعقرت موڑا نا عم را لی گی دامت پرکاتم )-\nکر ہبی اورمماٹس ذکر ہمرکی کے چندداائل :\nاب٦‏ خریٹیں ذکر چری اوریا اس وکر ہبی کے چندد ال اختضار کےسا تم لطورنمون مل",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "کرت ہیں اس لئے شیطان کے یل دشمنان اسلام اپنے انٹول کے ذر بیج انی ھ راک اور",
+          "bbox": [
+            657,
+            689,
+            1856,
+            780
+          ]
+        },
+        {
+          "level": 2,
+          "text": "یا ور ہاسوںل اور مُاناہوںل ے وابہع ہإں اوران او نے نا کک نشانہ لگایاے اورسب",
+          "bbox": [
+            658,
+            844,
+            1855,
+            935
+          ]
+        },
+        {
+          "level": 2,
+          "text": "میلس ذک رکون مرن ےککیلنے شمیطالی سا نہیں :",
+          "bbox": [
+            1044,
+            1083,
+            1853,
+            1192
+          ]
+        },
+        {
+          "level": 2,
+          "text": "سازشی ںکرتے ہیں اورمسلرانوں کے اندرتیلوں بہاتوں سے کر او مالس وکر سےمتحلق",
+          "bbox": [
+            652,
+            1248,
+            1852,
+            1336
+          ]
+        },
+        {
+          "level": 2,
+          "text": "شلوں دافپام پذاک زی یل اورخیطان کے دا میں سے ایک دا بینگی ہوتا ےک وکیا",
+          "bbox": [
+            652,
+            1325,
+            1851,
+            1425
+          ]
+        },
+        {
+          "level": 2,
+          "text": "یمم ددایت سے ا وضو رواےت کے ذر بے لوگو ںکواشرتعاٹیٰ ےکی رااے ہٹادتا",
+          "bbox": [
+            655,
+            1412,
+            1853,
+            1500
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کر ہبی اورمماٹس ذکر ہمرکی کے چندداائل :",
+          "bbox": [
+            1051,
+            2105,
+            1847,
+            2217
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-034",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "مجالسِ ذکر کو ختم کرنے کیلئے شیطانی سازشیں",
+          "title_english": ""
+        },
+        {
+          "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-035",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "ذکرِ جہری اور مجالسِ ذکر جہری کے چند دلائل",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 26,
+      "printed_page": null,
+      "image": "pages/page-0026.webp",
+      "width": 1222,
+      "height": 1156,
+      "size_bytes": 84858,
+      "text_source": "hocr",
+      "text": "م۳\nا وا اور زکر کے سا تح ہمہ (نتضرع) کا لف ظآ یا ے او تفر باب\nتقعل سے سے ہس کے یی اظہار عا زی اوراظہارتزلل کے ہیں اورزیان نا سے\nعا نزک یکا اظہار جرہی یل ہہوتا ہے۔اور ہم رکی یکو ریقوت سے نمایاں اورظاہر\nکن ےکوکہاجاتا و۵02مھ/7 میسن خود ہرمع لک تخیب ے نیزسورداسراء\nکیآیت میس چمرمتنر لکا وا لور پر موجورے۔\nحخرت داد علیہ السلام کے ذکر مرک کا بیان ق رآن ید یس وضاحت کے ساتھ\nےج\nجونس بلا وہ سر میں دکر ےیک عکرے دہ بہت با الم ہے ل الامیاء:2۹ہ\n-)٥٭:ءاپسواا۹۲۱ے:ىگ‎\n0۱\n(۷\nم۳\nك۳\nارتا ٹی نے فرشختو کی نماض جھ ایس صرف اس ل| ‏ مقررفر مکی ہی ںکہ دد مالس\n7 راور کر کےعلنقو ںکوجلاش شکرس اورادڈ تنا یجس نوکرمیں ٹن والو ںک ون ویتا\nکم سے نات دیتاے اوراکو نیت میں داق لکرتا 0اک م)\nمین وک والون نال متا ہے اودریمت ال ان پہ بچھا چا ہے اور ڈرال\nاعت کا وکران فرشتوں می کرتاہے جوان کےآس پاس ہیں ۔(سم)\nآپ نپ نجس ذکروالو ںکود ھا ان کے پا بی سے اوفراپ ا یں\nالیل تزالی ج یکل ہیں جس نے میری امت بیس اییے لوک پیدافرما ےکا شال\nت2 نے پھےعم دیا یش انف سکوان لوگوں کے ساتھ روکوں (تقی رای نکش رکوالہ\nالطبر اٹٰ)۔\nذ اکر نکی جماع تک ون یکر نل نے فر مایا بلاش تم ایک اسیا جوانعت ہوک الد\nتمالی نے جھےگم دیا کہم اہ ےآ پکوقمارے سا تقد پاب رکھوں سن لو٘ٹٹی",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "ا وا اور زکر کے سا تح ہمہ (نتضرع) کا لف ظآ یا ے او تفر باب",
+          "bbox": [
+            725,
+            368,
+            1741,
+            483
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کن ےکوکہاجاتا و۵02مھ/7 میسن خود ہرمع لک تخیب ے نیزسورداسراء",
+          "bbox": [
+            722,
+            621,
+            1776,
+            725
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کیآیت میس چمرمتنر لکا وا لور پر موجورے۔",
+          "bbox": [
+            1106,
+            716,
+            1776,
+            825
+          ]
+        },
+        {
+          "level": 2,
+          "text": "جونس بلا وہ سر میں دکر ےیک عکرے دہ بہت با الم ہے ل الامیاء:2۹ہ",
+          "bbox": [
+            726,
+            943,
+            1776,
+            1039
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کم سے نات دیتاے اوراکو نیت میں داق لکرتا 0اک م)",
+          "bbox": [
+            787,
+            1535,
+            1778,
+            1653
+          ]
+        },
+        {
+          "level": 2,
+          "text": "مین وک والون نال متا ہے اودریمت ال ان پہ بچھا چا ہے اور ڈرال",
+          "bbox": [
+            726,
+            1594,
+            1775,
+            1700
+          ]
+        },
+        {
+          "level": 1,
+          "text": "آپ نپ نجس ذکروالو ںکود ھا ان کے پا بی سے اوفراپ ا یں",
+          "bbox": [
+            723,
+            1754,
+            1776,
+            1884
+          ]
+        },
+        {
+          "level": 2,
+          "text": "الیل تزالی ج یکل ہیں جس نے میری امت بیس اییے لوک پیدافرما ےکا شال",
+          "bbox": [
+            727,
+            1854,
+            1777,
+            1942
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ت2 نے پھےعم دیا یش انف سکوان لوگوں کے ساتھ روکوں (تقی رای نکش رکوالہ",
+          "bbox": [
+            725,
+            1930,
+            1777,
+            2027
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 27,
+      "printed_page": null,
+      "image": "pages/page-0027.webp",
+      "width": 1222,
+      "height": 1164,
+      "size_bytes": 91362,
+      "text_source": "hocr",
+      "text": "7ھ کک ممانےۓ کی شیطانی سارشیں\nسے\nپوت وا\nتنداہاری یہاں ہے اک تحداد کے برابرف رت تمہارے ساتھ ٹیش ہوتے ہیں اگر\nتم اللہ تھا یکی بج (یینی بعان اولد پڑت ہو دو یع ہے حت ہیں اگرم ال تھا\nکیج( مددلد ڑتت ہو وہ یھی ایند تھا ی کی بر دشامکرتۓے ہیں(اظ اٹی)۔\n۵ آیک علق ضبن یکرمم یچلگ کاگمزرہواق دہ ذکر سے چپ ہوم میکریم کل\nنے فرمایا ذکرکرتے رو یل نے ریم تکودریکھاک نم پراتر دی ہو میس ن ےھ جاہا\nک اک رتہمارے سا تدش رک تکمروں (علید الاولیاء)-\n6۴۹ محرتہماویے جریش سے ہوے عاقہ ذکر یچ کے نذا نکوٹ یکرمم مگ کیہ\nحدیث سنائ ی کال تھالی فشتوں کےسا نتم رف کرت ہیں (ملم)۔\nے٢‏ :من یکر م لگ نے فرمااائ پکرم او رعزت والے ذک رکییناس دالے ہیں (ا۔ این\nحبان تلق ورہ)-\n۸ جیسن لن ک گناہ ماف ہو جات میں اور ا نکی خطانیں نہیں سے پدل\nجا ژں(۱ھ)۔\n۹ ملف جکہوں سے ذک یئ ا کے ہونیوانے اور ارڈد تھی کے ذک کر نے وا ےحثر\nکے دن موتوں کےمنبروں پر ہہوں گے اوران کے پچروں بی تور پلتا وگ اور\nلیک ان پر رش کفکرتے نہوں گے( برای ءالت خیب رج:۳ ض۴۰۷۷۳۲۰۳)۔\n٭) ماس ذکریغےیت اور بدلہجنت ہے۔ل(رواہ اج پاسنافی٣ن‏ )-\n( دونوں چہانوں مس تقویت اور بھ(اىٰ کو پچیانے والی لس ذکر میں (فائل\nزر:۳۴)۔\n۷پ ہہاأاس ذکرکوسحفبو ما پلزو(ف نل وکر)۔\n۳ ْ زذکر کے علق جنتہ کے باغ ہیں (تریری بمکو:)۔\nبی چند روا اخقمار کے سماتق او نمو نہ پپی یکییں ودنہ جمرگی ذکرہ جججرگی دعاڑل اور\nالس ذکر ری پرکتگڑوں حدیگیں می کی جاسحتی ہیں ا سکی پور ینیل رات الھرو کی\nکاب ذکرا یل کے فضائل وسرائل میں بڑھ می\nنظھاسیراورذکر ججری: ٰ\nا ”‏ تما “کا لفط جکہذکر اود دعاکے بارے میں مک ہق رن یمیس ذک کیا گیا\nسے ایس کے کی بہت سےمفسرین علاشہ دظیمرہ میے الطاط سےكکرتے ہیں (ظیر",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "تم اللہ تھا یکی بج (یینی بعان اولد پڑت ہو دو یع ہے حت ہیں اگرم ال تھا",
+          "bbox": [
+            679,
+            333,
+            1722,
+            415
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کیج( مددلد ڑتت ہو وہ یھی ایند تھا ی کی بر دشامکرتۓے ہیں(اظ اٹی)۔",
+          "bbox": [
+            741,
+            406,
+            1727,
+            491
+          ]
+        },
+        {
+          "level": 2,
+          "text": "۵ آیک علق ضبن یکرمم یچلگ کاگمزرہواق دہ ذکر سے چپ ہوم میکریم کل",
+          "bbox": [
+            680,
+            484,
+            1873,
+            575
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ے٢‏ :من یکر م لگ نے فرمااائ پکرم او رعزت والے ذک رکییناس دالے ہیں (ا۔ این",
+          "bbox": [
+            683,
+            879,
+            1876,
+            960
+          ]
+        },
+        {
+          "level": 2,
+          "text": "۸ جیسن لن ک گناہ ماف ہو جات میں اور ا نکی خطانیں نہیں سے پدل",
+          "bbox": [
+            684,
+            1031,
+            1878,
+            1113
+          ]
+        },
+        {
+          "level": 2,
+          "text": "( دونوں چہانوں مس تقویت اور بھ(اىٰ کو پچیانے والی لس ذکر میں (فائل",
+          "bbox": [
+            688,
+            1502,
+            1882,
+            1584
+          ]
+        },
+        {
+          "level": 2,
+          "text": "الس ذکر ری پرکتگڑوں حدیگیں می کی جاسحتی ہیں ا سکی پور ینیل رات الھرو کی",
+          "bbox": [
+            692,
+            1893,
+            1885,
+            1973
+          ]
+        },
+        {
+          "level": 2,
+          "text": "نظھاسیراورذکر ججری: ٰ",
+          "bbox": [
+            865,
+            2055,
+            1890,
+            2157
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 28,
+      "printed_page": null,
+      "image": "pages/page-0028.webp",
+      "width": 1222,
+      "height": 1156,
+      "size_bytes": 96156,
+      "text_source": "hocr",
+      "text": "مت :|۷ 7 2 2.27 :اگض:۱۸۱ء جا ابیان\nص٤‏ ۷۰ اورروں العا لی تّ جو :ےا وغیرہ وشرہ) از نون نشین ان کے\nمعن کک انے کے میں اورک کٹ اناججرری ے۔\n۷۲× ْ ترآن یجن١٢‏ جوں می مز لکاعگم ہے اور رشد بد ےئ اک یاگیاودقام\n1 دورکی آ ۱ یں ہیں اور رواٹول ے ثابت ےک مشرکین کے ابڑاء\nرسای کا خط رہ لگیا ق یگ سماقط ہوا اوراجازت ہوئ یج طرح چاہں ذکرو\nلاو تر( تفیربی نکش رج.: بس: :8ء خاری 1 نا تی\n۳ علامہسید لوق شی رہش فرماتے ہی ںکہ جج رافراط ےلین حد سے زیادہ) آواز\nرکرن ے اور جواس افرالط ےکم ہودہ چمرکی ایک او حم ہے(روں العالیٰ :۹ء\nضص۳۲١٦٦)-‏\n۴۶ ج بکوئی شی مائع نہ ہوت امام شایء امام ام نپنول امام ماک اورقاشی خان\nنے بھی بجی قو لفف لکیا ےکہ جری ذکر تصرف جائز و خسن ہے پل\nے(روں العالی تج 4اابگ:۷٢۷۳۱۹٦)۔‏\n۵( جب رمنقرل اور بفزر مت رن خود مامور پرمیں داشل ے (روں العالیٰ :۹\nضص:١۳١۱٦)-‏\n6۹ روناج می چرم لکام ایا ے( جل ین خی ال اتی :سا رشص:۵۶اء\nتمل نی رنازن+امام راز کی کیب راورعافظان جج یی نی یرویرہ)۔\n٢)‏ -سمجزلل اود عا ہیی کےساتھ جمراوراخخا مکی درمیائی حالت (ھلنی ججرمعنٹرل ) جودیاء\nسے نمی ہو بالات علاءبلاس یکرااہت کے جائز ہے(روح البیان )-\nوک چاو راس چجرئی کے پارے یں عالا تے اسلا مک یآ راء:\n0( -- ار اش چرکی سے نماز پڑ ‏ والول یا آرا مر نے والو ںکتکلیف شہو۔ انی\nاس ذکر ہر یکا سن تک سے وت ہے (امام ان ججریی شا کی عدریثیگ:\n-٥۵‏\n(٢‏ یں مسر میںعلم دزکر کے سرات ھآواز بن رکرنا اس وختکردہ سے پچ لوک نما زک لئے\nہیں ۔(شر حللتھ وی عی اصسلم ر:٣ضش:۱۳۴)۔‏\n75 7 کر کے ساتھآوا لن کر جائۃ ہے (قاوی زی حامٹ عالکیری ث: ۹",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "مت :|۷ 7 2 2.27 :اگض:۱۸۱ء جا ابیان",
+          "bbox": [
+            723,
+            197,
+            1777,
+            326
+          ]
+        },
+        {
+          "level": 2,
+          "text": "۷۲× ْ ترآن یجن١٢‏ جوں می مز لکاعگم ہے اور رشد بد ےئ اک یاگیاودقام",
+          "bbox": [
+            720,
+            459,
+            1925,
+            562
+          ]
+        },
+        {
+          "level": 2,
+          "text": "1 دورکی آ ۱ یں ہیں اور رواٹول ے ثابت ےک مشرکین کے ابڑاء",
+          "bbox": [
+            718,
+            532,
+            1774,
+            657
+          ]
+        },
+        {
+          "level": 2,
+          "text": "رسای کا خط رہ لگیا ق یگ سماقط ہوا اوراجازت ہوئ یج طرح چاہں ذکرو",
+          "bbox": [
+            716,
+            614,
+            1773,
+            734
+          ]
+        },
+        {
+          "level": 2,
+          "text": "لاو تر( تفیربی نکش رج.: بس: :8ء خاری 1 نا تی",
+          "bbox": [
+            833,
+            696,
+            1773,
+            798
+          ]
+        },
+        {
+          "level": 2,
+          "text": "۳ علامہسید لوق شی رہش فرماتے ہی ںکہ جج رافراط ےلین حد سے زیادہ) آواز",
+          "bbox": [
+            716,
+            778,
+            1923,
+            885
+          ]
+        },
+        {
+          "level": 2,
+          "text": "۴۶ ج بکوئی شی مائع نہ ہوت امام شایء امام ام نپنول امام ماک اورقاشی خان",
+          "bbox": [
+            717,
+            1019,
+            1920,
+            1117
+          ]
+        },
+        {
+          "level": 2,
+          "text": "نے بھی بجی قو لفف لکیا ےکہ جری ذکر تصرف جائز و خسن ہے پل",
+          "bbox": [
+            716,
+            1091,
+            1701,
+            1188
+          ]
+        },
+        {
+          "level": 2,
+          "text": "تمل نی رنازن+امام راز کی کیب راورعافظان جج یی نی یرویرہ)۔",
+          "bbox": [
+            720,
+            1473,
+            1767,
+            1575
+          ]
+        },
+        {
+          "level": 1,
+          "text": "وک چاو راس چجرئی کے پارے یں عالا تے اسلا مک یآ راء:",
+          "bbox": [
+            828,
+            1711,
+            1913,
+            1846
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اس ذکر ہر یکا سن تک سے وت ہے (امام ان ججریی شا کی عدریثیگ:",
+          "bbox": [
+            710,
+            1903,
+            1763,
+            2003
+          ]
+        },
+        {
+          "level": 2,
+          "text": "75 7 کر کے ساتھآوا لن کر جائۃ ہے (قاوی زی حامٹ عالکیری ث: ۹",
+          "bbox": [
+            708,
+            2221,
+            1912,
+            2346
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-036",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "ذکرِ جہری اور مجالسِ ذکر جہری کے بارے میں علماء اسلام کی آراء",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 29,
+      "printed_page": null,
+      "image": "pages/page-0029.webp",
+      "width": 1222,
+      "height": 1164,
+      "size_bytes": 99100,
+      "text_source": "hocr",
+      "text": "رخ:۲یضش:۲۸۱٥)۔-‏\nمیدروں میں ؤکر کے لق جائز ہیں (الفناویی اکب رکی لا نتر یھی الطق):\nامام ضرا نے اپ کاب میں فص رن فرمائی ‏ ےکہتوہ ان او رتا خی ن تا علا کا\nاس پہ ایا ہ ےک ہمحروں وغیرہ می لف رس یکر کے جھ ای شکل میں نوک کرنا\nمسب ہے۔(ھطا دکیملی مرائی الخلاح :ص١٤۱2)۔‏\nسلف اورخاف (حئ زان وممأخ رین ) علا مرکا ان باماں ےک مساجداوردوسرئی\nچہوں میس مچالاس ؤکمز تخب ہیں بش لیلہ ذ اک رین کا ری کےآرام یا نمازیالاوت\nنل تد ہو(شا ان :ا ػگلض:۳٣٥)۔‏\nمچدر کے اندرعلقہ ذک رمنعظ کر مرا ہے بش رطیلہ سی نما زی یای سونے وا ےکی\nری لل انراڑی ہوا ور زک یی زیادوشوروشخب اورافیا لگروہ نل یہو\n(کغایت اشن ج:۳ص:0۷۴)۔ ٰ\nزکر چجر ہرطور پر چائز سے خواومنفرد ہو پاش بیس حاقہ با ند ھکرہو با عف با ند کر\n(جرالفتتاوںیء رج :اہل: ۳۴۹ ۳۵*۴۰ اوراوراوالفتاویء رخ:۵ بگ:۱۵۲۲۱۵۱)_\nذکرا لی خواہ پا لاخخفاء ہو با لج ہوعبادرت ہے( فاویخلیلی۔ع2٣۷٣۳)-‏\nحافظ اپلن تی کے نز د یک راز کے سات ماس کر جج ری جائۃ ہیں فزأ وی این\nتجپ :۲۲ض ۵۲۳۰)-\n':\nبرعلا دید بن رنشرت مول نا رشی اج کن حضرت مولانا قاسم ناو حطر\nموا نا اشر فی تافو حطر موا نل اھرسہار خوئیاء ش اہن رحضرت مولانا\nمھودان پان نلیقی جراعت حضرت مولا ن الا ء شنْ لیر بیٹ ححخرت مولانا\nمرک ربا :در قام کے ام خودجھی دک چرکرتے تھے اوردوسرو ںکوگگی چثر\nی۲ا تی ذکر چھر جا یاکرتے تھ ( ڈرادی رشیدی ض:۱۹۳۔۵۳۰ ۵۱۳۱۲ ہت دکر؟\nاارشید :۰۸ ۴ ۱۹ء احراد اافتاوگی رج :۵ء :۱۵۱ء نا۵۵ ا ءکذایی اصفلتی ء رج :٣ء‏\n:۶۸ء :۳ء ص:۹۴اء فأوئی دارالوم در بں ع:۳ء ص:۲۵۳۲۷۸ء\nخرالنتادگی راہ :۳۴9۹ جا ۳۵۱ء رق: ٣‏ پچ سے تا ۵ےء امماد الاحّام يّاء\nصص:۷۱ مالس چک یکا استرا بے ضص:۳۹ ۰ا ۰ء ملخوطیات شاد جج الیا ا ۔ :۹۳ء",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "میدروں میں ؤکر کے لق جائز ہیں (الفناویی اکب رکی لا نتر یھی الطق):",
+          "bbox": [
+            718,
+            431,
+            1702,
+            543
+          ]
+        },
+        {
+          "level": 2,
+          "text": "امام ضرا نے اپ کاب میں فص رن فرمائی ‏ ےکہتوہ ان او رتا خی ن تا علا کا",
+          "bbox": [
+            653,
+            540,
+            1699,
+            629
+          ]
+        },
+        {
+          "level": 2,
+          "text": "چہوں میس مچالاس ؤکمز تخب ہیں بش لیلہ ذ اک رین کا ری کےآرام یا نمازیالاوت",
+          "bbox": [
+            657,
+            853,
+            1702,
+            946
+          ]
+        },
+        {
+          "level": 2,
+          "text": "نل تد ہو(شا ان :ا ػگلض:۳٣٥)۔‏",
+          "bbox": [
+            1219,
+            929,
+            1703,
+            1012
+          ]
+        },
+        {
+          "level": 2,
+          "text": "مچدر کے اندرعلقہ ذک رمنعظ کر مرا ہے بش رطیلہ سی نما زی یای سونے وا ےکی",
+          "bbox": [
+            659,
+            1011,
+            1700,
+            1097
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ری لل انراڑی ہوا ور زک یی زیادوشوروشخب اورافیا لگروہ نل یہو",
+          "bbox": [
+            658,
+            1088,
+            1704,
+            1178
+          ]
+        },
+        {
+          "level": 2,
+          "text": "(کغایت اشن ج:۳ص:0۷۴)۔ ٰ",
+          "bbox": [
+            825,
+            1150,
+            1705,
+            1238
+          ]
+        },
+        {
+          "level": 2,
+          "text": "برعلا دید بن رنشرت مول نا رشی اج کن حضرت مولانا قاسم ناو حطر",
+          "bbox": [
+            662,
+            1634,
+            1708,
+            1721
+          ]
+        },
+        {
+          "level": 2,
+          "text": "مھودان پان نلیقی جراعت حضرت مولا ن الا ء شنْ لیر بیٹ ححخرت مولانا",
+          "bbox": [
+            665,
+            1782,
+            1713,
+            1875
+          ]
+        },
+        {
+          "level": 2,
+          "text": "مرک ربا :در قام کے ام خودجھی دک چرکرتے تھے اوردوسرو ںکوگگی چثر",
+          "bbox": [
+            663,
+            1877,
+            1710,
+            1962
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 30,
+      "printed_page": null,
+      "image": "pages/page-0030.webp",
+      "width": 1222,
+      "height": 1156,
+      "size_bytes": 109252,
+      "text_source": "hocr",
+      "text": "اسلاھٴ کر تام پر مس کک و مائے 5 فی شیطائی ں سازشں\nحیات جن ند :۲۳۴۹ء جا ۸١۲۳ء‏ ٹیل المباریی رج :٣ا‏ ص:۱۳۴ء اففاس الحا رشن ء\n٤٠‏ ۷ غيرہ)-\n۴).... پاکتان کے جیعلاء اور مفتیا نکرا مکومیرے پچازاد بھائی صاجزادہ اہر زمان\nکرو شرف وانے نے رئا کےا ذکر ری کے تلق و چھا ق اک جواب\nواراعلو مکرا تی ء واراعلوم طقاشیء جا مع خیرالمداریسہ دارا لوم ٹیل آپاہ چامعہ\nسی شاعووامءہنکو ماج امعل و کاحیءاورایدادالعلوم بپاور ویر نے ذکر رک\nصرف جائز بی یس بتایا لہ کر جرممتترل پرکن تی اوراسے برح تقر اردینے وانے\nےتک کہ لی پہ ہےہراواعتدال سے ہنا واہے ار علائے دہ ند کے\nملک ے خرف ے جال ہے ہ مضرزائح ے وو تو مت اورہنہرے-\nبیہالںحوالول اورجاپات ٹل بہت تی اختقارےکاملاہے ذکراورذکرچجر اوت\nورس مل ہکی ینیل دامح رو فکی تاب کال سےفیئل و ئل میں فص موجود\nسےاس کے پٹ نے سے انا اتی اس منلہ تق واقتہ جو کوک اوہام اورغا میا پیدا\nہوئی میں دورہوسکی ہیں ا سکو کرای لیم الضارت اورلیم اٹل اس سج پرنچ جا ا ہے مہ\n۳۴ شرائیا کے ساشھ ذکر جچری اورعماس فک رکو بدعت یا نا جائزقرارد ہی وانے ما ال یں 7\nمفیدراورشودم تع تو ]و ولک جو جج رمعترل پرنکت مق یکر تے ہیں اورا کو برع ت تر اردینے\nوواو خر ان ئجیداورحعد یٹ شریف سے وائمح نیل کےئخالف او زمر ہیں ۔ برقت دن مت\nویر جن س کا اخقیارصرف ار تھا یکو سے دواد تالی کے ہجاۓ ای ےآ پکوخودعقا رھت ہی ںکہ\nیجس یکو چا ہیں علا لکردبس اورجنس کوچ ہیں تام دبرعت باناجافراردے دیس بااشیہ\nھا ہواشرک ے۔\nینس لوگوں میں\nاف و کی جات بر ےک جس چچ زگ سب ےزیادد ایت اورضرورت سے اورجس پچ ڑ\nکال کے پاعث اخرتصسل کا اہشاعی روح وقو تکزدر ہو ہے ارات سل را ہرد باضن\nکے لحاظط ےککڑےککڑے ہوگئی ا سے وقت ت میں خروری با اکرلاے الام وگوں یس ایمانع و\nنٹ یی کان رک چلاۓ ا عکواسلام کے ناد عقا کداور ذیادی اورضرورئی اما سکھاتے اور\nان پرلاتے۔ ان می اتا کی عبت وکظمت او رٹ یکر یلگ کی حبت دادب او رحاب کر اخ\nےر ے ےت ات",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "کرو شرف وانے نے رئا کےا ذکر ری کے تلق و چھا ق اک جواب",
+          "bbox": [
+            715,
+            536,
+            1767,
+            648
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ےتک کہ لی پہ ہےہراواعتدال سے ہنا واہے ار علائے دہ ند کے",
+          "bbox": [
+            715,
+            854,
+            1766,
+            972
+          ]
+        },
+        {
+          "level": 2,
+          "text": "بیہالںحوالول اورجاپات ٹل بہت تی اختقارےکاملاہے ذکراورذکرچجر اوت",
+          "bbox": [
+            714,
+            1035,
+            1811,
+            1131
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ورس مل ہکی ینیل دامح رو فکی تاب کال سےفیئل و ئل میں فص موجود",
+          "bbox": [
+            712,
+            1107,
+            1916,
+            1220
+          ]
+        },
+        {
+          "level": 2,
+          "text": "وواو خر ان ئجیداورحعد یٹ شریف سے وائمح نیل کےئخالف او زمر ہیں ۔ برقت دن مت",
+          "bbox": [
+            712,
+            1478,
+            1917,
+            1575
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ینس لوگوں میں",
+          "bbox": [
+            1124,
+            1820,
+            1503,
+            1925
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کال کے پاعث اخرتصسل کا اہشاعی روح وقو تکزدر ہو ہے ارات سل را ہرد باضن",
+          "bbox": [
+            713,
+            1982,
+            1915,
+            2088
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ےر ے ےت ات",
+          "bbox": [
+            713,
+            2267,
+            1915,
+            2393
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-037",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "بعض لوگوں پر افسوس",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 31,
+      "printed_page": null,
+      "image": "pages/page-0031.webp",
+      "width": 1222,
+      "height": 1164,
+      "size_bytes": 116750,
+      "text_source": "hocr",
+      "text": "اسلام کے 2 ۱\nاتزاری ہیں اور دا کی بت اور اۓ لیڈروںکی جت با ےکی ہک ار یں\nاورسروں میں الٹ تا لی کے :ام بلنرکرنے کے جا اپ نے لیڈ روں کے نام بلن رک تے ہیں ان\nکی خٹی میس رن کا سا انداز اخنیارکرتے ہیں اوران کےمنی میں زندہ بادہ مارار بر ماراڈاکر\nفلال فااں دی رہ جیپ نرے لگاتے ہیں اورا نکی مساجد ذک رای کے بجاے الن کے لیڈروں\nگی مد وذعصموں اوران کے میں فتروں ےکوی رہقی ہیں اور حضرات 2اس قر رجیب\nہی نکردہ اپٹی مساجد یس ان تھا خرافات اورلشو با کون برداشتکرتے ہیں اور اننھرو ںکی\nتو کن کان پرکوئیمک رڈ یی سکرتے کین اس کے نس اگ کوکی اتی کے نام کو\nبلنرکرتا ہے پاصرف ا یکو پکارتاہے اوران تھا یکا ذک رکرتاے با یکر میٹ کی دافتی مر حکرتا\nہے( میلعت پڑہتا ہے ) و دداسں سے بج مز ہوتے ہیں اوراس پہکۃ جن یکرت ہیں بلاشبہیے\nروب ا شال اوراس کے رسو لالہ کے سا تح وفادریکائں جلللہ یرد ال تھاٹی اوراں ے\nوک سے پنپن کی مان یمکرتا ہے۔ ایک عدیت می ںیا ہ ےکہالڈد تال سے محب تک علالمت ال\nکے کر سے حبت ے اور ال نا یٰ ےکن کی للا عمت ا کے کر ےبحضش ہے۔(فضائل\nکركگ:۱۸)۔\nپلگییجسلوگکوں نے۱ ا معاملہ ہن ایگھایماردییاخیارگیا نے کن سکیوجرے عا ملوگوں\nمیں کیاد تی مدان کےطلباء وعلاء می بھی پاوا لٹ یکا چز ہزور ہڑچاتا ہے چنافجرجب دی\nای طالمعام یڑ سکود ھی ہیں جوصوم وصلو 8 کا زیادہ پابنداورکتزت سےنوا‌ل ہڑ ھۓ والا\nہے یا دہ امہ با ندجتا ہے ود ایی[ طا رام و رن سکولہطورکمن کےحضرت ہن اورصوثی صاحب\nدغبرہ کے نام سے پکادکر ال کا اق اُٹڑاتے ہیں اور اس طرح دہ ان کے دوں می بھی اور\nدوسرےطباء و مر مین کے ولوں میں کھی اشتقا لی کے ذکر اود یریم کی سننوں رہ\nویرہ پش کا جذبراددا کی فددو جج تک مرن ےک یکوش لک رت ہیں۔\nانہب لوگو کا ذکر جوراس قر بے ڈ ھی ادخ رتجیدہ ہوتا ہےکہال سے واج طور\nپراتھالی کے نا کی بے ادلی اورق بی ن موی ہونی ہے بکلہاسل سے زیادہ بے ادلی عام مروجر\nجلسول اور رات کے وقت شبنو ںيکی حلاوت ین ہوا رمی ہے اورووگی لاو ایچیاروں 2\nذر یچ مک نکیوجہ سے لوگو ںی نمازوں میں قلل یم ہے اورسونے والیںکی یرس اُڑ جا ی ہیں\nیق ای ے ام جا جلوموں اوروں اور ما پگیرغروری ےکیولکلہ ال عکیوجہ ے لوگو ںکو\nملیف بی یی ہے اوران اگ یج سے الد تھا ٹی کے ذک کی اورق رآنن مجیداوراا سک حاو تک\nنام پر روح اسلام کو صائے کی شہطانی سازشیں",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "اتزاری ہیں اور دا کی بت اور اۓ لیڈروںکی جت با ےکی ہک ار یں",
+          "bbox": [
+            661,
+            319,
+            1859,
+            408
+          ]
+        },
+        {
+          "level": 2,
+          "text": "تو کن کان پرکوئیمک رڈ یی سکرتے کین اس کے نس اگ کوکی اتی کے نام کو",
+          "bbox": [
+            663,
+            785,
+            1865,
+            882
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کے کر سے حبت ے اور ال نا یٰ ےکن کی للا عمت ا کے کر ےبحضش ہے۔(فضائل",
+          "bbox": [
+            673,
+            1173,
+            1873,
+            1268
+          ]
+        },
+        {
+          "level": 2,
+          "text": "پلگییجسلوگکوں نے۱ ا معاملہ ہن ایگھایماردییاخیارگیا نے کن سکیوجرے عا ملوگوں",
+          "bbox": [
+            676,
+            1332,
+            1769,
+            1426
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 32,
+      "printed_page": null,
+      "image": "pages/page-0032.webp",
+      "width": 1222,
+      "height": 1164,
+      "size_bytes": 45928,
+      "text_source": "hocr",
+      "text": "کت را ہش\nا رش جال ے۔\nدرثواست\nدی مل ے وانٹوروں او رعلا ۓ الام ے درخواست ےک دہ اںطرب کے\n.. نے ٹیس جدوچ ہدک رسس اورآبیں کے فروی اخلافات ےرا رکز کےا کو\nایمان وق مکی سیدڑھی شاہراہبرستدکرد میں ہا بھی اختاافات شس راوحبت او راتھادکا شر بیدیا\nسے اورمسلراپو ںکوایائی اخلاقی اورقوئی عروج کے عاصل ہوگا؟ ا سکیلے رام الھرو فگا\nتاب' با بھی اشنا فات می رایحبت اور اسرارالعروح “کو پڑھ تج -\nاَل آرنا الحی حفًا وَارْزُقُنَا اتباعه وَارِنا الباً طِل بَاطِلا\nارتا اجُتتابة . رَبََا تَقَبَل بنا ِنک اَنْتٌ السُمِیْع الْعَلیٔم\nخ یم و روح اسلام 29-. ڑھانے\nرہ ٹارالر من\nکر وفشریف\nرز الا دولء۳۲۱۰٢۱ھ‏ بطا ن ےاج ون ۳۲۰۶ء",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "ا رش جال ے۔",
+          "bbox": [
+            1038,
+            292,
+            1611,
+            423
+          ]
+        },
+        {
+          "level": 2,
+          "text": "دی مل ے وانٹوروں او رعلا ۓ الام ے درخواست ےک دہ اںطرب کے",
+          "bbox": [
+            703,
+            529,
+            1796,
+            612
+          ]
+        },
+        {
+          "level": 1,
+          "text": ".. نے ٹیس جدوچ ہدک رسس اورآبیں کے فروی اخلافات ےرا رکز کےا کو",
+          "bbox": [
+            697,
+            558,
+            1903,
+            684
+          ]
+        },
+        {
+          "level": 2,
+          "text": "تاب' با بھی اشنا فات می رایحبت اور اسرارالعروح “کو پڑھ تج -",
+          "bbox": [
+            967,
+            845,
+            1902,
+            924
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اَل آرنا الحی حفًا وَارْزُقُنَا اتباعه وَارِنا الباً طِل بَاطِلا",
+          "bbox": [
+            819,
+            928,
+            1769,
+            1015
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ارتا اجُتتابة . رَبََا تَقَبَل بنا ِنک اَنْتٌ السُمِیْع الْعَلیٔم",
+          "bbox": [
+            797,
+            1009,
+            1771,
+            1090
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish-toc-038",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "درخواست",
+          "title_english": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3299 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-27T10:02:05Z",
+  "slug": "raah-i-mohabbat",
+  "archive_item": "Maktaba-Mufti-Syed-Mukhtaruddin-Shah",
+  "archive_basename": "Raah-i-Mohabbat",
+  "source_url": "https://archive.org/details/Maktaba-Mufti-Syed-Mukhtaruddin-Shah",
+  "pdf_download_url": "https://archive.org/download/Maktaba-Mufti-Syed-Mukhtaruddin-Shah/Raah-i-Mohabbat.pdf",
+  "title_urdu": "راہِ محبت",
+  "title_english": "Raah-i-Mohabbat (The Path of Love)",
+  "subtitle_urdu": "مسلمانوں کے باہمی اختلافات میں",
+  "subtitle_english": "In Mutual Differences Among Muslims",
+  "author_urdu": "مفتی سید مختار الدین شاہ صاحب",
+  "author_english": "Mufti Syed Mukhtaruddin Shah",
+  "publisher": "دارالایمان",
+  "language": "ur",
+  "direction": "rtl",
+  "category": "Tasawwuf & Islah",
+  "description_urdu": "مسلمانوں کے باہمی اختلافات (مقلدین و غیر مقلدین، دیوبندی و بریلوی، اور دیگر فروعی مسائل) میں اتحادِ امت، ادب و احترام اور راہِ محبت اختیار کرنے کی دردمندانہ دعوت۔",
+  "description_english": "A scholarly and conciliatory treatise advocating mutual love, respect, and Muslim unity across juristic and theological differences (Muqallidin vs Ghair-Muqallidin, Deobandi vs Barelvi, and related issues).",
+  "page_count": 74,
+  "page_offset": 1,
+  "text_source": "hocr",
+  "text_pages_count": 74,
+  "total_webp_bytes": 6133044,
+  "cover_image": "cover.webp",
+  "toc_count": 44,
+  "toc": [
+    {
+      "id": "raah-i-mohabbat-toc-001",
+      "order": 1,
+      "level": 1,
+      "type": "preface",
+      "title_urdu": "عرض ناشر",
+      "title_english": "",
+      "printed_page": 1,
+      "pdf_page": 2,
+      "image": "pages/page-0002.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-002",
+      "order": 2,
+      "level": 1,
+      "type": "preface",
+      "title_urdu": "تقریظ (مولانا عبدالحق صاحب)",
+      "title_english": "",
+      "printed_page": 2,
+      "pdf_page": 3,
+      "image": "pages/page-0003.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-003",
+      "order": 3,
+      "level": 1,
+      "type": "preface",
+      "title_urdu": "تقریظ (مولانا مالک عبدالحق صاحب)",
+      "title_english": "",
+      "printed_page": 4,
+      "pdf_page": 5,
+      "image": "pages/page-0005.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-004",
+      "order": 4,
+      "level": 1,
+      "type": "preface",
+      "title_urdu": "تقریظ (شیخ الحدیث مولانا جان محمد صاحب)",
+      "title_english": "",
+      "printed_page": 8,
+      "pdf_page": 9,
+      "image": "pages/page-0009.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-005",
+      "order": 5,
+      "level": 1,
+      "type": "preface",
+      "title_urdu": "تقریظ (مولانا ڈاکٹر شیر علی شاہ صاحب)",
+      "title_english": "",
+      "printed_page": 10,
+      "pdf_page": 11,
+      "image": "pages/page-0011.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-006",
+      "order": 6,
+      "level": 1,
+      "type": "preface",
+      "title_urdu": "تقریظ (مولانا سبحان اللہ صاحب)",
+      "title_english": "",
+      "printed_page": 11,
+      "pdf_page": 12,
+      "image": "pages/page-0012.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-007",
+      "order": 7,
+      "level": 1,
+      "type": "preface",
+      "title_urdu": "تقریظ (مولانا قاری شفیق الرحمن صاحب)",
+      "title_english": "",
+      "printed_page": 13,
+      "pdf_page": 14,
+      "image": "pages/page-0014.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-008",
+      "order": 8,
+      "level": 1,
+      "type": "preface",
+      "title_urdu": "مقدمہ",
+      "title_english": "",
+      "printed_page": 15,
+      "pdf_page": 16,
+      "image": "pages/page-0016.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-009",
+      "order": 9,
+      "level": 1,
+      "type": "chapter",
+      "title_urdu": "مقلدین اور غیر مقلدین کے درمیان باہمی اختلافات کی نوعیت اور راہِ محبت",
+      "title_english": "",
+      "printed_page": 21,
+      "pdf_page": 22,
+      "image": "pages/page-0022.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-010",
+      "order": 10,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "صلح کی صورت",
+      "title_english": "",
+      "printed_page": 21,
+      "pdf_page": 22,
+      "image": "pages/page-0022.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-011",
+      "order": 11,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "مولانا محمد یوسف لدھیانوی شہید کا محاکمہ",
+      "title_english": "",
+      "printed_page": 26,
+      "pdf_page": 27,
+      "image": "pages/page-0027.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-012",
+      "order": 12,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "نواب صدیق حسن خان صاحب کی رائے",
+      "title_english": "",
+      "printed_page": 29,
+      "pdf_page": 30,
+      "image": "pages/page-0030.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-013",
+      "order": 13,
+      "level": 1,
+      "type": "chapter",
+      "title_urdu": "دیوبندی بریلوی اختلافات کی نوعیت اور راہِ محبت",
+      "title_english": "",
+      "printed_page": 31,
+      "pdf_page": 32,
+      "image": "pages/page-0032.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-014",
+      "order": 14,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "بریلوی اکابر کے عقائد",
+      "title_english": "",
+      "printed_page": 31,
+      "pdf_page": 32,
+      "image": "pages/page-0032.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-015",
+      "order": 15,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "اکابرِ دیوبند کے عقائد",
+      "title_english": "",
+      "printed_page": 33,
+      "pdf_page": 34,
+      "image": "pages/page-0034.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-016",
+      "order": 16,
+      "level": 1,
+      "type": "chapter",
+      "title_urdu": "مسئلہ حیات النبی ﷺ و سماعِ موتیٰ، اختلافات کی نوعیت اور ان میں راہِ محبت",
+      "title_english": "",
+      "printed_page": 37,
+      "pdf_page": 38,
+      "image": "pages/page-0038.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-017",
+      "order": 17,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "سماعِ موتیٰ پر مفتی شفیع صاحب کی تحقیق",
+      "title_english": "",
+      "printed_page": 45,
+      "pdf_page": 46,
+      "image": "pages/page-0046.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-018",
+      "order": 18,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "حافظ ابن تیمیہ کی رائے",
+      "title_english": "",
+      "printed_page": 46,
+      "pdf_page": 47,
+      "image": "pages/page-0047.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-019",
+      "order": 19,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "شیخ عبداللہ نجدی کی رائے",
+      "title_english": "",
+      "printed_page": 46,
+      "pdf_page": 47,
+      "image": "pages/page-0047.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-020",
+      "order": 20,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "حضرت گنگوہی کی رائے",
+      "title_english": "",
+      "printed_page": 48,
+      "pdf_page": 49,
+      "image": "pages/page-0049.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-021",
+      "order": 21,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "حیاتِ انبیاء پر شیخ القرآن کی تحقیق",
+      "title_english": "",
+      "printed_page": 48,
+      "pdf_page": 49,
+      "image": "pages/page-0049.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-022",
+      "order": 22,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "سماعِ موتیٰ پر شیخ القرآن کی تحقیق",
+      "title_english": "",
+      "printed_page": 49,
+      "pdf_page": 50,
+      "image": "pages/page-0050.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-023",
+      "order": 23,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "مولانا بدر عالم میرٹھی کی رائے",
+      "title_english": "",
+      "printed_page": 50,
+      "pdf_page": 51,
+      "image": "pages/page-0051.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-024",
+      "order": 24,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "توسل کے بارے میں فریقین کے اختلاف",
+      "title_english": "",
+      "printed_page": 51,
+      "pdf_page": 52,
+      "image": "pages/page-0052.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-025",
+      "order": 25,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "سنتوں کے بعد اجتماعی دعاء",
+      "title_english": "",
+      "printed_page": 52,
+      "pdf_page": 53,
+      "image": "pages/page-0053.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-026",
+      "order": 26,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "رمضان کی خاص راتوں میں خاص سورتوں کا پڑھنا",
+      "title_english": "",
+      "printed_page": 52,
+      "pdf_page": 53,
+      "image": "pages/page-0053.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-027",
+      "order": 27,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "کسی خاص دن یا خاص وقت میں صدقہ کرنا",
+      "title_english": "",
+      "printed_page": 52,
+      "pdf_page": 53,
+      "image": "pages/page-0053.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-028",
+      "order": 28,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "راہِ اعتدال",
+      "title_english": "",
+      "printed_page": 53,
+      "pdf_page": 54,
+      "image": "pages/page-0054.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-029",
+      "order": 29,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "اشاعت التوحید والسنت کے متعلق ایک اہم وضاحت",
+      "title_english": "",
+      "printed_page": 53,
+      "pdf_page": 54,
+      "image": "pages/page-0054.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-030",
+      "order": 30,
+      "level": 1,
+      "type": "chapter",
+      "title_urdu": "چند دیگر فروعی اختلافات کی نوعیت اور ان میں راہِ محبت",
+      "title_english": "",
+      "printed_page": 54,
+      "pdf_page": 55,
+      "image": "pages/page-0055.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-031",
+      "order": 31,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "حیلہ اسقاط کا عمل",
+      "title_english": "",
+      "printed_page": 56,
+      "pdf_page": 57,
+      "image": "pages/page-0057.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-032",
+      "order": 32,
+      "level": 1,
+      "type": "chapter",
+      "title_urdu": "علماء کرام سے ایک درخواست",
+      "title_english": "",
+      "printed_page": 58,
+      "pdf_page": 59,
+      "image": "pages/page-0059.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-033",
+      "order": 33,
+      "level": 1,
+      "type": "chapter",
+      "title_urdu": "چند تجاویز (جن پر عمل پیرا ہو کر اتحاد قائم کیا جا سکتا ہے)",
+      "title_english": "",
+      "printed_page": 59,
+      "pdf_page": 60,
+      "image": "pages/page-0060.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-034",
+      "order": 34,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "(1) اہلِ سنت کے متفقہ عقائد کی تعلیم",
+      "title_english": "",
+      "printed_page": 59,
+      "pdf_page": 60,
+      "image": "pages/page-0060.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-035",
+      "order": 35,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "(2) مسلمانوں کو سمجھانے کا طریقہ",
+      "title_english": "",
+      "printed_page": 61,
+      "pdf_page": 62,
+      "image": "pages/page-0062.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-036",
+      "order": 36,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "(3) عقائد میں غیر ضروری تفصیلات سے اجتناب",
+      "title_english": "",
+      "printed_page": 63,
+      "pdf_page": 64,
+      "image": "pages/page-0064.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-037",
+      "order": 37,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "(4) تبلیغ و تردید کا دائرہ",
+      "title_english": "",
+      "printed_page": 65,
+      "pdf_page": 66,
+      "image": "pages/page-0066.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-038",
+      "order": 38,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "(5) مشترکہ مجلس علمی کا قیام",
+      "title_english": "",
+      "printed_page": 65,
+      "pdf_page": 66,
+      "image": "pages/page-0066.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-039",
+      "order": 39,
+      "level": 1,
+      "type": "chapter",
+      "title_urdu": "علماء کرام کو گمراہ کرنے کے لیے شیطان کا طریقہ کار",
+      "title_english": "",
+      "printed_page": 66,
+      "pdf_page": 67,
+      "image": "pages/page-0067.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-040",
+      "order": 40,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "تحقیق یا توہین",
+      "title_english": "",
+      "printed_page": 67,
+      "pdf_page": 68,
+      "image": "pages/page-0068.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-041",
+      "order": 41,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "مسئلہ حیات و ممات میں غلو",
+      "title_english": "",
+      "printed_page": 67,
+      "pdf_page": 68,
+      "image": "pages/page-0068.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-042",
+      "order": 42,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "مشاجراتِ صحابہ کرام رضی اللہ عنہم",
+      "title_english": "",
+      "printed_page": 69,
+      "pdf_page": 70,
+      "image": "pages/page-0070.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-043",
+      "order": 43,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "بدگمانی اور بدزبانی",
+      "title_english": "",
+      "printed_page": 70,
+      "pdf_page": 71,
+      "image": "pages/page-0071.webp"
+    },
+    {
+      "id": "raah-i-mohabbat-toc-044",
+      "order": 44,
+      "level": 1,
+      "type": "chapter",
+      "title_urdu": "آخری بات",
+      "title_english": "",
+      "printed_page": 72,
+      "pdf_page": 73,
+      "image": "pages/page-0073.webp"
+    }
+  ],
+  "headings_by_page": {
+    "2": [
+      {
+        "id": "raah-i-mohabbat-toc-001",
+        "level": 1,
+        "type": "preface",
+        "title_urdu": "عرض ناشر",
+        "title_english": ""
+      }
+    ],
+    "3": [
+      {
+        "id": "raah-i-mohabbat-toc-002",
+        "level": 1,
+        "type": "preface",
+        "title_urdu": "تقریظ (مولانا عبدالحق صاحب)",
+        "title_english": ""
+      }
+    ],
+    "5": [
+      {
+        "id": "raah-i-mohabbat-toc-003",
+        "level": 1,
+        "type": "preface",
+        "title_urdu": "تقریظ (مولانا مالک عبدالحق صاحب)",
+        "title_english": ""
+      }
+    ],
+    "9": [
+      {
+        "id": "raah-i-mohabbat-toc-004",
+        "level": 1,
+        "type": "preface",
+        "title_urdu": "تقریظ (شیخ الحدیث مولانا جان محمد صاحب)",
+        "title_english": ""
+      }
+    ],
+    "11": [
+      {
+        "id": "raah-i-mohabbat-toc-005",
+        "level": 1,
+        "type": "preface",
+        "title_urdu": "تقریظ (مولانا ڈاکٹر شیر علی شاہ صاحب)",
+        "title_english": ""
+      }
+    ],
+    "12": [
+      {
+        "id": "raah-i-mohabbat-toc-006",
+        "level": 1,
+        "type": "preface",
+        "title_urdu": "تقریظ (مولانا سبحان اللہ صاحب)",
+        "title_english": ""
+      }
+    ],
+    "14": [
+      {
+        "id": "raah-i-mohabbat-toc-007",
+        "level": 1,
+        "type": "preface",
+        "title_urdu": "تقریظ (مولانا قاری شفیق الرحمن صاحب)",
+        "title_english": ""
+      }
+    ],
+    "16": [
+      {
+        "id": "raah-i-mohabbat-toc-008",
+        "level": 1,
+        "type": "preface",
+        "title_urdu": "مقدمہ",
+        "title_english": ""
+      }
+    ],
+    "22": [
+      {
+        "id": "raah-i-mohabbat-toc-009",
+        "level": 1,
+        "type": "chapter",
+        "title_urdu": "مقلدین اور غیر مقلدین کے درمیان باہمی اختلافات کی نوعیت اور راہِ محبت",
+        "title_english": ""
+      },
+      {
+        "id": "raah-i-mohabbat-toc-010",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "صلح کی صورت",
+        "title_english": ""
+      }
+    ],
+    "27": [
+      {
+        "id": "raah-i-mohabbat-toc-011",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "مولانا محمد یوسف لدھیانوی شہید کا محاکمہ",
+        "title_english": ""
+      }
+    ],
+    "30": [
+      {
+        "id": "raah-i-mohabbat-toc-012",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "نواب صدیق حسن خان صاحب کی رائے",
+        "title_english": ""
+      }
+    ],
+    "32": [
+      {
+        "id": "raah-i-mohabbat-toc-013",
+        "level": 1,
+        "type": "chapter",
+        "title_urdu": "دیوبندی بریلوی اختلافات کی نوعیت اور راہِ محبت",
+        "title_english": ""
+      },
+      {
+        "id": "raah-i-mohabbat-toc-014",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "بریلوی اکابر کے عقائد",
+        "title_english": ""
+      }
+    ],
+    "34": [
+      {
+        "id": "raah-i-mohabbat-toc-015",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "اکابرِ دیوبند کے عقائد",
+        "title_english": ""
+      }
+    ],
+    "38": [
+      {
+        "id": "raah-i-mohabbat-toc-016",
+        "level": 1,
+        "type": "chapter",
+        "title_urdu": "مسئلہ حیات النبی ﷺ و سماعِ موتیٰ، اختلافات کی نوعیت اور ان میں راہِ محبت",
+        "title_english": ""
+      }
+    ],
+    "46": [
+      {
+        "id": "raah-i-mohabbat-toc-017",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "سماعِ موتیٰ پر مفتی شفیع صاحب کی تحقیق",
+        "title_english": ""
+      }
+    ],
+    "47": [
+      {
+        "id": "raah-i-mohabbat-toc-018",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "حافظ ابن تیمیہ کی رائے",
+        "title_english": ""
+      },
+      {
+        "id": "raah-i-mohabbat-toc-019",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "شیخ عبداللہ نجدی کی رائے",
+        "title_english": ""
+      }
+    ],
+    "49": [
+      {
+        "id": "raah-i-mohabbat-toc-020",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "حضرت گنگوہی کی رائے",
+        "title_english": ""
+      },
+      {
+        "id": "raah-i-mohabbat-toc-021",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "حیاتِ انبیاء پر شیخ القرآن کی تحقیق",
+        "title_english": ""
+      }
+    ],
+    "50": [
+      {
+        "id": "raah-i-mohabbat-toc-022",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "سماعِ موتیٰ پر شیخ القرآن کی تحقیق",
+        "title_english": ""
+      }
+    ],
+    "51": [
+      {
+        "id": "raah-i-mohabbat-toc-023",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "مولانا بدر عالم میرٹھی کی رائے",
+        "title_english": ""
+      }
+    ],
+    "52": [
+      {
+        "id": "raah-i-mohabbat-toc-024",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "توسل کے بارے میں فریقین کے اختلاف",
+        "title_english": ""
+      }
+    ],
+    "53": [
+      {
+        "id": "raah-i-mohabbat-toc-025",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "سنتوں کے بعد اجتماعی دعاء",
+        "title_english": ""
+      },
+      {
+        "id": "raah-i-mohabbat-toc-026",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "رمضان کی خاص راتوں میں خاص سورتوں کا پڑھنا",
+        "title_english": ""
+      },
+      {
+        "id": "raah-i-mohabbat-toc-027",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "کسی خاص دن یا خاص وقت میں صدقہ کرنا",
+        "title_english": ""
+      }
+    ],
+    "54": [
+      {
+        "id": "raah-i-mohabbat-toc-028",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "راہِ اعتدال",
+        "title_english": ""
+      },
+      {
+        "id": "raah-i-mohabbat-toc-029",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "اشاعت التوحید والسنت کے متعلق ایک اہم وضاحت",
+        "title_english": ""
+      }
+    ],
+    "55": [
+      {
+        "id": "raah-i-mohabbat-toc-030",
+        "level": 1,
+        "type": "chapter",
+        "title_urdu": "چند دیگر فروعی اختلافات کی نوعیت اور ان میں راہِ محبت",
+        "title_english": ""
+      }
+    ],
+    "57": [
+      {
+        "id": "raah-i-mohabbat-toc-031",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "حیلہ اسقاط کا عمل",
+        "title_english": ""
+      }
+    ],
+    "59": [
+      {
+        "id": "raah-i-mohabbat-toc-032",
+        "level": 1,
+        "type": "chapter",
+        "title_urdu": "علماء کرام سے ایک درخواست",
+        "title_english": ""
+      }
+    ],
+    "60": [
+      {
+        "id": "raah-i-mohabbat-toc-033",
+        "level": 1,
+        "type": "chapter",
+        "title_urdu": "چند تجاویز (جن پر عمل پیرا ہو کر اتحاد قائم کیا جا سکتا ہے)",
+        "title_english": ""
+      },
+      {
+        "id": "raah-i-mohabbat-toc-034",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "(1) اہلِ سنت کے متفقہ عقائد کی تعلیم",
+        "title_english": ""
+      }
+    ],
+    "62": [
+      {
+        "id": "raah-i-mohabbat-toc-035",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "(2) مسلمانوں کو سمجھانے کا طریقہ",
+        "title_english": ""
+      }
+    ],
+    "64": [
+      {
+        "id": "raah-i-mohabbat-toc-036",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "(3) عقائد میں غیر ضروری تفصیلات سے اجتناب",
+        "title_english": ""
+      }
+    ],
+    "66": [
+      {
+        "id": "raah-i-mohabbat-toc-037",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "(4) تبلیغ و تردید کا دائرہ",
+        "title_english": ""
+      },
+      {
+        "id": "raah-i-mohabbat-toc-038",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "(5) مشترکہ مجلس علمی کا قیام",
+        "title_english": ""
+      }
+    ],
+    "67": [
+      {
+        "id": "raah-i-mohabbat-toc-039",
+        "level": 1,
+        "type": "chapter",
+        "title_urdu": "علماء کرام کو گمراہ کرنے کے لیے شیطان کا طریقہ کار",
+        "title_english": ""
+      }
+    ],
+    "68": [
+      {
+        "id": "raah-i-mohabbat-toc-040",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "تحقیق یا توہین",
+        "title_english": ""
+      },
+      {
+        "id": "raah-i-mohabbat-toc-041",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "مسئلہ حیات و ممات میں غلو",
+        "title_english": ""
+      }
+    ],
+    "70": [
+      {
+        "id": "raah-i-mohabbat-toc-042",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "مشاجراتِ صحابہ کرام رضی اللہ عنہم",
+        "title_english": ""
+      }
+    ],
+    "71": [
+      {
+        "id": "raah-i-mohabbat-toc-043",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "بدگمانی اور بدزبانی",
+        "title_english": ""
+      }
+    ],
+    "73": [
+      {
+        "id": "raah-i-mohabbat-toc-044",
+        "level": 1,
+        "type": "chapter",
+        "title_urdu": "آخری بات",
+        "title_english": ""
+      }
+    ]
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "printed_page": null,
+      "image": "pages/page-0001.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 31694,
+      "text_source": "hocr",
+      "text": "+۶+ؤ+ؿ]1ٴ۳٣۳ل۵۸‪0۸/۸۵۳۵ھ\"‪\"۱\"\")\"\"‏\nصائرے 67م\nانیٹ",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "انیٹ",
+          "bbox": [
+            414,
+            728,
+            1236,
+            1118
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 2,
+      "printed_page": "۲",
+      "image": "pages/page-0002.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 50542,
+      "text_source": "hocr",
+      "text": "راہ بت\nعو ار\nتم قارقین!\nالسلام یکم ورتمتۃ ایرد برکات!\nحضرت افیس ملق سح مار اللدبین شاہ صاحب مرطلہ العا لی غلیف محاز رکز اص رقلب\nالا قطاب شن الد بیث مولا ا جم کیا صاحبم ہاج مد فی رحم را الد وبا یت یک ایمان وق کیک یتخخصیت\nمی مقام اب عم ہفرات کےعلقوں می سی تار ف کات یں _ بالف9 س1 پکی دوک رانقر اور\nقل فرواۓ' دہریت سے اسلا مک“ اور“ عقیدرہ او رتقیرت“ کے جوانے سے جو اپنے اپنے\nموسوم پر تی شا کر ہن کی مناءرخوائص زوا مکھی سے شرف قولبت حاص لکرچگی ہیں۔\nلن اس کےس مات یم امت او رات لو کےسلملہمی لم ی جددججہدآ ‏ پکی وج تصوصیت\nسے سک وج ےآ پکورجنمایان مات میس ایک متاز مقام حاضل ہے۔ چنا نر زمفظ کاب راہ\nعحبت ای سلسلہکی ای فکڑکی ہے بس می ںآ پ نے اخچناکی دردم ران اورخلصا نہ انداز می مسلمانو ںکو\nپا تھی اتھادوا فا قائ مک کےکفریہطا و لکی قمام سازشو لکوسبوتا کر ن ےکی دگوت دکی ہے\nہیں امید ‏ ےک ہقا ری نکرام دوت ومن کے اس سللے میں ہماری بت رطور بر حوصد افْزائی\nفر ائھیں ےر بکرم بل جلال ہم س بکوز دی یش کال بندگی اوت موت شہادت اورروزحش رای\nرضاے عا یکا بر وا نیب رمائے۔آ مین\nوالسلام",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "عو ار",
+          "bbox": [
+            638,
+            485,
+            924,
+            621
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "raah-i-mohabbat-toc-001",
+          "level": 1,
+          "type": "preface",
+          "title_urdu": "عرض ناشر",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 3,
+      "printed_page": "3",
+      "image": "pages/page-0003.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 79388,
+      "text_source": "hocr",
+      "text": "راہ بت ۲\nرت ولا زا مل کعبدالغیظگی صاحب مرگ لہ العالی\nخلیذیماز برکی: مت رحفرت اف دس الد بی موم ناش نک ما عماج مرگ رص الد\nالحمدللہ وحدہ والصلاة والسلام علی\nمن لا نبی بعدہ وعلی آلهە وصحبه اجمعین\nنو لی و یسائی ہنروا ورکیوٹ وش رو)اسلام او سلےانو ںکی\nھی وٹ برا ت7 مآ بینء فیا پنیا ءعدو مال یرہ رما فلپائ نہیں بھی نظ را لیس برطرف\nاسلام خی صاف صافنظرآ ۔اسی ط رع اکر الا ئیعلکوں می ںکفرکی لف انداز ے براحلت\nپلنکری ء تماد اورسیاسی طورپراستعارکی پالیسی ہیملا ناف ے ۔اورسلمانع بے چارے پ رجہ\nسب جو بے ہو ےبھی بے نظ تے ہیں اور بی ش1 را ہک یاکیاچاے؟ باوجوداس کے کہ\nادبی وسال بھی ملف انداز کے مسلمان ملکوں کے پاس بہت زیادہ ہیں او راگ راپنے دن پرقائُم\nہوا میں تچ رنصرت خدراوند یھی اٹچی کے ساتھ ہے ۔کفمر کےسما نے اسعلام اوریمسلمانو کی چودوس”\nسالہتار بھی ےک ہج ب بھی مسلمانوں نے اپنے دی نکواپنابااورستحدہہوکمرکنف رکےغلاف لا رک ن دکفر\nہرمییران مٹش ان کے سان کنردردینئیس ڑا بلہج تک گیا۔دہاسں سے ڈ رر ہا ہے اود رہ ا کش\nٹیس ہ ےکی مسلمان اپ دی نکواپنا ہل اویل تی راورا ےن ن2\nال وفت بب ےز بادوضرورت نے مسلما و کو اپنے دی نکوا نان ےکی ہے اود کرد ہ ہرعال اور\nاود ہرمییران میس دن اسلا مکی مارک نقلیمات کے مطابقی زن دک یگ ار یی اود بن کے احکامات\nکے مطابتی بی ہیل ہواورس تج بی ساتھ ا ںکابھی ا ہام ب وک ہآ لیس میس اتماداوراتفاقی دہ خوا نو اہ\nکے چنکڑرےاختل فات ونقاز عات سے بچا جاے تصوصآدیندارلوگو ںیل بیربہت اہم ےک دینداردی\nگر یں میں سی راوراسٹھہیں ہوں گے دوسر ےکسے ہہوں گے؟ اورکفرکی نو پور یکو بی بھی سے\nنکاس و سا ا وت تی ا ا ےم",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "نو لی و یسائی ہنروا ورکیوٹ وش رو)اسلام او سلےانو ںکی",
+          "bbox": [
+            153,
+            1055,
+            1329,
+            1187
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ٹیس ہ ےکی مسلمان اپ دی نکواپنا ہل اویل تی راورا ےن ن2",
+          "bbox": [
+            438,
+            1802,
+            1424,
+            1894
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "raah-i-mohabbat-toc-002",
+          "level": 1,
+          "type": "preface",
+          "title_urdu": "تقریظ (مولانا عبدالحق صاحب)",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 4,
+      "printed_page": "4",
+      "image": "pages/page-0004.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 83354,
+      "text_source": "hocr",
+      "text": "راہ بت کس\nای د نکنفرکی بر بادی ہے۔ استار نے و اپ یک رالی ملمانوں پیر لڑا او لوم تتکر و“ کی بفیادبرقائم\nکررکھی ہے۔الل تھا یکائھی مبارک ارشادے:\nولا تنازعوا ففشلوا وتذھب ریحکم“\n1 پیں میں مت ہگ ولی تق بزدل یکرو گےاورتہارکی ہوا اکن جا گی )\n1آ یں لاگ ی کے سےمسلمافوں مین تاففش رشھاص راورننن پیدازہ گی ین .ا کا\nوج سےھوٹ ,خیب ت :کی انا شیت ققیر بین لم وغیم رہ جی ےکرائز می ںآ دی مبنلا ہو جانا سے\nپھر نصرت خداوندکی اوررحمت بارگی ایےان ےگی؟ اوراس کے بخیرشنوں پ فا یھی نافنکن ہے۔\nاس لیے سب سےا یمکام جو الی الد وا لی دبین الد کے سا تھسا تھ زیادو سے زیادد ال\nکوشن لکی ضرورت ےم مسلمائوں کےک میں می تحاہب وتالف وتخاون واتماد دانقاقی پ ایا\nجا او رآ بی کی مخاصمت ومناففرتء جھڑے ا ورز ا کو پپوریی پپاریکیشت کر ک ےش کیا جا یا\nکت تپ\nالد تا لی ہہارےمفتی سرمتاراللد بن شاہ صاحب ( کر بو ہش ریف ) مرف لہ العا یکو جزاۓے\nخی رعطا غر اتی سکہایہوں نے اىی عالی من سو ل کیل یہ مپار ککتا ککھی ہے۔ احقرنے\nا لِ تا بکو بڑھا اور خوب مظوط ہوا_ حطرت ملق صاحب (جوکہ ہمارے جن ء مرشد قطلب\nالا تاب ححخرت جن الیر بث مولا ناش زکر با صاحب لعل کےغلیضجیاز ہیں نے ماشاء الد\nاپ فصو انداز یش تہا یت تپ اخلاصص او نون سے جرد بی بے وک گر کے افرا کیل اس\nمارک مقر کےتصو لکی ا طررا ول لکی نشاندہ یکر دی ہے اورا سے اپنان ےکی لصا نہ دکوت دگی\nے۔ انثاء الد اگر ہرس اس راوس لکو ایا رکر نے نے اگ ربھ ینیں توم اکم اکش بے اور\nتاز عات جوکہ پاوم دجن داروں می خواوئنو اومو جود میم ہوچائہیں گے\nانتا لی ا انل وکرم سے حعضرتمفتی صاحب دامت برکاٛ مک اس شال فا میں\nاور برادران اسلا مکوائس پش لکی اپنے اطف واحمان سےقے ٹی عطا فماتکی ںکہاسی می ا نکی دتا\nوآ خر تکی بھلاکی وسعادت وعزت وکا میالپی سے او لمت رفت لٹا ن کا مسلمانو ںکیلئ بی واحر\nراسدرے۔\nواخر دعوانا ان الحمد للہ رب العالمین\nعبدالونیگی\nمکی النگڑزمہ",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "1 پیں میں مت ہگ ولی تق بزدل یکرو گےاورتہارکی ہوا اکن جا گی )",
+          "bbox": [
+            338,
+            472,
+            1233,
+            560
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 5,
+      "printed_page": "۵",
+      "image": "pages/page-0005.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 78834,
+      "text_source": "hocr",
+      "text": "راہ بت ۲\nاید بی ول ناالطاف الرشن صاحب مل العا ی\nاتاوالر یٹ چامے ابرادالطوم پاور\nسب ارشارق رآ ی ”انی جساعل فی الارض خلیضہ“ پودی انساخیت رو ز من پہ\nفا ال کی تفیذکی امن اور ذم دارقر ا ای ہے ۔کگراس مم لگ ”کنتم خیر امة خر جت\nملساس“ گی رو سے امت مر گی صاجہا ااصاو ق والسلام اس ذ مہدارگی کے اس ضمو نکواس رر\nصراحت اور وضاحت کے ساتھ باد باد دہراا گیا سے نیز دور خبوت اورجر الرون اس سللے ش\nمسلمافوں کے بہ تگہرے او رین احسائس اورائی پیٹنی یرت انیفزمساگی نے ا سکوائس حدم تام\nاورنا قائل تد ید بنادیا ےک جس کے بحداس می کی دوس رےسعی دجو مک یکوئی تا وہل ون جیا وراس\nکو گا اورخیبراہم بنان ےک یکو یکا ررواگی اد سے ادفی وجہ جواڑنئیں پائی مان بای ہمہ ایک لویل\nزمانے اور مردت و بد سےمسلمانوں کے اندر اپے اس فرش نعھ یکا ادراک واحماس روز افزوں\nات لال اورڈولیدگ یکا شکار چلا آر ا ے اور اب و عالم بی ےکہفدر تک جاب سے انچچاکی واج\nتو نیکقوبات اورتتدیبات کے باوجودا نکا برا ساس اج رتا ھا یڑل دیتا-\nملائشیا سے م راکش کک پھیلا ہواعالم اسلام انائی بےےبھی وب ےس یسوی بنا ام کا صربے چان\nکی مان پھیلاۓ پڑا ہے جن یٹ نشی نکی اننھائی مجبور یو کی بدوات چنحو کی ضردری\nتا تر کے بھل یکا ایک علائتی ڈ ھی رب والا ہوتاے۔فواہ حسرتاہ!\nہااۓ و ٥کیاز‏ مانہاودکیاز ند سمان تھے چلال وجب اورمشرق مضرب کے1 خریکزارو ںکو\nچھوٹی ہہوگی اسسلا بی دنا کا ہ رکچھونا بڑ ا حصہع رکز خلافت کے سا تجح اس طط رب والستۃ اور ڑا ہواہہوت تھا کے\nمی ھا انی انکاکی کے اعضاء جو از ان کے مرک ات لا زی کے نمو تخل ی ہہواکرنۓے\nہیں ۔غخلاف تکام رکز کی ادارہسلماوں کےد بی اورد ٹیا امنگو ںکاتر جمان اوران ںک کیل اکسا ا ٛ\nتام تر فان تیوں اوروسائ لکو رد ےکا لا اکر تھا اورپ ری لت اسلا میادراس کے ایک ایک فردپریہ",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "raah-i-mohabbat-toc-003",
+          "level": 1,
+          "type": "preface",
+          "title_urdu": "تقریظ (مولانا مالک عبدالحق صاحب)",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 6,
+      "printed_page": "6",
+      "image": "pages/page-0006.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 78842,
+      "text_source": "hocr",
+      "text": "راہ بت ۵\nاصساس ططاری ہہوتا تھاکہ:\nایک ہیں سظم حم کی سای گے\n. 9ً 2 2‏\nین زیادوعرصہ تیگز رنے پایاتھاک رشان اسلا مکی رشردوانوں سے پیادا پیل ہوک رر گیا\nاز تقر کھت مسلمانو ںکی اج عیت اوراسی ک ےل اخ رقوت وشوکت ا سط رح تل رکرروکئی اک\n1 کسی بھی رین وا ن اق رآ تج رکےشین مطا بت کان لم تغن بالامس“ کاپپراپپراماں\nدکھاکی دیتاے۔\nای مرکز یت اور پراگندگی کے تیج می افراطل کی صااشیقیل ضائع اورتا وت یتملت کے\nسلسلے میں ا نکی افادیت ب ےم ہوکر گئی چنا نچ جھارا بہت بی بڑا سر ما یہملت لڑقی و جوا نل لا\nمقصریت کے پاتھو نل اور ےکا ری کا شکار ہ کر خوداعادکی او رحوصلہ منرییکا جو ہرکھوٹتیء ای\nصصورت حا لکا مر شیہ پڑ ھا شا ع مشمرق علاممہاقبالی نے ان النفاظا یل :\nکبھی ے فاجوائی لم نربھ بھی کیا تو نے\nکن شھماء نو جس کا سے اک ٹوٹا ہوا جارا\nگنوادی ہم نے جو اسلاف سے میرات پائ یی\nٹیا حے زین پر آسمان گے بحم کو دے ارا\nتھے آباء سے اپ کوگی مت ہو نہیں عق\n27 و آقار اور گزران آ عابہت وہ ہارا\nاس ہولڑاک وعبرت ناک انام سے دوچارکر نکیل دش٠ن‏ نے جمارےخلاف جوسب سے ہڈا\nما راستعا لکیادہ ہما ری اپٹی بی عغوں کے اندر پچھوٹ ڈالنا تھا۔ الخ لکلئ زا رن کےخےلف ادوار\nشخلف ت ہیرس اخختیا رک یگییس جن میں سب کے نان انکر ا ےی ضا\nمی وائح نققنظ رکے اختلا فکواجچوال ابچھا لکرمسلمانو ںکوایک دوسرے سے بن اود مادہ پیک دکیا\n27-\nکسی بھی قو مکیلے سیاسی اورانیطا می لام رکز یت کے س راتا ناشن ا مکنا او کنا نا ممکزات\nیس سے ہے یمسلمانوں میں خلافت کے نا تے پر لام رکز بی تکینحوست اذ آ گی بای د اف وحعات یش\nاپتنے موق فکوتر فآ خ یکن ادرقراردلے جانے پ یقت تر بین اصصرار نے ہا بھی جوڑ نو ڑکا دوساں پان دسا\nکرجس پینٹل وانصا فکاکوگی ایک سے پاریک پردہ ڈالناپھ یکن یرد ہا او نے وا ن ےکواس کے سوا",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "کبھی ے فاجوائی لم نربھ بھی کیا تو نے",
+          "bbox": [
+            452,
+            1136,
+            1119,
+            1222
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 7,
+      "printed_page": "7",
+      "image": "pages/page-0007.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 97292,
+      "text_source": "hocr",
+      "text": "راہ بت ٦‏\nیھی کے نین سڑا:\nناطقہ سم ان 02 اے گیا کے\nامہ اگشت پرترال 70+0081\nوجودلی کےا نگھرے ہوتے قاشو ںکواکھکرکےا نکی ددبارہ کارب یکا کام وی ےب یکوئی\nآ سا نکام نہتھاکرادپہ سے ایک اور بہت بڑئی مصیبب تآان پٹ کی بس نے اناقی واتماداص تک رہی\nتبیااممیروں پرکھی پافی مچھیردیااوروہآ فدیسلاوں کےیخنل کل یکڑ یو ںکی قیادت اورزما مکاری\nبی دا خلا ولیاقت با ڈانی ولسالی زی وطراریی اور ہیر بنت وانفاقی ے ال بہواعظوں\nاورقا فلرسالا روں نے اوا] با بھی رضا مندی کے جو میں پالواسطہاور پچ رھوڑ یی ذا تق شنای کے بعد\nخزالھتنازراندوز کی خر سے بلاداسطدد ین کے نام پرسودے باذ ال شرو کی نشکف رقہ بند ال\nان نا مورعلاءکرا مکی زاگز رس می ضرورت ‏ حلنکی چنا خچراب ال کومٹانا بے سے بد چہاز اد دشکل\nاگل وید\nمیرے خیال میس یبھی دردمندعا کی اس سے بڑی او رکوئی نام خیالی یں ہت یک دہ ایک\nشھیاسلائی انقلاب پر اکر ن ےکیلے ان لف مرکا ت بک رکا ابنا ایگ اگ گی اوراب ال سے بڈہدکر\nسیا وشن قائم رک ہوۓ ایک پائنل مصنوٹی کٹا نیبج یٹ ۔ہمارییگمناوگا رآ عگموں نے بارہا\nمشاہ دکیااورا کچھ یکردجی می ںکنمی د بی متقاص کیل ےی ایک شت کہ پلیٹ فارم ادرتخد اذ پکام\nرن ےکا مو بات ھ1 بات بھی منز لک جانب ایک1 دح قد مھ نی اشنے پا یا تھاککہ سیا می مساہقتکی\nجک نے جلدجی خودیھاذ ج یکی دجیاں اڑاکررکود یل اور ”المسمیٰ بسالملک لا بخضع “کا\nاوسلوری مقو وی کٹکیک صادقی کر ہا۔ الن نام باد پیٹوائوں اور خقترائو ںکی پف سا تفسوں اورخود\nمی ں کا ہا زی تلق ی مق لگ لکرر اک ووعوام می اپنا اخ دکھوبیٹھے اوراندرون و یرون مک بہت ون\nپان پرناضن بیتاٹ قائم ہواکہاسلام کے نام پر نے وال ملک پاکتتان کے مین وا نے مسلمانو ںی\nاکشریت نے اسسلا مکوفست دکرد یا ہے عا شا ولا ا لن ر چان ہی سک بیہاس صدک یکا سب سے با ئچھوٹ\nہے۔ پاکستانیوں نے اسلا مکویس اسلام کے نام پراد ٹئاو بئجے عہرے اور بل بنانے والو ںکومسترد\nکردپاے-\nاب دی نکا جم ولک رک والو ںکواس بدحال عل تکی دوباردشیرازہ بندئیکالإتم بااشان مرعلہ\nدی سے بلا شبہائ کا خیادیی اتقدا یکا م یی ہوسکما ےکردبین کے نام پر ےتا رخ رض روریی اتا جات\nکے شاراان لاکھوں مسلماو ںکوجو نل کی اورسیا سی دوائز ٹیل ٹے ہوتۓ ہیں دامع ور پر سچھایا اور",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "امہ اگشت پرترال 70+0081",
+          "bbox": [
+            454,
+            368,
+            1120,
+            474
+          ]
+        },
+        {
+          "level": 2,
+          "text": "وجودلی کےا نگھرے ہوتے قاشو ںکواکھکرکےا نکی ددبارہ کارب یکا کام وی ےب یکوئی",
+          "bbox": [
+            152,
+            451,
+            1331,
+            560
+          ]
+        },
+        {
+          "level": 2,
+          "text": "خزالھتنازراندوز کی خر سے بلاداسطدد ین کے نام پرسودے باذ ال شرو کی نشکف رقہ بند ال",
+          "bbox": [
+            153,
+            887,
+            1420,
+            986
+          ]
+        },
+        {
+          "level": 2,
+          "text": "سیا وشن قائم رک ہوۓ ایک پائنل مصنوٹی کٹا نیبج یٹ ۔ہمارییگمناوگا رآ عگموں نے بارہا",
+          "bbox": [
+            152,
+            1295,
+            1421,
+            1399
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 8,
+      "printed_page": "۸",
+      "image": "pages/page-0008.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 63800,
+      "text_source": "hocr",
+      "text": "راہ بت ے\nپادرکرایا جات کدف الوانح بنیادی طور پرا نکا د بین مہب ایک 77 ن وعد بی کی بذیادی تحلممات\nسے زائ ٹیل وقالی نے معاملیخرا بکردیاے اورائڑیس لاحاصلبھٹوں نے اتھاوطت کا ر اسنہ روک رکھا\nے۔\nابی مبارک اور کیک فر جا موشخوں سےامید ےکم تک یھکل بی رو کے رات میں حاتل\nسرریذلک مضبو م بجی یوار میں خود ہن وگ رنا شروع ہو چا نمی ں گی اورنسکھی تقضہا تکیا مد نی اخو تک\nادکارت کی رائہیں جھوار ہو نےگی سکیا جوارے ہام تمحتزم وکرم دوست مفتی متا راللد بن صاحب\nآ فک بوفہشریف جو ایک جید عا لم دین ہونے کے ساتق سا انفاقی سے ایک ا یےے دی وروعا لی\nخانوادہ ک ےکم و راغ ھی ہیں جو اپنی دی دروعالی کیک نا کی بدولت دوردوراور ایگ دوٹیگی کے\nمسلرالوں کی قیرت منداضہم رححی تکا جا طور برحال سے بلاشیرددی اس کے ز یادہاصل او رشن ہیں\nکیہوومسلمافو لکی اس برحاٹی اور پراگندگی پر دوسرول سے بڑ کر یق رارہول اوراس کے از ال ےکی\nتکرمنری میں لطور اص اتتیاز رک ہہوں۔ المدڈرموصوف ا یی بی وائٹحح ہو ہیں ا نکی شب وروز\nکی اصلائی مصروفیات پا فی ا نکی تالیفات اور اص الپاص زم رتصر:تالیف اس تفیق تک گور پور\nاز یکیلنے پا لکل ہیکانی شا یں۔\nای دتھالی سے دعا ےک رووا نکی جملہ مس اگ یکو بیداریی امت اوراتمادط کیل انچا کی مفیروم ڑ\nاور یرد یی حدمات ا نکی ذاتہ اپورے نماندانء ہم جیے مت کین اور پپرے کلک ول تکی قجولیت\nعراش رکا سب اورذرلچہ بنادرے-(1 مین )\n( ایر بی حضرتم ولا نا)الطاف اایین(صاحب مل )\nخماوم ایر بی جا معرابدادالعلوم جا مسچردروجنل اور",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 9,
+      "printed_page": "9",
+      "image": "pages/page-0009.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 78320,
+      "text_source": "hocr",
+      "text": "راہ بت ۸\nاید بیش ولا نا عیاش جان صاحب دامت رکا\nوارا لوم ضنن وال\nنحمدہ ونصلی علی رسوله الکریم\nاس وقت امت “لیس ناک دور ےگ رردی سے وس بھی پاشتوروصا نس مسلمان ہی\nیں ایک طرف داد بی قو فی اسلام کےخلاف مد ہیں ججسلہ دوسری طرف امت اختلاف وا نا رکا\nشکار ہے تیسریی سب سے زیاد ہیف دہ بات بی ےکہ ہمارے سیاسی راجنما مخرب کےمحون نظام\nجمہوریت مین سک ”بھتوں کے شےکارہوتۓ ہیں جن سکی وج سے امت سای جدہ چم دکونفاذ اسلام\nکیل کاٹ ی وک رخوا ب فلت میں سوکی ہوئی سے بیہا لم ککیبنض علاء دی بھی ای جمہور یہ تکی بھالی\nکیل نس یپھ یق بای کے دنینے سے دررگغ نی کرت اورم ری برا ال کوک تج رجھی کھت ہیں ”فیا\nللغمة ولضیعة الامۃ“ مسلما نکااصسل برف اعلا ہمت اڈ تھا اوراا سکیلئے راستہ چہاد یل الڈتھا\nمرضیں نر بزنے اپنے دورعکومت میں زمرز من سازشوں سے سلما نکواپنے اصل ہرف سے بٹا\nکر جنزوکی اختلا ات میس پھنسادیا اور ایک دوسرے سےلڑ اکم ان کی سسارکی فذاناتیاں ایک دوسر ےکی\nو مان میں صر فکرادبیں نیک لا وی نکی لمت وعمزتکوام کے ولوں )ئ0\nاوران کےاشماروں پر جوقباٹی دکی جا یھی دہج اد مکی نرر ہا اللرکریمکوچوکمہ بات بہت پیارگ\nہےاہذاہردوریل جب الن پر انحطاط ا با نو انہوں نے ا نکی حشلمت رف ہکی بھال یکل ےی نی اپے\nپیارے بندہ کے ول میں جن براحیاءامت ڈا لکرمیدران جبادش لے تے ہیں۔ چنا نجرس دورمیں\nاس سمل کی ای ککڑ بی حضرت موا نا مفقی تا راللد بن صاحب ہیں ۔ججن کے ول میں امت مس کی نشا\nاش کا ایک واولج٘س کے لئ امت میں موجود اتا فا تکواپٹی عدود کے اندر رک ھکر اتحادکی اشد\nضرورت ہے اس اہی ضرورت کے بیط حرتہمفتی صاحب موصوف نے تاب کک کر امت سلمہ\nکےاختلا فا تکیلے ای حدد تی نکردیی ہیں جن کے اندرر تجے ہو تۓے علا وک رام اور وی ریمسلمانوں کے",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "raah-i-mohabbat-toc-004",
+          "level": 1,
+          "type": "preface",
+          "title_urdu": "تقریظ (شیخ الحدیث مولانا جان محمد صاحب)",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 10,
+      "printed_page": "10",
+      "image": "pages/page-0010.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 25670,
+      "text_source": "hocr",
+      "text": "رادحیت ۹\nدرمیان نف گنو ں میں تید مل ہدک ہیں اوردہتذانائیاں جواپنوں کےخلاف استعال موک رضاح ہوئی\nہی ںتفوظا ہوکر شم نان اسلام کےخلاف استعال ہی لکی ۔اا سکاب کا او ل تا خرمطال کیا و یلیاظا\nسے ام تک پرکودہ ہجار کیل پہخت رب ننس شفاء ہے۔ا سکتا بکی ایا زی تحصوحییت بی ےکہاس ٹل\nاول تا 1 خر امت مسل کی خیرخوائ یکا جزبراوراخلاس ول تکی خوش کی ہے۔الرکریم ا سکوقولیت\n۰\nالد یٹ رت لان ) میرالل جان(صاحب برئل )\nوارالعلوم نز چوال",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 11,
+      "printed_page": "11",
+      "image": "pages/page-0011.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 67270,
+      "text_source": "hocr",
+      "text": "راہ بت ۰\nالد بیٹ \"رت ولا زا مالن ای صا حب دامت پرکاتالعالی کو پاٹ\nنحمدہ ونصلی علی رسولە الکریم\nابابعراخظرات اظر نز مانہبدلتارہتاہےزمانہکےتھا بھی بد لے رتے ہیں بھی عداوش\nبھی زمانکی کت سے ایانس بھی ام ریکہ: رذ کی شف ینیج ہآ کل ایک ذصرے کے ہدرد\nرآ ررہے ہیں ای طر کسی وقت خلا ءائل السنت واٹماعت مم اھ ینتا تی ۔اخلئص وحب بھی\nتیج کل نرو لم سے نہاخلاصس دحعبت نف رتس بی نفرس ہیں نج بکیاخیرنیس بک تخ ریب ہوردی\nہے برجب ائل سنت واہماعت کےکگروہوں می پشفی جلمصدا لمت ہو کے انی ھی جلد ہہت ہے ذروبرابر\nتا رے بذافنتصان ہور پا ے اس سلملہمی ں حر یتم واجب القد لتق متارالد بین صاح بکر وف\nمین ہے مطاللہ کے بعدسو ولک پیاککرنے والی اوراسلا مکادردادرحبت پیداکر نے والی ہے۔ میریی\nخوائئشی ‏ ےکہ ہرطبقہ کے لوک اس سے مستتفیدہوں اس کے س ات و حضرتمفتقی صاحب دامت رام ہر\nطقہ کے اکا رین ےا قا تک می اورپ رہ علبقہ کے اکا بین ا تھے ہوک رآ ین می اتحادعل تک یمک یتیاور\nکیل ےی دم ا ٹھ یں فو ہی ںبچھتا ہو ںک حر تمفقی تار ال بین صاحب مد لرالعا کی ہیرام یک\nہوگی جن سکاضموض شاب دی نے نشی نکیا ہواورکا میا یی صورت میس ہل ران دعاگوہوگا۔ می لت میس بے\nکات برک کے لکرر ا ہوں اگ رج ہوں توائمددطراوراگکراس می نشی ہے معان کی دعافر میں\n( لیر یٹ ۰رت ولانا)امان الد( صاحب مل )\nجا تب اج الاسلام ہکا جی کو پاٹ",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "raah-i-mohabbat-toc-005",
+          "level": 1,
+          "type": "preface",
+          "title_urdu": "تقریظ (مولانا ڈاکٹر شیر علی شاہ صاحب)",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 12,
+      "printed_page": "12",
+      "image": "pages/page-0012.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 63958,
+      "text_source": "hocr",
+      "text": "راد بت 1\nصا نا عبدالمنان صاحب مرظلہ\nتم اھ نالیم القآ نکوہاٹ\nواعتصموا بحبل الله جمیعا ولا تفرقوا\nھل افسد الدین الا الملوک واحبار سوء ورھبانھا\nموجودہ دور یس ائل اسلام پر جو عالا تگز رر ہے یں ددختاع بیا ننیں۔عیان راچہ بیان-\nایت امو ںکا مقام س ےک جن را تکی زمددارگی ان عالا تک اصلا سے دہ مز پدتشرد ے\nمیداان ل٢‏ کے ڑھد ہے ہیں اورایک دوس رےکوسبپ پش مکانشانہ نار ہے ہیں ۔ ان فرا کیگیا بے\nگل ربھی داصس نکی ہوئی ‏ ےکہ جھارے اس ط رٹل سےعوام میس جوفساد بد پا ور ہا ہے اوران کے خرن\nاما نکو جو کلک ری ہے ا لکی جواب دی خداکے ہاں گی ؟\nظم وملہ مان دو خحتد\nتچ عماے راسوختیر\nاگرذمردارخرات کےاعمال ”ادفع بالتی ہی احسن“ کےمطالقی ہو جات ںیقیۃ”فاذا\nالذی بینک وبینە عداوۃ کانہ ولی حمیم“ کا بن منظرجحنت ہمارےسا نے1 جاے۔ ھی\nدوحیات لیب ہے ۓل کاذ کرت رآن پاک مل پاربارآ انت\n”فہذالک فلیفرحوا هو خیر مما یجمعون“\nہمارےاکا بر بل تام سلف الین نے ای مقصدکی اط رای اپٹی زم دگیوں میس اننائی مالیف\nاٹ ھاکرخلوقی خداکواعترال پر ا نک یکوششی سکیس ہی ںآ رج بھی ا پیے رہنما کو کی اشدضرورت ے جھ\nافراط وف یک چو ڑکرفحلوق خر اکومرکزىی نقطہاعتقرال بش کر ریں۔امدش کہ مارے واجب الا تام\nبز رگ بت ااصلف مضقی مت رالد بن صاحب دامت برکا اب کوا نت ھی ےداز ایا ہے جوڑھاہگرام\nکیلئ ہروقت شعار وا یا رتھا۔ حا پرگرا مکی شمان پوت دی نک ینک رتھ ن سکی وج سے ب یکر کی ال\nاز",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "raah-i-mohabbat-toc-006",
+          "level": 1,
+          "type": "preface",
+          "title_urdu": "تقریظ (مولانا سبحان اللہ صاحب)",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 13,
+      "printed_page": "13",
+      "image": "pages/page-0013.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 38470,
+      "text_source": "hocr",
+      "text": "رات ۳\nعلیہ یلم نے ای ں تم جوم ااہدکی سسرذرازفرمایا:\n\"اصحابیٰ ِجوم باروم اقتدردم اھندیغم'\nاس اجترا مگکری یکا ادنی ساکرشمہ ےک الشدتھالی نے موصو فکو جدوچہد کےم٦ی‏ میران یش\nلاک ڑاکیاے۔”فقال یا ایھا الناس اعتد لوا“ موصوف نے دردد لکی وج ےاپناآ رام وراحت\nقر با نکر کے جوأنہ پدگی ھت بکیا ‏ ےاگ رہم ال سکوبار بارفور سے پڑھمیس اورساتھوسا تی جامہ پہنانے\nگی وشن شک یتو دددن دوزی سک ج بب مآ یتیل ری مین شی مرن لزان ویاضصورت ٹل\nججلودنما ہوں گے۔ لیلد تھا لی ا نکی ممائی جیل۔کوقبول فرما اکر م س بکیلئ شع راہ بانمیں او ہم سب\nکل تصوص امو ل کیل ذر بیزبات بناٗیں۔(آ مین )\nوالله هو الموفق یھدی من یشاء الی صراط مستقیم\nوصلىی اللہ علی خیر خلقہ سیدنا محمد واله واصحابه اجمعین\n(ضرت موا نا ) ع بدا نان (صاحب مرظلہالعا ی)\nموم وارالعلوما اب نعلیم الترآن\nبرا چنا کون ءپنڈ یی روڈءکوہاٹ",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "موم وارالعلوما اب نعلیم الترآن",
+          "bbox": [
+            473,
+            1229,
+            880,
+            1310
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 14,
+      "printed_page": "14",
+      "image": "pages/page-0014.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 74084,
+      "text_source": "hocr",
+      "text": "راہ بت ۳٣‏\nن ای یے موم ناش اشن صاحب دامت برکاآم\nتلم جامعہ ایسغی منگو\nامت لج کا منصب ومقا مق رآ نکر نے ”شھداء علی لاس“ مین فْرمااتھااور\nال کے صدراول نے اس منصب کے تقا تے جج طوپراداکر ک گلا دمیاکودکھاۓ تے۔اغموں ےک\nلی ام تآ ن جن عالات سے دو جار ہے اس پرااس کے ہ ری خوا ہکا ماس دل خونع کے سو بہار ہا\nہے۔مسلمافو ںکی ز بوں عالی کے یق متعدداسباب ہیں جہ نکی یل ہردوری اب لک رر تکرتے\nےآ ہیں ان اسباب میلس سب سے نمایاں ہب ال نکاتشعت وان نار ےہ با ھی مخالشت وا عصست\nہے او رآ نوس یں الفت وج براخحو تک فقدان ہے کجیلا نکی رہن ماکناب نے اخچائی وا اورتص رکے\nانداز یی ںا ل”انما المژمتون اخوة*“ ترار ال مماء بینهم“ ا نکی علامت خلا فی\nاوران سے پا وی نشم رما حکرت کے او رت5 عباد الله اخوانا“ کی برای تفر ما نی\nفرایا:\n”مثل المؤمنین فی توادھم وتر احمھم وتواصلھم کمٹل الجسد الواحد“\nریف مایا: .....”المؤمن للمؤمن کالبنیان یشد بعضہ بعضا“\nامت نے اپنے اس ابع بین وص فکواخیارکی سازشوں اوران یفلت کی وج ےکمودیا ج٘ کا\nکھود بنا انی عزت وغل لوکھودینے کے متراوف ہے۔ پرامت جب بھی اپٹی لمت رف کو حاصس لکن ےکی\nدی کے ات وکوشن لک ےکی نواس کےتصو لکا بیشن راس ےکآ بی سکی عداوت فغر تکیامخیاں\nشخ مک کے الفت داخو تکی مٹھاس سے اب ےلب دی رق تکم پا ہیں۔\nہردوز میں ال شا نہ کے پولٹ اورمقرب بنرے بیذکت نےکر ا تھے ٹین ا ورام دن ران\nکے مساگی “تلود وکا فی کک با رآ ورخابت ہو لی ہیں ری امت بالٹویص پاکستالی اور بالنش سرحد کے\nمسلما نآ رج جس اظنارکا شکار ہیں اوراس کے برے مارک بللت ر سے ہیں پا ہنکنٹے وانے ہیں ا کا",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "ریف مایا: .....”المؤمن للمؤمن کالبنیان یشد بعضہ بعضا“",
+          "bbox": [
+            449,
+            1716,
+            1331,
+            1802
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "raah-i-mohabbat-toc-007",
+          "level": 1,
+          "type": "preface",
+          "title_urdu": "تقریظ (مولانا قاری شفیق الرحمن صاحب)",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 15,
+      "printed_page": "15",
+      "image": "pages/page-0015.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 72656,
+      "text_source": "hocr",
+      "text": "راد بت ۳\nاماسس فرماتے ہوۓ جھا ر ےک رم فرما حضرت موا نا مضتی مقار الد بین صاح بکر بوخ شریف دامت\nبرکاٹم جک اغلائص+ بمتہ جرآت اور اتنقا مم کی مثالی صفات کے عائل ہیں انہوں ن ےک ہمت\nپاندھ کی ےک کسی طرع ۷ ہیں می پابھی نفرجیںشم ہوں پایکم اکم ان مٹش بیشدت نمرہے اورانفاق\nداتادکی بی آزنٹی صنورتی سں ظپورمی ں٢‏ جاتھیں۔ اسی مقصد کے بی نظ موصو فکی اورھی ہم تکیا\nبامرکمت کر می موجود ہیں ابی سمل کی ایک اورذر می ںکڑی ہین ای ا ےجو ل فر مک رائل اسلام\nگیا رنمائ یکا سبب بناۓ-\nرت وصصوف مشاہ مک یت کا حاصصل مہ ےک اب سنت دالجماعت ج وک امت سلمہ کے واٹی\nواحدمصراقی ہیں یسل عناصرکےسات مغ وا کا رو ہہاپنامیں انسالی اور علاقا گی رشنہ کے تا ضے\nپور ےکر یں اور یں یں مسلمانوں کے جوا خلا جات ہیں ا نکوسلف صاشی نک اتبا عکرتے ہو تے\nش یت دا خلا کی حدود یل رکوکرمخالشت ویخا مت نہ بنا میں\nاختلا یا مورکی عا معن ادرخال فک را ول لکی تر دیدکی جاۓ اپنے علقہ یس ا نک ضبن\nاصلاتی فرمانمیں۔ بلاشرحضرت مفتی صاحب موصو فکا ىہ انچاگی متقول اصلای فار ملا ے افراط\n۔فريبط سےں کراعتقرال پیکی راہ سے تے اپناک رکم ”اھدنا الصراط المستقیم“ کےساتھ\n”صراط الذین انعمت علیھم“ اور”ما انا علیہ واصحابی “کیحم تک پا کت ہیں\nامید ‏ ےک ہراب سنت دائما ح تکہلا نے وا ل ےتا مگروہ اع دردمندرا نگ ارشا تکوغلوش وورد\nمندر کیا تسس کے اورقبول خر ماتیسں کے ۔سلف صا شی ن کا انپا عىکزرتے ہو ےش رجعت ح کی طرف\nرو غکرنے میس ہمارک تام پر بیقانیوں کا علاجع موجود ہے .تعن تھی میں ارت او رحس نم لکی\nیس\nوھو الھادی والموفق وصلی اللہ علی سیدنا محمد وعلی اله وصحبه وسلم\n( شال بیٹ ولا نا) ش ام نت العن\nاہم جامعہ اپسفیہ شا ہووام مو",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "اہم جامعہ اپسفیہ شا ہووام مو",
+          "bbox": [
+            424,
+            1892,
+            822,
+            1976
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 16,
+      "printed_page": "16",
+      "image": "pages/page-0016.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 86254,
+      "text_source": "hocr",
+      "text": "رادبت ۵\nال اش اع\n٭ہ\nمی ر مہ\nنحمدہ ونصلی علی رسولہ الکریم !\nیہ با تی صاحب بصیرت اورسا نس یی ںک یآ نج شمنان اسلام چیہ ےیل زیادہ\nمز کی اورہوشیاریی اومحھ اسکیم کے کت اسلام اوریسلمانو ںکینخمکھرن ےکی ناک موی سکمرر ہے ہیں۔\nاور یچی معلوم ےکیسلمانو ںکی کش علوشہیں خودوشمنان اسسلا مکی اینسیال او رآ لک ر جن ہچگی ہیں ان\nکےا کش رح ران اورلیرمض رب تہ یب اور شمنان اسلام کے رتگ می اس فد ررنک ہے ہی سک خودان\nکے ولوں میں اسسلاہ یتین یب اسسلائینحلیعات اورمسلما فو لکومٹا نکیا جو جنر ہہ ہے شا ران کے1 ىقانوں\nکےداوں می ںبھی نہہوگا_۔\nدوسرے ا لا ئی ماک ےن نظ راپ پاکتا نکوبی میئے جس یس علا مہ مبلخینء مشا رق\nصوفیاءاو رمیا بن لاکھو ںکی داد موجود ہیں اس کے باوجود یو کت ہے جیسے پاکتان ایک اسلائی\nمل کی ء خی راسلائی ملک ہے۔ چہا نکف رکا ران ہے او رفا رکی جم رای ہے اورعوام مس بے جان لاشیں\nہیں لا ندالی منصوبہ بندبی کے نام پر فانٹی اع یا یکوعا مکیا جار اے۔اسلا مکی پاکنزہمحاشرت\nکومٹایاجار پاے اور سے تو اشن عف تکوییش مک کے مخر بکی جن یلیہ مکی تر وع او رع بای سے\nقوانی ن کا نغاذ ہو چکا سے ۔صد یو ںکی جخت عنت سے حاصس لک بہوکی اسلائی تہ ی بکو غرم کیا جار با\nہے تحضورکی اون علیہ وم مکی عبت وأظم تتحلوب سے بای جارجی ہے ذ مین رسالت تی یم اور\n+ول ناک بجر مکی اححی تکڑٹخمکیا جار ا ے۔ اسلام کےکفونقلوں بی دراڑسں ڈالی چاری ہیں۔ دی\nدرگ ہول اور مدارش ٹیل مدانحات روغ ہویچگی ہے۔ ذذٹبی یں پابندسلا لکی جارہی ہیں ۔علا جن\nاور جان فرش مھاہری نکو بنا مکیا جار ہا ہے۔ جن یہ چہادکومٹانے اور اسسلاٹی تھلیما تکو پچریلان ےکی\nکوششو ںکون مکرن ےکیلنے شیطانی ٹو نے مغخر بکی ایینسیاں کھلے بندوں اورسرعا ما مک ری ہیں-\nو او ا 7 اغا0فا مقار فا کن\nذر ہے بے حیائیء فی اورع با یکو عا مکیا جار ہا ہے۔مسلمانوں اوران کے بپچو ںکو جات او جح\nاسلائی تلیمات اوراحکابات سے چائل اور ال رکھا جار ہے ۔مخر بی تہ جب اوراسلام دشفی کے رک",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "raah-i-mohabbat-toc-008",
+          "level": 1,
+          "type": "preface",
+          "title_urdu": "مقدمہ",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 17,
+      "printed_page": "17",
+      "image": "pages/page-0017.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 104972,
+      "text_source": "hocr",
+      "text": "راہ بت ٦‏\nیس ر کے ہو ۓلوگو ںکوتیا رک کے یں اسلاب یتقلیما تک ماہراورمفکر اسلام دخیرہہ اکر یی کیا جا ا\nہے۔ جج نکی ذمدداریی یہ وی ےکہاسلائی احکامات :نحلیعمات اورعقائد سے لوگو ںکو بی نکمم اور\nمل اسلئی اقراریےعفشت :اگ ز٣‏ گیا چاددادرچارد یوار یکی تفاظت جیے مسا پر جائزدناجائزکی\nما کوٹ کر فا ش کی قباح کو مک میں۔ لاقا نوشیت او طواکف الم وکی کے ذر ہی کل ککوک رو رکیا\nجار ہا ے۔فرقہ وار بی تکو ہوادکی جار سے مساجد اود تی مرارس پر لے سیے جار سے ہیں۔ نے اور\nمفلو قوام پر ےر مس ڈاکوو ںکومسل کیا جا پاہے۔ملمانوں کے خونکو پا کی ضر بھاباجار ا ہے\nاو رم واتقبدادکی اس ہچگی بس شرلی ف1 دٹی کا ینا دوگ رکیا جار ہا ہے۔ مک کی سالمیت کے غلاف\nمائشنی سکی جارتیللیڈگ کرات یقکونشخرب کے ساہوکاروں کے جوا ک ےکر کے پان کا تک بناککرد ا کی\nسب سےمبو الا ینملک تکلکڑ ےڈ ےکیاچار پاہے۔ام اور تما لق می ادارو لکوگیسربایکاری\nکے نام پرنوں کے جو ال ےکیا جار پاہے۔ پپورے پاکستا نکڑنض ا قد ارکی خاطرشمنوں کے پام کروی\nرکھا جار اے۔ دفا گی اخراجا تلم اک رکفو از ای فلخ لک رن کیل انیھی پر وگرام\n.رر و گل گڈس وت سرت\nیسب پاکتتان کےار باب اقققہ اراورتھرافو کیم تق مل ہورپاے-\nرف اوجودوگی بے چارے سید سے سادرےوام اچ معکرانوں اور لیڈرو ںکو\nملمان اوراپنا ہھدر ہج ہیں ۔عوام نے کیا نخس د نی دنرأی پارٹیاںجھی بہت سے بدکردار ئن اور\nرد ین لوگو کی بیشت پنای اورضمای تکردپی ہیں اورمشاہدات سےصعر نظ رکم کے ان لوگو ںکوان کے\nا اکرنونوں ے ہاز رک کی بجاۓ پوری طر ںعشضتی وو راورکفریات کے پچمیلا نے میں ال نکیساتھ\nداست با ناوات معاوان بی ہوئی ہیں ۔الیےے عالات ٹل پاکستان کےعلاءاورمشارغ کو چان تھاکہ وہ\nدوس ۓعما کک کےمسلمانو لکوچھی بیر ارک کے ان ٹیس پورگ ط رح اسلا مکی رود مھردینے اور پورگ\nانماخی تکومخرب ےلم دببربیت اور جج رواستبداد کے پئ ےآ زادکراتےء لادیفیت اش اور\nدوسرےکھامگرات اور برائیو ںکوش مکرتے اورعدل وانصا فکانظام (دبین اسلام) قائم اور نز\nیں\nگمرافسوںکیمسلمانو ںکی نرڑی قیادت (علاء ومشا رع ) اپنے اص لکام اور ذ مردارعکوچھوڑکر\nانائی غیرضروری مراحت ٹل اہوکردہگئی سے اور جب الع سے درخواس تک ای ےمان خر ضروری\nمباح کو بن رک رن چا نے فان یل ےئش احباب جواب میس بیوں کت ہی ںک یی تو اصمل مککرات\nہیں جن کےخلاف چہادکرر سے ہیں ۔ بلک ہرایک دنو کرت ےک چم علقیرے بائل می می را حالف",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "مل اسلئی اقراریےعفشت :اگ ز٣‏ گیا چاددادرچارد یوار یکی تفاظت جیے مسا پر جائزدناجائزکی",
+          "bbox": [
+            152,
+            368,
+            1421,
+            476
+          ]
+        },
+        {
+          "level": 1,
+          "text": ".رر و گل گڈس وت سرت",
+          "bbox": [
+            151,
+            1088,
+            1421,
+            1226
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 18,
+      "printed_page": "18",
+      "image": "pages/page-0018.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 111334,
+      "text_source": "hocr",
+      "text": "راہ بت ےا\nفرق بتلا سے دی ام امنر ات ہے۔کیوکنہ بے پردگی فا شی اورز نا وخی یکو ہرکوئ یکناداورمک رتا ہے\nالہنتددین کے نام پر جومکگر ہور پا ہواس کے بارے میں لوک چائل ہیں اا کی نشانددی اورخالش تکرنا\nضرورکی ہے۔ عالاکہ بی مفروضہ ہی غملطد ےک باٹی فاشی اور جرائمککاریی وی رہکو ہرکوئی گر اور برائی\nسجکتتاے اگرایما ہوتا نذ تقا ہر ہکانفرس میس اسلاٹیعما تک کےسر برااہوں نے جن ا مور پر زنط سے ان\nیش چو ںکوگسیاعایم یناہ ا ندانی منصصو ہہ بن کر نااور رو کیگنی ع ربا یلا ناوغی رہ یےامورجھی\nشال میں اویددسب ہھارے ملک میس ناف مل بھی ہو گے ا ن تفلا فمٴس حدک ک؟ واز بلند ہوگی\nاوراخبارات اوررسال اورلوگو ںکی مو یکنشکو وں میں ان امور یرس حدکک ناگوار یکا ا ظما رکیاگیا؟\nکیا دای سکہ بے حا یکااننا م اسیلاب خی سی ادلی عزاحت کےثہایت نا موی ےے؟ گیا ؟ کنا\nزی ےا ری لوم کے وی وانگی جس پر ہار ےٹحکمران قاہرہ میس مخ اکر کے1 ے ٹیں۔اب\nاخبارات اور رسئل 1 وی اورر یڑ لو ٹن ہ رجہ ای او رح ریا نی تکا ہار ےء لیک مزے ے ان\nفاستقانہترکا تکا مشاہ ہکرتے ہیں ۔ نائح کو رنول اورمردو لکوطہایت نا شا کستداورناز بباکگرات ہو لے\nضف اورکر تے دکیکھے ہیں ۔ کے لوک ہیں جم ازم اپشل بی سے ان افعال کےسحکرہون ےکا ہار\nکرد میں ؟عموی مکی فضا ےک ان امو رکومنگ ربکھنا فلہ امت پرسقی ءنک ڈانی اور چہالم کی عااص تمچھا\nجا اہے۔ جو ندال ک بھی جس تک کے ان متفقراورگع علیشحگرات کےغلاف پل کین ےک وشن شک میں\nرآ ہکہددیاجا تا ےکہ برلوگ چائل ہیں فر امت پیندادد جفیاد برست ہیں ا بآ خر جمارےعلاء\nاور شا کا دڈوگی سر درست سےکیعم بانی وفاشی ءغاندای منصوب بندی ہگن یلیم کاپ چار\nفی یہ ڈش انکر ہے ہیں ریسب ای کرات ہیں جنھیں سب مر مات ہیں( کت ہیں )لہا\nان کے لاف انا یا لگا نے اود چا دک رن ےکی ضرور تی ۔سو ہین کا بات می ےک جس ملک با\nمک کوہ مک ریت ہیں اورنس کےغلاف ہماری نمی ناد تکا دل ودمارغ اورخو نکا ایک ایک فطرہ\nاستعال ہور ہا ےکیاددواٹھی ابیاگزاداورخط نک مر ےک جن سکومٹانا فو راضروری ہے؟ اورشس میں\nادگی تسائل بی اسلا مکی مارت ڈحاد ہی ےکاذر بین جا ےگااورکیاد:( لف فیہ )مگرانتاشد ید ے\nمار امت اس کےمگرہونے تطق ے؟\nیہاں یہ با تبجھ دنا ضرودی ےشن و کی مخالض تک جالی سے دہ دوطر حکی میں ایک دہ\nجو واققیمکرے دوسری وہ جنض تٹپنی مال اور رامک اتتلاف سے ۔مکرلفت میں ای ہچ کہا جاتا\nہے جوعام ذہنو ںیئ نا ند یدرد اور برکی ہوہ نج ےکر نا درست تھا جا تا واوراصطلاب می مگراڑی چز\nکوکہا جا تا سے جے ایک صا مسلرمان جواسلائینقلمات ےآ گگاہ سے د رھت بی بھ جات ےکم بلط اور",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 19,
+      "printed_page": "19",
+      "image": "pages/page-0019.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 102716,
+      "text_source": "hocr",
+      "text": "راہ بت ۸\nناجچائز ہے نن یک چو تا مسلمافوں کے نز دی ک مگ راور براہہوودی منگراور برا ہے جیے ز ناء چو رگیء\nجوا سود اج گی اموال میس خیات وغیم رد اور اکشخم نیو ت کا الکار يا تنا ڑکارعد بیث اورشعاء ایی\nنون وغیبرہ اوران جیے من قمحگرات ا لیے ہی سکران کےخلاف نذ انا تال لگانا راد او رعین مطلوب\nسے۔جیان جعارارو اس سلطے میس پا لن لخلف ہے جن لوگوں سے ہھارااصولی اختلاف ے اور جنقی\nدی ملکر میں جتلا ہیں ان سے ہم دذقی رت ہیں اوران سےتعقات اورمحبت بڑجھاتے ہیں ۔ می وہ\nلک جوم ےچس را ےکامجھولی سا اختلاف رکھت ہیں اختا فبھی ای چوصرف افل باغیرنقل یا\nشض ذوق کےیخلفف ہون کی وجہ سے پیدا ہوتا ہے انی سکو ہم اپاصل مر یف خیا لکرتے ہیں اورانچی\nکی الف تکوا نی زندگ یکا مقصد بنا لے ہیں۔\nہی رق یس سماع موی مل ءابیصال ٹ اب ورای جیی| مال کے جوازادرعدم جواز یر\nصرف ہوددی ہیں حالاکمہ رسب فذردگی او رخ رضروریی معمولی اختلافات ہیں جوائلعم بیس پیش ے\nر سے ہیں اور نکار ہنا ان فطرت سے اب ا ٹچی مسائ لکوکف شر کک بیاد فا نا ا درا نکی یاد بر ہرالیک\nکیادوسرے سےدست گر یبن ہونا سرا مرحم اور بہت بڑاجرام ہے۔\nفروی اختلا فات جوام تکیل 1 سا لی اوررحم تکاباععث ہو تے میں مار بات می سآ گررحت\nگیا ہجاۓ زحمت بن گے اوراا نکی وجہ سے اہم تکو بہت سے مقتصانات بی ایک سن کے\nاختلافات نے ںکفارمشرکین کےخلاف پذدل بن اکر رکودیا سے اورشمنوں کے مظابلوں میں پھ مور\nہو گے ہیں اور ہعا ری طائت ہمارےاندروثی بھڑوں میں پر ہاو ہکات\nدوسرا نمتصانع ہی ہوا کہ ہمارے ال رو یی وجہ سے شمنان اسلام/کوخوب موشحم لگیا اورانہوں\nنے رود یات دربن اوراساسیات اسلام مل رخْنڈالتا شرو کردا اورسلرائوں کے و ہوں ے الد\nتل کی تیقی بندگی اوراسلا مکی روں صسشگئی۔\nتیسرا نان یہ ہو اک ان اشنا فا تکی وجہ سے خودعلا بھی اپینے بی مسلمان چھا نیو ںکی ایا\nرسالی ءغیبتء ؟تان ءکپھوٹے پرا پینٹڑوں اور براق اڑانے میس شخول ہو گے اور عامس مان ان کے\nاس دد بیو د کیک را نکی برائوں ء لی غیبت ہق دنز لیل وخیم رہکوکارٹو اب کک گے .بی یں بل جب\nجھم نے اپنے ز مرا افراوکویہ پاورکرا اکراص ل مگ ربچی سے ننس کےخلاف چ کا کرد سے ہیں او رجش سکو\nہار ے خالف ف ری نے اپنایا ہوا ےو ان مسممومی فروئی مسا لکومفگراتکا نام دی ےکی وج کیم\nنتسان بیہواک اص لمحگرات او ری برائو کا گھنا ہنا ین اوران ےکرااہت ل(ج کا ہونا ایا نکا ول\nدرجہ ے ) عوام الڑاس نکیا علاء ومشاٌّ اوردیقراروں کے ولوں 0 ور و",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "کیادوسرے سےدست گر یبن ہونا سرا مرحم اور بہت بڑاجرام ہے۔",
+          "bbox": [
+            586,
+            1139,
+            1425,
+            1226
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 20,
+      "printed_page": "20",
+      "image": "pages/page-0020.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 103218,
+      "text_source": "hocr",
+      "text": "راہ بت ٢۹‏\nلوگوں نے اس تق تکو لو پشت ڈال د اک رک بھی قو می د ہنی و ایی پت یکی اشنا می ہوثی ےکراس\nکے راجنمااپنے وا مکو ای سے بن رک رک ھکل جز با کی یم دپےلیں۔ اورجن چنعلاء\nومشار ک ےتلوب میں ان لمکم را تکی چوک راہت موجودجھی سے انی بھی1 یں کے ا خلا ات نے\nاس فکرر بزدل بنادیا ےک ھی ان مگرات کےخلافز بان پلا ےکوصسلجت کےخلاف بکھت ہیں اور\nای ماس میں لی الاعلا نآآتے جاتے ہیں جہاں بیدگگرات پا جات ہیں ۔اٗس رادم :7\nج7 ات ابی پارٹی کےشساق وفیار کےساتھمدامد ت کا الیاردبباختیارکرتے ہی ںکہ فان وفاجراپۓ\nضر روا ھا ھا ہدک بدا عمالیوں پراور ین ہوجاتے ہیں بی و ےکآ رج لکھو ںکی تاد علاءہ\nغ ‏ کر ”اط سور نزک تا می رو ے نان کے\nاٹ مل رآ کی با ات نکی کے لاک طرف تا جا ا از\nملمان ار بو ںکی تعداد مس ہوتے ہو ۓےبھی ہج ہکذارکی پپوری رم خلائی میس ہیں اورا نکی خلائی\nاور چا پادی یل اس قد رذات ورسوائی اور بے خی ری کی ند یگزارر ہے می ںکہامی زندک یس یکرورے\nزورک فرقو مکوگج یگوار ہیں ہے۔ اگ رپ میتی مین اورسلمان ہہوتے نو اد تی کے وھرے کے\nما می دنا نا اب ہوتے تھا یکا ارشادے:\nولا تھنوا ولا َحْزُنوا وَانہ نتم الغَلَونَ اِنْ کُنْمْ مُوْمِنِیْنَ\n2000\nان عام مسلمان بینڑیں بل جماا مشاح اورسلخی نکی تعداد لکھو ں کک کے کے باوجو دی\nملمانو ںکی یجہت او رذات ےو معلوم ہوتا ےک چم میں مو نکی صا ت بی موجوڈی ںکیونکیمڑین\nال تھا لی کےسا تج مخت عحب تک نے والا ہہوتا ہے ۔ ای تھا یکا ارشادے :\n”والَدِیْن امَنُوْااَفَةُ خُب للَه“\n”اور جولوک ابمان لا ۓ دو سب سےزیادحبت الیل تھی کے سات کر تے ہی سپ\nمن نج ہم مج سے ہرایگ ا نٹ سکیبعحبت می گرفمآر ہو کا ےا نی جالن اوراہتی خواہشات\nات زی میں اس لے اپنے چند ہز وی مسائل با صرف انی جاع کیک حر رہتا ہے۔ سسارے\nملمان تاہ ہو چا نہیں ءاسلام کےتمام عقائد اورضرور بات ومن مٹ جاتیں ہمسلمانو کا معاشرہ بل\nپور انمامین لم وش اورفاشی و بانی یلاب یش بہجاۓچٛسیں ال ک کوک پرداڑی اکم ےن\nرف یر ےکہہمارے ملک اود ہمارے اغقارکر دہ چندجز وی ممائل یاہھاری بماع تکونھیس شر کجے۔\nاب ای ضصورت میں بی کی ےکہا جا سنا ےکہ ہمارکی ابٹی جماعتوں کے سات وا“ ھی باج وی مکل مش",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "اٹ مل رآ کی با ات نکی کے لاک طرف تا جا ا از",
+          "bbox": [
+            151,
+            868,
+            1420,
+            976
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 21,
+      "printed_page": "21",
+      "image": "pages/page-0021.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 87312,
+      "text_source": "hocr",
+      "text": "راہ بت 2\nپھییں کر مالس ادن تھا یکسلئ ہیں؟ بلاشبرا تھی بہت ۶ئ\"ٰئ\"\"2 وصوفاو ر٣‏ خیِن\nموجود ہیں اورا یی ےحعفرا ت تق مآ مسلرانوں کےے تام رکا کر اور جداعتوں میں مو جود ہیں جھ جا جج\nہی ںکہ پورے دن پش ہو تھا مسلمان ضروریات دن تفم ومتحدہہوجاکھیں جح جتز دی مسا لکی\nوجہ سے ایک دوسرے کےگر یبان ہیی ۔ یکن دوسرکی طرف ایے نام خہادعلا اور واحظی ن بھی ہر\nجراعت میس موجود ہیں جو ای حماقت اور ناعاقیت اند کی سے ببود ونصاری اور شمنان الام کے\nاشاروں پر لی ہیں اویسلمانو ںکیشل اورمتمہون ےنیس دیئے ان کے اس طط رز لکی وجہ خکژصس\nاوروررمتردل پک دا مس نکی انفاقی واتحاد کے خیا لو کک کے پربورہوچا نے ہیں لت\nمیق حکست خوردەروبیگی ئن لہج تکر کے وردمندرمسلمان خواد ود عا لم ہو باعائی میران\nس1 ے اورانسماضی تکوکش ونفاقی اوزعلم سےنجات دلا نک یکوشن کر ے۔ ا تہ کے بحدا شا فات\nکینوعیت دغیبرہ کے بارے می پان کیا جا تا ہے۔\nاصو می اختا فا رکۓوالوں کےورمیان\n2 کی صورت\nاسلا مک نام لیے وانے پٹجوفرتے فو ا سے ہیں جک قدنخ وت سے اللکارکر تے ہیں جا سے\nصراحت کے ساتھ ہو پاضلی دبروزییاماصت کے پردہ ٹیل او رپوا یپے ہی ںیت رآ ن میرم ٹف رف کے\nانل ہیں اور ہئنددہ میں جوا ڑکارحعد بی ثکی صورت میں مگ ررسماات ہیں اولپچیچگا ہیں جوا سط رب دکار\nضرور بات دی نکااظنفا ویش رکھت ۔ جونلہادعاء کے پاوجودائ حم کےلوگو کا الام او رسلا رانوں سے\nیکو یق نئیں اس لے ا نکیسا تع اتوا دک یکوئی صور تنک نکی .تا جم ومن وط تک رو ے چدا\nرو کرو کو ار ئک رن و ا ان کے کےا تن\nمحاشرت اجیچھے سوک اور پرالن بتاۓ با ہھ یکیلنے بیضردرکی ےک ایک دوسر ےکوگالیاں دینے ایک\nدوسرے کے خلا فگنرے الفاظط ا تما لکرنے اورایک دوسرے کے اکا بین کے خلاف بدز بای ے\nاپپنلم اورز پا نکور و ۔علمادہ از ایک دوسر ےکی د لآ زار یکر نے اوراے چا ی وبا ی نتصان\nپپیانے بھی ا را زکیاجائے۔\nپان لوکو کا بیان تھاجشن سے اختا فک نوعیت اصو لی سے اب ان لوگوں کے تتاق میا نکیا",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "2 کی صورت",
+          "bbox": [
+            620,
+            1237,
+            951,
+            1370
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 22,
+      "printed_page": "22",
+      "image": "pages/page-0022.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 88390,
+      "text_source": "hocr",
+      "text": "راگہت 2\nجاتا سے کن ے اخلاف اصلاً ری ے اور وہ سب ائل سقت وائجماءعت 9 ا ےت\nیںا۔\nمقلد گن اور رمتلّد گن کےورمیان\nھی ا خنا فا تک نوعیت اور ا محبت\nال سنت ڈانمائحت کے درمیان ایک اختلاف بی ےکرفروی مسائل می کی فوییٹ سک یتح\nشقن برا ا وک کے بلاطلب یل کے اٹ یک یقلیدکی جاۓ می جائتڑے پانا جائ؟\nملمان علاءاورعوا مکی اریت اس بات شف ےک ففسانییت عالم ہے ہرکو گی انی را ےکو\nدوسر ےکی راۓ پرتز یع دن والا اوراپی را ۓےکوتر فآ خرتسورکر نے والا جن چکا ے۔لہذ ای\nصورت بی ام تکافانتدواوردی نکی تفاظت ای یس ےک فروٹی مسمائل می سآ وین ل(رجن کے\nلم ول اماعت ودیا ہت ہم وفراست ز ہق کاو رق رآن وسنتکاماہرہوناسلم ہے )ان ٹس ےس\nایک امام پراخنا دک کے اہ سک یتفلیرکی جا ورنہہرکوگی نف ای مہوت کے مس رائل جلاف کر کے ا ضا بی\nمسائل میں اپنے لیے ایک رجہ بک بیادڈال د ےگا جم سکا فخاء خالعتا ا نیپسا نی تکا اتا ہوگا اور\nان کے متا لے ٹیس بن علاء ایی بھی ہیں جواس با تک تد بدکرتے ہیں اورلقلی کی ضرور کونوں\nلت\nآ کل ہمارے زمانے بیس مہا ختلاف اس فد رشرت اختیارکر کا ےک خی رمقلد بین حضرات\nمقلد ین کے تلق بب نے کے ہی ںکہ لوک رک فی الاطاعت کے مب ہیں اور (تھوذ پاللر) ئی\nکر مکی الش علیہ وملم کے ہیا امام ابوحزیشگی با نو نکو مات ہیں بالیٹہنض خی رمقلد مین اس حور کنلو\nکرنے گے ہی ںآ موی ن تصوص] امام ابوعنینہ کے تما بھی در یرہ نی ےنیس چو کت اورالسی\nریز بان اتعا لکرتے ہیں جونسی متم وی مسلمان کےا ان شا نپھینڑیں ان تحقرات کے اسا ین\nعلماء سے جماری درخواست ہےکرددبراوکرم نی سے پ ہی کم می اوران ز با ثر علاماورذ مہدارلوگولں\nکوت کیرک می کرد وعوا مکو یہ مغالطدد ہی ےک وش زکرم ںکتقلیدکر نے وا لے لوک (العیاذ ابد )اللہ\nتعالی اوراس کے رسول پیل کی اطاعت کے متا لے میں ائ مت وین امام ابوعل یہو خی رہکی اطااعت\nسک پیے ہی ںکبوکلہ بی مقلد بین پہپالیل صرح ءبتان اورصا فمھوٹ ہے جس کا جوا بآ خرت میں",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "مقلد گن اور رمتلّد گن کےورمیان",
+          "bbox": [
+            383,
+            424,
+            1199,
+            543
+          ]
+        },
+        {
+          "level": 1,
+          "text": "ھی ا خنا فا تک نوعیت اور ا محبت",
+          "bbox": [
+            369,
+            580,
+            1196,
+            706
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "raah-i-mohabbat-toc-009",
+          "level": 1,
+          "type": "chapter",
+          "title_urdu": "مقلدین اور غیر مقلدین کے درمیان باہمی اختلافات کی نوعیت اور راہِ محبت",
+          "title_english": ""
+        },
+        {
+          "id": "raah-i-mohabbat-toc-010",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "صلح کی صورت",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 23,
+      "printed_page": "۲٣",
+      "image": "pages/page-0023.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 88550,
+      "text_source": "hocr",
+      "text": "راہ بت ۲۳\nدبناہوگا۔\n*ہرعال یہ بات و س بکومعلوم ےک تقلیدکاتتلقی صرف ان مسرائل سے ہوتا ہے جن می ںق کن\nوحد بیٹ کےنحصوش ہا پم نٹھارش نظ تے ہیں یا جن کے بارے می لق رآن ود یت می ںکوئی وا بیان\nموجودن ہو ااسی صورت میں مقلد بن رات الن فقاءکی شقن براخما دک رت ہیں جن کےسانے می\nریم یل کی بناکی ہوئی اعت نشی صحابکرا با صحا کی تیاکردہ جماعت تا حون کے اعمال اور\nارشادات تھے۔لہذامقلد بن اختلائی مرائل میس یکریم چولگ کی یرد یکو حاصص لک رن ےکیلئ\nاعلاف کے دا٢‏ نکوپھڑ لیے ہیں کہ ہے می اود تال کیج بندگی اود نیکم یش کاب احاع\nہو کے اور برای کتحفوظط راستہ ہے ۔ اس کے برخلاف اگ ہش سکوق رن وحدیث کے اجتتھادکی عام\nاجازت دے دی جا ےی مشاہدہ ہےک یق رآن وعدیت باز پچ اطفال بین جاتے ہیں اوروولوگ چھ\nعر یت کیا اردوکوشھی ائچھیعطر ںی ںبج کت ہق رآن وعد جیث پرداے زی یکر نے گت ہیں۔ اس طرح\nایاداورزئرق کا درواز ول چاتا ہے اوران تقیقت سے اہکارخود خدا تس خی رمقلد بین علا جج یکیں\nکر کت ۔تقلینخی کےتحلق بندہنے اپ یکتاب” عقیدرداو تق رت“ می تنفصبیل سےکھھاے, نر\nرسمال۔ان میاح اف لکِں-\nدوس۶ یطرف متلر بن ففضرات میں ےھ ینس لوک لوا ورتشدد ےکم ن ےک کے ںا کے\nار یرام تکاایاغ ہو چکاے اس لیلخ یکا منکراہت اح کا مگ راو رکا ذر ہے۔ ہھادکی را یں\nان ۱را تکوگھی جا تک نو سے پ ہی کم میں اور پو رید یاضنذدارکی اور خدات کی سےکام ل ےکر بلا وج\nکسی مسلمان پرکفرک ےکی نہ لا میں\nصوڑا ناش اوسف لد ھا نو یش ہیارک مج امہ\nاس سسطلے میں منزاس ب متا ہو ں تقر کیم تلق حطضرت مو نا مج بوسف لمدحیاف کی ش ہیر کے\nاں مضمو نکواختقمار ےسا تق لکردیاجاۓ جھانہوں نے اف تاب اختلاف امت اورص را تم“\nرف رماياے۔\nموا نا موصصوف مات ہیں:\nمنفلء وبالی اختلاف دو مکا ہے ایک نے چندفروی مس ل کا اختلاف ہے۔ ضا\nنماز می پ ات ھکہاں باند ھے جایں؟ دیفوں فرموں کے درمیان فاص کنا ہونا چا ۓ؟\nرٹ دی نکیا جاۓ پایں؟ آ ین اگ یی جاۓ ا 1 ہت؟ امام کے تچ فاتقہ ڑا",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "صوڑا ناش اوسف لد ھا نو یش ہیارک مج امہ",
+          "bbox": [
+            426,
+            1695,
+            1149,
+            1783
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 24,
+      "printed_page": "13",
+      "image": "pages/page-0024.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 94452,
+      "text_source": "hocr",
+      "text": "جا پا نی ں؟ وغیبرہ۔ ان مل لکی تدادخواہکئی زیادہ ہوا نکوف وق اخلا فبتتاہوں\nاوردوٹول فریوں میں سے جن سکی جوشتتن ہوا سکیلئے اسی نک لک رن ضرور یھت ہوں۔\nاگرائیل عد یٹ حظرات جوارے امام ابویک خی مت نیس نو نہیں اس پ ہکیوں\nجو رکیاجاہے؟ اسی رب اگ ہمارے نز د یک ال حد یٹ حعظرا کیاششن ای انان\nنہیں ہکوئی ضرور یکیو سک ہہم ا نک یت بجی لک میں ۔جی امیس پھلہ بتاک ہوں\nکہ یڈردئی اخنلافات حفرات صھا راخ سلف صاشی او رآ حم رک کے درمیا نکھی\nا ا ۴\nکی فرد کے ذر یت الدتھالی نے اپنے نی پک ۷۹ھ009 یی جن\nمحفوفوکردیا ے۔ لیکن میس ان مال تشدرکوروانہی ںمچتتا رج کے رے ایک\nرق دوسرےف ری شرف ز با ن من درا زکرے اوران فردگی مہات لکی بنا بر ایک\nدوسر ےلوگمراہ جتایا جا ۓ .ا ںتشدد کے بعد با ختلاف رحم ت نیل ر ہیں گے بل زمت\nین جائھیں گے۔اورام تک یم یق ہیں ان فروگی مساکئل می خر ہوک رخ ہو انی ںگی۔\nہرایگ چنزاپنی عد کےا ٹوا ہاور جب انی عد سےلئل جائے نود نلم\nمن انی ہے بی عالل ان فروعیا تکاے۔\nتی وبالپی اختلافا تکی دوسر یحم وہ سے جن سکو میں* نظریالی اختلاف“ تا\nہوں اورااس یس میرک راۓ ابل حد حیث ٭قرات جن نک وآ پ نے وپالیککھاے اورعام\nطور پ یں خی رمقلدکہا جانا سے کے ساتح نت نیس بللہ مس ان کے موق کول تا\nہوں۔ اصومی طور پر ىہ اشتلاف دوگتوں میں ےاول بیرکرائل عد یٹ ححظرات کے\nدی کسی مان اما مکی اققہ انی لک کی جا ہے بللہ ہن سکوق رآئن وحدبیث سے جوبات\nکچھ ے اس پیل لکرن جا ہن بی معز تقلیداور تر کتقلید“ کےعنوان سے شپورے جو\nایک ببہت بی مع کت الآ 9997٦‏ 9 0\"\nگئی ہی ںگ راس سلہدہمیں چندمحروضات یی کرد بنا کا یبا ہوں-\n)۱( تیر کےسعی ہی ںکسی لان اعخماد دی یکی با تکو یر مطالہ دی ل لیو مک رلینا\nپں جس د کی بات مالی حجاردی سے اگرد میرے لے لاک امنیس نے اہر ےکراس\nکی بات مانفاعی غلط ہوگا او ارہ اش نکا اہر ہے و ایک عائ یآ دٹیکااس سے وی یکا\nمطال۔کرن غلط ہوگا۔ ا کی مثال ابچ لی سک ہآ پ کسی لیب ڈاکٹ کے پااس جاتے\n۲٣",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "ا ا ۴",
+          "bbox": [
+            241,
+            675,
+            884,
+            806
+          ]
+        },
+        {
+          "level": 2,
+          "text": "تی وبالپی اختلافا تکی دوسر یحم وہ سے جن سکو میں* نظریالی اختلاف“ تا",
+          "bbox": [
+            238,
+            1389,
+            1244,
+            1476
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ایک ببہت بی مع کت الآ 9997٦‏ 9 0\"",
+          "bbox": [
+            242,
+            1867,
+            1331,
+            1974
+          ]
+        },
+        {
+          "level": 2,
+          "text": ")۱( تیر کےسعی ہی ںکسی لان اعخماد دی یکی با تکو یر مطالہ دی ل لیو مک رلینا",
+          "bbox": [
+            238,
+            2054,
+            1240,
+            2143
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 25,
+      "printed_page": "14",
+      "image": "pages/page-0025.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 91270,
+      "text_source": "hocr",
+      "text": "ہیں اورد ہپ کے ل کوکی نس جو یکرتا ہے اوروو لیب اپنےش نکامتتقد اہر ےنا\nکےک تک کی ایک ات نز کے اجتزاء کے بارے می ںآ پکا بج کنا اور یک\nایک جا تک دلٰی۲ ل کا مطال بک نا قطمآنادرست اورنارواہوگا_\nیب یر ےکہ ایک عا مآ دئ یکا اہ رکے پا جا تا ہی اس وقت سے جب ووملہ\nان ین کی ھا نا ہیک وط ران شر تا ماھت اے۔\nپن یع کے مال 2آ ری لک سے متواتر مل رے ہیں اوررج نکوہرخش\nلے یدن کا منلہیرے۔ائ کے پارے می ںی مسلرا نک کسی عالم کے پا\nچان کی ضرورت من لآ ی ہے اود نہکوئی جانا ہے۔ دی مسائل ئیں اب لع مکی طرف\nرہوں یضر ورای وت لای ہوٹی سے ج بب ہم جیسے عائی لوگ ںکی وی مس\nمتتلہاومچا ہواڑی حالت میں دوصورتی کمن ہیں ایک فو کچھ خو رق ر7 ,ھ2\"\nکر بیٹھ جاتمیں اور ہماری اپ ینفل وٹہم میس جو با ت1 ۓ اسے 2د رین بج دکراس پپنل\nکر ن گلا اور دوس بی صورت زیر ےک عفرا تق رع وسنت کے ماہ ہیں اع سے\nرجو ںغکرسں اورانہوں نے اپٹی ھہارتء طول گرب اور خداداد یرت سے ق رن و\nعدیت می تو رکرنے کے بعد جونتی راخ کیا ے اس پراخ ا دک میں ہی صورت خودرائی\nکی سے اوردوسریی صور تاولقلی کہا جانا ے جوعین تقاض ا ےےل وفطرت کے مطا لق\nے۔\nاہر ش یع تک یحقیقات ےصرف نظ رکرتے ہو ے یک ایک مت ہکی ےق رہن\nدعدبیٹ یل نخورکرنے واہنے با ئ یش کی مثال ایی ہو یک ہکالل نچک برت دہ\nپا پوں یس بنلا ہو جا اود ماہ ربننن سے رجو کر ن ےلوٹھی اٹ یکس شا ن تھے ۔اور\nاس شک لکیائل ددیتلائ ش۷ر ےک ط بک متتفداوراکچھی اکٹ یکنزا ہیں مت و اک را ن کا مطالعہ\nشروع کردے او بچھراپنے حاصل مطالع ہکا 7 گم بفددانی ذات پرکرنے گے ص2\nےکا ول کو دای جک تکر نہیں او راگ رکوئی ننس واٹتی اس خوش یی می ہنا\nہد ماہ ری ننن سے رجو کیے ای راپنے یرہ اھ ران سکا علانع اپنے مطالعہ کے زور\nسےکرسکنا ہے نو ا حم تکی دوات نے تعیب نہیں ہوگیء الہ اسے اپ ےکغن و کا\nچھوڑ کی ہے اىی رح دین میس خودرال یآ د یکوگررای اورزندقہ کے فا ریس پ اک رآ کی",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "ان ین کی ھا نا ہیک وط ران شر تا ماھت اے۔",
+          "bbox": [
+            241,
+            535,
+            1331,
+            684
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 26,
+      "printed_page": "15",
+      "image": "pages/page-0026.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 84244,
+      "text_source": "hocr",
+      "text": "ہے۔ می وج ےک ہمارے سا نے تق ےگمراہ اوھ رفر تے ہو ان سب نے ایض\nکا آغازاسی خوورا اور زکتظلیرےگیا_“\nلیر کے بارے می مو لا نا مھ بین بٹا لوگ کی راۓے\nمشبورائل حدبیے ع لم ولا نام سان بٹالوی مرحوم اس خودرا کی اورت رک آتقلی رکا ات\nیں بیس کےتجریہ سے چ کو مہ بات معلوم ہ٭وقی ےک جولوک یھی کے\nسمخ مت انز ہو ےکا دوٹ یکر تۓ ہیں )او ریمشک یتفلید کے مارک من جات میں وہ\nآ خر اسلا مکوسلا مکر بے ہیں ۔کفروارط اد کے اسساب او بھی بکشرت موجود ہیر\nدیراروں کے ےکی لا کیلع ےکی کےساتھ تر کقلید بڑا پچھاریی سبب سے\nگرو ایل جر یت میں جو نیلم اک رعلم ہوک ترک مطل قتقلی کے دائی ہیں دو ان تا\nسے ڈر میں ا ںگمروہ کےعوا مآ زاداورخودختارہوجاتے ہیں '(ا شارت ایر\" جلنرا\nمہو ے۱۸۸۸ء)\n)٣(‏ میں سے بہ با بھی معلوم ہو یکہ ھا ٹیہ دی یکوایک ین ادا مک یتظلیردی\nکیوں ضروری ے؟ 20 لن وعد بی ٹکااسل فندر ماہ رہ وک دہ خو دع تا تتادلوت جگیا\nہووہ عائیفیں۔ بل خودمیچقدے ا سکسی دوسرے ماہرن نک یی تصرف پیلٹروری\nیں بل جائنرچھ یں ۔(گ ر1 کل کے ہم یی طا لا بلھموں کے بارے میس ب فی\nنکی ہو جا ےکدداردوجھکی رد سے م تہ ا ہنا ولغ کے پل اور جوخنس خود\nدرجراجتاد بر فائتز ضرہوال نے خوادلفٹ کی بح ری ہوں ددعائی ٹا سکوبہر\nحعالکسی تہ کےقو لکی طرف رجو عکرناپڑےگا۔ اب اگر دہ ایک یکن امام پراعختاد\nکر کے اس کے مسمائل پگ لک ےگا نے شا اس پر جوذ مدداری عائد ہوٹی سے اس نے\nاسے پوراکرد یا جن اگمرو سی ایک اما مکیتفلیدکی بچاۓ جس اما مکی جو بات پیندآ ئے\nگی اس ےقبو لک ےگا تو سوالی یہ ےکہاس کے پاش پندونا ہن کا معیارکیاہوگا؟ اگ رکہا\nجائ ۓےکہق ران وحدبیث ال کا معیار ہے اور یھ جس امام کےقو لکوق رن وعد بیٹ\nکے مطابتن با تا ہے ا یکوا تا کرت ہے نے اس نے در یقت ا پنیا مکومعیار ایا ہے۔ اس\nی ےک ہب میں گ ےک رووا ق رہن وحد بیشکاماہراورل لکن ق رن وحد بیت مت\nکی",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "لیر کے بارے می مو لا نا مھ بین بٹا لوگ کی راۓے",
+          "bbox": [
+            330,
+            438,
+            1241,
+            532
+          ]
+        },
+        {
+          "level": 2,
+          "text": "یں بیس کےتجریہ سے چ کو مہ بات معلوم ہ٭وقی ےک جولوک یھی کے",
+          "bbox": [
+            243,
+            718,
+            1194,
+            810
+          ]
+        },
+        {
+          "level": 2,
+          "text": ")٣(‏ میں سے بہ با بھی معلوم ہو یکہ ھا ٹیہ دی یکوایک ین ادا مک یتظلیردی",
+          "bbox": [
+            242,
+            1305,
+            1240,
+            1396
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 27,
+      "printed_page": "16",
+      "image": "pages/page-0027.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 91250,
+      "text_source": "hocr",
+      "text": "ےو ا ںوی اما مک یقلیدکی ضرورتت نہیں یخود یملق ہے او راکرد وق رن وحد بی\nکاماہرضہہونے کے پاوجودا ٹن ینفل و مکومعیار بنا جا سے بچلردوخودرال یک شکار ہے جوا\nکےدین کے لے ملک ہوکتی ے۔\n(۳) ببت سے اکا اولیا کا صعمول تھا کہ آ مہ کے اقوا لکوئ کرت اور\nہرمملہ یس ایی ےقو لکو اخقیارکرتے تے جس میں زیادہ سے زیادہ ایا نظ رآ ۓ شا\nایک امام کے نز دیک ایک چچ زضروری سے اور دوسرے کے نز دیک ضرورییکہیں تو وہ\nرات ضرودی وا لق ل ٹل چبراہوتے تےاسی رح خلا ایک امام کےنز دی ک ایک\nچ رو ے وردوسرے کےئزو کر وو یں نو ووحظرات راہت کےتول نل رنج\nہو اس سے ہی کرت تھے یل خداترس بندو ںکی شا ننھ یر اب تر کآقلی رکا\nمطلب یی کچھا جانا ےک جس اما مکا جو مل خواپن ٹس کے مطابقی ہے اس پک لکیا\n27 حیطان نے ا ےق رآ لن دح بی شک بیرد یکارنگ دیدیاے-\n()شاد وی ال محرث دبلوقفرماتے ہی ںکہ وی صدی سے پی ےی ین امام\nیتفلی رکا روان‌ ین بل تا بنا اکس نک سکومستلہدر یا ت۷ر نے رو ول\nوہس ی بھی عالم سے مملہ پو مھ لیا اوراس پگ لکرتا لان وی صدی کے بعرتن تعالیٰ\nشانہ نے ام تکو ای ارب کی اقتراء پر کرد یا اود ایک مین اما مک یتقلیرکو ازم مچھا\nجانے لگا اورائل زمانے ٹیل بچی خی کی با تھی اس لی ےکہ اب لوگوں میں دیات وی\nیآ ئ یھی اکر ایک ین اما مک یتقلیدکی پامندی نہ ہوئی نے ہٹس انی ند کے مسائل\nٹن ٹچ نکم ران پش لک یکرت اوردین ای عون بی نکردہ جا تا۔ بیس ائس خو درا یکا ایک بی\nعلا نج تھائکین کو ایک اہ رش ربعت کے کیا پش لکر ن ےکا پان دکیاجائے اوراس یکا نام\n(۵) ائل عحد یٹ حظرا تگا جاب سےکہا جاتا فآ ہو لی رک ای\nصدیوں بعد ہواہےءاس لیے دو دعت سے مگ رتفلیرکو برع تکہنا ا نکیعشی ہے۔ اس\nلی ےکمہاو لن ہلا ز مآ گ کان اٹل حد بیث ”رات کے سوا جن نک و جو دت عو میں صدری\nمی بھی یں تھا۔ بای پوری امت ھ بیگراہ ہوگینتوذ بارڈد۔ اور نیک ود ینظریہ ے جھ\nشیع نمر ہب تعفرات سا برک رام کے بارے میں جی ںکرتا سے اور وہ امسلام قیا مم ت تک\nکین آ ا اس لیے پور امت کا ایگ کی بج یگمرادی پتفق ہوا اٹل ہے۔\nا",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "()شاد وی ال محرث دبلوقفرماتے ہی ںکہ وی صدی سے پی ےی ین امام",
+          "bbox": [
+            242,
+            1141,
+            1240,
+            1226
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "raah-i-mohabbat-toc-011",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "مولانا محمد یوسف لدھیانوی شہید کا محاکمہ",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 28,
+      "printed_page": "17",
+      "image": "pages/page-0028.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 90322,
+      "text_source": "hocr",
+      "text": "ووسرے ٦‏ فضرت پل اور حا رام ٤با‏ نے می بھی رہ دفو ر تھا کہ\nوا فقف اورعا ھی لوگ ای علم سے مسا پو چتے اوران کےف کی برای طلب دی لنل\nکرت تے اوراس یکوتقلیدکہاجا تا سے موا ” تقلی کا لفظط اس وقت اگر چ استعا ل یں\nہوتا اگ رتقلیر ک ےج پرلوک اس وق تبھ یکم لکرتے تے۔س وآ پ ا لکا نام ا بکھی\nتقلیدن ری ءاقترا داتاغ رک مج _\nتیسرے فرت ض کرو اس وف تتفلی رکا روا جع یی تھا جب بھی ال سکو بزح ت نٹ کہا\nجاسکاتھا۔اس کرد ین وش رلعت پر چلنانفرنل سے اوریس اوہ بتاک ہو ںک یآ نج\nنمی ھی کے ا شربعت پر مل ےک یش کر ےگاو اھ یبھ یٹس دشیطان کےکر سے\nفو یں روسکنااس لے اف رخطرات کے دن پہ می ےکا ایک بی ذ رجہ ہے اوردہ ےکی\nایک ماہرش ریعت اما مکی یبردیی مع شی طور پر دریکھا جاے فے ال حد بیت جعقرا گی\nمعدورے چندمائل کےسواائل اہ رح شی نکی ھی پپبروٹ یکر تے ہیں ۔اس لی ےکوانیں\nٌ تقلیر کے لفظط سے اہکار ےگ رغیرشمحوری طور برا نکونھی اس چا 08۵2120\nکہ دی نکوئیمعفی ابییادنئیں بل نقولا تک نام سے او رمنقولات میں ہرلععد می ںآ نے\nدالےمھکواپے سے پیل طبقہ کیل قدم پر چلنالازم ہے۔ بای فطرتی یز ےجس\nکےافیرشریعت پل مکن یں\n(۹) ابی حد میٹ جظراتکا موم وینشاء نیشم ہندوستان ہے۔ چوکہ یہاں بسلے\nےت را انان ےن کات کو و رپ انی\nپر سکیس بلرانہوں نے حضرت امام ابوحنیدک یکس رشان می ںپھ یکوٹ یکس رن چو ڑھی۔\nاکر چرائل حدبی ٹک بہت سا ید طبقہ: خحوصآان کے اکا روبز رک بحضرت اما مکی بے\nاد یکوروانی ںیت گرا نکا نوع نام علم اور نما ماقم طیل بالید یٹ کےسعقی بھی حضرت\nاما مکی بےاد پیا وکستا یکر کو تا ے۔\nان حضرات کےا ط رز لکوخودان کمن میں تہ یت خطرنا کف تنا ہوں-\nینک حفرت ادا مکی لندری شا نکسلئ یکائی ےک محیدردالف خال اورشا وعپالھز یز\nمحرث دہلوق جیےے اک بران کے مقلدہوۓ ہیں اس لیے چن دخ اہم لوگو ںکیتقیر سے\nجحخرت اما مکی بلندی مرجبت میں نذکوئی فر نی س؟ یۓےگا۔ الہ تدسلف صا ین اور خاصان\nخداکی ابا تکر نے پر خداتھال یکا جووبال نازل ہو ارتا سے وو ا نع حقرا کیل خطارے\n۲",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "ووسرے ٦‏ فضرت پل اور حا رام ٤با‏ نے می بھی رہ دفو ر تھا کہ",
+          "bbox": [
+            240,
+            226,
+            1241,
+            310
+          ]
+        },
+        {
+          "level": 2,
+          "text": "نمی ھی کے ا شربعت پر مل ےک یش کر ےگاو اھ یبھ یٹس دشیطان کےکر سے",
+          "bbox": [
+            242,
+            789,
+            1331,
+            890
+          ]
+        },
+        {
+          "level": 2,
+          "text": "(۹) ابی حد میٹ جظراتکا موم وینشاء نیشم ہندوستان ہے۔ چوکہ یہاں بسلے",
+          "bbox": [
+            239,
+            1472,
+            1241,
+            1560
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 29,
+      "printed_page": "18",
+      "image": "pages/page-0029.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 78736,
+      "text_source": "hocr",
+      "text": "راہ بت ۲\nکی چزضرورے۔\nال حد میٹ حظرات کےنظیالکی اختا ف کا دوس اککتہ یہ ےکہ بر را تح\nاوفات شوقی اتٹمادٹیںش“اجناح امت“ ےکھی نے از جوجاتے نہیں ان سک دومٹا لا\nعو شکرتاہوں:\nاول: آ پکومعلوم ہ کک ہیں رکعت ت او کا دستورمسلمانوں میں حضر تج ڑ\nکےزہمانے سےآ ین تک چلا آر ہا ہے اود چاروں ام دری بھی اس پ فی ہی نین اٹل\nعد بی ”ظزات ال ںکو با نک بدعت کہددتنے ہیں اورااس مکل بیس ہیں ن ےجنس\nحفرا تکو ای ےکا نوں سے حطر تج کے بارے میس نا رواالنغا ا کے سنا ہے۔\nدوم: دوسرا مت تن طلاقی بافظہ واح کا سے شی اگ رکوگ یخس اپٹی مو یکوایک ہی\nمیلس میس تین طاا شی ےڈا نے تن ہی طا خیس شارہو ںگی۔ رخ کی حر تکھڑنے\nدا تھااو رتا سحا ہنا ان نے اف ےکوقیو لکیا۔ جج کسی صوا لن ا الیکا عل نیس جس\nنے ال فندے سے ا تا فکیا ہو سی نم ہب اتم ار یع ہکا ہے( جن میں انا قکومیںشاہ\nوی ال محرث دبلوقی کے ھوانے سے اجحناغ امم تکی علامت بتا گا ہوں ) لکن الل\nعد بی معظرات مڑکی جرأت سے ا مکی قین طلاقوں کے ایک ون ےکا فو کی د نے ہیں۔\nبے یہاں ان دوٹوں مسمائل یس ان کےخجات سے پن یں ۔ بللصرف یہنا چاہتا\nہو ںکہ یجفرات ان دوڈوں مسا میس اجماغع امت ےہ ٹکرشمیہوں کات ق دم پہ\nہیں اورحضرات غاغفا ۓ راشب کی پروی یکا جوم رسول اوند پگ نے ام تکودیاتھا\nاس کارشنان کے پا سے کپھو ٹکیا سے\nیس اس نصورکوسار یگمرا بیو ںکی ج با ہو ںک حا راخ ان عظاغ اور\nاکا بر امن نے فلاں متل پ ٹنیس مچھا اور خ کے پبجھز یادہ یڑ ھھےککھےلوگو ںکی رائے\nان اکا کے متا میس ز باد وع سے لعوذبالہ\n(اشتلا ف امت اورصرا یت مض )٣۵۲۲۷۸‏\nو اب صد لسن خان صاح بک راۓے\nو اب صد لی تن الع صاح ب کی راۓ علا مج اوسف لم دم و کی رک کے بحدمناس ببکتا\nہو ںک قتقددمقمد یکیلئےنشورائل حد بیث علا مہو اب صدگ تن خمان صاح بکا ایک اقتا بھی",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "حفرا تکو ای ےکا نوں سے حطر تج کے بارے میس نا رواالنغا ا کے سنا ہے۔",
+          "bbox": [
+            351,
+            812,
+            1334,
+            896
+          ]
+        },
+        {
+          "level": 2,
+          "text": "و اب صد لسن خان صاح بک راۓے",
+          "bbox": [
+            418,
+            2100,
+            1149,
+            2207
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 30,
+      "printed_page": "19",
+      "image": "pages/page-0030.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 90606,
+      "text_source": "hocr",
+      "text": "راہ بت ۲\nلکروں۔ چنا خاو اب صاحب موصوف ا یکاب”ابقاء المشن بالقاء المحن“ مئرے\nفرماتے ہیں:\n”ایک اسان خداکا یھ پمیر ےک میس فقطا جماععت ال سنت پیکوفرقہ ناجیہ جات\nہو تی ہوں پا شا فی ء گی ہوں پا ء یا ا ہرک ال حد بیثہیاایل لوک اورسی کے\nجن می ان یس حممان بیس رکتا اکر چجھوکو یہ بات معلوم ےکم ہرکردہ کے اندران\nجس سے ٹھج سال خلاف دا لبھی ہیں اوراتض موافن نصش ‏ لہس وی ان کے\nاورٹتح ضیف پا مردودد ہیں ۔ اس لی ےک عم اکٹ کو سے نہ اق لکوا ورام لف سے جوسل\nنت احادیٹ ٹیل تیوک ہ گیا ہے اس کےٹیں عفر ہیں جوکتاب ”جلب المنفعة“\nمی س کی گئے ہیں ۔ ات لف یع نعخا لف سن تک اکر نا انصا فکا خون بہانا ے-\nپاں جومقللدان کے بعد وضو ولی لکتاب وسنت کےفایدراۓ بحت پجامد ہیں\nا نکواعیبچھتا ہوں ما نگمراہ جن نیش جاتنا۔ نہان کے ینم ز پٹ نے سے ا کا رکرتا\nہولںءثمعاذ ایٹرا وکا آہوں-\nممائل وعیادات وموا ملا ت می اخ تا فات اب لعل ملف کی ہہوتا ہے ماٹی اباب\nبی ےک خطاء فی الاتتباد باخطائی اہم ہوئی ےج سکوعلاء پچاتت ہیں ۔ ال سے امیر\nکرتا ہو ںک اگ رقائل وفاعل اس خطا رکا ا ہے تقر می ںانکئصس خی رتحصب تھا اور دہ\nےتوب یبھی شبہمی ںگرفیارہوگیا فو وہ خطا ال سکی معاف ہوجاے او راگ جموداس خطاء یر\nعحدأبراونفاقتی خدااوررسول الل ھن کے ےل نہایت اند یش کا ےمل نی مسلمان\nراگی دخا ئن کیل بدت ای مال یکر نا پیش روری یں ہے“\n”نحن نحکم بالظواھر واللہ اعلم بالسرائر“\n( ہوا تفلیدکی شرچی یت ص۹ ھ کہ دارالعلو ]کرای )\nمندرجہ بالا چٹ سے یہ بات دانع ہوگئ یک مقلد بن اور رمقل دہ نکا الا فکقراورٹر کا\nاختلا فیس ہے۔ اگرا ںکوڈردئی اشتلا ف ہچوک ہرفر لی اپنے م قف پ رہام ر سے اور رات غیر\nمقلد بن اسلاف ام اورائمنجوئیا نکی شان می سگستا ٹیر نے سے اہی ز پان اون مکور ویش او رآ مہ\nلدب بر ش ریجت سازی اوران کے مقلرینی ہنٹر کا فقو کی ضا میں تو دونوں فرلقی دنا اور خرت\nٹیس سرفراز وکا مران اورانشاء ال ماجورہوںل گے۔ف رق نکو چا ےک عبادات کےنلف ط ریقو ںکوبفیاد\nاکر افتزاقی واخنظاربچھیاا نے کے ہججاۓ اصصل عبادت پر نجرد ی ںکیونکہ لگ رعبادات میں ا نکی روح",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "ممائل وعیادات وموا ملا ت می اخ تا فات اب لعل ملف کی ہہوتا ہے ماٹی اباب",
+          "bbox": [
+            243,
+            1224,
+            1245,
+            1310
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "raah-i-mohabbat-toc-012",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "نواب صدیق حسن خان صاحب کی رائے",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 31,
+      "printed_page": "20",
+      "image": "pages/page-0031.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 19082,
+      "text_source": "hocr",
+      "text": "رادبتے ۲\nہوگا-۔\nیں افراط وف پیاکر نے اور نو ء تشد داخقیا رک ن ےکی وجہ سے امت میں افتزای وا نشار\nپیلد اکر نے کا ذر لج ہول گے اورایک دوسرے پر الترام تر اش یکر نے غیبت ببنان جھوٹ ہو لے\nیی ےکنا نے جرائم او رکی روگنا ہوں میں بنا ہوں گے جن کا بہرحا لآ خرت مل جواب دیا\nہوگا-",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "پیلد اکر نے کا ذر لج ہول گے اورایک دوسرے پر الترام تر اش یکر نے غیبت ببنان جھوٹ ہو لے",
+          "bbox": [
+            151,
+            482,
+            1417,
+            556
+          ]
+        },
+        {
+          "level": 2,
+          "text": "یی ےکنا نے جرائم او رکی روگنا ہوں میں بنا ہوں گے جن کا بہرحا لآ خرت مل جواب دیا",
+          "bbox": [
+            151,
+            564,
+            1417,
+            639
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 32,
+      "printed_page": "21",
+      "image": "pages/page-0032.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 71502,
+      "text_source": "hocr",
+      "text": "راہگہت ۳٣‏\nدلو ہندکی بر یلو اختاا فات\nلت اتراخت\nمی٥‏ یر پاک وہند میں ابل سنت واہجماعت کے دو پڑے مرکا جرئرہبریں ہلان\nٹس ایک ع رص سےا ختلاف چلا آ ر پاے اوراس ا خلا فکوا یی بھ اتک رتک می می نکیا جاتا ے اور\nمغ جا نکر اس داش عوام کے سان لایا جانا ےک ہیک دوسرے پرنٹرک او رکف کے نتڑے\nاناد بے جاتے ہیں حا لان گر چند خی او رش دداغر اد لع نظ کر کےاس اختا فکولشورد مھا جائے\nقا تا کین نیس جقنا نما ہرکیاجاتا ہے۔ل بر وی حضرات کے تھا نکماجا تا ےکہدہ نی یکریم پیھک\n”الم الفیب“ مات ہیں اورپ پل کے مکوارلد تی کےعلم کے براب رتو رکرتے ہیں او رآپ\nیکو انسمان اور بشرنچیس مات حا لکیہ بر یلو یککع کر کےگنض جیداورتفق علاء ا سکیا اڈکارکرتے\nیں۔\nپروی اکا بر کے ع اتد\nبر یی اکا رکا عقیدو موا نا پش کر شاہ صاحب؟ جوکہ بر بل یکت کر کے متتتداورممتند الم\nانے جات ہیں اورک یع یتزایوں کے مصنف ہیں ا نکی عبار ڈیل یناف لکی جائی ہیں جس سے\nنو لی معلوم ہو جات ۓےگاکہ ووکھی ان تی عمقائند سے برّ تکا اظہارکرتے ہیں ۔مولا ناپ یی اضیاء\nتنم سککھت ہیں:\n”ہا را حقید و ےک ہا تھالی نے اپ صفی مل ےلب منورکوعلو خیب سے\nیرف مادیا لیکن تضور ےپ علم نہ الہ تھالی ےی مکی رع ذاقی ےن غیرقناہی۔\nدض عطاے ای سے اورالل تھا کےی وط نکی کےساتھا سیلدت ڈردادر\nصحعراءقطرہ اور در اک یچھ نہیں لین علوم خی کے مقابلمہ میں وہ بھرذخار سے جج سکی\nگہرا یکوکوئی خحوا سآ جع تک نہ پا کا اورشھس کےکمناروم ککوکی شناد رآ نج تک ن ہے\nرات\n(فیرخیءالترآن جابض٠۰٣)‏",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "دلو ہندکی بر یلو اختاا فات",
+          "bbox": [
+            481,
+            255,
+            1090,
+            370
+          ]
+        },
+        {
+          "level": 1,
+          "text": "لت اتراخت",
+          "bbox": [
+            545,
+            413,
+            1027,
+            533
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "raah-i-mohabbat-toc-013",
+          "level": 1,
+          "type": "chapter",
+          "title_urdu": "دیوبندی بریلوی اختلافات کی نوعیت اور راہِ محبت",
+          "title_english": ""
+        },
+        {
+          "id": "raah-i-mohabbat-toc-014",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "بریلوی اکابر کے عقائد",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 33,
+      "printed_page": "22",
+      "image": "pages/page-0033.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 60972,
+      "text_source": "hocr",
+      "text": "راہ بت ۳۴۳\nخی کریم ہألل دی بش ریت ک تح کت ہی ںکہ:\nفان میں کی میکس حور مو فرع ےعلق نا زور\nأيلدکی بشربی تک مطللق کا رفلط :سرت پافالد ے۔'\n(تضی رضیاءالترآن جح۳ص۵۹)\nاس کے بعد پبرصاحب مصوف نے انس پہ بج کیا ےک ہآ یا ن یکر خ کی ذات مبارک\nکیلع لفط بش رکا استعا لکرن جا نز ہے باییس چنا جرد وفرماتے ہیں:\n”چہاںسءاد بکا پپپلولکتا ہوواں سو اد بکی وج سے ا سکااستعمال جات یں\nاتد جہاں اظہارکال ہولینی بشرجی اأضل الفلوق ہے و وہاں بشرکہنا می لیم ونکرمم\nیہ لی\nبی وگی ملک کے بائی علا مہا حر رضاخمان پر یلوگ یتور شی کی بشرجیت کے بارے می اپ\nملخو ات میں فر ماتے ہیں :\nتہارادین ہے 'اشصد ان محمدا عبدہ ورسو لہ عبدہپپیلیفرمایااور\n”سو لہ “'بحدکوءکہ(آپ مپپنگھکو) عبد کے در ہے سے ٹ بڑھانا۔“\n(میخوا ت موا نا ار رضا نان پر بی ء×صہ\nارم\nٹ کرای ص۴۳ ب ول تق لمات شا:اجررضاخان“'كص۵٣)‏\nانی ملخوطیات می علامہصاحب ٹب یکریم تللله ےلم خیب کے متلہ کے بارے میں فر ماتے\nجیںا:\n”نم ال سنت وا لماح تکا مت لیم غیب یں بیعقید ہک ارڈ تھی نے حضور\nیدک فی ب عنا یتفم“\n(مفو یا تحص او ل ش۳۴ نکوالہ\nہابتض٦ش٢٣٤)‏\nٹھوڑاآ گے ہچ لکرفر مات ہیں:\nنمی نے اپٹ یکا ہوں میں فص حکردی ےک اگ رام اولشین و خ رین کا سکم کیا\nجانۓ نذا لکن ای و کرت ین وق ین فک نے لوان\n“\nو کٹرروں ین ےد",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "”سو لہ “'بحدکوءکہ(آپ مپپنگھکو) عبد کے در ہے سے ٹ بڑھانا۔“",
+          "bbox": [
+            455,
+            1226,
+            1331,
+            1305
+          ]
+        },
+        {
+          "level": 2,
+          "text": "”نم ال سنت وا لماح تکا مت لیم غیب یں بیعقید ہک ارڈ تھی نے حضور",
+          "bbox": [
+            241,
+            1728,
+            1241,
+            1806
+          ]
+        },
+        {
+          "level": 2,
+          "text": "نمی نے اپٹ یکا ہوں میں فص حکردی ےک اگ رام اولشین و خ رین کا سکم کیا",
+          "bbox": [
+            243,
+            2142,
+            1241,
+            2222
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 34,
+      "printed_page": "۲۳",
+      "image": "pages/page-0034.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 75846,
+      "text_source": "hocr",
+      "text": "راہکہت \"۳\n(ملفو ات حصہ او لیفک ۳۵ء ءکوال .سا بقہ )\nپر یوک یکپ کے ان دو یز رگوں کے علادہ اس مسلک کے دی کی اکا جن نے ان مسائل میں\nای مکی تص ریا تکی ہیں۔ جن می مو نالیم الد بن مرا دآ دی +مولا نا مر ام دیلی صاحب :مو انا\nالواسنات :شم اتمرشاہ صاحب۔مفقی امھ بار صاحب اور پر تزہ شاہ صاحب جیے نا مور تعقرات شال\n( تقبلا تکیلئ ملا ضف رما بے ”تلیمات شاہاحرضا نان پر بلوگیمطبو کت نز ہء لا ہوراور\n”فا وی اعلی حر“ مطبوص پاک اکیڈ یی کجلرزآ رام با کرابت )\nان تر جات سے اتا معلوم ہواکہ پر بلوئی عفرا بھی نب یکرمم پگ کی بشرییت کے\nخال یں۔\nاکا رد لو بنر کے عنقا مد\nدوسربی طرف پر یلوب یکو بک کی طرف سے اک برعلماۓ د لہ بند پر بالنزامات لگاۓ جاتے\nہی ںکہ پیلک ددودشریف کےخالف ہیں اورپ کی رت رت کے تک نے\nہیں (نتوزپاش) می کریم ‏ لگ کی شان می ںمگمتاخیا ںکرتے ہیں اورگتتاغ رسولی نافر\nہوڑے۔\nعالاکمہ بی را پھوٹ اور بد بن مخالطہ ے۔ بک ک ےک کاردا بندکا مولودوطیرہ چنرم انل\nمی پر یادیوں کے سات وا ختلافر پا ےبجان دہ نیک ریم پیل کے جج عاش اورآپ ا\nری عب تکرنے وانے ہیں چناغیہ ب یکرم ‏ ال کے تلق اکا بر دلدبند کے ارشادات اوری٠‏ لکو\nاک مر\n”المھند علی المفند“ نائیارسالہج چندسوالا ت اوران کے جوابات مل سےاورمولانا\nخٹبل احسار ور ےت رف مایا اوریٹس پردارالعلوم دیون کے رر اول رت مول ناممو صن\nصا حم رت مو نا ملق عزب: لقن صاحب اورتحخرت مو نا اشر ٦ی‏ تھا فو بی و مر جیسے اکا برعلماء\nدلو بن کے دمتزی ارتا دا بھی موجود ہیں ۔گو یا یکتاب دیو بندگ یکن بک رک نماد ءکتاب سے ذیل\nمی اس میں سے چندا قتاسا تال سیے جات ہیں :\n”کاب رین دیو یندے جب مر الف یکر لی زیارت کش تحلق و\nاننہوں نے جواب میں فرمایا:\nیا\n3",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "اکا رد لو بنر کے عنقا مد",
+          "bbox": [
+            592,
+            1027,
+            976,
+            1113
+          ]
+        },
+        {
+          "level": 2,
+          "text": "خٹبل احسار ور ےت رف مایا اوریٹس پردارالعلوم دیون کے رر اول رت مول ناممو صن",
+          "bbox": [
+            152,
+            1880,
+            1420,
+            1976
+          ]
+        },
+        {
+          "level": 2,
+          "text": "”کاب رین دیو یندے جب مر الف یکر لی زیارت کش تحلق و",
+          "bbox": [
+            355,
+            2225,
+            1240,
+            2304
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "raah-i-mohabbat-toc-015",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "اکابرِ دیوبند کے عقائد",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 35,
+      "printed_page": null,
+      "image": "pages/page-0035.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 83262,
+      "text_source": "hocr",
+      "text": "ارت مر لا سے ین تقر رن لے\n(ماری چا نآپ یلق پان )ای درجہکی قریت اور نہ یت ٹذ اب اورسب بتصول\nدرجات ہے بلرواجب سے گوشحدرحال اور بل جائن ومالل سےلحییب ہواورسٹ کے\nوثتآ پک ذ ہار تک نی تکرے اورساتھ یں مسچ وی اوردترمتقامات وزیار تگاہ\nپا مت کک یھی نی تکرے پھر جب وہاں حاضرہوگا فو مس نیو یک بھی زیارت حاصل\nپا ین وت اع وا ات ات حا نم زیاردے۔'“\n(الھ نر ۲۸کت ید لاہور)\nای کر ایک اورمقام پفرماتے ہیں:\n”دو حصز ین جو جناب رسولل اوڈ کی یلد علیہ مم کے اعضا مار کس سے\nہو ےکی الاطلا ق انل ہے۔ ہا لت کک ہکعبہ او عو وکری ےکی ال ری\nچنانفقہاءنے ا کی تر فرماکی ے۔“\nجب ان سے دگرب یکریم چ کے بیان کے تحلق و چھا کیا نکیا تم اس\nکے قائل کہ جناب رسول الد یل کا ذکر ولادت شرما شے سیعرمرام سے یااور\nچچجھ؟ ذانوں نے جواب میں ف بای کہ\n”ھا شاک ہم نک یاکوئی بھی مسلرمان الیبا نجیسکآ فحضرت پل کی ولادت\nران کا زگ بلل] پ کی تن کے پ چیا کی سواری کےگمدر سے\nکے پشاب کے کر وکٹھ یع وبرعت سیعد جاترام سیے دہ جملرعالما تج نکورسول\nالد جنگ سے ذراسا بھی علاقہ ہے۔۔ا نکا ذکم ہمارے نز ویک تہایت پہند یرہ اور\n7 ور ےکا خجب ےخواہ ذکر ولا دت شر پنہ ہو اآ پ ک2 ے ول وبراڑ\nپشست وبرناست اور بیداری وخوا بکا جزکرہ ہو یما کہ ہمارے رسال ہن این\nقاط“ میں متورو ہل بصراحت وھ کرت 7 کےفڑوی ہیں مصطور ے_\nچنا خی شا دش اسحاقی صاح بد ہلدئی مہا جرگی کے شاگردمولا نا ای محرت مہار ور\nکا فےبی ع لی می تر جج کر کے ہعرنف لکرتے ہیں اکس بک یت مرا ت کا وم بین\nجائے۔ ولا نا ےی نے سوا لکیاتھاکیڑ لس میلا دش ری فک\" سط بنقہ سے جائتے\nاورکس ط ریگ ے نا جات ؟“ فو مولانا نے ائ کا ىہ جوا بککھ اک سینا رسول الد\nپل کی ولادتش رکا کچھ روایات ے ان اوقات مُل جو عادات واچ رے\n۲۳",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "پا ین وت اع وا ات ات حا نم زیاردے۔'“",
+          "bbox": [
+            368,
+            634,
+            1330,
+            724
+          ]
+        },
+        {
+          "level": 2,
+          "text": "”ھا شاک ہم نک یاکوئی بھی مسلرمان الیبا نجیسکآ فحضرت پل کی ولادت",
+          "bbox": [
+            242,
+            1388,
+            1240,
+            1476
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 36,
+      "printed_page": null,
+      "image": "pages/page-0036.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 86186,
+      "text_source": "hocr",
+      "text": "خمالی بہول ا نکیفیات سے چوصھا برک راغ اوران ابل قرو نکش ےط ریہ سےخلاف نہ\nنہوںنجن کے خی رہون ےکی شہادت نطرت ھ خی نے دی سےالن عقیروں سے جھ\nشرک وبدعت کے مو ہم نہ ہوں ا نآ داب کے سا تھ جوسھا گی اس سیرت کے خالف\nشر ہموں جوفحضرت یہ کے ارشاد ما انا عليه واصحابی “کی 'صداتی ے۔ان\nماس میں جومککرات شر عیہ سے خالی ہوں سبب روہ رکت سے بش بل صدق خیت اور\nاخلائص اوراسقیرود تکیاجا کہ ریگ یشملہ درا ذکا رصن کے ذکریسن ہے بی\nوقت کے سما تج فصو سکھیں نیں جب الما ہہوگا قےجہارےعلم می سکوئی مسلما نبھی اس\nکے نا جا ئتز ا برعت ہو ن ےکامحھ یں دےگا۔ اس سے معلوم ہوگ اک ہم ولا دت شر ینہ\nکے مک رکیں پکا ودای اتپ نز امور کے منگر ہیں جواس کے ساتگل گے ہیں ۔چلی نا کہ\nہٹروتان یں مولودکی جلہوں میں پ نے خودد یکا ے ےک دا ہبیا تم وضو روایات\nبیان ہوکی ہیں مردوں عو رتو کا اشتلاط ہوتا سے جچراغوں کے روش نکر نے اوردوسریی\n1 رائکنٹوں می ںفضول خر ری ہولی سے اور سپا سکوواج بب ےکر جوشامل نہ ہوں انس پہ\nمن وگ رہوٹی سے اس کے علادہ ای وت شرعیہ ہیں جن سے شا یدب یکوگ یجس\nمیا لی ہو بیں اگ گنلک مولود من را سے نمالی ہو عا شاک ہم یو ںکہی ںکہ ذکر\nولادتش مر پٹہناچا نز اور برعت ےاورا ےق لضف کاکسی ملا نکی طر فکیو ںکر\nمان ہوسکتا ے؟ بی ہم پر مہ نان مجمو نے میددجالو ںکا اف اء ہے خداا نکورسوا\nلو 000ف\n(امہنر )٦٠٦۵۸‏\n(۴) جب ان ےنوس پالاشخائص جنس کے تلق و چھاگ یا کیا وفات کے بعد\nرسول الد پلک قوسل لونا دھائوں میس جات سے بانڑیں؟ تمہارے مز یک سلف\nسافن لچ اتب صقن اورشہداءواولیاءاللکا ذس لبھی جائز سے یا نا جائمز؟ فو جواب\nفریا:\nزیت خی انا رت نا سک کت اون می امیاء و صاء واولیاء\nوشہداء وص لی نک نل جات ےا نکیا حیات ٹیل یا بعد وفات ۔ باب طورکہ کے پا الد\nمیس بوسیلہفلاں مز رک کے تچ سے دا کی قجو لیت اورحاجت برارگی چا تا ہوں یا اس جیے\nمات کییء چناغ ا سک تر پر ائی ہے ہار ےشن مولانا شاو اسحاقی دہلو یٹم\n۳",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "لو 000ف",
+          "bbox": [
+            591,
+            1553,
+            1145,
+            1639
+          ]
+        },
+        {
+          "level": 2,
+          "text": "زیت خی انا رت نا سک کت اون می امیاء و صاء واولیاء",
+          "bbox": [
+            241,
+            2053,
+            1241,
+            2136
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 37,
+      "printed_page": null,
+      "image": "pages/page-0037.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 83334,
+      "text_source": "hocr",
+      "text": "راہ بت ۲٢‏\nای نے پلرمول نا رشیداحکشگو تی نے بھی اپنے ق کی میس ا سکو بین فرمایا ہے۔ جو چیا\nہوا کل لوکوں کے نتھوں میں موجود سے اور یلہا لک می جلد کے ف۹۳ پ جرکور\nہے کا اہ دک لے\n(امہی ر(ص۰۳٣٣۳)‏\nاع بات 1 بل سےمتحلق بج گی تق ا سکیتفصبیل میں جواب\nول دیا:\nعایچہد ےن ز دک ادرہمارے مشا رح کےئز دی ک حر تں مجر مگ ا نات مارک\nیس زندہ ہیں او رآ پکی حیات دنا کیک سے بلا ملف ہہونے کے اور بی جیا ٹنوی\nےآ حضرت یل اورتمام اخمیا شیہم السلام اورشہداء کے ساخعہ بر زی یں جو حاضصل\nہے تما مسلمانو ںکو بل رس بآ دمیو لکو۔ چنا خی علام ہگ نے اپنے سال ” اسساء\nالاذ کیا سحیوة الانبیاء“ می بل عککھاہے چنامفرماتے ہی ںکعلا نی الد بی\nکی نےفر مایا ےکایاء وشہداءکی قب رج حیات ای سے جیسےد نیا ھی اور موی کاابنی\nتی رٹیل نماز بڑھنا ا سکی دشحل ےکیونک نماز زند شض مکو چا تی ہے ا لی ای سے\nخابت ہہ وا لحضرت ‏ ر کی حیات د نیدی سے اوراس مع یکو برزفیبھی ےک عالم\nبرغ میس حاصمل ہے اور ہا رے کچ مولا نا حر قاحم صاحب قر سر ہکا اس نٹ یش\nایک تل رسا بھی ہے نہایت د٘ اورانو ھےطرزکا یکل جو ہوک رلوکوں میں\nشا ہو چچکا ہے ا کا نام 1ب حیات'ے۔\n)۳۳٣۰٣٣۷۴۷صرہم(‎\nمندرجہ پالاسماری عپارقں چم نے ”ال مھند علی المفند“ تےأُ لکی ہیں جو کانملا دوبند\nکے عقا مد دافکارکی ت جما نکاب ہے۔ ا کو پڑ ھک رو ےک میا دہ اکا برد یو بند ہیں جن کے بارے\nیں سا دولوں مسلمانو ںکویٹڑکایا جا تا ہے۔ان پررسول کچھ\" کےکتتاغ ون ےکافق کی لگاا جا تا سے\nورای ںکافرقراردیاجاتا ہے اور ہیا ہند صرف اکا برد لو ند کے عق مدکی تر جما نکتنا بجی بلہان کے\nدش یآ خ تک علاء دیو بن کے ودی عق نداورنظریات میں جوالمہند یس پرکود ہیں چنا ماس رسالریٹش\nسس رمفتی عبدالشکورت نر نے بںحداضانے سے ہیں او رآ کک جو اکا برعاماعد لیو ہندرمو ود ہیں ان سب\nکے جا اورتا ات عاص لکی ہیں ۔ بچلرائس رسالکو شا کیا ان یں سے چن دش پو جار کے :ا مککیے\n٦5\nجات ہیں:",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "اع بات 1 بل سےمتحلق بج گی تق ا سکیتفصبیل میں جواب",
+          "bbox": [
+            243,
+            555,
+            1172,
+            641
+          ]
+        },
+        {
+          "level": 2,
+          "text": "عایچہد ےن ز دک ادرہمارے مشا رح کےئز دی ک حر تں مجر مگ ا نات مارک",
+          "bbox": [
+            242,
+            724,
+            1241,
+            809
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 38,
+      "printed_page": null,
+      "image": "pages/page-0038.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 104444,
+      "text_source": "hocr",
+      "text": "راگہت ۳۸\nحقرت مولان تا ری شجر ین صاح بضم وارالعلوم دی ند حضرت مولانا مفتی م ضف صاحبء\nرت علا رج لیس ہنوریی :منرت مولا ناش ان افانی صاحب ححضرت موا نامضت یم شا صاحب٠‏\nحضرت موا نا منقیگمو صا حب :رت مولا نا خ صا حب جالن دع بی ش لیر یٹ حخرت ول نکد\nصاحب :حر تمفقی رشیدا مر صاحب مدرعیا و رت تی عبدامتتارصاحب دامت برکاآھم حقرت\nمولانا سرفراز صاحب دامت برکاکم ؛ حطر مولانا عبرالکریم صاحب دامت برکاکم ؛ حر مولانا\nعمبدالک ریم صاحب دامت ب رکا العالیکلا کی دخیرہ-\nرد کے تحلی جب میمعلوم ہوگ اہی ملک دلو نکی ت جمانع اذ اب پر بو یک ککرے\nتلق رک دا نے عل اوران کے بافدضظرات ے ورخواست ےک امو سے جوا از\nکے ساتداو قش لکیاےءاسے اخور یمیس بلہ ہو کلذ پور یکناب (الھوند ) جوکتہمدشباردوپااراور\nادارہ اسلامیات (ا ور سے تباب پ لق سے ٹھنڑے ول کے کن اور پچھرول 7 ات رک کر\nانصاف ے بتا تی سک کیا داش یج دی پنلڈڑے وابست: علاء ٹ یکر مم ین کےکستزاغ میں ماد ہآپ\nمل نے نے رک وا لا پ کے جاں شارلوک ہیں ۔ بچھرا نکی مصب تصرف ز بای ینیل بللدہ\nیکرمم نکی دل دجان سے گی اتبا ںعچھ کرنے والے ہیں اورپ صرف اس رسانے ری اکنقاء\nریس پل حر موا نا مفق م شف صاح بک تی ر” موارف الق رن“ محظرت موڑا نا اشر فی\nتوق صاح بکارسال زادا سی“ او رش رز حعلل یی گھلرنا خر ز/ا صاح بکارسال”ننال\nدرودش ای ویر ہکا بھی مطال کر میں نذ معلوم ہوجا ت ےگ کہ واٹتی بی لوک ہیں جن یکریم پل کی\nعبت میں فا ہو ے ہیں ادرآپ نپلٹکی بی اتا عکرنے دالے ہیں باقی ر ہے د ولیک جو نی اکرمم\nینگ یشان ی سکنتاخیا ںکرت ہیں اور نکی ز ان و مرلکمات ےکٹلایپچاتی میں سوان ےک اماء\nدلو بنلد بکی ہیں اوراپی برا تکا اظہارکرتے ہیں۔ بلک شس جات میس دہ نچ یکرم خی کی بےاد یکا\nشان یھ ینس کرت میں ود ےکی ت روک د نے یں اوزاک رڈ رر کےا ون٠‏ یکن ےپلا یی جک و تے\nہیں چناخینمودہ کےطور بر حضرت موم نارشیداح رکوہ یکا صرف ای فیا لکیاجاتاے :\nسوال :شع جواپنے اشعارسآ نحضرت چاپللگ کےنم باب ت1 خوب نرک فقنہ\nعرب باندحے ہیں ا ایام ہے؟\nجواب: ہیا لفاطاقیہ ہو لے والا اکر سی قیقیہ معالی اہر ہخودم ایس رکتا بج\nمی موازیمقصود لیا ےتا ہم اببہا مگتا تی داپات داذ یت ذات پا کت تعالٰ خّانداور\nجنابرسول الد کل سے ال یجس بی سبب ےکرین تھی نے اف2 راع“ ہو لے",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "raah-i-mohabbat-toc-016",
+          "level": 1,
+          "type": "chapter",
+          "title_urdu": "مسئلہ حیات النبی ﷺ و سماعِ موتیٰ، اختلافات کی نوعیت اور ان میں راہِ محبت",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 39,
+      "printed_page": null,
+      "image": "pages/page-0039.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 81556,
+      "text_source": "hocr",
+      "text": "سےصھاے کو فر مایا انظ رن“ کا لف عمش کر نا ارشا دکیا حا لائکیفقصودصحا یڑ کوسعنی ہرگز\nنہ ےج )بودمراو لیت تھگرذر ا شوتی کہودکا اوریموكھم اذ یت وگمتا ھی جناب رسال تکا\nالام موا:\n”لاتقولوا راعنا وقولوا انظرنا“\nلی پا حراتصحا بر کا پپارکر بولن جس شریف؟ فحضرت غپللگ یس ہرگز او\nاز بیت وکتتا تی معاذ اللر شتھا پگ تصب عادت وع تار چوئلہ اذیتدےاد ی ان\nوالاکااس می یہام تما نگم ہوا:\n”یا ایھا الذین امنوا لا ترفعوا اصواتکم فوق صوت النبی ولا\nتجھروا لە بالقول کجھر بعضکم لبعض ان تحبط اعمالکم وانتم لا\nتشعرون“\nکیاصا عم ہےک گر جیتہارا فص گت یی گرا ال ےےتہارے اعمال\nجط ہو جا میں کے اورقمکونرٹھی زہہوگی اورایباایعدیٹ مل کنی بکنیة ابی\nالقاسےم“ ایرپ یہ کوابوالقاس مکہ کر پکارنا)آ پکا جات شریف مات\nہی ۔ بوجراذیت ذاتسرورعا لم حللگ کےککو یکس یکواگکر پکارےگان ہآ پ یک\nک کچھ وکواراد ہکرت ہے الات نر مانمیں کے انس راذیت ول پیا ہیں\nکرت تھا اورائن مار نے ردای تک اک اشتث بن کہ سکیل یا ےو انبوں نے عش\nکیاکہ یارسول اللہ نکیا پ ہم یں ےکوی اور ین والغی ب عندا تھا لی بای\nوبڑگ یکر سب عرب ازق ریشم اکندہ ہنا ایل ہیں نے آپ نے فرمای کہ وارکی مو ںکو\nبت زناممت لگا اور ہار ےنس بک ای ہمارے باپوں سے مت کر ؟م اولا ور ہیں۔\nدیھواس لفظ بیس فتطا یہام بمی رکوس تر رآپ ناف یکر کےٹیفر ایا اورلا مکااد ب گن\nکیاکی براخش کت یکن خر ماپااورنس ٹکٹ کی اجازت دک دہ ظا ہرخت لوط سے کو\nمصعنی یک ہیں الیاصسل ان الفاظا مھ شسکستا ھی اوراذ یت ظاہرہ سے لیس ان الا کا بناکفر\nہوگا۔\nراعنا ت۔آہو لہ انظر نکپو(نوٹ ) راعنا کے ددسی ہو کت ہیں ایک نو برک ”ھاری\nرف نجرد دوسرے اے جمارے جوا کے چک منانقین ینہ اس طرں کادوطظڑ\nمی لف کک رمراد رواپ لیے تے اس لیے ان الفا ڈنف اکر انظرنا سن ےکا عم د امیا\n۲",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "کیاصا عم ہےک گر جیتہارا فص گت یی گرا ال ےےتہارے اعمال",
+          "bbox": [
+            242,
+            1054,
+            1245,
+            1143
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 40,
+      "printed_page": null,
+      "image": "pages/page-0040.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 88720,
+      "text_source": "hocr",
+      "text": "راہ بت مم\nنس کے ایک ینعی ہیں ہما ری طرف دبھتے۔\nاےابمان وا لو !ا یآ وازکون یک یآ داز پرمت بلندکرواور ہآ پ کے سا ےا بے\nزور سے بولو یت 1 ہیں بی زور سے پا جن کر تے ۔ الیماش ہوک تہارے اعمال بر باد\nہو جا میں اور مکوش بھی نہ ہو (ال یقاس مکنیت رکھنا می رلٹس خجبیت ہوگیا می رادل پھر\nبناگیا) یش ا عم کےککرا تکذ رک ےککعن وا نےکوشدت سے کنا جا ہے اورمقر ور ہو\nاکر باز ہآ ےش لکن چا ےکہموذی وکستا شان جنا بکبریا تی اور اس کے\nرسول پک سے وادل تھی انلم ۔\nبے کرک جولوک اولدتھالی اوراس کے رسو لکواذیت د نے ہیں اتی ان پہ\nدمیاوآخرت میں حتف ما نا ے اوراا نکیلے ابا تآ می زع اب تیارکررکھا ے ۔شفاء\nمج کہا ےک دوسری وج بر ےکہقائل نے جب تضور مال کے تلق ف مایا اوران کا\nارادوگا لی اونننی نا لن کا نہہواورتہا کا رہ متصدہ ون اس نے نیکریم نل کے\nپارے می سک رکف رکہا لحنتگالی یا آپ مال کوٹلانے بای ایی نکی طر فآپ\nلی ضس تکرنے سے جو1 پ الگ از نہہو بااس چچ کیک یکر کے جوا سکیل\nواجب ہویٹس سے چیک ریم ای اننس ہو یہاں کم کک کوکی سفاہ تک قول یاکوئی\nشیج کا مکرے اورپ لگ کے بارے ٹیل ای کش مکی گاکی دے اور اگ اہ کی\nحعاات دلل سے ظا ہر کہ ال نآ پک برائ یکا فص دی نکیا اور تگال یکا قصدکیا پان\nجہاات نے ا کو اکسا یا اس بات پر جواس ن کہا اونگ د لی سے پا نشیس یا داب\nکا لیا ام رک می اورز با نکوابو ٹیش رک میس با بی رس پےبجد کے سے یا کلام بیس\nبے پاکی سذ اس وج کاحھماول در کاجم ہے بلا تر دد-\n\"000و\"\nان تما تص رجات کے بحدا ببھی جولوک دیو بندیی علاءپررسول الد پاپ کےگتتاخغ ہون ےکا\nفقِیی لگاتے ہیں دہ بلاشیہ بہت ہڈا مکرتے ہیں جھاریی درخواست ےک بر بلوکی حفرات اکا برعلاء\nدیو ندرک تلق بگمالی میس منلا نہ ہوں اورتہبی ا نکی برا تکوخلططانداز یش مین کی اکر میں۔اسی طرح\nبر یلوب یک کر کےپج علاء نھ یک رم کی بشربیتکاالکارکر تے ہیں یادہ یکر می ہکوخداکا\nدج دپے ہیں تو اے الرامات لگا نا ان کے سا تھکھی بہت زیادی اورحلم ہے ۔کیوکہ جب ان کے جید",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "بے پاکی سذ اس وج کاحھماول در کاجم ہے بلا تر دد-",
+          "bbox": [
+            464,
+            1720,
+            1197,
+            1810
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 41,
+      "printed_page": null,
+      "image": "pages/page-0041.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 44984,
+      "text_source": "hocr",
+      "text": "راہ بت ٢‏\nعلماء نچ یک ریم 000م ری یل کے گی اور ذ اتی وی رہ جی| معقا مد\nفاسدہ سے اپنی بر تکا اظھارکرتے ہیں فو بل رکیا وج ےکہان بھی دی الفزام لگا یا جا ینس سے وہ\nبرا تکرتے ہیں۔\nخلاصہ یر ےکہ بر یادوں اوردی بن یوں کے درمیان فک بای اورلی مسا ل کا اختلاف ضرور\nسے مگ ردان میں اییے ا خلا ات ہیں جن میں بظاہرخزا لغش معلوم ہوا ےن ان خمام اخ فا تکو\nایک دوسرے کے ساتح و شست وبرغاست کے ڈر یج ورگ یع مکیا جاسکتا ےکبونکہ جب خووساخند\nنفرقی ںکیخجے ہدجاس ےکی ایک دسرے کے سات نکیل جول بے ت ےکا ارد خیال ہوک اور ایک\nدوسرے سے استطفادہکیاجا ‏ گا انا الیل مسا لبھی خود ہن داغمام ونیم آ3۳۵ئئئ2) 2ھ\nپچ ھی اگ ر بد اتتاف بای ر ہیا ذاسی صورت میں ہرذ ا یئن کے مطال نم لکرنے کے پاوجود\nایک دوسر ےکا ات رامک ےکا جی کشا فی بن فی ء لی ہبی رات کے بابھی اتا ات کے پاوچود\nایک دوسر ےکیچنظی وکری مکرتے ہیں اورایک دوسرے کے یناز یڑ حتے ہیں۔",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 42,
+      "printed_page": null,
+      "image": "pages/page-0042.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 87832,
+      "text_source": "hocr",
+      "text": "راہ بت ا\nمسملحیات ا 7 چیہ وسا رم زٹی\nاتا فا کیل وحیت اوران ٹیل راد حبت\nاکا برد لو بنداورمسلک دلو ہندکی طرف اخما بکرنے وا لےمعظرات میں سے پان رات ا لے\nبھی ہیں جنہوں ن ےت مسائل ونظریات میس اک بر دلو بند کے مسلک سے ہہ ٹک رتفرداخقیارکیا ہوا\nے۔ بللہا کا رٹل اور اسلو ب یر ہی عام دبو دی رات ناف ہسے۔ ب رات اشاعد\nالتوحیدوالت“' کے نام سےمشجور ہیں ۔ ملا اکا برعلا ایند ٹیکریم نل کیلن ےترم بارک میں برزٹی\nحیات کے ساتق سمالی حیات کےبھی فظائل ہیں ۔ مہ لوک صرف برزقی حیات (جوکہ ہرانساا نکوقیر\nحاصمل ہہولی ہے کے قائل ہیں او سان حیات کےسکرہیں۔\nار ظطاہرز ع6 عبدالو با ب نچ رق اور ان کین نز حافظ این تیاور ُہورائل\nالن* وا ہماع ت کا برخیالی ےکہن یکریم پیل کی تمارک کے دی صلو وسلام پڑ ھا جا ےت\nآے نل ا سکو سلتے ہیں مان ””اشاعت الو حید والسنة“ گی اکریت ا کا مارک رن\nے۔\nخر اس طرح کے چنداورنظ بای ادرفروی اختلافات ان کے اور عام د ہو بنددی ضرات کے\nدمممان پاے جائتے ہیں افسو ںکہان مسا لک ناد پردولوں فریقوں میں شرت پنر اڈراد پیرا\nہو گے ہیں۔ جو ایک دوسرے کے تیچیچے نما ز ککیں پڑت ۔ بلمہ ایک دوسرے کےخلاف نفریں\nپچھیلاتے اورایک دوسرے پرہہایت بے کی سےکفردوشرک کےغتدےلگاتے ہیں۔\nتل مککر مین حیات نلوگ ر کے سکتے ہی ںمرحیات وسما کے عقا دق رہن وسنت کےخلاف ہیں اور\nوواا کیل ق رآ ن مدکی ینآ ہوں سے امتدلا لکرتے ہیں پچ رکتے ہی سک موت کے بعدحیات\nجسالی اورما کو ماننا ق ران وسنت کےخلاف ہو نکی وج ےکفرہے۔ نا نکاخیالی ےکم رنے\nکے بعد ج بکان بندہوجاتے ہیں اورانسان منو گی کے یچ چلا جا جا ےنآ واز کے جیا نے اور\nسنے کے تمام ذ را تم ہوجاتے ہیں ۔ لہ ااس کے بھی ہیعقید ہ رکھن اہک کی ہمارکیآ وازسختا ے\nگیا بلا اسباب کےسماع کا قائل ہونا سے عا لامک صفت ابع اللد تھا یکی ذائی صفت ہے۔ جس\nا سکاکوئی ش ری ھی اورااس صورت می یدرو نشرک نی یئ ' از م1 اس",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "مسملحیات ا 7 چیہ وسا رم زٹی",
+          "bbox": [
+            398,
+            226,
+            1179,
+            374
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اتا فا کیل وحیت اوران ٹیل راد حبت",
+          "bbox": [
+            349,
+            417,
+            1224,
+            529
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 43,
+      "printed_page": null,
+      "image": "pages/page-0043.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 110772,
+      "text_source": "hocr",
+      "text": "رات ۳۴م\"\nنت رن ضر ات انی ما اورسماع موفی ہو نےکو ا تکر تے ہیں ان یل\nسےٹج ا تن ذا لی ہی ںک یمر بین پرکف رکےنےگاتے ہیں اورک می ںکہ جوف حیات بدٹیکالوری\nتفصبیل نی حیات جسما نی کے سا تھا ڈیا رک رتا سے و ہگتتاغ رسول سے او رگستاخغ رسو لکاف رہوتا ے۔\nوی شی پا کے ہی ںکہیعقید:متو اق عد یں سےخایت ےکہ ال کا اکا رکرنا موا\nاحاد بی ثکاالکارکرناے جو کٹرے-\nاس سلملہمیں فریقین نےکانی شی مکنا یںاکھی ہیں ان اغنلا فا تکناہوں کےکینے ےک یں\nہوتے بل بڑ ھت لے جات ہیں۔اس لے انا فا کٹ ای مکرن نکیل اگ رمک رف لی کے مت ردعلاء\nکویوں مچھایا جا ۓکہاگمر ان عقاد ےق رہن وسن تک مخالفت لازمآ کی سکیا مسلمائوں کےاکشر\nعلا وشن یں بڑے پٹ ےمفس رین مو جن اورفقہا ۓےکر ام شمائل ہیں (ا لیذ بانقد )اس با تکونہبھ\nکے اورس بکفروشرک میں بنا ہو گنئ ابی مھا با جات ۓےکہائڈ کے بنائے ہو ئے اس اب صرف ماد\nوا ہرکی ہی یں ہوتے بللہ غی ماد اورپ شیدہجھی ہوتے ہیں ۔صرف ظاہرکی اسیا بکو ماننا اور بشیدہ\nاسبا بکونہ مانزاد ہر بیو ںکاط زگکر ہے حا ائکمسلمان نو خی ذ راک لیقی وی اورفرشتوں ہنی ایمان\nرک ہیں پھر یک معلومات کے ذرائع می سکلف اور لہا مچھی شائل ہیں۔ نیز وقی رسالت کے علاوہ\nروسرےاسباب می تمام انمان لہ جا نو رٹھیش سیک ہیں۔ بح ححضرت ایسف علیہ العلام کے\nبل کےکافرساتییوں نے خواب دس ھے اورپ گگے_ نیز زیز مرکو تندہ چو دوسا لکی معلو مات خواب\nکے ذر بیج حاصل ہوک یں احادبیٹ می ںآ جا ےک جاورم نے کے عذا بکوشسو ںکرتے ہیں بیز\nجبم غااذان دیتاےنذووفرش تکودبکھناے اور ج بگمدھاپا کنا ہے وہ شیطا نکود بنا سے ننس سے\nاباب صرف مادگی اور ظا ہرک ٹیس ہوتے بل نی رمادی او رت یبھی ہدوت ہیں جوجھار ےم میں یں\nہیں اس لیے جولوک مردوں کے سن کے قائل ہیں ا نکا یمطل ب مو سکمردو لکا نا ا نک یکوئی ذالی\nصفت ہے یادہ با واسطراسباب کے سن ہیں ۔کیونکہ ہ ملسا نکا خقیدہ ےکسا داص ری رہکی ذالی\nصذت صرف ال توالی ہ یکو اصل سے جس می ںکوئی ش ری نہیں اور جوف کسی کبھ یخلو کیل خواد وہ\nآ مان پربو یاز مین پر فرش ہو با انسان :تبرش ہو باز ان سی حالت می بھی بالات اور بااٹڈ مال\nتال یکی صفت سا بای اورصف تکو ماضنا بودہ بل اق صرع شر ککا مرقکب ہے ج سکیل ہل\nلین رذ یدک گی ہیں او رنشن ےق جا اتی یش اورسمام می راڈ الظان ءا کےارنے\nہیں ۔ یراگ ران مائل می کسی شر ککا شائہ ہوتا نو ام الین خی فلیب بدر کے مو پر ءکفارکہ\nسے خطاب پ حطر تر کے امتففسار پرکم یٹ بے جائن مردے ہیں ‌صا ف صاف نا ےکھرامتصرہر",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 44,
+      "printed_page": "۵",
+      "image": "pages/page-0044.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 111482,
+      "text_source": "hocr",
+      "text": "راد مت 6یز\nگنز یی سلکہمردے سن ہیں بللہ می وشن ز رآ فو ما کہہر ہا ہوں ما صرف می رىی تصوعییت ےت\nبلہ یر مایاکہوجخ سحزیادہ من وانے ہیں۔(بفاری :سم )\nای ط رح اعاديیث سے مردو کا سلام من اورا نیک زندول کے پا کو لک یآ ھہٹ سنا ایت ہے۔\nخودن یکریم پل کا یجول تھاکہ جب رتا نتشریف نے جاتے نے قبرستتان والو ںکوسلا مکرتے\nتھے ازس اع یں نی ای خر یکا دش ہوتا تو نچ یکریم پگ ضروراہے ممول ایانشر نع\nفرمات ےکوی بت مہرد شرک کے بارے میس بے عدصمائس ہ ےش کرای ک نس نے و ںکہاکمہ\nماشاءائشددماشاءفلال( کہ جو ال نے چا باادرفلاں نے جابا) ف نچ یکریم نے ف رما اک یں م تکہا\nکر وکہجوالد نے چاباادرفلال نے چا ہابلہ یو ںکہدکہ پل الد نے ا پااس کے بحدفلاں نے چاپا :اک\nال تھا لی کےاسم مارک کےساتق یکا نا ھی نہ ہے بی حال حیات انی لگ ےکقید ہکا جھ\nلک اس کے قائل ہیں وہ کے ہیں انم کر مہم السلا مکوقجورمبارکہ شی جسمالی حیات حاصصل سے اوروہ\nا نکی حیاتد نوک بللہراسں سے بڑ کر ہے۔اس سے بی مطلب ہرک نی ںکران حضرات نے وفا تل\nاگ اور نی ری ں سم کے اندرداخل ہوک ران کےعضضری اجسام کے سات لی رٹی ہیں اورود ان ہی\nامام مصربی کے سات میلس میں حاضرہوتے ہی ںکیوکہ رر قطعاغلط سے بل دہ می کے ہی ںکہان\nجحقرات پر موت طاارکی ہوگی ہے اور نکی اروا اس وقت ملا ایی بیس ہی ںین اجسا مکی ساتجدا نکی\nاروا ں اتکی باقی سے جی ےک سورن اتل ز ین کےساقعاورام یپ نکی وج سے ان کے اجمام خراب\nہونے سےتفوظ میں اوراسی وجہ سے دہ زائری نکوسلامکا جواب دینے ہیں اوران سںعقیدرہ کے کے میس تل\nق رآ ن کا ار ہے شدکوئی شٹرک لاز مآ تا ہے اودرنہ یکو اورفرالی سے ور ہاگ ریما ہوا نٹ یکرم م لہ\nا بت رکے بیان کے وش برصاف صاففر ما ےکعذاب وراحتصرف رو حکوہوتاے بد نول\nمی نآ پ نے اخ یتفربتی کے عاب قیرسے ڈرایاپلل عذ ا ب قب رکےۓشتل پش انی ےا رشادا تپ\nپیل نےفر ماۓ ہیں جن سے بیمعلوم ہوا ےکدو نکو برغ مل اب یاراحت کے سا تھسا تد اس\nعذاب کے بٹھداشرات بلدن پرگگی پا تے ہیں الہ ای ن زم ظا ہرک وی رونے اس میں اختلا فکیاے وہ\nفرمات ہی ںکرعذاب وراح تکاضمکق صرف روچ سے سے ۔جیگن جم پورائل السشت وا لماع تک نظریہ\nےکمعذا ب تر بدن اوررو) پر ہوتا ے اگ چہ بدن ذرہ ذرہ مدگیا لین پل رکھی عذرا بکا اث ا نجھرے\nہو ذرات پر سے عرا بت ر کے تلق جم ورائل السنت والمماع تکا یرہ اورنظر معلوم ہونے کے\nبعرحیات اخمیاء کے مت لہکی ندعیت خو دیو دچھ می سک عتی ےک ہی مت لی شرک وف رکانیی ںکیوکہ اس پرقام\nمسلران شف ہی ںکبروعای قوت کے اط سے اولی ےنگ راعلی انماوں کے ےتاردرجات ہو سے ہیں",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 45,
+      "printed_page": "6",
+      "image": "pages/page-0045.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 73102,
+      "text_source": "hocr",
+      "text": "راہ بت ۵\nنو جب عام انسافوں کتعل ابل السشت وائجما نع تکایعتقیدہ ےکہا نکی اروا ںکیاجسوں کے راتھ\nدنہ ینک باتی رہتا سے جس سک وجہ سےاجسامکیشھی ای ککوضراحت اعد اب اتا ےنرضیک جیا ۃاخیاء\nکےعقیدرہ می کو کی ارس یخرال یہی اورنہ برا تنا بڑامتلہ ‏ ےکبوہحیات برزتیکودووں ف لئ مات ہیں اور\nہیی ددوں مات ہی ںکہاخمیا کی حیات بر زی شجہداء بھی اع اورارنح ہے الہت اختاف صرف اس\nٹس ےکہ دنع کے ساتھ برزٹ پل سے پانییں۔ جس سک وج سے مان یا ما نے وال اکا ری تر اردیا\nجا سکنا۔اورقو ریس انی ءکی جسمانی حیات مانناباضہمانااگرقا توضرور یی سے ہوتے نم یکرمم لہ\nاس با تکوصاف صاف نات اورشییں ا سعتقیر ےکی دقو تھی نت ٹرآ وہک ار\nان تام کی تقصیات نی طور بر (تطتی الشوت اورلحی الدلاات ) اب تنس اور یخقائ نیس بللہ\nنظریات ہیں ال لگا وجہ سے ایک دوسر ےکوکافر دشر ککہنا بہت بڑاجرم ہے۔\nاب ہم ان نظ یانی مال کے تلق چچندا ری علا رکرا مک یت برا تتن‌ لکرتے ہیں جن نکوپڑ دکر\nفرلقین کےاختلاف میں شدستٹ ہو سیت ہیں۔\n: رہ\nحافظائنع تی گیارائۓے\nرت حافظط ائن تی سے مر سوال بے چھاگ اک قب رکا عذاب وناب روح دبان پہ ہبھتاے یا\nصرف بدن پر؟ نو انپوں نے جواب می فرمایا:\n”بل العذاب والنعیم علی النفس والبدن جمیعا باتفاق اھل السنة\nوالجماعة“\nتر جم بللہرائل سنت وجمامعع تکا ال پانقّاتی ے ل۔عذزاب وراحت روں وبدن\nوولوںکوہوتا ے“\nمی امن تما مدکی کے بارے میں فر مات ہیں :\n”نھرد ہکا قرآت وخ روک یآ واز نات (خابت )ے_“\n( اتا لص اي ٥م‏ ض٣٣ے)‏\nعبدائڈ خی کیاکی راۓے\nبرای نشج ہن بد الد ہا ب نی اف ماتے ہیں:\n”والذی نعتقد ان رتبة نبینا اه اعلیٰ مراتنب المخلوقین علی",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "نظریات ہیں ال لگا وجہ سے ایک دوسر ےکوکافر دشر ککہنا بہت بڑاجرم ہے۔",
+          "bbox": [
+            472,
+            894,
+            1422,
+            976
+          ]
+        },
+        {
+          "level": 2,
+          "text": "حافظائنع تی گیارائۓے",
+          "bbox": [
+            558,
+            1188,
+            1013,
+            1284
+          ]
+        },
+        {
+          "level": 2,
+          "text": "( اتا لص اي ٥م‏ ض٣٣ے)‏",
+          "bbox": [
+            456,
+            1973,
+            880,
+            2057
+          ]
+        },
+        {
+          "level": 2,
+          "text": "عبدائڈ خی کیاکی راۓے",
+          "bbox": [
+            563,
+            2092,
+            1008,
+            2195
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 46,
+      "printed_page": "7",
+      "image": "pages/page-0046.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 82940,
+      "text_source": "hocr",
+      "text": "۴1٦ راہبہت‎\nالاطلاق فی قبرہ حیاة مستقرۃ ابلغ من حیاۃ الشھداء المنصوص علیھا\nفی التنزیل اذھو افضل منھم بلا ریب وانه یسمع من یسلم عليه.“\nترجہ: نیس چچزکا ہم انا دکرتے ہیں دہ یک ہآ حضرت پاپٹنگ کا درجساری\nلوق سے مر کر ے او رآ پ گی تم حا ای ےف یں دای\n7 شبوت ئآ رآ نکریم سے سے ۔کیول ہآ حضریں پلک\nلاشش ہدام ے انل ہیں اور جن سآپ مل بر (عنداقمر ) سلا مکہتا ے؟\nخی ا سکو نل ہیں“\n(ضکیژنلصدور س۳٢۲۹‏ نول اتحاف المنڑا ٗ٢ص‏ ۱۵ض عکانپور)\nماع یپ“ تی صا ح تین\nمت انلم پکستان می خ شف صا ہب انی شہو تی موارف ال رآ نمی متل ہما ماگ پہ\nتق نکرتۓ ہو تفر مات ہیں:\n”ان تسمع الا من یومن بایتنا فھم مسلمون“\nنین یآ پ و صرف ایے بی لوگو ںکوسنا کت ہیں جواللد تھا یک آیات پرایمان\nلائمیں اوراطاعع تقو لکر میں _“\nال پور ۓشمون میں مہ بات پالئل وامم ‏ ےکا نیرسن سنانے سے م راٹس\nکانوں می ںآ وازپنپنانڑیس بل مراداسں سے ووسحاغ اورسمناے جو نٹ ہو۔ جوسماغ نا\nہوا ںلث 1 ن نے قد کے انار سے مد ما تا رکیا ہے کیل اکر خرآیتمیں ي‌\nارشادکہآ پ ذ صرف ان لوگو ںکوسنا سک ہیں جوایمان لانمیں اگمراس ٹیس سنانے سے مراد\nشض ان کےکا نت کآ واز پیا نا ہوا تق رآ نکاارشا خلاف مشاپرہاورخلاف وا ہوچاتا\nکمیونگیکافروں ککا مو ںک ک1 وازپانے اوران کے سننےاورجواب دی ےکی شہاویس ہے\nار ہی ںکو بھی ا سکاالکارنی سکرسنا۔اس سے وا ہواکمہسنانے سے مرا دحا زا سے\nا نکومردولائ ےدیرج بیفرما اگ اک پ مردو کیل سنا کت ءاش کے می پیر\nہوک جیسے مرد ےا رکوئی با تتتق کیا نگگا اوران وت و ہش نکوقو یکر تھی\nجا یت ریا نکیل نان نی کیونہ دو دنک داراعمل ےگ رپ ہیں جہاں ایا نل\nنا وکنا تھا نے کے بعد برز غ پاش میں ن ہبج یکافرمگ را یمان ول وص لک تنانمیں",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "لوق سے مر کر ے او رآ پ گی تم حا ای ےف یں دای",
+          "bbox": [
+            243,
+            472,
+            1330,
+            601
+          ]
+        },
+        {
+          "level": 2,
+          "text": "7 شبوت ئآ رآ نکریم سے سے ۔کیول ہآ حضریں پلک",
+          "bbox": [
+            242,
+            539,
+            1330,
+            646
+          ]
+        },
+        {
+          "level": 1,
+          "text": "ماع یپ“ تی صا ح تین",
+          "bbox": [
+            463,
+            924,
+            1127,
+            1047
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ال پور ۓشمون میں مہ بات پالئل وامم ‏ ےکا نیرسن سنانے سے م راٹس",
+          "bbox": [
+            239,
+            1471,
+            1242,
+            1558
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "raah-i-mohabbat-toc-017",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "سماعِ موتیٰ پر مفتی شفیع صاحب کی تحقیق",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 47,
+      "printed_page": "۸",
+      "image": "pages/page-0047.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 85044,
+      "text_source": "hocr",
+      "text": "کرس کے گر دودوقت ابیمان ول کےقول ون ےکا وشت نکیل اس لیے ا لآ یت سے ہہ\nبات ما تی وی کہمرد ےکوگ یلا من نہیں سلت بلل سا وی کے منتلر سے\nدیلقت پآ یت ساکت ہے۔ بی مستلہاپٹی میک قائل نظھر ےکرمرد ےس یکلا مین سکتے\nہیں یانھیں؟ اور ان مسائل میس سے ہے من یی خودسھا بکرا ابا ہم اخطلاف دہاے۔\nحفرتکبدابنرب نما موی اکونا بت تقر اردپنے یں اورضرت ام لن صد یق عا کت\nا سکیٹ یکرکی ہیں ۔ای لیے دوسرے ما گرا ارتا می بھی دوگ روہ ہو گن یح\nاما پک فان ہیں ٹج ری کے اورق رآ نکری میس بیضمون ایک فذاسی موق سور نل\nمیس؟ با ے دوسرا سور روم می س اق با ایس الفاظ کے سماتحاورسورق فا ط میس یشون ان\nالفاظ ےآ پاے:\n”وما انت بمسمع من فی القبور“\nکی1 پ الن لوگو ںکوئیں سنا سکنے چوک یق روں میس ہیں جو ںآ شون ان\nات قائل نظ جےکہان ٹل ےکی می لپ یڈیل ف رما کیمردےکن نیس کت بل تیوں\nتوں می ا کیک یکئی ےکآ پنئیس سنا سھتے ۔ ینوک یتوں میس ایی ردعنوا نکو\nاخقیارکرنے سےا ططرف اشارہلاتا ےکہمردوں میں سن کی صلاحیت نز ہوکتی ےگھر\nبھماپن اخقتیاررےخودا نویل سنا سکت ۔\nان تو ںآ ول می بالقائل ایک یآ یت جمشملدا کے بارے می سآ کی سے وہ\nیوخاہ تک لی ہےکیتہداءکوا نی قبروں میں ایک اص اش مکی زندگی عطا ہونی ہے او راس\nزندگی کے مطاِق رز بھی ا نکومتاہے اوراپے لیم ند ہتعلقین کےتحاق بھی منیانب\nال تھا لی ا نکوہشثارتسائی حجِالٰ ےآ یت ے:\n”ولا تحسبن الذین قتلوا فی سبیل اللہ امواتا بل احیاء عند ربھم\nیرزقون فرحین بما اتاھم الله من فضله ویستبشرون بالذین لم یلحقوا\nبھم من خلفھم لا خوف علیھم ولا ھم یحزنون.“\nبا بیت ا سک دلیل ےکم رنے کے بھدربھی روح انسای بس شعور اور اورک\nانی روک سے بلک شہداء کے معاملہ یل ال کے وفو کی شبادت گی ب مدادرےر تی\nے۔رپابیمعا طرکہ بگ نذ شبیروں کے سات رخصوش ہے دوسرے ا موا کیل ہیں نو\nا کا جواب بر ےکا ںآ یت ےکم انیم انفا فو طایت ہوگ اکم رنے کے بحدٹھی روح\nخۃ",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "raah-i-mohabbat-toc-018",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "حافظ ابن تیمیہ کی رائے",
+          "title_english": ""
+        },
+        {
+          "id": "raah-i-mohabbat-toc-019",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "شیخ عبداللہ نجدی کی رائے",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 48,
+      "printed_page": null,
+      "image": "pages/page-0048.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 87992,
+      "text_source": "hocr",
+      "text": "انسای یں شور اورادراک اوراس دا کےساتھ علاقہ باقی روسکتا ہے جی سط رح القد\nای نے شہداءکو ربا عزا زا ےکا نکی اواح کا٥کقی‏ ان کے اجماداورقجور کے ساتھ\nقائر تا ہے ای ط رح جب الدتھالی چا ٹیں نذدوسرے اروا ںکو بی وخ دے کت ہیں۔\nحخرتعبداب ماع موی کے قائل ہیں ا نکا یق لگا یکچ حعد ی شک من\n0\n”مامن احد یمر بقبر احیه المسلم کان یعرفه فی الدنیا فیسلم عليه\nالا رد الله عليه روحه حتی یرد عليه السلام“\n(ذکروای نکش رٹ ینف رشان این رڑ)\nاس سے بھی خابت ہواکہ ج بکوئ یخس اپنے مردومسلمان چھائ کی قیر پر چاکر\nسلا مکرتا ےن وو مردہ اس کے سلا مکوستما ہے اور جواب دیتا ہے اور ا کی صورت ےہول\nےک ال تھالیٰ اس وقت ال سکیا رو اس دنائی والی کی دینے ہیں ۔اس سے دوہا تل\nمعلوم ہوئیں اول کمرد ےکن کت ہیںء دوسرے ب کہا کا سننا اور جھاراسنانا ہارے\nاخقیار میس یں ادن ال تھالی جب چائیں سناد یہ جب چائیں نہ سنانمیںملمان کے\nسلامکمر نے کے وقت نے اس حد یت نے نماد کین تا لی مردہکی رو وائچش اکا کو\nسلام سناد نے ہیں اورائ ںکوسلا مکا جواب دی ےک ھی ققدرت دینے ہیں بائی عالات\nلمات کےثتحا قکوئ می فیص انی سکیا جا سکتاکہمردہا نکو ےگا پانیں؟ ای لے امام\nزا اورعلا مک وغی رک حول بی ےک اتا بات و احاد یٹ سجچھراورق رآ نکی آ یت ٹرکودہ\nسے ہابت ہ ےکںینفض اوقات میں مردے زندو ںکا کلام لت ہی ںین یغاب تن ںکہہر\nمردوہ ہرحال میس ہنس کےکلا مکوض رورستزا ہے۔اسی طرح آ7 بات دروا اپ انی بھی\nہوجانی سے۔ تا ے کممردے ایک وشت مل زٹروں کے لا کن یں ووسرے وقت\nنکی ریکھینمکن سےکرانض کےکلا مکویس ہش کےکلامکو سن پاٹ مروے\nیی یہی کرک ور ال,سورۃ روم اورسورة الا رکآ بات ےکی بی\nثابت ‏ ےکممردو ںکوسانا جمارے انت می ئیس پلل را تھی جس کو جات ہیں سنادتے\nہیں اس لیے جن موائح میں عد بی کی ردایا ت سنہ سے سنا خابت سے وہال نن ےکا عقیرہ\nرکھا جا اور جہاں غاب ت نیش وہاں دوٰوں اححال ہیں اس ۓیے نمی انا تک یکنکیش\nپلویی۔\n۸",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 49,
+      "printed_page": "۵۰",
+      "image": "pages/page-0049.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 73126,
+      "text_source": "hocr",
+      "text": "راہ بت 9\"(\nگے ۹۳۷568ان>\n(معارف اث رآ ن رع )٦۰٠٦۷۰۰۲۷ ٦‏\nمنرت وی یی زانتے\nایک امنفتاء یں حضرت ول زا رشیداحمکنگو یا سےسساع موی کے بارے میس لو چھامی ت ذ آپ\nنے جواب می لف مایا:\nیمن لجمہدسا بن ےمفلف متا ے ا سک فیص کوک یی ںکرسکنانلقی نکرن بعد شن\nکے ای پر یہی سے جس پیش لکرے ورست سے“\n( موی ڈریل۲٢۲٢٣)‏\nحیات انمھا نوچ الت رآ نک تین\nمیا ۃا نیا ,ہم السلام مرش کرت ہو شی الق رآ ن حضرت موم نا خلام اولد مان کھت\nنان روایتوں اورعپارتوں ےن پا تی معلوم ہوشیں ہک شہداءاوردمر اموات\nکیط رح اخمیا ہی اروا ںچھی ان کے ابدان سے بای جالی میں ۔دوم مرکا نک اروا ںکو\nان کے اصسل ابدان کےعمائل مق ککا فور کے مشالی اجسام د بے جاتے ہیں۔سوم میک\nانمیا کی اروا ںکا مقام اط مین ہے ران کےابدان مارک و قیورارشی ٹیس مدٹون\nہوتے میں نین وم راموات کے کس ال نعکو اد تاٹی نے فضیلت اورشرف عطاتربایا\nےکہان کےاہدا ن قیروں می پالئل ای ط رج سال ر ہیں ےجنس طرح رھے گے\nادہش ا نکی ںکتھات ۓےکی ان کے ابدا نکوکغوظا رک کی اڈنا یکی طرف ت بات\nہے چی خی راا رواش ہداءہوں پاعارۃ ا ملین ءان کیل ازس یکوئی عضاخت نہیں اوراگرسی\nو پر ن قب می ںتفو ظا ر ہے اوری ا سے تکھا نو یھ یکوٹی بعر\nمیں بم یی نمکن ہے۔ باقی رہ اروا یملق ابدان کے تن یہ ےک تاب افلد\nاور سن ت چیہ سے ا سکا ہو ت کی مان اور نر بی صا ہراشا ماع اور تا تع وحم\nٹچ ین کےا رشادات واقوال م لق رو ں چس حضصر یکا او فی داناجزکرے_\nبرز شش حیات اخیاءاورحیات شہداءگی جکیفی ت1 فضرت من نے بیان",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "منرت وی یی زانتے",
+          "bbox": [
+            575,
+            430,
+            996,
+            532
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کے ای پر یہی سے جس پیش لکرے ورست سے“",
+          "bbox": [
+            676,
+            808,
+            1331,
+            891
+          ]
+        },
+        {
+          "level": 1,
+          "text": "حیات انمھا نوچ الت رآ نک تین",
+          "bbox": [
+            487,
+            1005,
+            1079,
+            1128
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ہے چی خی راا رواش ہداءہوں پاعارۃ ا ملین ءان کیل ازس یکوئی عضاخت نہیں اوراگرسی",
+          "bbox": [
+            246,
+            1879,
+            1335,
+            1980
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ٹچ ین کےا رشادات واقوال م لق رو ں چس حضصر یکا او فی داناجزکرے_",
+          "bbox": [
+            324,
+            2221,
+            1333,
+            2309
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "raah-i-mohabbat-toc-020",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "حضرت گنگوہی کی رائے",
+          "title_english": ""
+        },
+        {
+          "id": "raah-i-mohabbat-toc-021",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "حیاتِ انبیاء پر شیخ القرآن کی تحقیق",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 50,
+      "printed_page": "51",
+      "image": "pages/page-0050.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 82260,
+      "text_source": "hocr",
+      "text": "راہ بت ۵۰\nفرماگی ے واو یر مرکور ہوگی ے اورقرون خلا ش ےلن رآ ج کک می ممقول ہوئی ہک ی\nکنل رو ں کا کسی 0 و 0\nنے ٹین حدوں می ضبق کےسللد میں تلق روں بر رعضری“ کا نل فحنوانات\nسے ذکمرکیا ہے ۔ککی نے اتال منوکی سے کا نے ارات می نے اشراف سے اور\nکسی ن ےش نعل صاحب خانہ جفانہ وحاشی ‏ مھشوق وغیرہ الفاظ جیرف مایا ے۔\nتاس پرس تلق می ںکہ بتک الیانیس ہے جیا کرحیات دنیایس تھا۔ بللہ یبلق\nبےکیف سے اوراس کی حقیقت اود تی کے سواکس یکو معلو یں _ اس لیے عا امن\nیلق اروا پالا بدا عریہ کے بارے میں لوت سب سے ابچھا لک ہ ےکیولہ\nقرون خل ش می ٹل قکاکوئی وکنئیں مین ارک یخس خی رمعاو مم قکااشبا تکرتا اذ وہ\nبھی تقایل ملاص ت نمی نکی ونل نف مین می ای کک ندال فعنوانات کے سما تق دااس کے\nئل ہین ا کل کے باوجودان کے مدفون فی لو رابران میس یش مکی کت یا\nفی پیرانئوں ہونی اور نہ قیامت نت پییےالن کے بیابدا ‏ تبروں ے بالیس گے ۔\nحقیقت انی عی انگل او گے شروے۔\nخلاص کلام کہ بزح می ا یاء کو جوحیات عاصسل سے وہ جمارے اورالک\nوحواش سے پالما سے لین حیات شھہداء سےبھی بہت بلنداوراشْ ہے اور پچ رضرت سیر\nاانمیا مکی حیاتنمام اخمیاء بھی ار دای اورالل ہے“\n( جواہرالت رآ ن 6ج۷صض١۹۳)‏\nتتے 2ج\nسعاع موفی پر ارآ نکی من\nیزماغ مٹی کےیثتعل فی نکر سےکینت ہیں :\n”ماع موٹی کا متلہز مانیھا کرام حتاف فی چا آر ہے بی ستلہاعخنقادات\nضرور پیش ےی ۔ج نکیاٹی واشات پراسلام ورک مدار ہے بلہ برای ھی اورتفقی\nپٹ ےجس میں پٹ وی اورنظ تی نک یکائنش ہے\n(جاہراترآنك٢٠٠)‏\nعلماء کے درمیان اس متلہ شش پیش دورانیں ری ہیں پنف عماء کے نز دیک مردے نت یں\nجک دوسرہےعلاء نے اپن یف نکی ناب ما مو ی کیا یکی ہے۔ چنا حضرت شن لق رآ ناس منلہ پہ",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "سعاع موفی پر ارآ نکی من",
+          "bbox": [
+            502,
+            1688,
+            1070,
+            1791
+          ]
+        },
+        {
+          "level": 2,
+          "text": "”ماع موٹی کا متلہز مانیھا کرام حتاف فی چا آر ہے بی ستلہاعخنقادات",
+          "bbox": [
+            242,
+            1883,
+            1241,
+            1976
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "raah-i-mohabbat-toc-022",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "سماعِ موتیٰ پر شیخ القرآن کی تحقیق",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 51,
+      "printed_page": "52",
+      "image": "pages/page-0051.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 79930,
+      "text_source": "hocr",
+      "text": "رات ۱ھ\nتق نکر کے خر می ںککتت ہی ںک:\nاع کان غفا کی نص رجات ۓ یقت روز زم نکی ط رح وا +ویال\nےک اصل ضابط نے عدن سا موی ہی ہے۔ ال کال تعالی جا ہے ذکوئی بات ظاہری\nاسباب کے ای ریس سفوارےے یکن ہے اص٥‏ لکلام مہ ےکی رشن احوال می لچ اور\nصن عد یں سےا موی خابت ہے ان کےعلادہ ہرک ہما مو یک یک جاے\nگی اورسماع دی جن حد یو لکی نیہ ہوک ےا نکی منا سب اذ جیکردگی جا ےکی جیما\nکٹلیپ برروا ی عد مث ے۔\n)٠٠٢صك۲عنآرتلارہاوج(‎\nعلاۓ دا بنداوراشماععت نے حیلد کے اکا جھ بین کےنظ ریا تپ کے سامے ہیں ان بی انہوں\nن کوکی شرت اختیا ری ںکی ا سکیا یجہ بی ےکہ یہ مسائل ضروریات د ین ےل یز د ارول\nضروری اور اجماگی ہوتے نے ہما رے ملف صا کرام اور ات متجوشین کے اجھا گی ٹیلے اس بارے میں\nمو چودہوئے-\nہق رآآن یمیس ا نتطعیبلا کو وائح ور پر یا نکیاجانا کیو ضروری عقائت دجن پرفلاح\nدخجا تکاداردمرار ےق رآن وعدبیث نے ان عقا دک ضرور یتفعییلا ‏ توصاف صاف ایمابیا نگ دیا\nکراب ان بج بھی دورا نویس ہیں ۔جی اکا تھی را مان فرشتوں پہا مان جم نبوت پہ\nایمان وٹیب نان جب ان مال می ٹیل موجو نیس اورق راغ دفازبیٹث سے شی طور برا ب ت می تو\nدع قد سے ہ ٹک رنظریات من جاتے ہیں اورنظ ریات اورفروگی مسا لک بناء روک یکافر یا مشریک\nیں را ا ظا\nٰ\nموا نا بد رعا مرن یکی رائۓے\nابی سلملہمی حخرت موم نا بدرعالم نے خو بکھا سے وو حیات انھیا ہم الام کے متلہ بیس\n0 ھ7 شر میں خر ماتے ہیں :\nاگراخیا چہم السلا مکی حیات مد شین کے نز دی کبھی خابت شم رو تقیقت و\nا کو حید کے خلا فتبھناصسی طر درس ت میں ۔ امیر اس مقیق تک پروشل\nکرتے ہو اود مرگ وباراپنی طرف سے اس پر لگاد ینا چھی خط ناک راستہ ہے بی\nوج ےک یملف اس بت مل ہیں بڑے شراسل کےاشبات میس انہوں نے اورتہائ سکیٹ ی",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "موا نا بد رعا مرن یکی رائۓے",
+          "bbox": [
+            525,
+            1767,
+            1043,
+            1880
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اگراخیا چہم السلا مکی حیات مد شین کے نز دی کبھی خابت شم رو تقیقت و",
+          "bbox": [
+            240,
+            2057,
+            1217,
+            2143
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "raah-i-mohabbat-toc-023",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "مولانا بدر عالم میرٹھی کی رائے",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 52,
+      "printed_page": "53",
+      "image": "pages/page-0052.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 94032,
+      "text_source": "hocr",
+      "text": "راہ بت ۵۳\nککوئی اجترا مفسؤ ںکیا۔ اہ مکی مباحت اد ہاب خقالتی نے شرو عکیں۔ پچ رعلاء\nشرلجعت ےا نکوگھاراءشمدوشمدہ ہہناابلوں کے پا تپ جک رخط ناک مسائل بن گے جم\nن بھی جا ہچااس پرتنیکیگران کے زی بن ٹآ جانے کے بعد اوروہجھی بدرچ مچھورگی-\nگگراسی کے سرت ساتھ بجی واس کرد یا ےکان مسرائل یی بس حدتک عحد بی نے\nتفحبل فمادبی ہے ای برق ع تک ٹڑئی جا ہے وادل ال وق“ (ژمان\nالن)\nان دوڈوں فریقوں کے اکابراور صا شحفضیات کے درمیان وی مسائل می بھی اختلاف پایا\nجانا ہے۔مشلادھانوں میں ذوات صا مل جائز سے پاویل؟ ریا کا برعلا ۓ دیو بند کےنزدکیک چائز\nاورمغید سے اوردوصرےفرلئی کے نز دیک نا چائز اور بارعت ہے۔ اس رح کے مسائ لکو بندہ نے\n”عقبیرہ اورعتقیرت“ می بسط اورنشصمبل سے جیا نکیا ہے۔الن شاءائلداسل کے بے ھنے سے اعتقرال پہ\nنکی امیدکی انی ہے۔الہتہ یہاں صرف اتنالکیدد ینا مناس ب کت ہو ںکہااس پرقام ام تکااتفاق\nےک ہتیک اعمال پر نس لکن جائز ہے البتہ صا لوگوں پرن ذ٥‏ لکرنے میں اختلاف سے ۔ححقرت\nحافظابکن تجیپٗاورا نکیا اتا حر نے وا نے ا سکونا جا نز کت ہیں او رج ہورعلما وا سکو جات سککتے ہیں\nنی زحخرت عافظابن تجریٗاود پوری ام تکااس پکھی انفاقی ےک اگ رانا پیم السلام اورصاں\nلوگوں کے سا تج انی عبت اورعتقیرت کے وسیلہ سے سوا لکیا جات ۓےکہ یا اش رمیراجھ یمان یا محبت نا\nکریم تل سے اتد ے ١س‏ کےہ‌یل فلا کا مکردے“ فذبیجھی کیک انا نہ فوسل ہے اوراس\nکے چائز ہونے می ںچھ یکوکی شیک یں ۔کیو نول بالا تھا ل نے بالا جماع جائجے سے اور برکورہ پا تتشحییل\nکےسراتھو ٹسل پالاعمال اورتسل بالاشفائص می ںکوگی ائص خرقی یس رجتا اورتا ول دیع کے بعد بر\nزا صرف فی ر:جاحاڑے۔\nور ا وا رن و سار\nکن ںی کن اف ور کان کے ا تک ان ان کی تی رات رو کے\nال کک کے ےس لک تے ہیں بلہا نکی دی خد مات اور خداداد بیاں یٹ لفظررئقی ہیں اور ا سک وج\nسے اع سے مقیرت ہوٹی ہے اوران کے ساتجھوحبت ان کے دی نکی اط شی رق ہاو ںکی وجہ ےکی\nجائی سے جوکہ درتقیقت اللدتھالی ےےحبت ہون کا لا زی نت ہوتا ہے۔اسی لے نم یکریم ‏ الگ سے",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "raah-i-mohabbat-toc-024",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "توسل کے بارے میں فریقین کے اختلاف",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 53,
+      "printed_page": "54",
+      "image": "pages/page-0053.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 94498,
+      "text_source": "hocr",
+      "text": "رااگہت ۵۳\nسات بت شرگی ورپ رمطاوب ہے۔نذ عبت اورحقمیرت فخودایک پوشیدہ یکل ہے اور یہاں درسل\nاس پشیدہشل کے ذر لی ہسوا لکیا جا تا ہے جک بالا جماغ جائز ہے جلی کال ںکا اعتزاف خودحافظ\nان ین ےج یکیاہے۔\nسی کے بارے میں حافظامن تج کی رائۓے\nچنا نیس کےذر سوا لکرنے کلف اسباب جیا نکرتے ہو نے ود وكکھت ہیں :\nپچ ار فول کےکینے دانےے'(اےاولد یس تھوےمرے یئ مالک کے\nوسیل سےسوا لکرتا ہوں 'کواس پیگو لکیاجان ۓکمہااس سے ا لک عراد می ےک( اے\nاللد) یس تھ سے مجر ماگ پر ایمان اوران کے ساترمحبت کے وسیلہ سے سوا لکرتا\nہوں۔اوراسی رح اورکوگیمعخی مراولیا جا ۓ فآ پکو اد ہوک مہ بلاغذ ا (بالانقاق )\nجائزے اورک گیا ےک جس سکا می مقصدہونو دہ با زار کی اوس 2ار ای می یر\nان احلاف کےکلا میسو لکیا جاۓ ج نول نے کہ پ کی ایل علیہ یلم کے بحدیھ یپ\nپر لکیاجیا کرٹٹھض اپ تا لین اودامام ام اف لکیا گیا ےن مرا مھا ہوگا اورالمی\nحعاات یں مل اتا نی ر بتا یکن بہت سےکوام اس لفظاگضلق بو لے ہیں اوراس\nسے یہعفی ھراوئیس لے ( اود ہی لوگ ہیں ین پرد نکر نے والوں نے و کیا )۔“\n(اقا عدرۃ ال :فی النوکل والوسیلش٢٦)‏\nیں حخرت حافظہ یوہاں بیغ مات ہی ںکیقوام بہالفاظط و یی بی( بلا تھے بو جھے ) ول دتتنے ہیں\nاورا نکی مراداں سے چائزمھینئیس ہوتا۔ بلاشرامام این تجیاّنے جوف مایا وی فرع سے تام ای ںکا\nجواب س۷ لکوماتۓ والے بییدے کت ہی ںکہقاہ ل فور بات میر ےک جس سے (ادتاٹ یکسا اق\nیں و اس پرکوگی فسل ہرک نی سک ےگا۔ مس کاب باغلام اح تقادیاٹی ور دجال وکذاب پہ\nکوئی مسلمان نس کی سکرتا اور نہ دی عیسائی یہددیی ای اور پال فرقہ کےسر یراہ پر لکرتا ےاگر\nچروہا کا پاپ یکیوں نہبو باوجود درک عحبت کے دہ ہ رکز اس پر سای نکر ےگا۔ می بات ال لک\nیل ےک جب وو دعا لآ پ تل کسی صا تح روس لکرتا ہے ن2 آپ یش برایمان\nلانے اورپ کےسا تج( ال تھال یکین علق دعب تک وج ےہ یکرتا ہے اگر چردہ ال پ تر نہیں\nکرتا۔ تاب میک مسلمان سے نظ ہرکمان سی ےک اتی اوراس کے رسول نیش پرابمان لانے اور\nا نکی یقرت رھ کےکٹیل اڈدتالی سے سوا لکرتا ہے اوہ ان ا ہریی اعما لک اندا کر کے",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "سی کے بارے میں حافظامن تج کی رائۓے",
+          "bbox": [
+            380,
+            517,
+            1186,
+            621
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "raah-i-mohabbat-toc-025",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "سنتوں کے بعد اجتماعی دعاء",
+          "title_english": ""
+        },
+        {
+          "id": "raah-i-mohabbat-toc-026",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "رمضان کی خاص راتوں میں خاص سورتوں کا پڑھنا",
+          "title_english": ""
+        },
+        {
+          "id": "raah-i-mohabbat-toc-027",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "کسی خاص دن یا خاص وقت میں صدقہ کرنا",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 54,
+      "printed_page": "55",
+      "image": "pages/page-0054.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 88054,
+      "text_source": "hocr",
+      "text": "راد بت مرتہ\nنذاشع اورعبد بی تکاشوت دتنے ہو ۓ عت شک رتا ےکہراے میرے پر وددگا را می ران کوک یل ای یں\nرج سکو ی۲ ںآ پک بارگا عالپی یش جن کر کے اس کے ذر یج سے د اکر وں ۔ الہ تصر فآ پ کے\nرسول کل عبت وعققیر تاأحلق ہے میں اے اللدا آ پ ا رتعلق(جو ای نیل ہے )کی\nلان رکھتے ہو ۓ می ریی دع اکوقجول ف رما ئے-\nمنررد پا تخل کے بحعدامید ےک ہقا ری نکرام پر ذرکورہ اشتلافا تکی تقیفقت اورصورتال\nوا ہوئی ہوگی ۔ اب ہم دونوں فربقوں سے بین شک میں گےکردو ان فروگی اخنافا تکو بنیادبناکر\nامت سلمصہ کے ورمیان اخننظا رواضتز ا کا سہب نے سے یں اوران ٹیس را معحبت اخخیا رک یی\nراواعترال\nمنک رین حیات دحا حکوچا ت ےک وف رن مخ فکوگراہاورمشر ککہ ہک ران پہ بے جا اور بے بفیاد\nافرامات عامدکر ک ےکس یبھی بنا نیم کے مزادار نہ ہوں اور اکا بر بن ام ٹکیانذ ٹن اور ا نکی شان\nیش بے ادہ کم کےاپٹی دنیا نی ب بادکر نے سے خت اتا بک بیی۔\nای طر بی کی کےعلاوکرا مکوچا ہےکردوائن عقا نمی افراط وغر کی ای راوشھی اغقیار\nنرک بی جس سے اصول وین می سکروری پیدرا ہو نے گے۔ لم کہ ائنع عق دکو ہفیاد بن اکر انریائھ سے\nحاحجاتطل بکرنا با ہن اکہ روہ لت ہیں لبذاان ےط بگھ یکی جاسکتی ہے سی رح بھی تی نہیں\nجع اکہ حفرت اق مفتی شف صاحبن ن بھی تصرم فرمادکی ےک مردو ںکوسنانا بھی جارے\nاخقیار می نیس بکہ اللہ تعالی سےعم سے ہوتا ہے ہی ںکیوں نہ مخحلوقات کے ہیا مزال یقی سے\nیا ا۵ فا ب ون\nاتا لی مس بکوافراط ولف رپا سے باکرراداعتقرال پہ چلاۓ اورمفسد بی نکو ہما ری چفوں ے\nثکا لک ون کے ساتھھاپنے دی نکی خدمت کے لے قیول فرمائے ۔آ مین\nاشامعت التحیدوالرنہ کے تع ایک اہم وضاحت\nان م وشن پرایک اہم ام کی دضاحت ضردریی ہے دہ ےراس اعت می دوط رح کے لوک ا\nجات میں اان یس سے ایک طبقہاورکردونو ا لیے تشد داورخا بی لوگو ںکاے جوا مکارحیات ای ح نیش اور\nما ال وق یک1 ڑی سکمتتاغ صحارکرا عم بل ہکتاغ رسو لاپ بن گئے ۔اییےلوک اش حعت التوحیریس\nاگمہ چ بہت بک اور لے بی رمک کے ار ہی گر میں ضرور-",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "ثکا لک ون کے ساتھھاپنے دی نکی خدمت کے لے قیول فرمائے ۔آ مین",
+          "bbox": [
+            475,
+            1807,
+            1420,
+            1890
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اشامعت التحیدوالرنہ کے تع ایک اہم وضاحت",
+          "bbox": [
+            342,
+            1936,
+            1229,
+            2044
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "raah-i-mohabbat-toc-028",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "راہِ اعتدال",
+          "title_english": ""
+        },
+        {
+          "id": "raah-i-mohabbat-toc-029",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "اشاعت التوحید والسنت کے متعلق ایک اہم وضاحت",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 55,
+      "printed_page": "56",
+      "image": "pages/page-0055.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 89528,
+      "text_source": "hocr",
+      "text": "راہ بت ۵ھ\nاس لی کی اصلاح اور اخترال پر لا نا اور ناز پیا الا کور کنا انا کی ضرورکی ے اور اشاعت\nالتوحید بیس دوسرا طلبقہان لوگو ںکا ے جوان جیے مسائل ٹیس اکا برعلماۓ دای بند کے ساتجھ اختلاف نو\nرک ہی گر نت دہ نی اکرم تی شان مج سکستا خ یکر تے ہیں ناکرا شی شان میں اوردری\nاک برا ام تک شان می یسح مکی بےےاد یکر تے ہیں ۔اوراشاععت التو یمیس ای پی لوکو ںکی\nاکشریت ہے۔اس لیے اشاععت التقوحید کے اس مڑےگردہاورا کی اکنشربی تکوصنف اول مڑقی رد\nاہ یگمروہ بیں شام لک کے پاری ججاعت پرگتتاغ رسول نل مامتا صما رین فی لگا نالعا خاط\nہے ۔کیونلہ رکوہ پا بخشقمر بحٹ سے یمعلوم ہو کا ےک مل دغیمرہ ایی مسا لی ج نکی وج سے\nایک دوسر ےکوکافرمشرک اور بی قراددیاجاۓ اور ایک دوسرے کے خلاف نقرت پچ یلا گی جائۓ-\nاگکراپنے اصسل متصداور اوہ تھا کی بندگی بس سائی کے سا تنک گن نذانشا ءال تھا لی مسلمان بہت سے\nپا بھی فردگی اختافات کے پاوجودشی شر ہوجانعیں گے الہ تہ اشاععت التوحیدوالسنہ کے اکا برع سے\nان ضرو نل ہکوہ اپنی فو ںکواے نا سور سے پاک وصا فک میں جوعقا دک یآ ڑ میس انی دل\n1 زا مکیگمرادی بچھ یکر امت سلمہ میس افتر اق واہتقار پیداکرتے ہیں۔\nال ایی اتی بی عبت مال بندگی اورا نات اورق ن٥‏ نعییب فرمائے۔آ مین\nچنددیکرفروی اخا ذات\nکیانوحیت اوران شی راہچ\nدای ند یوں اور بریلویوں با اشاعت التوحید دالس اور اکا رین دیو ند کے درمیان ج اعم کے\nاختلافات ہیں اس سے ہکم در ہے کے اختلافات پاکنتان کےگتض علاقوں کے علا کرام کے\nدرمیان پاۓ جاتے ہیں اوروہ مکل ا سے ہیں جن یں علا امت ن ےبھ بھی اغقیا نی سکیا۔ کین\nپر دوگ رگھ یکرت رسے ہیں اور چوئہ وہ مسائل ایی ہیں جن میں اشاعت التوحیید والت وا لن بھی\nدیو بن یوں کےہم خیال ہیں لکن چوکلہا نکی اکشیت میس شدت ہے اس لیے ود ان مسا لکومطاتا\nشک بابلدخع تکہسردینے ہیں عالامکہرد ہو بندی رات ائییں مطاتۃً ترام با نا چائز اور بیع ت کیل کیچ\nبلل۔ان عڑایاں ہیس خوالی ہروں انظرای ا نکی تر دیدکرتے ہیں اورائی ںکی وچرے وەان",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "چنددیکرفروی اخا ذات",
+          "bbox": [
+            517,
+            1413,
+            1056,
+            1537
+          ]
+        },
+        {
+          "level": 1,
+          "text": "کیانوحیت اوران شی راہچ",
+          "bbox": [
+            454,
+            1580,
+            1114,
+            1700
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "raah-i-mohabbat-toc-030",
+          "level": 1,
+          "type": "chapter",
+          "title_urdu": "چند دیگر فروعی اختلافات کی نوعیت اور ان میں راہِ محبت",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 56,
+      "printed_page": "57",
+      "image": "pages/page-0056.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 94268,
+      "text_source": "hocr",
+      "text": "رادبت ھ۵\nاحا ی سے دو کت ہیں اور دوسریی طرف ود علماء جوان اما لکواختیار سے ہو ہیں ان مس ےنس\nای ححفرات الن اتمالی کے تار ککود پاپی اورگراہ کت ہیں ۔ بلیشجض تشد وین الی ےف کم رصدقہ\nوقمرات اورمگردعا کیک رکف رکفت کی لکاد تنے ہیں-\nان علا مک 1 یں میں جن مسائل میں اختلاف ہے ان میس حیلہ اسستا طط نؤں کے بحداجتا گی دعاء\nاون روف کرت نک ف رات اوت ان رفس شا جس 2\nبہت سممو لی اوریچھو کوٹ می ںگران بی اپ کردا خوداورانٰ کےچھنو او مسلمانو ںکوگرووبند لوں\nاور ہا بھی چدال واخنظار بی بت ارد نے ہیں ۔ انی مسا لکی جفیادیمسد بس جدا ہو لی میں ء ان یکی یاد\nپل وغار تک ر کی نو بتآ ے۔\nچنانبران چند بے وقعت سے اضنلا فا کی بنا بر بہت سے سلمانو کا نات خو نکک بہا گیا اور\nو ان گی نگنا ہو لکاوپال اگ چہ براہراست ناف یکر نے وا لیٹس با لی\nلو کر نے وانےکواٹھ زا ڑےگاگم راس کے اصل ذمداردوعلاءومقترا ر رات جہوں گےجنپوں نے\nائن مسائ لکوخاط انداز یش جن کیا اور جاہ لوا مکوا نکی وجہ سے نے یس بت اکردیا تحوصا صو بر رع دکا\nعال نے یہ ےک روہال صی متلہ میں اگرعوام کے سا نے مناظرہ ہوچا ا ہے اذ بح رت بتک وچرال کا\nخطرہ ہوتاے اورمعابلہ چند شی سکرے بی ہیپخم ہوا ہے۔اسی لیے بندہک وش بہہولی ےکی\nبھی طرح مناظظر ہک نوبت نہ نے اور معاملہ اس سے یہ پیل یتم ہوجاے۔ احمددلد بکیشل\nکامیا بکھی ری ان علاء کے ورمیان من فرت ملف[ تق اکم وکیا نان چوکہ بب اختلافات باد بارسر\nاٹھاتے ہیں اس لیے ان مسائل کک لکیل کوک الیماراستہمکالنا جا ےکآ تنددا نکی بذیاد بر فتدفماد\nہیادہوےہے۔\nیلاس تا اگل\nسض کی کن نر نت کرت 2 زان کے\nنر یےکو بڑھائ کیل ایک یل ہاختیارکیاجانا ہے سے حیلہاسقاط' کا نام دیاجاتاے۔\nاس متلہ کے پارے میعن یہ ےک رین علماء نے حیلہ اسنقا وص شش را زی کے سا\nچا زارد یا ہے کین 1کثرد یکھا کیا ےکہالن شا کا پا لک لھا نی کیا جا تا ورسا تج تی اس کے\nوا ا ا ا 200 .ْ6\n1ئ سمل ملین ی۹ ک۸,ی",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "و ان گی نگنا ہو لکاوپال اگ چہ براہراست ناف یکر نے وا لیٹس با لی",
+          "bbox": [
+            152,
+            959,
+            1239,
+            1060
+          ]
+        },
+        {
+          "level": 2,
+          "text": "یلاس تا اگل",
+          "bbox": [
+            645,
+            1779,
+            928,
+            1860
+          ]
+        },
+        {
+          "level": 1,
+          "text": "وا ا ا ا 200 .ْ6",
+          "bbox": [
+            149,
+            2223,
+            1418,
+            2350
+          ]
+        },
+        {
+          "level": 2,
+          "text": "1ئ سمل ملین ی۹ ک۸,ی",
+          "bbox": [
+            153,
+            2285,
+            1294,
+            2393
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 57,
+      "printed_page": "۵۸",
+      "image": "pages/page-0057.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 84198,
+      "text_source": "hocr",
+      "text": "راو بت ے۵\nدوسرے کہ لہ اسقاط کے کے والوں رس یش مک یکی راورملاامت سے مت پیزرک\n7\nعاے۔\nاورمحکر بین ہیل ہاستا کو جات کرد قاعی نکی طرف سے بھی دلی لکائی بھی ںکہد ایک فی سے\nقو لک بفیادیرائںنم لکوا تار سی ہوے ہیں-\nسننوں کے بعدابشم گی رعاء\nدیما عادت بللہا کا مغزہے۔ق رآان وحد یت یس الڈدتھاٹی سے دع اکر کاعمم د گیا جک\nعام ہے اوس یپھ ینس مکی شرط یا قیدا سکیل ےنویں۔ چوکلہانمان برآ لن ہرلحہ انی ہ رہ رمرکت وکون جس\nتھا یکاشتاج ہے۔ائس لیے دھا کیل بڑئیآ سالک یگئی ندوضوء نہ جنابت سے پاک ہونا۔ا بات\nھی تما مسلمانو کا انفاقی ےک اللہ تاٹی سے اکنا ہرمشکل میں خوا انف رادئی ہو با ا تما گی مین عبادت\nاورکا رٹ اب ہے۔ اس لیے مننوں کے بح دگھ تعسو عا مکی رو سے اتا گی دعاممنو عکیس ہو کی چا ہۓے\nپل ینس طرح خی رمتوصہ اوقات میس دعا لکنا مص٢تب‏ ے اىی طرح سننوں کے بح بھی ریخب اور\nاب ہے۔الہۃت ال سکا اما مک کے سعمول ہنا نا با اما گیا دعاشہکر نے والو کو برا بکھنااوراس پرملا مت\nکنا تھی کب ںکبوئہ ای صصورت میں بیمبار کٹ لکھی پرخت اورنا چا ہو چایگا_\nرمضما نکی نماض رانوں میں نما سورتو ںکامڑ نا\nق ران مکی حلاو تکرنا اگ رش رانا وآ دا بپکی رعایت کے ساتپہوتذ ین مطلوب اور پہند دہ\nعبات سے ائی رح ا کا سمنا ھی عبادت سے ۔تصوصا رمضائن السار کک راتوں ٹیل اوران مل\nبھی لور ناسک خریی خشروکی طاق رائؤں می لن اگر اما عی طور بی خاش زات یں کسی خمائص\nسورت کے پڑ ےک ہبیش سمول بنالا جاے ادراس پرذورنگی دباجاےذ یں نچ ان ےکک\nکمرنے والوں پرعلعنہ باز کی اورملامص تکمہ کے الع کےا کو بت ادرناجا :منایا جا ۓ-\nانز اد لوگ جوا سکااخما مک تے ہیں انئیں جات ےک اگ ددائ نم لکوت کی سکر تے نوم اکم\nنکر والوں کےخلا ف تشد میبزرد ہا خختیارکہ کے ایک ع رت ناجائز ار کےبھی م رکب تد ہوں-\nیھی فان دن ان وت مین مز ڈکڑنا\nصر3 وثرات سنتحلق صرت ارچ طریتے ہو نیت 09ء",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "سننوں کے بعدابشم گی رعاء",
+          "bbox": [
+            546,
+            610,
+            1026,
+            697
+          ]
+        },
+        {
+          "level": 2,
+          "text": "رمضما نکی نماض رانوں میں نما سورتو ںکامڑ نا",
+          "bbox": [
+            345,
+            1434,
+            1224,
+            1545
+          ]
+        },
+        {
+          "level": 2,
+          "text": "یھی فان دن ان وت مین مز ڈکڑنا",
+          "bbox": [
+            411,
+            2177,
+            1162,
+            2282
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "raah-i-mohabbat-toc-031",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "حیلہ اسقاط کا عمل",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 58,
+      "printed_page": null,
+      "image": "pages/page-0058.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 55570,
+      "text_source": "hocr",
+      "text": "راہ بت ۵۸\nقذا بکاکام ہے۔ رمضمائن ش ری فکوصدقہ دا جاۓ یا رہ مشگلہ بد اور برا تکو ہروقت ا کی\nاجازذزت 02( و ا کے خی دای متمول بنایدنا ھی ک ہیں ال اگر\nاس اص د نکااہترام سی اظا ئیمصلح تکی وج ے ہو کوگی تر نیا ملا ی کہ جعہ کے رو زکاممول\nنایا جات ۓےکراس دن چیٹی ہوٹی سے ءلوگو ںکو نے جانے میں1 ساٹی ہوکٹی ہے اس طر حکھانے میں\nسا ا کان کے ا سان ا ا وت لت ران\nکوئی اص دن مق ررکر لا ےت اک ایل دو دن یادر ہے اوردہ بین لا نے خو دک اپ یقسصت لےلیں۔\nخودن کی نپ کے عہدمبارک میں ایک سعمرادر بن رک صمابیننمامممول اک دہ جج کی نماز کے بعد\nپجٹیٹھا وی رہ پاک رن یکرمم لاو رآپ کےسحا برا غمکوھلا کر تی تیں (دبھئےئ بفار یکناب\nات رج ۲ا ص1)۸۱۳گمران صھا ہیا مو لبھی سا نے نہہوج بکھ کسی ا تنا نی مصسلحت بای اور وج\nسے اگرکوئ یف ساس یکا رخ رکاکسی وقتمممول بنا اس ٹیش ما کوکی قب تنڑیسں او رقمام عل ات\nکےنز ویک چائز ے الہ اگ ینف دن میں صدقہ نکر نے والول پِتقی دی جاۓلذبناجائڑے-\nنذا مہتر بی ےکصدقہ وقیرات می ان منفتصورتوں پیش لک کے جن پرام تکاانفاقی سے\nپابھی نز اع اورا ختخلاف تی الویع اض را زکی جا ۓ-",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 59,
+      "printed_page": null,
+      "image": "pages/page-0059.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 97058,
+      "text_source": "hocr",
+      "text": "رادبت ۹ھ\nعلماءک رام ےیک درخواست\nمنررجہ با لاف رہ کے بعد ہماریی علماء ےیک ورخواست ےکمدہ ایک دوسرے سے خی کممان\nرنگں۔ ج بکک برائی او رمک ککھلا وت شہ لے اس وق ت تک خواہو اک کی خییت پرحملہ 2ہک میں اور\nا نکی طرف سے بی ولی ل کا ی تجھییںک یالو گل کم پک لکرتے ہیں ملا جولوک سننوں سے بعد\nبا تام اجقا گی دعاھرتے ہیں اورخو و کے ہی ںک یم ا سفن ٤ء‏ واجب باضروریی یں جکھتے اور ہا کا\nاما کر تے ہیں بیمماز سےفراخت کے بعد جولوک سد بی دہ جاتے ہیں دو ابی خوٹی سے اخی سی ججر\nواکراہ اونگ دی کے ای اکر تے یں نذا نکی خیقوں ملک نا تھی کی نک کی لوک دعانھی کرت وہ\nرواگی طور پر پاتداھاتے ہیں بللہ یہس نننحن کنا چا ۓےکہ بیصد تھی کے سات اللتاٹی سے\nاپنی عاجشھیں مانگ ر سے ہیں۔ دوسری طرف جولوک سطنوں کے بعد اجتما گی دعا ھی ںکرتے ان بھی\nامت نکی جا ۓکہ لیک مسلمانوں می ںتف رب پیداکمرتے ہیں با ا ےآ پکو (العاذ پایڈ )اللہ\nتاٹی سے بے نیز ین ہیں با لوک دعا کے مگ ہیں ۔ بللہران کے علق بھی نس ن نین رکھنا جا ےک اگ\nسعضنوں کے بعد لوک اتی دھا نی سکر تے فو انفرادی ورپ رف اپنے لیے د اکم تے میں او ظا ہر ےکہ\nہنوں کے ب جج یمصصسلح تک وجہ سے ب ہلوگ ابا گیا دعانڑی ںکرتے ہوں گے شلا کن نمازوںکی\nیس ہیں ان کے بعہلنل پڑھنا بھی جائز ہوتا سے سب جات ہی ںکیکوگی نال پڑھتا سے او رکوئی\nنیس پڑ ہتاءکوئی زیادونوائل بڑہتا ےکو کم ۔اب اگ لہ والوں سے کہا جا ۓےک لس پڑ ھکر\nضرور پیٹ کر یی تاکہ اتا گا دعا کی جاے فو یی فقہ کے نز دی کبھی جائزنڑیں او اگ امام سطنوں\nکے بعدازخودجبرأدھا انکزاشجرو خحکرد ےو اس کےسا تحوضروربائیش ربک ہو ماف ٹا جن ا سکیا\nیجہ سے پاقی مز یو ںک نماز بی نل پٹ ےگا با شا یراس مصسلحت سے بہ لوک سننوں کے بعداجا ہی\nدعانڑیںکرت ےکن یکرم تل کامممول بین قھاکیوئکآ پ نال ا ےگھم ہی میس سنت اداکرتے\nتھے۔\nمننوں کے بعد دعا یے ممائل سے اختا فکرنے والےیپتعضض لوک و وہ ہیں چو دو بندی\nملک ے\"عکی رھت ہیں اورج نکی را او یر ذکرکیکئی ےک ووسخوں کے بحدرد کو ما نا جات\nاور یح ت نیل سے ۔ بلہاس کے التقزام اوردوامکونا جائز کے ہیں ان لوگو ںکا اختلاف تاین ے\nساتھ زیادہ شد نیس نہ ان میس انفاق واتھا دک یتر اوی لکیہ د یگئی سے الہن”اشاعت التوحیر",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "علماءک رام ےیک درخواست",
+          "bbox": [
+            458,
+            251,
+            1113,
+            387
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "raah-i-mohabbat-toc-032",
+          "level": 1,
+          "type": "chapter",
+          "title_urdu": "علماء کرام سے ایک درخواست",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 60,
+      "printed_page": null,
+      "image": "pages/page-0060.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 62424,
+      "text_source": "hocr",
+      "text": "راہ بت ٦۰‏\nا ا یدع ااومطلتا چا تاور برع ت تہ ال نکا انا ےکہ\nخی کریم ‏ الگ حراتصھا .گرا ا ورتا تی نضکامعمول سننوں کے بعداجتا گی دع اکر ن کان تھا ہار\nات سرت می کیو ہق رآن\nوعد یت بی دعا مگ اعم عام اویل سے او رہ یکریم پیل او رس بکرا شیا معمو لگ میں نت ںکو\nاداک رن کا تھا جم سکی وجہ سے سچ ریش اجشما بیس ر بت اک سچ ریس اہا گی دعاکی نو بت1ی\nاپزااگرسخنوں کے بعداجت جی دع ری اص اجمام والتزام کے ہو تب اورکا رٹ اب ہے\nاوراگرکو یٹس اجتا گی دحا نیو سکرتا پگ انفرادی دھاکرتا ہے ذو ہج نقائل فرص تنہیں پل رسنت پر نیل\n9-22٦‏\nو\n۰٠\nشن پیل چیراہوک را تماقا مکیا اتا سے\n۷ء\n:\nیی\nا\nاشتلافا کی نوعیتمعلوم ہوجانے کے بعداب ؟م چندتادی: نی لکرتے ہی ںک لگ ران پن لکیا\nجاۓ نے انشاء اللہ ال سنت والجمماعت کے مل فگمروہول کے درمیان بابھی تسا مکاٹی دک کت\nہوجاۓگا-\n(۱)اوی سنت کے تنا رک یلیم\nیں جات ےک یچ مفقاورا تا تیاعقاننداورمسائل رذ ودد یی جکہی میں :\nایل تھا ی برایمان لانا۔\n٢‏ اتا یکا ذات وصفات می اتا ہونے پرا ان لانا۔\nبل فرخفتوں پایمان لانا۔\nال تھا یکی نا ز لکردوسابقہکتاوں اوریفوں پرایمان لانا-\n٦‏ فی ےکا کی ورک وت و کی 1۵ خریی او رتفوٹ کاب ہہونے پہ\nائمان لانا۔",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "ات سرت می کیو ہق رآن",
+          "bbox": [
+            152,
+            342,
+            1420,
+            476
+          ]
+        },
+        {
+          "level": 2,
+          "text": "شن پیل چیراہوک را تماقا مکیا اتا سے",
+          "bbox": [
+            423,
+            1183,
+            1147,
+            1294
+          ]
+        },
+        {
+          "level": 2,
+          "text": "(۱)اوی سنت کے تنا رک یلیم",
+          "bbox": [
+            473,
+            1677,
+            1100,
+            1788
+          ]
+        },
+        {
+          "level": 2,
+          "text": "یں جات ےک یچ مفقاورا تا تیاعقاننداورمسائل رذ ودد یی جکہی میں :",
+          "bbox": [
+            427,
+            1810,
+            1330,
+            1893
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "raah-i-mohabbat-toc-033",
+          "level": 1,
+          "type": "chapter",
+          "title_urdu": "چند تجاویز (جن پر عمل پیرا ہو کر اتحاد قائم کیا جا سکتا ہے)",
+          "title_english": ""
+        },
+        {
+          "id": "raah-i-mohabbat-toc-034",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "(1) اہلِ سنت کے متفقہ عقائد کی تعلیم",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 61,
+      "printed_page": null,
+      "image": "pages/page-0061.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 79552,
+      "text_source": "hocr",
+      "text": "راوہت ا٦‏\nىک اتا لی کےتماممجمجروں پرایمان لانا۔\nى7 الد تالی کے تام جمجرو ںکوانسان دہش گنا ہوں سے پاک اورقام انسافوں سے بہت بلند\nتین اخلائی واوصاف ےمتصف ,ائا-\nب مر کو ا وڈ تھا لی کا 1 خر مہ ما ننا اور بدا مان رکھنالکہ ان کے بحدکوگی ئی\nبیسآ گا ۔\n: اللہ می ہے صّللك ۱ 2 :۰\nبل نیکریم ‏ پش کی نوں اورآپ ملک کے ان ارشادا تکوش نکاشہودت عد بیث نیوگی سے\nو چا ہے تحت اتا۔\nبل لف پرایمان لانا۔\nپ٭ محشرکےدن دوباروقبروں سےاجمام کےس ات زندد مور ہوا\nبل فاعم تکبری کو مانناء نیز شفاع تکواللدتھاٹی کے ان سے مائنا کچ س شف سکو او تعالی\nاجازت دمیں گے دی شفاعح تک ےگا اورائییں افراد کےتقن می کر گا جن کے بارے میں اجاذت\nدیا جا گی۔\nک7 ححاب کاب میہزانء دوز خ وجنت ‏ حور وفلماان اورجنن چزو ںکا شبو ت ت رن وعر بہثٹ\nسے فی طورہثابت سےالن سب کو ماننا۔\nک7 ال 2اك ات 0 پ کےاخقیاری اس یوشریک شہماننا۔\nاتا لی کےسواکس یلو یکوکھ ینفع ا ورنتصا نکا ما نک نہ ماتا۔\n1 رز تل ٹنوڑآ پ برح ت9اد\nک7 ات امام لوصا یک ریم کیل ےقبراور بر زغ میس ا تاکن یا تک مانتا۔\nبل نمازءروز دہ ڑکا ء مخ ء چا امم اروف وٹین اھگر کومانا_\nک7 لم ءزناءسود شراب فاشی اور ذ راگ فاشی ور ہکا عمنو ہونا خلاصہ مکہ ینس فی رعقام\nواحکا مات اورعطال وترام رق رآآن وسنت سے شفی طور بات ہیں ا نکوماننا۔\nاس کےعلادہعلا ءال سنت وا لماعت کے مندرج ذ بل فیصملوں کے مطا یف لکیاچاوے-\n٭ رسول اللد الک عبت شرطایمان ہے اورق رآآن وسنت میم د گیا ےک آپ تل\nسےتمام انسانوں ءرشتددارول اوددٹیاکی ہرہرجز سے بہ انی جان ےکی ز اد حبت ہو بی چان اور\nشرتی حدود کے انددرءکرٹس قد رجھی نی یکریم جنی کی محب تکو بڑھایاجاے مھ چو داورمطلوب ے_\nاپاددودشریی فک یککشر تکا جا یا سیرت پا ککا مطال کیا جا ۔کیوکلہ یت معنوں ں اتجاع",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "ک7 ال 2اك ات 0 پ کےاخقیاری اس یوشریک شہماننا۔",
+          "bbox": [
+            408,
+            1387,
+            1330,
+            1475
+          ]
+        },
+        {
+          "level": 2,
+          "text": "1 رز تل ٹنوڑآ پ برح ت9اد",
+          "bbox": [
+            648,
+            1555,
+            1330,
+            1636
+          ]
+        },
+        {
+          "level": 2,
+          "text": "بل نمازءروز دہ ڑکا ء مخ ء چا امم اروف وٹین اھگر کومانا_",
+          "bbox": [
+            478,
+            1714,
+            1330,
+            1804
+          ]
+        },
+        {
+          "level": 2,
+          "text": "واحکا مات اورعطال وترام رق رآآن وسنت سے شفی طور بات ہیں ا نکوماننا۔",
+          "bbox": [
+            405,
+            1887,
+            1421,
+            1976
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 62,
+      "printed_page": null,
+      "image": "pages/page-0062.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 91860,
+      "text_source": "hocr",
+      "text": "راہ بت ٣‏\nول ین بر ڈانے دای چززی ہیں۔\n٭ میکرمم نکی نمی نک رن باالل تا لی ےک یبھی شعاری نو ہی نکر کفرے حفور لہ\nکے بارے میس ابی الغاظطکہناشن سےآپ نکی شمان یس بے اد لی او رکمتا شی اادلی شا ئ یھی ہو\nسو ارام نت\nبل مس یبھ یلو نوع ا ورضررکا مان ک جک ہہ ما لکنا ال اق شرک ے۔\nاکرکو یف سس لوق سےاس انداز یں سوا لکر ےجنس مان طا اب یوک ا لوق\nیکو ما ایک اورختار ما نکر ما گا جار اے تل یو لکہاجات ۓےکہراےفلاں مب ری بینائی لوٹادے یا بے بیٹا\nدبیڑےءنذ بہالغا ظا شرکیراورمنوع ہیں الہ ان الا کا سے والا اگرمل مان ہ ےو اس پر ال وش تتک\nمشرک ہو جا ےکاف نیس لگا یا جا گاج بکک اس سے پے جج نہکی جائے اورال کا حقی دمعلوم\nنرکیاجاۓ ۔اگرامتضار کے بعدو وکا ےک مرا مطلب بہت اکراے فلا لآ پ خداسے داب یکہ\nوہ جے اد یھ ےو ووٹرک یں ال برا لے الف ظط ہو لے ے1 تقد وکل ےل عکیا جات ےگا کیہ الفاظا\nشرکیہاوریمنوع ہیں اورش بجعت مطہرہ نے صرف ش رکیپ ینئیس جال موہ شرک الفاظط کے استعا لکوگھی\nممنو اورک رنا نھب رای ے۔\nى7 اگرکوئ یف مسلمان ہونے کے باوجودا تا وی لکونڈں ما تا لکرصاف صا فکپتا ےک رش\nنے فلاں سے جھ بٹٹا ما لگا ہے یا ہیا کی لوٹان ےکی لے ج ہا سے اس سے مبرا مطلب دعا کی درخواست\nنی بلمہخوداس سے مامکنا ےکیوکہ اللدتھالٹی نے ال کو مافوقی الاعیاب اختیارد ےک رف اورضر رکا\n۱ ناوات مرت زیت ان ادیاجاگا-\n٭ رولف سی بزرگ کے پا جاجاہےادرصرف اتا ےک مکی تئیہ ے یا\nمیرےاولا یں ہے پابارش نجس ہورہی ہف ان الف اکا دا مفقصد بجی ہوتا ےکہ بی مصیبت بی ںآ کی\nہ ےآ پ دع اکر یی ںکمہالد تھا لی ان سکودورکردے او راہ کم نا نف سا برک رام ےکی خابت ہے اس لیے\nاس رح کےالاظترام ادہمنوئ یں میں ال اگ ری جا لک ان الفاظ بھی مرادوتی ج اد\nگز ری فے اس صصورت ٹیل اکر چہ یہ الفا ظا ش رکیل من شرکیہتقرہ ہون ےکی وجہ سے و ہنس مشریک\nہو جا ےگا اوراییےاوگوں کے خقا تر اصلا حکرناضروری ے۔\n()مسلمافوںا و ھا ن ےکا ربق\nمسلمانعوا مک سچھانابھی چا تنے مان ان کے مھا ن کے ابیمارد ریا خیارکر نایا ےکمسلمانوں",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "۱ ناوات مرت زیت ان ادیاجاگا-",
+          "bbox": [
+            676,
+            1535,
+            1421,
+            1641
+          ]
+        },
+        {
+          "level": 1,
+          "text": "٭ رولف سی بزرگ کے پا جاجاہےادرصرف اتا ےک مکی تئیہ ے یا",
+          "bbox": [
+            149,
+            1618,
+            1330,
+            1738
+          ]
+        },
+        {
+          "level": 1,
+          "text": "اس رح کےالاظترام ادہمنوئ یں میں ال اگ ری جا لک ان الفاظ بھی مرادوتی ج اد",
+          "bbox": [
+            151,
+            1868,
+            1419,
+            1987
+          ]
+        },
+        {
+          "level": 2,
+          "text": "()مسلمافوںا و ھا ن ےکا ربق",
+          "bbox": [
+            481,
+            2190,
+            1091,
+            2278
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "raah-i-mohabbat-toc-035",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "(2) مسلمانوں کو سمجھانے کا طریقہ",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 63,
+      "printed_page": null,
+      "image": "pages/page-0063.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 98472,
+      "text_source": "hocr",
+      "text": "راد بت ٣ى۳‏\nکال اورعقید ہل ٹیک ہوجاے اورا نک یحقی رون لی لکھی ہو ۱\nخلا ایک واعظ اپنے وعظا میں اگ رصرف اتا کہتا ےک ”اگ رکوئ یش سکس ی لوق سے افوقی\nالاسباب چز مانکنا ہےمنلا کہ نے بیادے دونذاس ےکوٹی اس وق ت کک شر ک بیس ہو جا تاج بتک\nقد وجھی شرکی نہ جو بالو ںکپتا ےک ز ناءغیبت جھو کی وج سےکوئ یح کاخ یں ہوتاء او ربچ رای\nوعظظ نے کا ررغ دوسرکی طر فکرد تا فذ ال سے نقتصان می ہوا ک ہلوگ ا گنا وکو ہکا جیٹس کے\nیڑک ار چرزنا وغیرہ سے السا نکاف رتو غیں ہوتالیان ان جراخ مکی شدت اورترام ہو ن ےکا وک ھی\nضروربی ےتک لو ک تام میں نہپ جا ہیں ۔ نی مرا مکوعطا لک ک ےکا ف رنہ و جا ہیں۔\nای رع اگ رمعالمہش رک اورش رکیرالفا کا ہو مسلمان پھا نیو ںک و مچھایا جات ۓےک ری ہزیک\nےکوی درخواس تک رتا ےکہ مھ شف ءد بیرواورا س کا مطلب 0 ۶ئ ودینے بر_مدرت\nرکتنا ےو ا سکیا وج ےیک انسان“شرک ہوجا تا ہے ۔ اور گر اہ کا مقصرالن الا ظا سے صرف بی ہو\nکہ یہ مز رگ الڈدتھاٹی سے دع اکر ےک الد تھالی بے با یرےنذ اس صورت میں اگ چردہمش رک یں\nہو جا گر پچ ھی جچونکہ بر الفاظ شرکیہ ہیں جوش بجعت “طہرہ میس نا انز اوریمنورع ہیں اس لیے ای الفاظ\nےبھی قطتا پر ہی کر بی ںکیوکلہاےے الفاظ امہ چ درس تعقیدہکی بلیاد پر ہوں پچ بھی ایک نے بش ریعت\nمی ںگمنوع ہیں دوسرامنقصان اس سے بیہہوگا ساد وقوام بی سرک ہک فلا لح نے ان الفاطا کے سا تھ\nدماا اگ ا نکاعقیدرہجیخراب ہو جات گا اور جب دوسرو لکا عقی ہ1 پک وج سےخراب ہہوگا لو ا ںکا\nدبا لمگگآ پ پہرہوگا۔\nینزبیگجی خیال رے وت کے فحاظ سے وو نحص چحت میں نیاوی اکا ہونا کے سے چلاآ دپاے\nانی کرام اور خلا ءر پان کا شوہ رہ ےک وہ لوگوں کے رت دک ین ف 2 جرائم کےطوفان\nکیا ریت جےاو ینس فررکوئی رم عام ہوتا ان 2 کے دوردور کے اسبا ب لی 27 کرد ھے۔\nخلا جب شرک اوربت پیتی عاممگی نون یکریم ا ا و ا\nین جب سلمان اسلام میس پقن گے اور یفدش جا تار با حرف میا:\n”ٹھیتکم عن زیارۃ القبور فزوروھا“\n7۲ و ےکم مکاقیروں اکاذیادت نے گیا ۳٢‏ نان اکاذیارتکل کرو\nصرطری\nشرا بکیکی رم تکاجحم جب نازل ہوا نٹ یکرمم پیل نے ان منکوں وغیبرہ کے استعال سے\nبھی سا برک راشمگوروک دبا جن ٹیل ددشراب :نات تاجن مشش ووششراب پیے تھے۔",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 64,
+      "printed_page": null,
+      "image": "pages/page-0064.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 101352,
+      "text_source": "hocr",
+      "text": "راہ بت َ0\nجبثراب کےخیالات دباخوں 2 ئ0 کےولوں شرا بکینفرت پیداہئی\nفان علکوں وغیرہ کےاستعال سے پابندی پشادئیایکن ؟م د یھت ہی ںکہ ہمار ے اک لحیین اورعلا کا\nرو اس کے پالصئل نس ہے۔ جب کی وگ اود وی یآ رعام ہوگیااورگربراورمشاہرہ سے ہہ بات روز\nریش نکی ط رح وا ہوک یکہاسی کی دی دخ ر ہی وجہ سے عقائدیش کاڑ پیداہوااور پرد ہش عگورتیں گے\nلاس میں پھر گیں پچھوے چھو نے ہے جنسی بی یس ہنا ہو گئے لان برسب چچحدیھنہ کے\nاو جود ہمار ےا جا کک فی وی وخیرہ کے اع سے ہے پرواہ ہوکرفوٹو اون سی بت می اھ گے یا\nوشن نے ا نکواس می الچھاد اجس سکی وج سےکوا مک بہا نی لگیا اور انی ا شی اور بے راو ری کے لئے\nجوا ز لیا ال تھی ھی ا ےار بابک رکو ہرایات دمیں ورنداندتھا لی ا نیف تی سے مٹاکران سے اہی\nزی نکو پا ککردیی۔\nخلاصہ یہ ےکہپیی جات ےکہ حعالا تکو نمی ں یتو مکس برائی میس بتلا ہے اور ا کیل کیا\nمیق اتا رکرنا چا ےکعوا مکا عقبیرہ اورشل درست ہوجاے اور جا بھی افترا بھی نہ ہونے پائے\nخلا جہاں لو کقبرو ںکوجحد وکر تے ہیں دہاں ان مسا لکونہ پیٹ ری یک یقبرکحبد ہکر نا شرک سے پانہیں؟\nراس پر تام مسلمانو ںکاانفاقی ہ ےک خی را لاح وترام ہے۔ ٹیس علا وا ۓےکروہاں ا ان لچ\nکی امت بیا نکر کےٹوا مکی سے حکرمیں ور :اراس متلہ سےمتحا یع ہیں یز یس عوام\nکے سساستے بد یہی حراام کے جوا کی صورت پیدا ہو ات ےکی الہپ ینمی کہ ہقوام اس حراعنتی /\nعا 27 اروےگرکفر کےم رکب ہونےکیں۔\nاسی طرع فاشی وع بای الا تا ق حرام ونیم جرم سے پناس کےہتل ٹوٹ اور سکی بن ٹکونہ\nپچھیٹریں بہٹی دی کے تا جکودیکھیں اورا یی قام اسرا بکاتلع یکر میں جویسلرانوں می نلم فا شی ء\nعر بای اور قیدر ہو لکیخ الیکا با عث بن جاتے ہیں۔\n(۳( عنام میں خیب رض رورییکتصباات سے اجقناب\nمرکوردعقائترواحکام اوران کےسلمسل ہی چجوط رٹل اخقیارکیاگیاان سےا شا یدکوگی اشنا یں\nرتا ہوا .الہ تین متا مد ای ےکبھی ہیں جی حیات انی ات ات و کک ین نے\nتق لکی جاے اور ہا لک یکھال اتارک جائے نو اخطافات پیراہہوناشروع ہوجا یں گے اس لیے اگر\nبھم ان می سیل کے ہیا اجمال پر ھی اکنا رک میں نے ہت رہوگ جاک ہحرات صھا ۔ک رشح متمول\nرما ءای لئ اع کیا فتق ل کی کون پک تبارق یق یی کے ملا ےکی ون راپ",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "کی امت بیا نکر کےٹوا مکی سے حکرمیں ور :اراس متلہ سےمتحا یع ہیں یز یس عوام",
+          "bbox": [
+            152,
+            1283,
+            1421,
+            1399
+          ]
+        },
+        {
+          "level": 1,
+          "text": "کے سساستے بد یہی حراام کے جوا کی صورت پیدا ہو ات ےکی الہپ ینمی کہ ہقوام اس حراعنتی /",
+          "bbox": [
+            150,
+            1342,
+            1420,
+            1472
+          ]
+        },
+        {
+          "level": 2,
+          "text": "(۳( عنام میں خیب رض رورییکتصباات سے اجقناب",
+          "bbox": [
+            336,
+            1858,
+            1237,
+            1954
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "raah-i-mohabbat-toc-036",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "(3) عقائد میں غیر ضروری تفصیلات سے اجتناب",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 65,
+      "printed_page": null,
+      "image": "pages/page-0065.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 110456,
+      "text_source": "hocr",
+      "text": "رادبت 12\nئی شی اون یی ںکہا جاسکنا بککہ یسب فرو تحییلات ہیں ان میس بہت بجی ےک آئیس ا نکی کہ بہ\nرکھاجاۓ اورفردگی بچھا جا ۓ ےجا نک رئنیس اصمول بنانا او ہچ ایک دوصرے سےکڑ نا کٹا درسبت\nیں ۔آ خر ہمارے اسلاف جعقرات صھا ہکرام کے درمیا نبھی فروئی مسائل ٹیس اختلاف د با ےمان\nانہوں ے٠‏ بی ا نکواصوبی یں کپچھا اورائ ار تہ ترت امام الوحفی رت امام مالکء حخرت امام\nشاف ,تطر ت امام ارب نشم کے درمیان برا روں ف وی مسائل میں اختلاف ہے۔ایک امام ایک چز\nکوعلا لھا ے اور دوسا ا ںکوترام بانکردء ایل ایک امام کے نز دریک فرش ہے اور دوسرے کے\nاد یک نت ءا یک امام کے نز دریک ای ککا مین سنت ہے اوردوسرے کے نز دکیک نا جازاوکھروہ سے۔\nمشل امام ااوعیذہ کےنزد بک خون ہے سے وقمولوٹ جاءتا ہے اورپ رما وضو سے اخیمماز درستئیں ہوئی\nجب کرام شی کے بقول وضو نا بل نون پییے کے باوجودماز جال ے۔\nاگرودطرات (ارل نکی ا نکی تقو رکوانوار توبات سمل ردے )جھاری رح خووسا ند او رش تی\nلان کےذری کمچ تا نکر ان فروگی مسا لکو اصولی بنا تے و سای سے ایک دوسرے پرکافر\nمرک اور پڑت کےفڑےلگا سکتے تھے۔ لا امام شا کےنز ویک پھواکھانا علال ہے اورامام بای\nکےنز دی کعرام۔ ا بی لوک سک ےکوانع جو واکھاتے ہیں وو نشرک فی الا طاعت کے مرککب\nہیں اورشوانح سک ےکہاناف پگھوا تک کشر کپ الاطاعع تک تے ہیں-\nیز ای کک سلتا اک جو لا قراۃ خلف الا مام سن تئیس بلکرکردہ ہے ا سکوسن تکہنا برقت\nہے اورک والا بی ے اور دوس اچھ یکپ سکناتھ کن تکوکرو وکہنا خق تگمرای او رگناہ ےاہنراجش\nای اکتا سے دوگنا گار او رگھراہ سے ان جمارے اسلاف نے این انی ںکیا نت کان\nاختلاف کے ہاو جو دایک دوسرے کے جیما زی پڑ حت تھے ایک دوسر ےکا ات رامکرتے تھے ء ایک\nدوسرے کے بارے میں ایی طرزکل سے یی تھے جس سےکسی ک ےم تحل قنفر تی کت ہو بللہ وو\nایک دوس ےکی تی ںکیاکرتے تھے دراصل وجہ می ےکہان کے ولوں ٹیل ال تال کی عحبت اوراں\nکا خوف تھا۔ اہب فی اللدوافض فی اللد کےعی۲ن مطابقی وت تھا۔ دو جات ےک جھ زمر غقن\nکے مطابق برعت انا چائز ہے اس کے پا بھی ا ۓل پا نکر ہکی شرگی دییل موجود ہے د بھی ابی\nخواجشیاتفسالی کے چبرویی لکرد با ۔آ خراس نےگھ یی فقیہ امام پرا تک کےا متکوا فیا کیا\nہے اورمتلچھی ایا نیس جواسلا مکی او خحلیمات سےمتصادم ہو سی صورت میں یخس پر فان\nدفا جا تی ہون کافن کی لگاد ینا پنی بی خر تکو ب بادکرناے۔\nیی بھی چا ۓےکہاسلا فکی رت فردی مسا لکوصرف اہین علقہ ریس ٹیس بیا نکمم اور",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "جب کرام شی کے بقول وضو نا بل نون پییے کے باوجودماز جال ے۔",
+          "bbox": [
+            406,
+            889,
+            1421,
+            1006
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 66,
+      "printed_page": null,
+      "image": "pages/page-0066.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 85408,
+      "text_source": "hocr",
+      "text": "راہ بت ٦‏\nاپنے زہراث لوگو لک بچھاد اکر می ںیک فلالمل اکر چہ ہمار شی کے مطا بی ناجائزیابرعت سے بمیان\nکہا سکاناجائزاور برعت ہونااختلا فی سے بیگھی وا ہوک اختلا فی مال سے مراد ہرس یکا اختلاف\nنیس بک ہائم لین اورفتہاۓ امن اورٹقہ الع مکا ا ختلاف ہے جس کے بارے میس اصول تز ا\nکے مطابق تر یی سےکام لیا جاسکنا ہےلہذ اتد لد یکنائ[ ری جلہ دوسرے علاء کے نز ویک پیل\nایا س تب ہے اس لیے اا لکی وج سےکیاپہ بدکتی یا بے دبین ہہون ےکا فت کی لگانا اب نہیں ۔ساتدتی\nا سکا بھی خیال رکھا جا ۓےکہاپنے شاگردوں اورزب اث لوگوں کےساتنفخالف فربتی کے تل قکوئی\nای پا گے :+ابی جا من سک وج سے ان کے دلوں میس ا سک ارت ماس سے بنگفی پیدا\nو جااے۔\n(م) من وتردیدکا دامٌہ\nامک حفرات سے ہماری درخواست ےکہردواختا نی مسا لک با تردبیرھام اجتشماعات یاعام\nبیانات ٹیل کیاکی کیونکہ یہ بات سب جات ہی ںککحلوتر دید ھی ام ربالحروف او نی عن نکر\nصرف متفقمحروفات اورمتطقمحگرات میں ہوا ہے_ اتا ٹی مائل نے خی مسائل ہی ںلہناان یل\nجر ارڈ یٹ کےذد یک دای ے وا کواختیارکرلتاے_\n(۵)مشت ریا کیک یام\nال سنت دایجرااعت کے با بھی اختلافا تک وجہ سے پیدا ہونے وا لے تصاوم کے تصف ہکیائے\nہار ایک تجو ہز یہ ےک ایک مش جک س مکی یٹ ) قاخ مکی جا جوقام مرکا بر ےب اور\nمرج علا ,کرام رشقمل ہو ام گل سکو امس نپاجاۓ کرد ہتھام فروگی اختلا فا کات رآ ن وعر یٹ\nگی رڈشنی میں مطا اکر کےانع کے درمیا نکوکی ای راہ اعتقرالل جحلا کر ے چچوقام رکا پگ کیا تابل\nقول ہوادر پھر باتی علاءکوچا ہکوہ ائ چا سک خلصا نکوششو ںکوسراتج ہوۓ اس کے مخ فیصلوں\n2\nہیں امیید ےکہ ہماری یی لکردہ مندرجہ بالاتجاوی کا تام اب لحم جات تہددلی سے خرمقدم\nکرت ہوۓ ان پرشل ف مر اک امت مسل فکومز راف اق واظنشا رکا شکار ہونے سے بچا نہیں گے اللہ\nای مس بکوا نا بنددہناۓ۔(آ می ننمآ ین )",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "(م) من وتردیدکا دامٌہ",
+          "bbox": [
+            576,
+            929,
+            994,
+            1034
+          ]
+        },
+        {
+          "level": 1,
+          "text": "(۵)مشت ریا کیک یام",
+          "bbox": [
+            541,
+            1424,
+            1031,
+            1544
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "raah-i-mohabbat-toc-037",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "(4) تبلیغ و تردید کا دائرہ",
+          "title_english": ""
+        },
+        {
+          "id": "raah-i-mohabbat-toc-038",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "(5) مشترکہ مجلس علمی کا قیام",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 67,
+      "printed_page": "1۸",
+      "image": "pages/page-0067.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 98066,
+      "text_source": "hocr",
+      "text": "راہ بت ے٦‏\nعلما وک را مکوگ را وک رن ےکیلئے\nشیطا نکاطر بقہکار\nدی نکی تڑپ رے والوں اور نرڈسی خر مات سے وابستدجعرا تکی صلا عمتو کو پر بادکر نے اور\nیں اص لکام سے ہا ن ےکیائے شبطان اوراس کے سا تو کا ھیش سے یت رد ہا ےکمردہ انی 7 ٹیل\nمس کرات ہیں اوران کےنفخو ںکوجو دی نکی خدمت کے ایی تر نکیام میں گے ہوتے ہیں ابناھومر\nنا لیے میں اور یوں شیطان ملحون ایک کچھو ٹے سے اختا فکوذای خلت بن ان سے اس قد ر ہے\nاختقرالیا لکراتا ہ ےکہدہ ایک دوسرے کے وین بن جاتے ہیں اور ایک دوسرے کے غلاف ہو ںکام\nکرنے گگتے ہیں جس رع مہ اختلاف ا نکی ذاتیا تکی لڑائی سے اورینس میس ہرم کے حر ب کو\nاستعا لکرنا جائ ھا جاتا ہے اس ط رح پر دوفو نان د بی انیس انی خرت بر بادک رلیقی ہیں اس\nسلسلہمیس شيطان اوراس کے پچیاو کا رر بیقہکار بی ہوتا ےک اکر دہ پپیلے سے مو جود با قد بی چلا آ نے\nوا کوئی اختلا لی مل ہاشھواتے ہیں با و ہی ب یعسی مل ہکوخوا ہن اہ ا ضتلا اہ رکرداتے ہیں راس پر\nتی ںکی جائی ہیں ول اور نے مقصدد ثیات اٹھاۓ جاتے ہیں۔ یک دوسر ےکی تقولا وفعاآ تر دیدکی\nاتی سے۔مضائین اورناڈیاگھی جاتی ہیں نمی وفض بکاانہارکیاجا تا ے :ول پت لکیاجا نا ےء\nبدکماغیاں قائ مکی جالی ہیں ایک دوسرے کےخلاف ذ جن سا زئ یک جاٹی سے اورعوام الناہ سکو ایک\nدوسرے سےلڑ واپاجاتا ہے۔ اس ط رب دوفو ں فرب جوخلوک ول سے اوڈتھال کی اطاعح تک نے وا نے\nہوتے ہیں متصر سے ہ فک رخوداھ یگمراہ ہو جات ہیں اورلوگو سک خر تچھی تا ہک راتے ہیں-\nمتلرحیات وعحرات می ںنلو\nخلا حیات انی لگ کا ممل ہا شا گیا ا سککنہ برخو ب پٹ سکیگکیں۔ ای طر مت لہکہ\nمرنے کے بعدروںکاتکق عم کے سات انم ر بنا سے یا نع و جاتا ہے؟ بیصرف ای لی سے\nشس کے نم ملیف تےاورنہ ہیں اورن.ہھم سے اس کے پارے می ںآ خرت میں سوال وجواب ہوگا-۔\nلن پچ رچھی اس مس لکو جک مال نی نوحی ت کا ہے ناز پا مباح کر کے دونو لگردہ دوا جا ول پر چا\nکے ہیں اورایک دوسر ےکی ضد میں ے جا عقیرت با فو ہی نکر کےکفر دشر میس ملا ہوجاتے ہیں-\nچنا نیبج کہنا شرو ںعکرد نے ہی ںکہ رات ا نات اہینے بی اور ماد یحم کے ساتھ ہ رجہ حاضر\nہوتے ہیں دہ ہر با تکی مشاور تکرتے ہیںء انیس ہ رج زکاعلم ہونا سے وغیرہ ج بک دوصر ےنس\nلوک دوسریی انا میں اس درجہ مڑھ جات می ںکہ بالآ خر یکرم ایل کی شان فیس ینتا یا کے",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "شیطا نکاطر بقہکار",
+          "bbox": [
+            567,
+            369,
+            1001,
+            474
+          ]
+        },
+        {
+          "level": 2,
+          "text": "متلرحیات وعحرات می ںنلو",
+          "bbox": [
+            551,
+            1615,
+            1017,
+            1700
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "raah-i-mohabbat-toc-039",
+          "level": 1,
+          "type": "chapter",
+          "title_urdu": "علماء کرام کو گمراہ کرنے کے لیے شیطان کا طریقہ کار",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 68,
+      "printed_page": "1۹",
+      "image": "pages/page-0068.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 96942,
+      "text_source": "hocr",
+      "text": "راہ بت 1۸\nکت ہیں اورز پان سے اپیے ناشا مستت الفاظط استعا لکمرتے ہیں ج٘ سکو نکر خودشبطا نپگیالرز جائۓے-\nعالاککہ ایک تقیقت ےکی یکریم ٹل کی شان مم ادلی بے اد یکر ناج گکفرہے۔ چناغ رق رن\nرم نے بر پیلک کی ان میں سممولی بےاد یکر نے بھی دا سح الفاظط بیس روک دبا ہے چناغچ\nتھا یکاارشاد اک ے:\n”لا ترفعوا اصواتکم فوق صوت النبی“\nیراول تھالی نے رات صھا کرام شی اھ کو جک حفوراقزس تل سے ایک ایک بال پر\nجان تر با نکرنے وانے تے او جم یی ہبیےاد یکا نورجھی ول می نز لا سک تےمکم دی اک\n”لاتقولوا راعنا و قولوا انظرنا“\nمظابرد ری ےک ہمتلہحیات انی یل می سض اوقات اس قرفلوکیا جا جا ےک ائنائی در یدہ\nبین دکھائی جاتی ے اور پل کے بارے می اسےے الفاظط ز پان سے ٹکالے جاتے ہیں جواخچائی\nگستا خی پینی اورکی نکف ہیں ملا ےکہ(العا ہاش آ بل ک تیراو دکر دہ لیے ہیں اور بک\nکیچگیبھرۓ ہیں رد یھ می ںک ہآ پ رک کرت ہیں مانجیں؟ اس طر عک یگمستا خی کے الطاظط نیک\nملما نکی ز بان تی س نگل سکت یی بی منانقن بامہودکا شید دوہی ہے۔\nیھ مال میں اختاف ہونااور چی ےج سکاصلق جو فروگی اور رشن ینوی تکا ہوتا ے۔\nلین رسول اڈ شان میس بےادلی او رکتاش یکر نا بالا نا قکنفرے۔\nتشق الین\nای ط رع شیطا نکا ایک ط ربق ہکار بیگی ےک دولض اوقات اعلل٘ع مین کے پچکروں میں\nڈا لکر فی نکی تا ری ککھاٹیوں میں ا ارد ینا ےاپنراجو را شحقی ماج رت ہیں اورانہوں نے\nای ام تر صلایتو ںکوسی اص متل ہک یقن می صر فکیاآئڑس ا ےکر وجب اورخودرائی میں بتلا\nنہ ہوں اور نہاپن یش کی وجہ سے اکا رین امم تکی نمی نک میں اور دش شکرنے والوں پر الام\nگا میں رشن اک بی نکیا فو بین ہے۔آ ‏ کل جامحیت شہہون ےکا وج سے یزصرف دبین کےایک\nآدھ پپبلو پرنظ رہون ےکی ویج ےکصھی بہت بڑی وباء گی لگئی ےک جو اشفائ در اسر او خی کا کام\nکرت ہیں ایک بی نر رو ین ےکی وجہ سےاکشران میں نلو پیدا ہو جانا ےت کرآئییں دداخما لبھی\nبرعت گرا کن معلوم ہوتے ہیں جوسلف صاین اورعلام ومشا کے ہاں متاررسے ہیں اور وہ اں\nنر ری ہوجاتے ہی سک صرف اس ایک مت کی وجہ سے وہ اسلا فکوکا خر نشرک بابڑنقی م٠‏ ککہہڈا لے",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "تشق الین",
+          "bbox": [
+            661,
+            1525,
+            911,
+            1617
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "raah-i-mohabbat-toc-040",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "تحقیق یا توہین",
+          "title_english": ""
+        },
+        {
+          "id": "raah-i-mohabbat-toc-041",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "مسئلہ حیات و ممات میں غلو",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 69,
+      "printed_page": null,
+      "image": "pages/page-0069.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 99832,
+      "text_source": "hocr",
+      "text": "راد بت 1۹\nہیں اوراعلا می کے ہی سک جولوک اس عقیرے بائل پرمرگئے فو دہکافر یامشرک بابدشقی ہوکرمرے\nہیں خلا یو سکتے ہی ںک رارسا موٹی اعد سماع موفی کا عقیدہخواو لی بن ر ککا بھی ہو دوکافریا\nبی ہے۔ بلاشبہ یہ بہت بی خحھیبت تر بن او رگا ہکن سوج ےئنس سے دشممنان اسلام فدہ اٹ کر\nاعلاف امت سے اعباداشھاد ین ہیں ۔عا امہ عق تد اور ریا ت مرا تسا راغ کے درما نچھی\nملف ر ہے ہیں ۔اگ رای ططر اپنی اپنی را پر تشدددوارکھ امیا نو یو دکی بڑئی سا ےکی طرح\nاو مسلمانو ںکوححضرات سھا برک را شاوراسلاف ان توخا سےکاٹ د با جاۓ او برق رآ لن اورعر یٹ\nےکبھی اخنادڈٹھا دیا جا ۔آ خر ہنرااروں مسائل ایے ہیں جو ہمارے اسلاف کے اندر پھیش اشنا ئٰ\nرے ہیں ینزو ںتفردات ایے ہیں جنجھیں جہورامت نے درست تر ارننٹس د این ا نکیوجے\n(الیاذ اود کسی صعالی ا تا لا ا فق ہوک فرمشرک بابک ینمی سکہاگیا۔ جن حضرت امام ابوحنی ا\nخوداپبنے شاگردول حضرت امام اب اوس ف او رنخرت اما مم سے بہت سے فروگی مال میں اخلاف\nرپ اود بعد کے مان اف ےا گی دک بھی ایک کےقو لکواخیارکرلیاہے لیا بھی انہوں\nنے ان مسا لکیوجہ سے نٹ اپے اسلا فکونہ اپنے اس وك وقدی دوسرے اورعلا وگ برا چھ اکا اورن تی\nزی کے کلف بی ما مر نے کے آاپتاع غ ا کیو اشن تل ا نکی\nنظروں ےگرا۔ائی طر ان مرائل می انتا فکرتے ہو انہوں نے بھی کڑس سوچا اک بات\nکوجھارےاستاد ہاش نے افقیارکیاتھا .اگ ریس اھ بدعال ف لئ کہردوں پاجش ف٠‏ لکومی رےاعتادیا\nشی نے چائ کہا تھا اگکریں اہ سکونا جائمزخاب تک دوں و یہ چ زمیرے استاداو رشن کے چرے پہ ہدنام\nداغ جن جا گی اودرٹش ال بے ار ےکو بی با علا لکوترام سکیل ولا بنا دو ںگا۔ وجہ ہہ ےکہ\nاعلاف ام ت1 لپ میں بدگانیا نی رک تھے دو جا نے تے جوشس ہم ےکی متلہمی اختلاف\nکرتامے ووااس میں خوب اٹچھی طر خی ۷ر کے بای حد بی ثکا وجرسے با اف راتا وک کے اما\nکرتا ہے ککہان تال یی رضااورخوشنودکی حاصس لکی جاۓ-\nایر بیددریاگی فلط اورراہکن ےک ہاگ کوٹ ین کسی مستلہ میں شی نکرےاورا سک یتین\nون ا ےا کا رک ات ارت کن کا سا نے\nکباجائۓکہدد اکب بن اوراصلا فک مخالغش تکرتا ہے اور اس طرح ے ہمارے اسحلاف بریقی گرا دق رار\nبات ہی ںکیوللہ ےی تن اور ے سے بنادای ہو جا گا",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "بات ہی ںکیوللہ ےی تن اور ے سے بنادای ہو جا گا",
+          "bbox": [
+            519,
+            2134,
+            1422,
+            2222
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 70,
+      "printed_page": null,
+      "image": "pages/page-0070.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 96096,
+      "text_source": "hocr",
+      "text": "راہ بت ِے\nما ہجرات ساپک رام ری الڈنٹھم\nصحاپرکراغ کے متا جرات اود با بھی تناز عات می لکونن پرتھااورس سے اج تماد یی ہوٹیھی\nان مال میں نہالبھا جاۓ اور نہد اپٹیگرال فقد رت انا تال ال لقوکام پصر فک جا نہیں ۔کی ون ہراس\nکی وجہ سے خوا ئن او نات ارک را کی محبت وع قی رت عوام می سکم ہو جا ۓےگی۔ان قائل اترام\nہستیوں کے پارے یس تے وی روب ا ختیارکرنا ضروری سے جح سک راجنماکی یی اللد تھا ٹی کے اس\nارشادکرابی لتق ے۔\n”تلک أُمۃقد خلت لھاماکسبت ولکمماکسیتمو - لا\nتسئلون عما کانوا یعلمون“\nیں علما ءکو جات ےکہ دو ائل سنت اعت کے منفقہ وق کو دلائل سے س اک رعوامم الناس کے\nسام بیا نک اکم میں۔ ان کے امن مبو ماک میں ان مم س تادراو تق الا کی لی ادتقا یکا\nخوف اور کی عبت“ رسول ارگ کی ایک ایک سنت سے عبت اوراس پیگ۲ ل کا جذ ہہ پید اکر بی\nاعلاف امت سے محبت تتصوصا صا ہکرا کی عقیرت ولوں بی مٹھا نہیں ۔ انی انچھے اخلاقی سے\nراس تک یں۔۔ان یل معاحلا تک صفاگی اورک این پیاداک میں ان کے ولوں میس کھامککرات خلا زن*\nبزنظری ای فکریالٰی اوران کے اسساب اودعلم تم اطزفل وسود وٹبرہ کےغلاف شر پلظرت پیا\nکرس اوران میس ان مگرات کےخلاف جدوچہد رن ےکا جب اٹھار می اوران کے ولوں ے وئیا\nکی مت ارک او رت کی نت بی اکن ےکک نارق ہیں پل اھ نز ات افارنے\nاوران پر ام کو ا نے کے لئے اجیھے اعمالی' اجیے اخلاقی اورفضائ لک یعلیم د بی ان کے سا نے\nمرا تکی وید یں با نک بی یرت پاک او رب یکر ہلل کا کی نوز بان لا چتاک سےلوکوں کے\nسان یی لک ری رسول اونپلگ کی مز گی اورسحا برک راغ کےفضائل بیا نکر میں ۔ قیات جشت دوزخ\nکے کر ےکرمیں یزاب لے جلے الو ںکوذک ما ذکارانخفا ر درودش ریف پرلگافیں- جہادکاجذ ہ پیا\nگرا لم ف ار ا ار کرنے اورمفگرات کومٹانے کےط ری سکھا میں اوردشمناان\nالام کے عمزائم سے انی ںآ گا کم میں ا نکی خی بیبروں اود اسلام دنن سرگرمیوں سے انیس ہار\nاود اسوز نگ گر سے ئن سان ان نت انی\nاپنے پاھتو ںکووشمنان اسلا مکی چالوں \"وب 2 بنٹاکا\nصعبت باصحا برک را کی معحب تکی ہآ ڑ یش رسول ارڈیڈپگھ کی محبت اوراسلا فک عیب تکودلوں ے کال",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "ما ہجرات ساپک رام ری الڈنٹھم",
+          "bbox": [
+            499,
+            268,
+            1073,
+            376
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "raah-i-mohabbat-toc-042",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "مشاجراتِ صحابہ کرام رضی اللہ عنہم",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 71,
+      "printed_page": null,
+      "image": "pages/page-0071.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 103526,
+      "text_source": "hocr",
+      "text": "راہ بت اے\nدبکی کے بامحبت دعقیرت کےلباس بیس نشرک یا شرکیراعمال پہڈ اگل دیس کے ماق رآ ن وعد بیث کے\nپردے میں خودرائی اور ہوا ےنس میس بت اکردمیں گے نیعلا گرا مکو جا ےک ددد ین کے\nین و کا نے ان بی دک جن فوع کو ہے شون پانی کی اوت\nشتم ہوک راسلا مکا علیہگٹڑ جا ئۓے۔\nبدا ی اور برز پا ی\nشس شک اورما نکی بناء نی پر الرام نہ یھ میں اوراس پ رکف شر ککا فی نہ لگا نہیں اوراس\nباتک خیال رج لک ہلازماورالترام میں بہت بڑاغرقی ہف کی ا وم لازم ینس مہ التزام پا یاجا\nسا ہے۔ بو لے وانے او ریت وا ل ےکی بات وت رر سے جومہوم کا سے اہ سکولا زم سکیتے اورمتت یکا\nصاح بت اق راراوراختزا فکرتا ے بااس کےکلا مکاعمل سای وبا کوک می نی نکرتا سے\nا ےمتی التزامی کے ہیں ہیں اکر یف سکیت یب توب می می لازیی اورستی اکتزائی میں فرق ہو\nسی صورت می می التزا بی پیم لگا یا جا ۓےگان ہک لا زئی مع پر چنا نپصرفمغہوم لا زی لکود رھت ہوئے\nکرتا ےن بر یکن پر بے جاالرام ہے۔اورا سی صورت می اس پرکوٹ یحم لکنا طط اورش راج تک عدود\nنے تافزاو/ ہے۔شل یک1 دٹی نےکوئی ای با تک یک اراس کے ایک ژ غنکود یچھاجا نے ٹ کسی\nبر کک یکمتا خی معلوم بہورہی سے اور دوسرے ژرغکووٗھیں نواس سے ا کی ب رگ اور فعت شان\nمعلوم ہوئی ےن ای صورت میں سیاقی وسبا کلام اورفر رکو دی تل مکی با تکوجکھ کی پر یکو\nکھہریں۔ ا کی مثال یوں بھی کرای کآ دی اپنے بیان می لکہتا ےک مجورک یبن یکوست ب اکر( 7ہ کے\nگاڑ کر )اس کے سام ےنماز یڑ ناج ے۔ لیکن اگرفلاں ب رگ ای ہگ یٹ جا نو اس ط رب نما\nزپڑھنادرستنئیں ہے .نواس سک ےکا اگ رایک ررغ دریکھا جا ۓوہ پز ری کک یگمتا شی معلوم ہوٹی ےک\nلکڑی ےکبھی ال سکھڈیا ناد گیا سے ۔کما ناک رو رکیا جات فو اس بر کک بہت بڑئ ینلم تکو با نکر\nرہاے کیونک سا دولگڑییگاڑ ددینے سے نما زی کے دل می ںککڑ کی حم ت کا خی لکئی ںآ تا اورنہ یہ\nابہام داشتباہ ےگوہ ا ںلکڑی یی عحپاد تکرر پا سے ۔لجان اس کے ہنکس اگر دو اس بز رک تی کے\nسا منےنماز پڑہتنا ےو ا سکی طرف خیا للک جا زا ے اور ا سک یئظمت ول میں ہوئی ےم[ سکیجہ\nسے روغ ود کے وقن بھی اس بز ر گکا خیال سا نے ہوگا اعم ازکم ىر اشحتباد ہو جات ےٹاک دہ ال\nبر کک عباد تکرتا ہو اس بناءپلکڑ یکی طرف من ےکر نا چائز ہوک اور یہ بر گک یت یتوس بل\nا سک یلم تکا بیان ےک عفحم وکرم ہو جا ےکیوجہ سے ا سکی طرف ژر عجی سکیا جا سکتا۔ اک الڈد",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "بدا ی اور برز پا ی",
+          "bbox": [
+            627,
+            607,
+            942,
+            698
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "raah-i-mohabbat-toc-043",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "بدگمانی اور بدزبانی",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 72,
+      "printed_page": null,
+      "image": "pages/page-0072.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 109826,
+      "text_source": "hocr",
+      "text": "راہ بت ۳۲ے\nتما ی کے سوا نارق یا عما دت ہواور ک۹ا دتکاشا کیہ ہو۔\n1 نک لکی بہت مدکی خرالی یہ ےکی کلم اور رمکنندہ یع تک پکارتا ہے اوراعلا نکرتا ےکہ\nمیررامطلب دونئیں جوآ پ میر ےگل باف رہ سے کا لے ہیں یکن چم ا کی با تکوئیس سے بہاس\n0 و شا ر1 انگارکرتا ے۔ ال کن میس ایک واق کو مان\nکرنا مناس بپھتا ہوں یش ےکی لم نے حفریت ای بی نکعصنن اف لکیا ہے ا کا خلاصہ ىہ ےکہ\n”الصارٹں ایک1 دٹی تھاج سد سے زیادہ دورر تنا تھا اور ا ںکا ال بر تھاکہاس ےکولی نما زجھی نی\nکرت کے سا تید ےکہیں ےکی شی مس نیدی میس حاضرہوکر ہرمرازن یکر پگ کے کی\nپڑت تے )رت ای مکح نف مات ہی ںکہ یس نے اس س ےکہد دی اک پر ہکم اندعیری\nرانوں میں سدتکسوارکی کے لئ ای کگمدھاخ ید فو دہ سکنے لگا یھن یہ بات پہن دنن سک می راگ ری\nمرےدل پ بہت دی لہج پیا تم کی نے اس باتک ذکر نی اک رما ےکا نی اکرللل\nنے ا کو بلا با اوران سے در یاف تکیاٹذانہوں نے وجی پا رخ سکیا جھانہوں نے پیل کہا تھا اورسا تح یہ\nبھی عرت شک یکہی نے پردد ہیاس امید پراخقیارکیا ےکہ شجھے قرمو ں کاٹ ا بل جانے نے نی اکر ال\nنے ا نکوفر مایا میں وی فو اب لگا جن سکی تم نے خبی کی سے“ (ح)\nاس روابیت می انصا رک کا پناک می نو نی اکرم ایل کے با کن ات کرات اکن\nسے بظاہرفلط بات تی ہے کو یا(العاذبالل)ا نکوا بککپلل یا رفاقت ٹینیس اس لق ی بیس\nرہن جات مین صحا لی نے اس بات اورییکااکتزام می سکیا تھا اوراس ےگھی بڑکردہ ہرٹماز نی اکم\nلہ کےساتھ پڑ ھت سے او رآ کال کے دیدارکا شر فگھی حاص لکرتے تے۔ بللددہ ہرروز\nپا نی وفت نما زاورد یرار کے لے پیدرل چلنا بر داش تک کے زیادونٹ ا بکمانے کے طاہگا ر تے اور اپے\nصمل سے نی اکر پگ کےساتحوشد یرحب تکوغابمتکرتے تھے۔\nخلاصہ یہ ےکہشیں چاسی ۓےکہ اگ ری 22 ال ے دومتضا وص لے ہیں و اڑی\nصورتت میں خو وششم سے ا س کاصتی معلو مکیا جا ۓ او راگ رضم ز ند نہیں ذ اہی صورت میں اس\nکی عبات کےمعتی ان سک یی ز نکی اوراس کے1 کے تیج ھک تمرم ونقرسہ سے ضتین کے جانہیں\nاو رکشل پوکی کہا کےکلا مکواس کے اجچھے اور مع پجھو لکر میں ہرلک والو ںکو\nجات کرد قاملِ احترائ عبا رن سکیس تح ای وضاحت وتش رع لگدد می کہ با رگو ںکی عپارتاں\nسےقوام ماڈسعنول میں تل نہ ہو جا میں ۔ا سکیوجہ سے اس بز رگ تخصیت کے تعلقان ا وی نبھی",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 73,
+      "printed_page": null,
+      "image": "pages/page-0073.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 84534,
+      "text_source": "hocr",
+      "text": "راد بت ٣ے‏\nرت ا تق سک انآ سرے ےا رت کات\nخللاصہ یہ ےکا طرح کے اختلاقی مسائل میس شبیطان مسلمانو ںکوافراط وڈ ربا میں بت اکردیتا\nہے او ای ںگمرا کر کےپعض اوقا کفر دشر ککک نے چاتا ہے ۔ اس لے صا پک دانع اور\nخدات رس لوگو ںکی ذمدداری ےبردہ ا ےس ای لوگوں سے اپٹی برا تکا انارک میں۔ اورا یی لوگو ںکو\nاپٹی جماضتوں ےاگائل باہرکہ میں اکا نکیوجہ سے ساددمسلمان ہیک کرکہیں شیطان کے جال\nمیں ینس جا نہیں نیز اگ ہم انی اپٹی جماعتوں می ایی خلطلوگوں بھی بر تکا ا ہا زی ںکرتے\nنذا س کا مطلب پیر ےک ہہ مجھی ان کے ساتحدان کے نی یکفروشرک می ش کیک ہیں۔\nتقر ]ہرمک گر یں ایی لوک مو جود ہیں ج کہ اتی جداعت ما جححیت ےعحب تک وج ے یا\nخباختنٹس بای سازشی کے تحت ص رم شر کک پچھیلاتے ہیں ۔ یا نی ا ہپ اور بل\nکےتعھا رت یا انم مبونین چمچ پل در بزرگان دی نکی نے ین تق کرت ہیں اپنرا ہ مکی کر کے\nاکا بر بین دای نکو جا ےکدد اچتنے ماشنو لک ھا نمی سکرددان نار دا اور جج رمانہتکات سے باز\n1 جانمیں یز پرا یٹس سے برا الا کر می جو اپ قول وفتل سے رک بپھیلاتا ے با\nبذ ران دی نکی فو بین دتقیرکرتا سے انی اکر لگ کی ان اقرس میں ل بکشا یکوروارکتا ہے۔\nخی بات\nمندرجہ بالانربہ کے بحدایک پا برعلا وکرا مکی خدمت یل یہ درخواست ےک دہ\nپنکیائی ین نان ےکی نات ایک دس ےت نع رن بے کی کی از\nمکگ رک اھلاشوت نیل جا اس وق تک کخواْثو ام یکی یت پرعحلہ تک ی۔\nالخرش علا وا مکی بچھوٹی بھوٹی بانذں میس اپ کر ايیے ات فا تکوش دینے سے\nبازرجنا چان جن کے تج میں فی نک و کنل عام ان لا ک ست\nمع نع پلی ہے جوصرف اورصرف دی نک یبن کے لے خر بیدرے گے ہیں اورشا ید لا\n”.یدک یرت ہہ",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "بازرجنا چان جن کے تج میں فی نک و کنل عام ان لا ک ست",
+          "bbox": [
+            153,
+            2066,
+            1420,
+            2212
+          ]
+        },
+        {
+          "level": 1,
+          "text": "”.یدک یرت ہہ",
+          "bbox": [
+            152,
+            2196,
+            1417,
+            2366
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "raah-i-mohabbat-toc-044",
+          "level": 1,
+          "type": "chapter",
+          "title_urdu": "آخری بات",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 74,
+      "printed_page": null,
+      "image": "pages/page-0074.webp",
+      "width": 756,
+      "height": 1224,
+      "size_bytes": 65324,
+      "text_source": "hocr",
+      "text": "رات ٢ے‏\nام تکواخنا رق کی وادبول ٹل نے جانے بیس پورپ کے1 لک رجنر ہے ہیں۔\nہرمسلمانع کے ول میس پورے وین پش لکر نے اوراسلام ک ےم نف کیل جدوچہد\nرن ےکی تپ پی راک می تو اس ط رس انشا ءا تھا لی امت مسل مہ ک ےشیش ونحض پکامادہ\nشیطان اور شبیطاٰی لوکوں کے خلاف استعال ہونا شروع ہو جا ےگا اور اس ط رس شم و\nبر بر یت اود برای سےنمجات پاکرانسا غیت سو نکاساٹس نے س ےکی\nمرا کا تر پک بوفشریف میس ہو کا ہے ابھی چنرسا لفنل ہی ہم نے وہاں\nاس طیرزپکا شرد عکیااورائجھی ہمار ےکا رکنو ںکی تعداویینکٹڑو ںبچھ یں ہوئی سے یھی\nیر مخاہدہ ہ ےکہ جہا ھی پنددہ شی ںکارکن دا ہو جاتے ہیں دہا ںگردو ٹیل میس ایک\nانقلابآ ناشروع ہوجاتا ہے ۔ع بای وفا شی اورشکم وب بھ جی تک ہوناشروغ ہوجاتے ہیں۔\n1ی کی برسوں پرالی لڑائیاں خیش اسلوپی ےت ہو اتی ہیں ال تھی ہم س بکون فی\nعطاءفرمائ ےکم انی اپئی ذاتیات سے بالگ لکمر اص کیک رکر نے وا لے نی اورد بن\nنکی نضرت سلئ کم بسن ہو چا نہیں اورپ رے دی نیکوسا ری دیاش ای طور برنا تارج\nدنا کےسا ئےاسلا مکا سی فقش نے1 تاوما ول اکسا ا از بان سے اور اپ ہہرت\n2,0 2۶+“\nآمین یا رب العالمین\nبنر‌ر تارالد نی\nےز لیر ۱۳۱۵ھ\nےایریل۱۹۹۵ء",
+      "detected_headings": [],
+      "toc_headings": []
+    }
+  ]
+}

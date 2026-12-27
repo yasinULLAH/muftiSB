@@ -1,0 +1,5680 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-27T10:02:05Z",
+  "slug": "hajj-o-umrah-asan-tariqa",
+  "archive_item": "20250106_20250106_0831",
+  "archive_basename": "Hajj-o-Umrah-Asan-Tariqa",
+  "source_url": "https://archive.org/details/20250106_20250106_0831",
+  "pdf_download_url": "https://archive.org/download/20250106_20250106_0831/Hajj-o-Umrah-Asan-Tariqa.pdf",
+  "title_urdu": "حج و عمرہ اور اُن کا آسان و مختصر طریقہ",
+  "title_english": "Hajj and Umrah: An Easy and Concise Guide",
+  "subtitle_urdu": null,
+  "subtitle_english": null,
+  "author_urdu": "مفتی سید مختار الدین شاہ صاحب",
+  "author_english": "Mufti Syed Mukhtaruddin Shah",
+  "publisher": "دارالایمان، جامعہ زکریا کربوغہ شریف، کوہاٹ (2016)",
+  "language": "ur",
+  "direction": "rtl",
+  "category": "Fiqh",
+  "description_urdu": "حج کی اہمیت، فضائل، اقسام، فرائض، واجبات، احرام، طواف، سعی، حج و عمرہ کا مسنون طریقہ اور مدینہ منورہ و روضۂ اقدس کی حاضری کے آداب پر مشتمل مختصر رہنما کتابچہ۔",
+  "description_english": "Concise Urdu guide on the importance, virtues, types, pillars, obligations, Ihram, Tawaf, Sa'i, Sunnah method of Hajj and Umrah, and etiquettes of visiting Madinah Munawwarah and the Prophet's Mosque.",
+  "page_count": 77,
+  "page_offset": 5,
+  "text_source": "hocr",
+  "text_pages_count": 76,
+  "total_webp_bytes": 3397040,
+  "cover_image": "cover.webp",
+  "toc_count": 38,
+  "toc": [
+    {
+      "id": "hajj-o-umrah-asan-tariqa-toc-001",
+      "order": 1,
+      "level": 1,
+      "type": "preface",
+      "title_urdu": "عرض حال",
+      "title_english": "",
+      "printed_page": 2,
+      "pdf_page": 6,
+      "image": "pages/page-0006.webp"
+    },
+    {
+      "id": "hajj-o-umrah-asan-tariqa-toc-002",
+      "order": 2,
+      "level": 1,
+      "type": "chapter",
+      "title_urdu": "حج کی اہمیت اور اس کے فضائل و برکات",
+      "title_english": "",
+      "printed_page": 3,
+      "pdf_page": 8,
+      "image": "pages/page-0008.webp"
+    },
+    {
+      "id": "hajj-o-umrah-asan-tariqa-toc-003",
+      "order": 3,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "حج ترک کرنے کی وعید",
+      "title_english": "",
+      "printed_page": 8,
+      "pdf_page": 13,
+      "image": "pages/page-0013.webp"
+    },
+    {
+      "id": "hajj-o-umrah-asan-tariqa-toc-004",
+      "order": 4,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "حج کے فضائل",
+      "title_english": "",
+      "printed_page": 9,
+      "pdf_page": 14,
+      "image": "pages/page-0014.webp"
+    },
+    {
+      "id": "hajj-o-umrah-asan-tariqa-toc-005",
+      "order": 5,
+      "level": 1,
+      "type": "chapter",
+      "title_urdu": "حج کی حیثیت",
+      "title_english": "",
+      "printed_page": 15,
+      "pdf_page": 20,
+      "image": "pages/page-0020.webp"
+    },
+    {
+      "id": "hajj-o-umrah-asan-tariqa-toc-006",
+      "order": 6,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "شرائطِ وجوب",
+      "title_english": "",
+      "printed_page": 15,
+      "pdf_page": 20,
+      "image": "pages/page-0020.webp"
+    },
+    {
+      "id": "hajj-o-umrah-asan-tariqa-toc-007",
+      "order": 7,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "اقسامِ حج",
+      "title_english": "",
+      "printed_page": 17,
+      "pdf_page": 22,
+      "image": "pages/page-0022.webp"
+    },
+    {
+      "id": "hajj-o-umrah-asan-tariqa-toc-008",
+      "order": 8,
+      "level": 3,
+      "type": "subheading",
+      "title_urdu": "حج افراد",
+      "title_english": "",
+      "printed_page": 17,
+      "pdf_page": 22,
+      "image": "pages/page-0022.webp"
+    },
+    {
+      "id": "hajj-o-umrah-asan-tariqa-toc-009",
+      "order": 9,
+      "level": 3,
+      "type": "subheading",
+      "title_urdu": "حج قران",
+      "title_english": "",
+      "printed_page": 18,
+      "pdf_page": 23,
+      "image": "pages/page-0023.webp"
+    },
+    {
+      "id": "hajj-o-umrah-asan-tariqa-toc-010",
+      "order": 10,
+      "level": 3,
+      "type": "subheading",
+      "title_urdu": "حج تمتع",
+      "title_english": "",
+      "printed_page": 18,
+      "pdf_page": 23,
+      "image": "pages/page-0023.webp"
+    },
+    {
+      "id": "hajj-o-umrah-asan-tariqa-toc-011",
+      "order": 11,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "حج کے فرائض",
+      "title_english": "",
+      "printed_page": 19,
+      "pdf_page": 24,
+      "image": "pages/page-0024.webp"
+    },
+    {
+      "id": "hajj-o-umrah-asan-tariqa-toc-012",
+      "order": 12,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "واجباتِ حج",
+      "title_english": "",
+      "printed_page": 20,
+      "pdf_page": 25,
+      "image": "pages/page-0025.webp"
+    },
+    {
+      "id": "hajj-o-umrah-asan-tariqa-toc-013",
+      "order": 13,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "فرائضِ عمرہ",
+      "title_english": "",
+      "printed_page": 21,
+      "pdf_page": 26,
+      "image": "pages/page-0026.webp"
+    },
+    {
+      "id": "hajj-o-umrah-asan-tariqa-toc-014",
+      "order": 14,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "عمرہ کے واجبات",
+      "title_english": "",
+      "printed_page": 22,
+      "pdf_page": 27,
+      "image": "pages/page-0027.webp"
+    },
+    {
+      "id": "hajj-o-umrah-asan-tariqa-toc-015",
+      "order": 15,
+      "level": 1,
+      "type": "chapter",
+      "title_urdu": "حج و عمرہ کا مسنون طریقہ",
+      "title_english": "",
+      "printed_page": 23,
+      "pdf_page": 28,
+      "image": "pages/page-0028.webp"
+    },
+    {
+      "id": "hajj-o-umrah-asan-tariqa-toc-016",
+      "order": 16,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "گھر سے روانگی",
+      "title_english": "",
+      "printed_page": 23,
+      "pdf_page": 28,
+      "image": "pages/page-0028.webp"
+    },
+    {
+      "id": "hajj-o-umrah-asan-tariqa-toc-017",
+      "order": 17,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "احرام",
+      "title_english": "",
+      "printed_page": 24,
+      "pdf_page": 29,
+      "image": "pages/page-0029.webp"
+    },
+    {
+      "id": "hajj-o-umrah-asan-tariqa-toc-018",
+      "order": 18,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "مکہ مکرمہ اور مسجدِ حرام میں داخلہ",
+      "title_english": "",
+      "printed_page": 25,
+      "pdf_page": 30,
+      "image": "pages/page-0030.webp"
+    },
+    {
+      "id": "hajj-o-umrah-asan-tariqa-toc-019",
+      "order": 19,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "طواف",
+      "title_english": "",
+      "printed_page": 26,
+      "pdf_page": 31,
+      "image": "pages/page-0031.webp"
+    },
+    {
+      "id": "hajj-o-umrah-asan-tariqa-toc-020",
+      "order": 20,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "صفا و مروہ کے درمیان سعی",
+      "title_english": "",
+      "printed_page": 28,
+      "pdf_page": 33,
+      "image": "pages/page-0033.webp"
+    },
+    {
+      "id": "hajj-o-umrah-asan-tariqa-toc-021",
+      "order": 21,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "حج کا پہلا دن۔ آٹھ ذی الحجہ",
+      "title_english": "",
+      "printed_page": 30,
+      "pdf_page": 35,
+      "image": "pages/page-0035.webp"
+    },
+    {
+      "id": "hajj-o-umrah-asan-tariqa-toc-022",
+      "order": 22,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "حج کا دوسرا دن",
+      "title_english": "",
+      "printed_page": 31,
+      "pdf_page": 36,
+      "image": "pages/page-0036.webp"
+    },
+    {
+      "id": "hajj-o-umrah-asan-tariqa-toc-023",
+      "order": 23,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "حج کا تیسرا دن۔ دس ذی الحجہ",
+      "title_english": "",
+      "printed_page": 33,
+      "pdf_page": 38,
+      "image": "pages/page-0038.webp"
+    },
+    {
+      "id": "hajj-o-umrah-asan-tariqa-toc-024",
+      "order": 24,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "طوافِ زیارت",
+      "title_english": "",
+      "printed_page": 36,
+      "pdf_page": 41,
+      "image": "pages/page-0041.webp"
+    },
+    {
+      "id": "hajj-o-umrah-asan-tariqa-toc-025",
+      "order": 25,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "صفا و مروہ کے درمیان حج کے لئے سعی",
+      "title_english": "",
+      "printed_page": 37,
+      "pdf_page": 42,
+      "image": "pages/page-0042.webp"
+    },
+    {
+      "id": "hajj-o-umrah-asan-tariqa-toc-026",
+      "order": 26,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "گیارہویں ذی الحجہ",
+      "title_english": "",
+      "printed_page": 37,
+      "pdf_page": 42,
+      "image": "pages/page-0042.webp"
+    },
+    {
+      "id": "hajj-o-umrah-asan-tariqa-toc-027",
+      "order": 27,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "بارہویں ذی الحجہ",
+      "title_english": "",
+      "printed_page": 38,
+      "pdf_page": 43,
+      "image": "pages/page-0043.webp"
+    },
+    {
+      "id": "hajj-o-umrah-asan-tariqa-toc-028",
+      "order": 28,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "طوافِ وداع",
+      "title_english": "",
+      "printed_page": 39,
+      "pdf_page": 44,
+      "image": "pages/page-0044.webp"
+    },
+    {
+      "id": "hajj-o-umrah-asan-tariqa-toc-029",
+      "order": 29,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "احرام کی پابندیاں",
+      "title_english": "",
+      "printed_page": 40,
+      "pdf_page": 45,
+      "image": "pages/page-0045.webp"
+    },
+    {
+      "id": "hajj-o-umrah-asan-tariqa-toc-030",
+      "order": 30,
+      "level": 1,
+      "type": "chapter",
+      "title_urdu": "مدینہ منورہ",
+      "title_english": "",
+      "printed_page": 41,
+      "pdf_page": 46,
+      "image": "pages/page-0046.webp"
+    },
+    {
+      "id": "hajj-o-umrah-asan-tariqa-toc-031",
+      "order": 31,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "روضۂ اقدس کی حاضری",
+      "title_english": "",
+      "printed_page": 42,
+      "pdf_page": 47,
+      "image": "pages/page-0047.webp"
+    },
+    {
+      "id": "hajj-o-umrah-asan-tariqa-toc-032",
+      "order": 32,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "نبی کریم صلی اللہ علیہ وسلم کے روضۂ اقدس کی زیارت اور وہاں درود و سلام پڑھنا",
+      "title_english": "",
+      "printed_page": 58,
+      "pdf_page": 63,
+      "image": "pages/page-0063.webp"
+    },
+    {
+      "id": "hajj-o-umrah-asan-tariqa-toc-033",
+      "order": 33,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "مدینہ منورہ اور روضۂ اقدس کے آداب",
+      "title_english": "",
+      "printed_page": 59,
+      "pdf_page": 64,
+      "image": "pages/page-0064.webp"
+    },
+    {
+      "id": "hajj-o-umrah-asan-tariqa-toc-034",
+      "order": 34,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "جنت البقیع",
+      "title_english": "",
+      "printed_page": 66,
+      "pdf_page": 71,
+      "image": "pages/page-0071.webp"
+    },
+    {
+      "id": "hajj-o-umrah-asan-tariqa-toc-035",
+      "order": 35,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "مسجدِ قبا",
+      "title_english": "",
+      "printed_page": 67,
+      "pdf_page": 72,
+      "image": "pages/page-0072.webp"
+    },
+    {
+      "id": "hajj-o-umrah-asan-tariqa-toc-036",
+      "order": 36,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "جبلِ احد",
+      "title_english": "",
+      "printed_page": 68,
+      "pdf_page": 73,
+      "image": "pages/page-0073.webp"
+    },
+    {
+      "id": "hajj-o-umrah-asan-tariqa-toc-037",
+      "order": 37,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "مدینہ منورہ میں قیام کے دوران کیا کرنا چاہیے؟",
+      "title_english": "",
+      "printed_page": 69,
+      "pdf_page": 74,
+      "image": "pages/page-0074.webp"
+    },
+    {
+      "id": "hajj-o-umrah-asan-tariqa-toc-038",
+      "order": 38,
+      "level": 2,
+      "type": "heading",
+      "title_urdu": "مدینہ منورہ سے واپسی",
+      "title_english": "",
+      "printed_page": 70,
+      "pdf_page": 75,
+      "image": "pages/page-0075.webp"
+    }
+  ],
+  "headings_by_page": {
+    "6": [
+      {
+        "id": "hajj-o-umrah-asan-tariqa-toc-001",
+        "level": 1,
+        "type": "preface",
+        "title_urdu": "عرض حال",
+        "title_english": ""
+      }
+    ],
+    "8": [
+      {
+        "id": "hajj-o-umrah-asan-tariqa-toc-002",
+        "level": 1,
+        "type": "chapter",
+        "title_urdu": "حج کی اہمیت اور اس کے فضائل و برکات",
+        "title_english": ""
+      }
+    ],
+    "13": [
+      {
+        "id": "hajj-o-umrah-asan-tariqa-toc-003",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "حج ترک کرنے کی وعید",
+        "title_english": ""
+      }
+    ],
+    "14": [
+      {
+        "id": "hajj-o-umrah-asan-tariqa-toc-004",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "حج کے فضائل",
+        "title_english": ""
+      }
+    ],
+    "20": [
+      {
+        "id": "hajj-o-umrah-asan-tariqa-toc-005",
+        "level": 1,
+        "type": "chapter",
+        "title_urdu": "حج کی حیثیت",
+        "title_english": ""
+      },
+      {
+        "id": "hajj-o-umrah-asan-tariqa-toc-006",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "شرائطِ وجوب",
+        "title_english": ""
+      }
+    ],
+    "22": [
+      {
+        "id": "hajj-o-umrah-asan-tariqa-toc-007",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "اقسامِ حج",
+        "title_english": ""
+      },
+      {
+        "id": "hajj-o-umrah-asan-tariqa-toc-008",
+        "level": 3,
+        "type": "subheading",
+        "title_urdu": "حج افراد",
+        "title_english": ""
+      }
+    ],
+    "23": [
+      {
+        "id": "hajj-o-umrah-asan-tariqa-toc-009",
+        "level": 3,
+        "type": "subheading",
+        "title_urdu": "حج قران",
+        "title_english": ""
+      },
+      {
+        "id": "hajj-o-umrah-asan-tariqa-toc-010",
+        "level": 3,
+        "type": "subheading",
+        "title_urdu": "حج تمتع",
+        "title_english": ""
+      }
+    ],
+    "24": [
+      {
+        "id": "hajj-o-umrah-asan-tariqa-toc-011",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "حج کے فرائض",
+        "title_english": ""
+      }
+    ],
+    "25": [
+      {
+        "id": "hajj-o-umrah-asan-tariqa-toc-012",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "واجباتِ حج",
+        "title_english": ""
+      }
+    ],
+    "26": [
+      {
+        "id": "hajj-o-umrah-asan-tariqa-toc-013",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "فرائضِ عمرہ",
+        "title_english": ""
+      }
+    ],
+    "27": [
+      {
+        "id": "hajj-o-umrah-asan-tariqa-toc-014",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "عمرہ کے واجبات",
+        "title_english": ""
+      }
+    ],
+    "28": [
+      {
+        "id": "hajj-o-umrah-asan-tariqa-toc-015",
+        "level": 1,
+        "type": "chapter",
+        "title_urdu": "حج و عمرہ کا مسنون طریقہ",
+        "title_english": ""
+      },
+      {
+        "id": "hajj-o-umrah-asan-tariqa-toc-016",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "گھر سے روانگی",
+        "title_english": ""
+      }
+    ],
+    "29": [
+      {
+        "id": "hajj-o-umrah-asan-tariqa-toc-017",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "احرام",
+        "title_english": ""
+      }
+    ],
+    "30": [
+      {
+        "id": "hajj-o-umrah-asan-tariqa-toc-018",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "مکہ مکرمہ اور مسجدِ حرام میں داخلہ",
+        "title_english": ""
+      }
+    ],
+    "31": [
+      {
+        "id": "hajj-o-umrah-asan-tariqa-toc-019",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "طواف",
+        "title_english": ""
+      }
+    ],
+    "33": [
+      {
+        "id": "hajj-o-umrah-asan-tariqa-toc-020",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "صفا و مروہ کے درمیان سعی",
+        "title_english": ""
+      }
+    ],
+    "35": [
+      {
+        "id": "hajj-o-umrah-asan-tariqa-toc-021",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "حج کا پہلا دن۔ آٹھ ذی الحجہ",
+        "title_english": ""
+      }
+    ],
+    "36": [
+      {
+        "id": "hajj-o-umrah-asan-tariqa-toc-022",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "حج کا دوسرا دن",
+        "title_english": ""
+      }
+    ],
+    "38": [
+      {
+        "id": "hajj-o-umrah-asan-tariqa-toc-023",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "حج کا تیسرا دن۔ دس ذی الحجہ",
+        "title_english": ""
+      }
+    ],
+    "41": [
+      {
+        "id": "hajj-o-umrah-asan-tariqa-toc-024",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "طوافِ زیارت",
+        "title_english": ""
+      }
+    ],
+    "42": [
+      {
+        "id": "hajj-o-umrah-asan-tariqa-toc-025",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "صفا و مروہ کے درمیان حج کے لئے سعی",
+        "title_english": ""
+      },
+      {
+        "id": "hajj-o-umrah-asan-tariqa-toc-026",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "گیارہویں ذی الحجہ",
+        "title_english": ""
+      }
+    ],
+    "43": [
+      {
+        "id": "hajj-o-umrah-asan-tariqa-toc-027",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "بارہویں ذی الحجہ",
+        "title_english": ""
+      }
+    ],
+    "44": [
+      {
+        "id": "hajj-o-umrah-asan-tariqa-toc-028",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "طوافِ وداع",
+        "title_english": ""
+      }
+    ],
+    "45": [
+      {
+        "id": "hajj-o-umrah-asan-tariqa-toc-029",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "احرام کی پابندیاں",
+        "title_english": ""
+      }
+    ],
+    "46": [
+      {
+        "id": "hajj-o-umrah-asan-tariqa-toc-030",
+        "level": 1,
+        "type": "chapter",
+        "title_urdu": "مدینہ منورہ",
+        "title_english": ""
+      }
+    ],
+    "47": [
+      {
+        "id": "hajj-o-umrah-asan-tariqa-toc-031",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "روضۂ اقدس کی حاضری",
+        "title_english": ""
+      }
+    ],
+    "63": [
+      {
+        "id": "hajj-o-umrah-asan-tariqa-toc-032",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "نبی کریم صلی اللہ علیہ وسلم کے روضۂ اقدس کی زیارت اور وہاں درود و سلام پڑھنا",
+        "title_english": ""
+      }
+    ],
+    "64": [
+      {
+        "id": "hajj-o-umrah-asan-tariqa-toc-033",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "مدینہ منورہ اور روضۂ اقدس کے آداب",
+        "title_english": ""
+      }
+    ],
+    "71": [
+      {
+        "id": "hajj-o-umrah-asan-tariqa-toc-034",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "جنت البقیع",
+        "title_english": ""
+      }
+    ],
+    "72": [
+      {
+        "id": "hajj-o-umrah-asan-tariqa-toc-035",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "مسجدِ قبا",
+        "title_english": ""
+      }
+    ],
+    "73": [
+      {
+        "id": "hajj-o-umrah-asan-tariqa-toc-036",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "جبلِ احد",
+        "title_english": ""
+      }
+    ],
+    "74": [
+      {
+        "id": "hajj-o-umrah-asan-tariqa-toc-037",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "مدینہ منورہ میں قیام کے دوران کیا کرنا چاہیے؟",
+        "title_english": ""
+      }
+    ],
+    "75": [
+      {
+        "id": "hajj-o-umrah-asan-tariqa-toc-038",
+        "level": 2,
+        "type": "heading",
+        "title_urdu": "مدینہ منورہ سے واپسی",
+        "title_english": ""
+      }
+    ]
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "printed_page": null,
+      "image": "pages/page-0001.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 48544,
+      "text_source": "hocr",
+      "text": "۱ ۶ ی ۰ی /. ۱",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 2,
+      "printed_page": null,
+      "image": "pages/page-0002.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 23860,
+      "text_source": "hocr",
+      "text": "۱ اوران کا آسان رط رق\nنات :\nحطرت مفقی سر تار الین شاہ صاحب دا مت ب رکا م\nرک امت رج افیریٹ حطرت موا نا ر زکر یاصاحب ور اللہ مقدہ",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "۱ اوران کا آسان رط رق",
+          "bbox": [
+            1355,
+            1333,
+            2233,
+            1480
+          ]
+        },
+        {
+          "level": 2,
+          "text": "حطرت مفقی سر تار الین شاہ صاحب دا مت ب رکا م",
+          "bbox": [
+            1296,
+            1805,
+            2217,
+            1907
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 3,
+      "printed_page": null,
+      "image": "pages/page-0003.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 40752,
+      "text_source": "hocr",
+      "text": "حرتںیضتی امت رکا م\nسیدشارالد نخشاہصاحب\nموچ یہ مھ\n٭ەھ\nسر\n0۸80۷۷\nال ...2016ء قفاد...... 1100\n225\nجا مہ زکرادارالا یمان مک اوخش ری فکوہاٹ-\nن/ہ:0925662313\nااؤااکسسج۰-چ ‏ ة رر رانف .۰-۰\nعاگیبرالسلام صاحب\nدارالا مان ءایھان منزل ہمکا نہر 8-375ء بلاک 10 فی رگ لاک یاکر اتی\nِن/ہ:0321-3040666\nٌ\n“لاناذناشصاب\nککتہہ دارالا مان وال تا می :ورای ءتولں-\nنل : 0333-1000425 / 0332-0066545\nملا نا مان الد صاف\nدارالا ان نز اگ سغارخو رز پڑ ہنی روڈیچنی کک پاور\nفور :0 --03145 / 0334-0040940",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "حرتںیضتی امت رکا م",
+          "bbox": [
+            1774,
+            1023,
+            2487,
+            1127
+          ]
+        },
+        {
+          "level": 1,
+          "text": "سیدشارالد نخشاہصاحب",
+          "bbox": [
+            1777,
+            1121,
+            2467,
+            1243
+          ]
+        },
+        {
+          "level": 1,
+          "text": "موچ یہ مھ",
+          "bbox": [
+            1812,
+            1348,
+            2431,
+            1450
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ال ...2016ء قفاد...... 1100",
+          "bbox": [
+            1048,
+            853,
+            1697,
+            918
+          ]
+        },
+        {
+          "level": 2,
+          "text": "عاگیبرالسلام صاحب",
+          "bbox": [
+            1475,
+            1413,
+            1723,
+            1473
+          ]
+        },
+        {
+          "level": 2,
+          "text": "دارالا مان ءایھان منزل ہمکا نہر 8-375ء بلاک 10 فی رگ لاک یاکر اتی",
+          "bbox": [
+            1041,
+            1490,
+            1698,
+            1547
+          ]
+        },
+        {
+          "level": 2,
+          "text": "دارالا ان نز اگ سغارخو رز پڑ ہنی روڈیچنی کک پاور",
+          "bbox": [
+            1211,
+            2112,
+            1724,
+            2184
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 4,
+      "printed_page": null,
+      "image": "pages/page-0004.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 21860,
+      "text_source": "hocr",
+      "text": "مہرخار\n(۳\n\"0\n(۹\nمضامین\nعتعال\n٦ت‏\nنا\nکی حقیت\nشرائیاوجوبات\nاقم\nجافراد\nرن\nسےفرائس\nداجبا تب\nفک ل مر\nروک واجبات\nدش رکا مسنون طر یت\nگھرسےرواگی\nا7اعم\nمکی رمداو رس داترام مل داخلہ\nطرای\nتم ں \"ہہ ہف\n15\n15\n071\n17\n18\n18\n19\n20\n21\n22\n23\n23\n24\n25\n26",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "اقم",
+          "bbox": [
+            2056,
+            967,
+            2180,
+            1047
+          ]
+        },
+        {
+          "level": 2,
+          "text": "سےفرائس",
+          "bbox": [
+            1996,
+            1398,
+            2192,
+            1474
+          ]
+        },
+        {
+          "level": 2,
+          "text": "فک ل مر",
+          "bbox": [
+            2012,
+            1618,
+            2168,
+            1700
+          ]
+        },
+        {
+          "level": 2,
+          "text": "گھرسےرواگی",
+          "bbox": [
+            1962,
+            1946,
+            2178,
+            2028
+          ]
+        },
+        {
+          "level": 2,
+          "text": "مکی رمداو رس داترام مل داخلہ",
+          "bbox": [
+            1716,
+            2174,
+            2173,
+            2259
+          ]
+        },
+        {
+          "level": 1,
+          "text": "تم ں \"ہہ ہف",
+          "bbox": [
+            1221,
+            324,
+            1252,
+            695
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 5,
+      "printed_page": null,
+      "image": "pages/page-0005.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 27982,
+      "text_source": "hocr",
+      "text": "برخار\n(۲\nمضاشین\nصفاومردہ کے ودرمیا نی\nکاپ ہلادن۔آ مھ ذ کی الج\nپجٌکادوسرادن\nکا تیسراون ۔ دی الج\nطوافزیارت\nصفاومردہ کے درمیان یىی\nمیاررعو میں ذ یی اج\nا وی ذ کچھ\nطوانی ورا\nاترام پابندیاں\nپور\nروض اقم کی حاضری\nبکرم مگ کےروضہاق در سک ذیارت اوروپال درود و سلام پڑھنا\nریمض ورہ اورروض ہار کے1 داب\n)ئن\nمتا\n0802\nریدمنورہ یس قیام کے دوراا نک اک نا جا ہے؟\nود یھن ورەوے وا ھی\nمؤئر\n28\n320\n37\n33\n326\n37\n37\n38\n329\n40\n41\n42\n۵8\n9ہ\n66\n67\n68\nو6\n70",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "کاپ ہلادن۔آ مھ ذ کی الج",
+          "bbox": [
+            1917,
+            401,
+            2315,
+            492
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کا تیسراون ۔ دی الج",
+          "bbox": [
+            1977,
+            626,
+            2324,
+            706
+          ]
+        },
+        {
+          "level": 2,
+          "text": "میاررعو میں ذ یی اج",
+          "bbox": [
+            2033,
+            956,
+            2307,
+            1036
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ا وی ذ کچھ",
+          "bbox": [
+            2072,
+            1066,
+            2307,
+            1147
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اترام پابندیاں",
+          "bbox": [
+            2056,
+            1296,
+            2307,
+            1381
+          ]
+        },
+        {
+          "level": 2,
+          "text": "روض اقم کی حاضری",
+          "bbox": [
+            1985,
+            1512,
+            2307,
+            1601
+          ]
+        },
+        {
+          "level": 2,
+          "text": "بکرم مگ کےروضہاق در سک ذیارت اوروپال درود و سلام پڑھنا",
+          "bbox": [
+            1295,
+            1619,
+            2307,
+            1712
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ریدمنورہ یس قیام کے دوراا نک اک نا جا ہے؟",
+          "bbox": [
+            1658,
+            2180,
+            2307,
+            2263
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 6,
+      "printed_page": null,
+      "image": "pages/page-0006.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 42106,
+      "text_source": "hocr",
+      "text": "عرس عال\nالحمد للہ رب الغلمین والصلوٰة والسلام علیٰ سید\nالمرسلین محمد والہ وصحبہ اجمعین\nاما بعد!\nال تعاٹی کے ففل وکرم سے حفرت مفتی صاحب دامت برک امم\nالعالچۃ کے افادا کا ایک نا جموعہ آپ کے سان سے ۔ب یکو گی منتفخ لاب\nٹمیں ہے بللہ ایک مضمون اور خھطاکا جوم ےجس میں حضرت نے ”رو عمرہ\nکا عفظمر اور آسمان طربیقہ “ اپنے ایک دوست کے نام قط جیا تھا ممو نکی\nاشاعت و ہی ار ہو رت سے ء جبہ خط اپقی افادی تک وجہ ےکی پار لف\nعفرا کی طرف سے شال ہو چکاے۔\nپڑ نے کے ودورا نکنابت کسی بھی فن مکی مض یکی اصلا ںکی طرف\nتوچ ہک رن کو قح رکی ہگاد سے د بیکھا جاۓ گا۔\nاللہ تعاٹی جم س بکاحائی وناصر ہو آمین\nزین الد ین چٹرزیی\nمادم الطلبہ جامعہ زکر پاکر بوضہ ش ریف\nراپ ہم -03003545833\n6-0 0\n۶6 -'8-۔ طان ٦ذ‏ یر( كے۱۳۳ھ",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "عرس عال",
+          "bbox": [
+            1419,
+            195,
+            2086,
+            498
+          ]
+        },
+        {
+          "level": 2,
+          "text": "الحمد للہ رب الغلمین والصلوٰة والسلام علیٰ سید",
+          "bbox": [
+            1203,
+            581,
+            2305,
+            674
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ال تعاٹی کے ففل وکرم سے حفرت مفتی صاحب دامت برک امم",
+          "bbox": [
+            1130,
+            810,
+            2227,
+            913
+          ]
+        },
+        {
+          "level": 2,
+          "text": "العالچۃ کے افادا کا ایک نا جموعہ آپ کے سان سے ۔ب یکو گی منتفخ لاب",
+          "bbox": [
+            1129,
+            928,
+            2376,
+            1016
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ٹمیں ہے بللہ ایک مضمون اور خھطاکا جوم ےجس میں حضرت نے ”رو عمرہ",
+          "bbox": [
+            1128,
+            1028,
+            2380,
+            1123
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اشاعت و ہی ار ہو رت سے ء جبہ خط اپقی افادی تک وجہ ےکی پار لف",
+          "bbox": [
+            1125,
+            1250,
+            2379,
+            1344
+          ]
+        },
+        {
+          "level": 2,
+          "text": "عفرا کی طرف سے شال ہو چکاے۔",
+          "bbox": [
+            1750,
+            1359,
+            2381,
+            1453
+          ]
+        },
+        {
+          "level": 2,
+          "text": "پڑ نے کے ودورا نکنابت کسی بھی فن مکی مض یکی اصلا ںکی طرف",
+          "bbox": [
+            1129,
+            1463,
+            2230,
+            1564
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "hajj-o-umrah-asan-tariqa-toc-001",
+          "level": 1,
+          "type": "preface",
+          "title_urdu": "عرض حال",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 7,
+      "printed_page": null,
+      "image": "pages/page-0007.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 2226,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 8,
+      "printed_page": null,
+      "image": "pages/page-0008.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 49688,
+      "text_source": "hocr",
+      "text": "کیا ایت اود اس کے فض انل وب ریات\nاسلام کے پا خیادکی ارکان میس سے آشخری ھی رن ہے ۰ اس کے\nتام اعمال عاتتزانہ اود عاشقان ہیں حاہی سفر کے ابق ای سےگھ ‏ بارءعزیزداعقارب\nسب سے منہ مو ڑک کوچ محیو بکی طرف چلاجااے ہ آرائنش وز یپائشی کے لمباس\nکو چو ڑکر کہ ہو ۓےکپڑڑوں کے بججائۓ ای فکفن نما مباس یبن لیے ء اور\nعیاممت بوائے ہناشن ت اشن ء خوشیة اور ٹیل لائے. پانوں میں کگھ یکرنے\nسے پ ہی نکر کے گے سر میلا سیل پر اگندہ حعال ین و ختاع بی نک ک یکوچوں\nباالاں * ارے ارے کرکاے او ر” ليكف اللھیر لبیف“ ”ّل ماظر\nہہوںل اے الد میں حاضر ہوں “ کے نمرے لگا جا ہو ادیار محیو بککی طرف بڑھتا\nوادقی عشق میں خی کر اپنے محبوب کے چمال کو دنہ سے مجبور ہوک اس\nکی نثانی اور اس کےگھر بیت اللد کے گر و کھومتاے ہ محبوب ین جو حواس\nظاہرد سے بالات ہے ان ظاہ ری آمگھوں سے دیکھا ٹییس چاسکتا اور نہ ا سک وکوئی\nچو مکنا ے, لین و لکی ہ1گییں ا کو دکھ دس کر تر لی ہیں اود بی نگ پچ\nپٹرول ٹر کے متراوف کر بے قرار ہو جانا ہے ۔ بے چیارہ یت ار کے\nگوے میں گے ہوۓ ساہ بچھر مر اسود پ رگ پڑھا ہے اسے تو متا سے اور\nمتزم سے زا ے, لین وہ ا سکی اندروئی آن ککو کچھانے کے با ۓ او ری رکر\nدے ہیں اود ا کی آو و زاریی اور فریاد جس اور اضاف ہک دتے ہیں و مقام",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "کیا ایت اود اس کے فض انل وب ریات",
+          "bbox": [
+            1268,
+            220,
+            2238,
+            336
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اسلام کے پا خیادکی ارکان میس سے آشخری ھی رن ہے ۰ اس کے",
+          "bbox": [
+            1130,
+            374,
+            2231,
+            473
+          ]
+        },
+        {
+          "level": 2,
+          "text": "سب سے منہ مو ڑک کوچ محیو بکی طرف چلاجااے ہ آرائنش وز یپائشی کے لمباس",
+          "bbox": [
+            1128,
+            607,
+            2384,
+            703
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کو چو ڑکر کہ ہو ۓےکپڑڑوں کے بججائۓ ای فکفن نما مباس یبن لیے ء اور",
+          "bbox": [
+            1127,
+            715,
+            2397,
+            813
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ظاہرد سے بالات ہے ان ظاہ ری آمگھوں سے دیکھا ٹییس چاسکتا اور نہ ا سک وکوئی",
+          "bbox": [
+            1128,
+            1511,
+            2377,
+            1610
+          ]
+        },
+        {
+          "level": 2,
+          "text": "متزم سے زا ے, لین وہ ا سکی اندروئی آن ککو کچھانے کے با ۓ او ری رکر",
+          "bbox": [
+            1126,
+            1966,
+            2378,
+            2060
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "hajj-o-umrah-asan-tariqa-toc-002",
+          "level": 1,
+          "type": "chapter",
+          "title_urdu": "حج کی اہمیت اور اس کے فضائل و برکات",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 9,
+      "printed_page": null,
+      "image": "pages/page-0009.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 44996,
+      "text_source": "hocr",
+      "text": "اب اڈیم پر آآ رگ یا اپنے مالک کے قد موں می پڑ جات ہے ابی عاجمزکی ءہکھزدریاء\nارت اور غطبو ں کا اعترا فک کے اپنے سار ےمناہو یکو دجو د یا ے _\nبیت اللر کے گرو طوا فکرتے وقت ا کا تصور ہے ہوتا ے کہ\nمیری محبت اور میرکی پوری زن گی کا ور اللہ تعالیٰ اور یب احکامات\n0 1 ؟ً٘۰؛+۹ؤٰ٘ٔ۰)\nمس کوٹ\nدمعاملات ہول٠ء‏ معاڈل جخوقی و آداب ہہوں میا وہ زی ہوں مجن ے وہ\nرکے اود پ ہی زکرنے کا عم دیتا سے سب کے سب اعکامات د ہد ایات مہرے\nد لکی آواز اور مھ ہر چچز سے پیاریی ہیںء میس ا نکو جن سے لگا جا ول اور ان\nکو عقیرت و حبت سے مو متا ہوں۔ وہ اس کے مکی اظہار کے لے مجر اسود یر\nاپنامنہ رک ھک ال کا بوسہ لیا سے پا ازدعا مکی صورت می ہاتھ رک کک یا ا کا\nطرف ہاتھوں سے اشار ہدک کے اپنے ہاتھو ںکو تچھو متا سے اور انتاکی عشق\nو عبت سے ا سک ز بان پیر بہ الفاظہ جارکی ہو جات ہیں :\nأَلَهوٌإِيْتَاناًیک وَتَسِْیْقأَبِیِتایک وَوَفاء کیک وَتِمَاعاَِمنَة\nٹیک عت عَل الله کیو ومن",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "میری محبت اور میرکی پوری زن گی کا ور اللہ تعالیٰ اور یب احکامات",
+          "bbox": [
+            1131,
+            543,
+            2379,
+            725
+          ]
+        },
+        {
+          "level": 1,
+          "text": "مس کوٹ",
+          "bbox": [
+            1131,
+            678,
+            2377,
+            857
+          ]
+        },
+        {
+          "level": 2,
+          "text": "رکے اود پ ہی زکرنے کا عم دیتا سے سب کے سب اعکامات د ہد ایات مہرے",
+          "bbox": [
+            1127,
+            993,
+            2378,
+            1091
+          ]
+        },
+        {
+          "level": 2,
+          "text": "أَلَهوٌإِيْتَاناًیک وَتَسِْیْقأَبِیِتایک وَوَفاء کیک وَتِمَاعاَِمنَة",
+          "bbox": [
+            1144,
+            1783,
+            2358,
+            1882
+          ]
+        },
+        {
+          "level": 1,
+          "text": "ٹیک عت عَل الله کیو ومن",
+          "bbox": [
+            1740,
+            1859,
+            2389,
+            2006
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 10,
+      "printed_page": null,
+      "image": "pages/page-0010.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 47790,
+      "text_source": "hocr",
+      "text": "اے الد بیس تیر ےگھ رکا طوا فک جا ول تھ پر ایمان لات ہو ے اور تب رب یکتیاب\nگی تد قکرتے ہہوے اور تی رے جب ہکو بیو راکمرتے ہو ئے اور تیرے نی مر ضا سے\nسک وروی آرے ہورنے 5\nطواف کے سمات چچگر پور اکر نے کے بعد تم کے سا تھھ سبینہ اور ر خسار آکا\nلا ہے ء اپنے ر بکی طرف لو لاک رگ ڑکھڑ اتا ء دین طن پر اننقامت اور دوص ری\nدعایں مانکنا ےہ اس کے بعد اللہ تعال یکا شگر اور نے کے لے دو رکحت نماڑ بڑھتا\nہے ء آب زم زم سے سیر اب ہو جاتا سے اور الد تال کی اس منیم بت و اما نکو\nدی کر بے اخقیار بولپڑتاہے سے\nشکرس راید ایس وس تقائل نہ تھا\nنے اپنے در بلا یشیش فو اس تقائل نہ تھا\nاب ورل کی نگا :اور جز ہوگیء پردرے پٹ گے سوز وگداززیاد پھگأاءے\nبندہ ارہ ا ںکی جاب نہ لاک آب ز زم پ رگ جا تاہے ساس پیر ساس ےکر پت\nراہ مان ہہ ایی آنگ خی کہ پا سے بچھ جا اد وناچار صفادمرو کی طرف\nدوڑاے ء ان کے در میان پچ مار نے گتاسے ہلاخ اس اضطراب اور بے یٹ میں\nشف ء می سے عرفات کے صحعرائوں بیس مج ران و گر داں پگ رجا ے _ ہروت\nمحبو بکی علاش رہقی ےک کس رس محبوب سے ملاققات ہو جا می ان عرفات\nین اون کے شا ان کرٹ اروام ار ال مازات او رر گی تازت\nزخزار ت آز 7 روز حش رکا منظ ر آگھوں کے سان کھوم جات سے اور دوڑ",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "گی تد قکرتے ہہوے اور تی رے جب ہکو بیو راکمرتے ہو ئے اور تیرے نی مر ضا سے",
+          "bbox": [
+            1102,
+            309,
+            2402,
+            407
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اب ورل کی نگا :اور جز ہوگیء پردرے پٹ گے سوز وگداززیاد پھگأاءے",
+          "bbox": [
+            1140,
+            1330,
+            2239,
+            1425
+          ]
+        },
+        {
+          "level": 2,
+          "text": "راہ مان ہہ ایی آنگ خی کہ پا سے بچھ جا اد وناچار صفادمرو کی طرف",
+          "bbox": [
+            1140,
+            1556,
+            2393,
+            1652
+          ]
+        },
+        {
+          "level": 2,
+          "text": "زخزار ت آز 7 روز حش رکا منظ ر آگھوں کے سان کھوم جات سے اور دوڑ",
+          "bbox": [
+            1139,
+            2118,
+            2392,
+            2220
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 11,
+      "printed_page": null,
+      "image": "pages/page-0011.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 47582,
+      "text_source": "hocr",
+      "text": "دو ڑکر عرفا ت کا چوٹیوں پر چڑھ جانا سے تگھصرے ہو ہے ال٠‏ پر اگندہ عال\nاپنے محبوب کے ساتجھ مناجات میں مشخول ہو جا تا سے ۔\nسور جکی اھ اگمرچہ دسیھ دی ھکر تنک جاکی سے اود پالآخر فرار اخقیار\nکت ایی زنر جح (ول یق نے 1گ ران پناز درک اض ھک کین او لس\nھت می سکہ وہاں سے بھا کر مزدلفہ کے بیابان میس ڈیر ہ ڈال دیتاے ء رات\nٹس اپنے محبدب اود مالک خٹتقی سے راز و میا زی پا تی ںکر کے بہ معلو مکر لیا سے\nکہ مہرے اور میررے مالک و محبدب کے در میا نکون کیا چز رکاوٹ جا ہو لی\nسے جو بے اس سے لے کھیں دیق اس کے دہع صادقی کے بعد اپے مولی\n+٤‏ “,9 2 ۶ 0 یر\nے اور اۓ فٴس اور شیطا نک دکمکریال ماد ما رک ان پر یہ شاب کر دیتا ےکلہ\nمس میں نے اپ دوست و وش نکو پان لیاء اور ىہ بھی معلو مک رم یاکہ میہرے\nاور محبوب نٹ کے در میان نس تم رکاوٹ بن ہہوئے ہو۔ اس کے بعد ان کی\nچاہت ہو نی ہ ےکہ محبدب کے سام اپنے س رکاذ رانہ ٹن کر دے ہ لین ورس\nسے ا لکوش کیا جا جامہے فو چاروناچار اپ اس ادما نکی جافو کی قربانی اور\nسر کے با لکٹوانے سے یھ پچ راکر لیتاےء اکر چہ عحبوب تحیقی اس قر با یکو اس\nکے س کی قربائی کے اعم مقا مکر د یتاہےہ لین يہ بند٤‏ حد اہر دفقت اس اتظار\nبش رجا ےک کاٹ لکوکی الیماوقت آاۓ جس مس جھے جان دینے اور اس کے",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "مس میں نے اپ دوست و وش نکو پان لیاء اور ىہ بھی معلو مک رم یاکہ میہرے",
+          "bbox": [
+            1127,
+            1329,
+            2376,
+            1430
+          ]
+        },
+        {
+          "level": 2,
+          "text": "چاہت ہو نی ہ ےکہ محبدب کے سام اپنے س رکاذ رانہ ٹن کر دے ہ لین ورس",
+          "bbox": [
+            1127,
+            1553,
+            2378,
+            1656
+          ]
+        },
+        {
+          "level": 2,
+          "text": "سے ا لکوش کیا جا جامہے فو چاروناچار اپ اس ادما نکی جافو کی قربانی اور",
+          "bbox": [
+            1127,
+            1667,
+            2379,
+            1769
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 12,
+      "printed_page": null,
+      "image": "pages/page-0012.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 48808,
+      "text_source": "hocr",
+      "text": "نام پر س رکٹو ان ےکی اعجاذت مل جائۓء اور ٹل بہ سعادت عاصح لک کے بوں\nپپار اٹھوں 95\nرضاء جال جانان جان دینے پر بھی تی ہے۔\nان دییء دی ہو گی اس یکی شی 20 7 رد\nیں کے مارے اخال عاشظا ہہ ٹین آور جن رح ایک جب\n7 /, ص 9 ۶ ِء و\nعبت پید اکر تے ہیں جس میں عحب تک کی ہدک ھکمہ تج ریہ شاہد ےک اگ شحلف\nسےکوئ یکا میا جاے ‏ و وہی کیفیت ہو جائی ہے ۔ اگ رکوگی ش مکی کیفیت اپنے\nاوه طار یکر کے رو ےکی ضصورت جنائے فو یھ دیر بعد گنی طور پر مین\nہو جاۓ گا اکی رب عاشقانہ اعما لکرنے سے تمصع پد اہو جانا سے ۔ نیز جن\nمنقامات پر نچ کے افعال ادا گے جات ہیں ہہ دہ مقامات مقدرسہ ہیں جہاں انیاء\nہم السلام اور ناو مولان ‏ رسول اللہ حم (فد اہ الی و ابی ) پر الہ تعالیٰ\nکے بے شار فبوض اور ر میں نازل مدکی میں ۔ ظاہر ےکلہ جب ایک عاگی\nاغخلاصش کے ساتھ وہاں جاۓ گا و ان فموضات اور ر تمتو لکی الا بوں یں غوط\nزن ہوگا اور ا ںکو وہ سب عالات یاد سھگ اور پر ای یاد جازہ اور پشتد ہو جاۓ\nگیا۔ الس سے عادگی میس اتبا غکا دو شوق اور ولولہ پل اہو جا اے جن کے حول\nکے لے کے سے زیادہکوئی چز مفید ہیں ۔ خرض کی عمتتیں. اجس کی\nجاخی رات اور تصوصیات اتی زبیادہ لاک یگئی ہی کہ ا ن کا اعاطہ یہاں دشار ے",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "ان دییء دی ہو گی اس یکی شی 20 7 رد",
+          "bbox": [
+            1148,
+            537,
+            2360,
+            635
+          ]
+        },
+        {
+          "level": 2,
+          "text": "سےکوئ یکا میا جاے ‏ و وہی کیفیت ہو جائی ہے ۔ اگ رکوگی ش مکی کیفیت اپنے",
+          "bbox": [
+            1130,
+            991,
+            2380,
+            1087
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اوه طار یکر کے رو ےکی ضصورت جنائے فو یھ دیر بعد گنی طور پر مین",
+          "bbox": [
+            1127,
+            1096,
+            2377,
+            1199
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ہم السلام اور ناو مولان ‏ رسول اللہ حم (فد اہ الی و ابی ) پر الہ تعالیٰ",
+          "bbox": [
+            1127,
+            1440,
+            2376,
+            1543
+          ]
+        },
+        {
+          "level": 2,
+          "text": "جاخی رات اور تصوصیات اتی زبیادہ لاک یگئی ہی کہ ا ن کا اعاطہ یہاں دشار ے",
+          "bbox": [
+            1130,
+            2121,
+            2380,
+            2217
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 13,
+      "printed_page": null,
+      "image": "pages/page-0013.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 49590,
+      "text_source": "hocr",
+      "text": "اہ نا تریس ای ٹین نی ےت جے\nما تک جعارکی عق لکی رسائی ٹپیں ہوثی۔ اب ا لن کی بہت کا آ یات\nاور اعادیث ٹیش سے لعف آ با تتکر بیمہ اور چند احادی کو من یکیا جا تاے _\nرر کفک رن کو عید\nَلِلَه عَل اللّا جج الْبَيْتِ مَي اسم اعإلَيْ مَبٍیِلا وَمَنْ گَفَر فَإِنٌَ\nسے ہے\nالله عَيعَنِ الْعْلينَ\nال کے لے ہببت الف دکاںی فمر ہے ان لوگوں پر جو وہاں کی ےکی\nاستطاعت رکیت ہوں اور جھ شن ایا رککرے (تے سے معلوم ہون جا ہے لہ\nالد تھالٹی تمام جہانوں سے بے نیاڈے ۔ _ (سورة آل عمران)\nاس آبی کر یہ میں پچ فرض ہونے کا اعلان مھ فرمایا گیا ے اور\nسا ىہ بھی لا یا گیا ے کہ جو لوگ استطاعت اور طافت کے پاوجو دکافرانہ\nرویہ اختیا رک کے ری ن ہکر یں تو اللہ تعاٹی سب سے بے نیاز ہے ۔ الس لے ری نہ\nکرت اس کا نیج شی ں گگازمے ما الب ا پا شگریے اور فاظر زیخ ار\nتعاٹی کی رححت اور عنایت سے مرو مکر وی گے جس کے بعد وہہ جھ یکمریسں\nاور جس حال میں بھی مر الد تعا ‏ یکو ا یک یکوکی پر داہ یں -\nحضرت علی ر شی الع ہکا بیان ‏ ےککہ در حول الخ نے فرما اہ\nجس شس کے پاس سفر رکا ضروری سرامان ہہو اود سو ار یکا اتظام ہو جھ ببیت",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "رر کفک رن کو عید",
+          "bbox": [
+            1468,
+            556,
+            2033,
+            678
+          ]
+        },
+        {
+          "level": 2,
+          "text": "استطاعت رکیت ہوں اور جھ شن ایا رککرے (تے سے معلوم ہون جا ہے لہ",
+          "bbox": [
+            1117,
+            1053,
+            2376,
+            1160
+          ]
+        },
+        {
+          "level": 2,
+          "text": "حضرت علی ر شی الع ہکا بیان ‏ ےککہ در حول الخ نے فرما اہ",
+          "bbox": [
+            1123,
+            1968,
+            2227,
+            2068
+          ]
+        },
+        {
+          "level": 2,
+          "text": "جس شس کے پاس سفر رکا ضروری سرامان ہہو اود سو ار یکا اتظام ہو جھ ببیت",
+          "bbox": [
+            1126,
+            2077,
+            2375,
+            2185
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "hajj-o-umrah-asan-tariqa-toc-003",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "حج ترک کرنے کی وعید",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 14,
+      "printed_page": null,
+      "image": "pages/page-0014.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 43880,
+      "text_source": "hocr",
+      "text": "الد تک ا کو پا کے اور پھر وہ ںی نکرے ٹوکوگی فرقی می کہ دہ یبودیی\nہوکر مرے یا نصرالی ہوکر مرے ۔ اس کے بعد فور خأل نے انے اس\n7 ہی رر صس ہےے سے ا\nارفاز ٣ی‏ ار ہی 7 ایت پڑعی ج اور گزری وَلِلَه عَلى الٹَاسِ جج\nلیت سب الایة (روا×الٹرمذی)\nٹر ریب انی مو نکی ایس حرف ععید داز گی وخ جن\nضرت ابو امامہ ر شی الد عنہ سے مجھی مروبی ے۔\nانس آبی کر یہ اور حریث سے معلوم ہو جا کہ جن لوگو ںکو ال\nتعالی نے کی استطاعت و قمررت دی ے اور وہ باوج دطاقت و قردرت کے\nہی ںکرتے توب لوگ کافروں جیے فل مس عجلا ہیں اور ىہ ری دک نا ایک\nکا فرانہ روہ سے س کی سزاجخت سے خت اور خہایت خطرناک صورت بھی\nافتیا رر سخّے۔\nکے فضائل\n(0 حن اب میک قال قال رسول لوان کول مْبَفُٹوآھ\nقش رمع کو وڈ\nیی حضرت ابد ہربرٹڑ سے ددایت ےہ رسول اللہ خنڑنے تر مایا\nمہ جس شنص نے حض اللہ تھا یکی خوشنودی کے لے ر کیا اود اس میس نہ تو\n6\nوو\nَامهُ",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "الد تک ا کو پا کے اور پھر وہ ںی نکرے ٹوکوگی فرقی می کہ دہ یبودیی",
+          "bbox": [
+            1130,
+            205,
+            2375,
+            299
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ہوکر مرے یا نصرالی ہوکر مرے ۔ اس کے بعد فور خأل نے انے اس",
+          "bbox": [
+            1129,
+            315,
+            2378,
+            411
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ارفاز ٣ی‏ ار ہی 7 ایت پڑعی ج اور گزری وَلِلَه عَلى الٹَاسِ جج",
+          "bbox": [
+            1123,
+            433,
+            2376,
+            529
+          ]
+        },
+        {
+          "level": 2,
+          "text": "افتیا رر سخّے۔",
+          "bbox": [
+            2080,
+            1335,
+            2377,
+            1433
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کے فضائل",
+          "bbox": [
+            1585,
+            1469,
+            1926,
+            1583
+          ]
+        },
+        {
+          "level": 2,
+          "text": "(0 حن اب میک قال قال رسول لوان کول مْبَفُٹوآھ",
+          "bbox": [
+            1127,
+            1625,
+            2379,
+            1728
+          ]
+        },
+        {
+          "level": 2,
+          "text": "یی حضرت ابد ہربرٹڑ سے ددایت ےہ رسول اللہ خنڑنے تر مایا",
+          "bbox": [
+            1128,
+            1862,
+            2231,
+            1962
+          ]
+        },
+        {
+          "level": 2,
+          "text": "مہ جس شنص نے حض اللہ تھا یکی خوشنودی کے لے ر کیا اود اس میس نہ تو",
+          "bbox": [
+            1128,
+            1970,
+            2391,
+            2067
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "hajj-o-umrah-asan-tariqa-toc-004",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "حج کے فضائل",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 15,
+      "printed_page": null,
+      "image": "pages/page-0015.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 51082,
+      "text_source": "hocr",
+      "text": "سی شھوانی اور شش با ت کا اد ما بکیا اور شہ الد تھا یک یکوئی ناف با یکی وہ\nگمناہول سے الما پاک ےکر وائوں ہہ گا عجیساکہ ٘نس دن مال نے جنا تھا\n(رواالیخاری و مسلم والترمذی وغیرھم)\n() غن آن هریرةً رضن الله عَنة قال قال رَسُول الله گلا الْْبَرَةَاِل\nالْغْبرةِ گَفَارْمَاءَيکهتا وَالكجالْمنزؤزلَیْ لَجَراو الا اإَنَة\nخر ابد ھ رر شی اللد عنہ سے ردایت ےکر سول الد ماڑم\nنے فرماماکہ ایک عمرہ دوسرے عمرہ تک ان منانہوں کا کغفارہ سے جو ان کے\nدرمیان مں سرزد ہوں ۔ اور ىّ برور (پاک و خلصانہ بّّ )کا برلہ جنت ہی\nے ۔ (رواالیخاری ومسلم والترمذی وغیرہ)\nالیک عدیث ریف بش ےک پے دربے سق اور عم رہکیاکر وک ھکلہ را\nوعرہ دونوں فقرو تی او رگناہو یکو اس طرح دو رکر وی ہیں جس طرح\nلوار وسنا رکی جھٹی لوسے اور سونے چاند یکا آل کل والرتے_ ارح\nمرو رکا بر لہ مس جنت ہی ے۔\n(روادالترمذی والنسأئی عن عبدالله بن مسعود)\nالیک اور عدیث شریف میں ےک ہ پچ و عم رہدکرنے وانے اللد تما یٰ\nکے م مان ہیں٠‏ اگر دہ الد تعاٹٰی سے دع اکر میں دہ ا نکی دعا قبول فرماتا ے\nاور اگر وہ اس سے مخفرت اگگھیں نو وہ ا نکی مخفرت فرماجاڑے۔\n(رواہابن ماجەعن ای ھریرۃ)",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "سی شھوانی اور شش با ت کا اد ما بکیا اور شہ الد تھا یک یکوئی ناف با یکی وہ",
+          "bbox": [
+            1128,
+            201,
+            2392,
+            288
+          ]
+        },
+        {
+          "level": 2,
+          "text": "() غن آن هریرةً رضن الله عَنة قال قال رَسُول الله گلا الْْبَرَةَاِل",
+          "bbox": [
+            1126,
+            504,
+            2382,
+            608
+          ]
+        },
+        {
+          "level": 2,
+          "text": "الْغْبرةِ گَفَارْمَاءَيکهتا وَالكجالْمنزؤزلَیْ لَجَراو الا اإَنَة",
+          "bbox": [
+            1284,
+            626,
+            2382,
+            721
+          ]
+        },
+        {
+          "level": 2,
+          "text": "خر ابد ھ رر شی اللد عنہ سے ردایت ےکر سول الد ماڑم",
+          "bbox": [
+            1124,
+            740,
+            2201,
+            841
+          ]
+        },
+        {
+          "level": 2,
+          "text": "الیک عدیث ریف بش ےک پے دربے سق اور عم رہکیاکر وک ھکلہ را",
+          "bbox": [
+            1130,
+            1205,
+            2224,
+            1297
+          ]
+        },
+        {
+          "level": 2,
+          "text": "لوار وسنا رکی جھٹی لوسے اور سونے چاند یکا آل کل والرتے_ ارح",
+          "bbox": [
+            1130,
+            1417,
+            2378,
+            1522
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اور اگر وہ اس سے مخفرت اگگھیں نو وہ ا نکی مخفرت فرماجاڑے۔",
+          "bbox": [
+            1312,
+            1989,
+            2375,
+            2091
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 16,
+      "printed_page": null,
+      "image": "pages/page-0016.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 49134,
+      "text_source": "hocr",
+      "text": "انح مرف نیس از تی کے وا سے\nتمہاری ملاتجات ہو نے اس کا اپ ےگھر میں کے سے چیہ اس کے سا سلام اور\nمان یکر اور ا جیۓ خفظ ری کی وا کی نل ےکی دک کن جن ائنن حا من\nےککہ اس کےمناہو لکی مخفر تکا فیصلہ ہو چکاے ۔\n(روا55احمں‌عن عیں اللہ بن عمر رضی الله عہہہا)\nَ\n٣(‏ ءَیْمَیْلِئی مَغیقالقا قال رش ول للا مان مضیو بن الا\nلی تھن شن بیینہ ای ون کر آؤ مر آؤ مَدَرِ حَقی تَنقَطع الْازض\nمِنْههُتَاِلهُهَتا\nلتق حضرت تول جن مد سے روآیت سے کل رصول اللہ کا نے\nفرب یاککہ جب ایک ملمان (س یا عھرہبکا تبیہ( لبیك اللھم لبیك احح)\nارتا سے و اس کے دامیں اور پلگیں طرف جو بھی لوق ہوٹی سے خحواہ وہ بے\n0> یی 09 0م\nیہاں ت ککہ ز مین اس طرف سے اور اس طرف سے تام ہوجالٹی سے ء مجن\nاس رب زین کے مفنتاکک پہ سلسلہ چنا ے _\n(رواہالترمذی وابن ماجه کا فی المشکوٰۃ)\n(۰) عن آ مُریرة ری الله عَنة قال قال رش ول الله ول من عَرَج",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "انح مرف نیس از تی کے وا سے",
+          "bbox": [
+            1131,
+            258,
+            2228,
+            357
+          ]
+        },
+        {
+          "level": 2,
+          "text": "تمہاری ملاتجات ہو نے اس کا اپ ےگھر میں کے سے چیہ اس کے سا سلام اور",
+          "bbox": [
+            1130,
+            376,
+            2382,
+            474
+          ]
+        },
+        {
+          "level": 1,
+          "text": "٣(‏ ءَیْمَیْلِئی مَغیقالقا قال رش ول للا مان مضیو بن الا",
+          "bbox": [
+            1130,
+            843,
+            2385,
+            992
+          ]
+        },
+        {
+          "level": 2,
+          "text": "لی تھن شن بیینہ ای ون کر آؤ مر آؤ مَدَرِ حَقی تَنقَطع الْازض",
+          "bbox": [
+            1128,
+            956,
+            2390,
+            1065
+          ]
+        },
+        {
+          "level": 2,
+          "text": "(۰) عن آ مُریرة ری الله عَنة قال قال رش ول الله ول من عَرَج",
+          "bbox": [
+            1157,
+            2116,
+            2378,
+            2217
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 17,
+      "printed_page": null,
+      "image": "pages/page-0017.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 48722,
+      "text_source": "hocr",
+      "text": "تی ضرت الو ہریرہ ری اللد عنہ سے روایت ‏ ےکہ ر سول الل مل\nنے فرمایاکہ الد تعا ‏ یکا جو بند ور یاعمر ہک ثیت سے یا الد تما کی راہ ٹیش چہاد کے\nلے لکلے پچ رراتۓ میس ا سکی موت آجاۓ و الد تال یکی طرف سے اس کے لئے\nوئی ٹا بلک دیاجا تاے جورع وحم ۔کرنے والموں کے لے اور یلد تال کی راہ شش\nلرے والوں کے لے مفررے۔ (روادالبیبقی مشکوٰۃة)\nاس حدیٹ سے ہہ معلوم ہو اکہ اگ رکوگی شف اللہ تال کی رض اک کو\nکا مر نے کے لم جےگھر سے لہ اور اس شمل کےککرنے سے پیل رات بی یں\nالکو موت ہنگئی و اللہ تال کی رف سے اس بندہ کے لے او را ا کے دیاچاتا\nہے ۔ اور الد تھاٹیٰ کے ا کر بماشہ تقاو ن کا اعلان ق ران مجید بیس بھی موجود\n:چنا تیآ ادا رک ہے\nون بج من بَیٍہ مُھَاچڑا إِل اللہ وَرسُولہ تم يُذْوَتَهُالَْؤْثُفَكَد\nوَتَع أجْزهطَلاذووَكَانَ الَفُورارج]\nکوٹ یگھر ہار چو ڑکر الد اود اس کے مو لکی طرف بجر کی\nیت سے کہ پچمرراتے بی میں ا سکو مموت آ جا و اللہ تھالٹی کے پا اس کا",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "تی ضرت الو ہریرہ ری اللد عنہ سے روایت ‏ ےکہ ر سول الل مل",
+          "bbox": [
+            1132,
+            481,
+            2233,
+            581
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اس حدیٹ سے ہہ معلوم ہو اکہ اگ رکوگی شف اللہ تال کی رض اک کو",
+          "bbox": [
+            1131,
+            1048,
+            2226,
+            1156
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کا مر نے کے لم جےگھر سے لہ اور اس شمل کےککرنے سے پیل رات بی یں",
+          "bbox": [
+            1129,
+            1172,
+            2389,
+            1268
+          ]
+        },
+        {
+          "level": 2,
+          "text": "الکو موت ہنگئی و اللہ تال کی رف سے اس بندہ کے لے او را ا کے دیاچاتا",
+          "bbox": [
+            1132,
+            1282,
+            2377,
+            1379
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ون بج من بَیٍہ مُھَاچڑا إِل اللہ وَرسُولہ تم يُذْوَتَهُالَْؤْثُفَكَد",
+          "bbox": [
+            1128,
+            1627,
+            2364,
+            1720
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 18,
+      "printed_page": null,
+      "image": "pages/page-0018.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 52052,
+      "text_source": "hocr",
+      "text": "٭ ( پھ الا کے َُ ۰\nاج مقر ہوا اور اللہ تعالی بہت گعشٹ فرمانے والا اور مہربان ے 5\n(النساء آیت ٭٠٠)‏\n)٥(‏ عَرن عَأؤْکَة رضی الله عہہا قَالَث اي رَسُول اللوقَلِقَال مَامِن نَم\nسے ہے وھ 4\nتُتَرِن ان يٌخْيِق اللهؤِيدِ عَبَا ن القَارِ مَن لوم عَرَفَة وَاِنَهُلَهَدنُو\nا۵نی المَايکة فَيهولمَا اَرادَمولاِ\n0 \"0\"\nاللہ نف نے فرما ا کوگی دن ایا نیس جس میں الد تعالی عرفہ سے دنع سے\nزیادہ اپنے بندوں کے لے جنحم سے ربائی کا فیصل ہک جا ہو (مننی کنکاروں کی\nمخغرت اور ٹچحئم سے فلاصی کا سب سے بڑے اور وس جانے پر فیصلہ جج\nرح عرفہ کے دنع ہو اکر ا می دوسرے ون میں نیس ہو اک تام اس دن\nاللہ تعا ی اپقی صعفت رحمت کے ساتھ (عرفات میں ہق ہونے دانے ) اپتے\nبنروں کے بہت قریب ہو جاماسے اور ان پر ش رکرتے ہوۓ فرشتوں ےکہتا\n5 ھ -ھ 0 مفصر سے بیہاں آ ۓ ہیں ۔\n(رواہمسلم)\nاور ایل عدیث مل ے کہ مزوہ پر رکو چو ڑک رکولی دن عمرفہ کے\nین سن میں ازع پٹ اد کیل ۳ب اور ور راز ز۳ا ہو\nاور بہت میم ہو تا ہو اور بہت زیادہ روساہ اور غقصہ رے جڑا بمنا و١‏ - اور نے\nسپ یھ سرت ای ےکا ان و ا ای یر وٹ کت ار زان",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "اج مقر ہوا اور اللہ تعالی بہت گعشٹ فرمانے والا اور مہربان ے 5",
+          "bbox": [
+            1257,
+            204,
+            2320,
+            297
+          ]
+        },
+        {
+          "level": 2,
+          "text": ")٥(‏ عَرن عَأؤْکَة رضی الله عہہا قَالَث اي رَسُول اللوقَلِقَال مَامِن نَم",
+          "bbox": [
+            1129,
+            423,
+            2386,
+            516
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ا۵نی المَايکة فَيهولمَا اَرادَمولاِ",
+          "bbox": [
+            1652,
+            643,
+            2387,
+            745
+          ]
+        },
+        {
+          "level": 1,
+          "text": "0 \"0\"",
+          "bbox": [
+            1132,
+            721,
+            2207,
+            856
+          ]
+        },
+        {
+          "level": 2,
+          "text": "5 ھ -ھ 0 مفصر سے بیہاں آ ۓ ہیں ۔",
+          "bbox": [
+            1423,
+            1552,
+            2381,
+            1650
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 19,
+      "printed_page": null,
+      "image": "pages/page-0019.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 47328,
+      "text_source": "hocr",
+      "text": "ہے اور یٹریں کے بڑے نت ۓےگناہو نکی معا نی کا فیصلہ ہوتۓ ہو ۓ د تا\nجے زی ان تن سے لئ ان نے :\n(موطا امام مالك مرسلاً کذا ثی الیشکوٰۃ)\n)١(‏ عَنٰبريتَة‌- قال قال رَسُول الو گل اَتَقةنِ الخ فَالتكََون\nکا رش\nنی عخرت بریرور شی الد خضہ سے روایت ہ ےکر سول الل خلَّ\nنے ار اد فرمااکہ سچ بیس خر کر ناجچہاد میس خر جک رن ےکی رب سم (ا یک\nرد یہہ کا بدلہل(مات سو روپ )سے ۔ اود تقر ماس مضمو نکی روایت طبر ال\nنے حضرت انس ر ضی الد عنہ سے بھی نف کی ہے ۔\n(راوامں والطبرا نی ف الاوسط ابو زھیر ولم اجد من ذ کردہ جمع الزوائں ص ۲۴۲۰۰۸)\nلا شبہ رق کی اداگی بہت بڑکی سعادت ہے اور اس میں خر ٤ک‏ نا بہت\nبڑے ام و ٹا بکا بااعث ے ء اور ج ھک کی اخلاص اور عحبت کے ساتھ اللہ تما ٰ\nےئ کی خی کر شش ور ےخال گی اؤن: ۳ء فیزاو را\nبش جنگ و جدال اور حول پانوںہ بٹوں اور اللہ تعا یی ج رش مک نافرمائیوں\nسے پچے اورںچ کے فر الہ واجبات ؛ سفن و تا ت کا لا اط ر کے فو ا کی\nےآ تن کا رو زفافر کات وو اض لپ",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "جے زی ان تن سے لئ ان نے :",
+          "bbox": [
+            1563,
+            341,
+            2382,
+            440
+          ]
+        },
+        {
+          "level": 2,
+          "text": ")١(‏ عَنٰبريتَة‌- قال قال رَسُول الو گل اَتَقةنِ الخ فَالتكََون",
+          "bbox": [
+            1130,
+            545,
+            2387,
+            648
+          ]
+        },
+        {
+          "level": 2,
+          "text": "نی عخرت بریرور شی الد خضہ سے روایت ہ ےکر سول الل خلَّ",
+          "bbox": [
+            1124,
+            782,
+            2206,
+            882
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 20,
+      "printed_page": null,
+      "image": "pages/page-0020.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 33204,
+      "text_source": "hocr",
+      "text": "اور مقبول ر کی علامت پہ جلاک یگئی سے کہ بے مس کوگی خلاف شر\nاع ماد سیا ار اکسا ن7 ۸7ک افال رجات\nکے تی لکی زندکی سے مب یں۔ بیہاں یہ بات گی بیاد در ےکہ جس طر خکلہ\nمصتظمہ اور پر بعہ منورہ کے اعمال پر ات وٹذاب زیادہ ملتا سے ای رع ج گناہ\nدہا کیا جاۓ ا کا وبال وع اب بھی انا کی مخت سے اس ے وہاں جقے قیام\nکی سعادت حاصعل ہو جاۓ پھوتک پچ وتک کے ققلدم رکھیں ابق ز پان اور اعضاء\nری ٹن ان ال ناک کو اطاعت ور اہتان\nسروف رضح\nاعلام کا ایک اہم رن اور فرخش ہے ۔ شر ائط پائۓ جانے کے\nباوجود تر ککرنے دالا فا اور گناہ گار سے اور ال کی فرضیت سے اہکار\nکرنے والاکا فر ہو تا نے\nتر اط و جوب\n(ا) مسلمان ہو_\n(۴) با ہو\n(۳) عاثل ہو۔\n)(۳( آزاوہو_",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "اور مقبول ر کی علامت پہ جلاک یگئی سے کہ بے مس کوگی خلاف شر",
+          "bbox": [
+            1128,
+            205,
+            2223,
+            293
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کے تی لکی زندکی سے مب یں۔ بیہاں یہ بات گی بیاد در ےکہ جس طر خکلہ",
+          "bbox": [
+            1129,
+            428,
+            2377,
+            519
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کی سعادت حاصعل ہو جاۓ پھوتک پچ وتک کے ققلدم رکھیں ابق ز پان اور اعضاء",
+          "bbox": [
+            1127,
+            765,
+            2388,
+            864
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اعلام کا ایک اہم رن اور فرخش ہے ۔ شر ائط پائۓ جانے کے",
+          "bbox": [
+            1125,
+            1281,
+            2169,
+            1381
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کرنے والاکا فر ہو تا نے",
+          "bbox": [
+            1950,
+            1516,
+            2392,
+            1619
+          ]
+        },
+        {
+          "level": 2,
+          "text": "تر اط و جوب",
+          "bbox": [
+            1589,
+            1611,
+            1984,
+            1729
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "hajj-o-umrah-asan-tariqa-toc-005",
+          "level": 1,
+          "type": "chapter",
+          "title_urdu": "حج کی حیثیت",
+          "title_english": ""
+        },
+        {
+          "id": "hajj-o-umrah-asan-tariqa-toc-006",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "شرائطِ وجوب",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 21,
+      "printed_page": null,
+      "image": "pages/page-0021.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 40030,
+      "text_source": "hocr",
+      "text": "(۵) صاحب استطاعت ہل\nمجن اس قدر مال کا ملک ہو جو رض سے حفوط اور ا ںکی روژمرہ\nضروریات ے ال مازانر ہو کہ وہ بت اللہ آنے ا ےکی سو ارگ یک اکر اہ اور\nسفر کے مصارف اور اخ اجات پو راک کے اور ائل و عیا ل کا تفہ جو اس کے\nذمہ واجب سے ال کا بھی دای تک کے لے افظا مکرنے۔ اور عورت صاحب\nاستطاعت اس دفت گی ججکلہ اس کے پا اس رر صرمابیہ ہ کہ نجس سے وہ\nاپنے اور اپنے حرم کے اخ اجات اور مصارف پور یکر کے اگ اسنا مال نہ ہو\nنے ری ےون راف ئن رن ےو رشن تس\nکے پان اس قر عرماہ جع بوگیا جج کے لے کائی سے اور وہ شوال کے\nشرو)ں ہو نے کک ا سک ملک می در ہا اک کی ال وقت مل صاحب استطاعت\nہو اکہ وہ سال رواں میں سی اد اکر سکتا سے فے اس پر فرض ہوگیا۔ اگ اس\nنے رادان ہکیا یا اس ما لکو دوسری چیزوں جیے مکا نکی تقیر وغیرہ پر خر\n! واماشرائط وجوبە ف ہا الاسلام۔۔۔۔ ومۓہاالعقل ۔۔۔ ومغھا البلوغ ۔۔۔۔ ومعہأ\nالحریة ۔۔۔۔۔ ومنہاالقدرۃ علی الزاد والراحلة (عالبگیری ج١‏ ص ٢٢۲و٢٢٢‏\nمکتبەرشیدیه)",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "استطاعت اس دفت گی ججکلہ اس کے پا اس رر صرمابیہ ہ کہ نجس سے وہ",
+          "bbox": [
+            1133,
+            795,
+            2379,
+            896
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اپنے اور اپنے حرم کے اخ اجات اور مصارف پور یکر کے اگ اسنا مال نہ ہو",
+          "bbox": [
+            1128,
+            913,
+            2381,
+            1007
+          ]
+        },
+        {
+          "level": 2,
+          "text": "نے ری ےون راف ئن رن ےو رشن تس",
+          "bbox": [
+            1133,
+            1014,
+            2381,
+            1120
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ہو اکہ وہ سال رواں میں سی اد اکر سکتا سے فے اس پر فرض ہوگیا۔ اگ اس",
+          "bbox": [
+            1133,
+            1364,
+            2384,
+            1457
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 22,
+      "printed_page": null,
+      "image": "pages/page-0022.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 32540,
+      "text_source": "hocr",
+      "text": "رداق جھی اس کے ذمہ سی فرح ر سے گاء اگر جلاع رگیا نے ارک فرح او رگن گار\nہوگا۔ل\n)٦(‏ ان سب شر ائط کے ساتجھ اس قدر وقت تھی لے جس مل ارکان رٌّ اداہو\nینک حر کن سر اورعاس ر تارے کو گے ۔\nاقام\nکی تین میں یں :-\n(١)إآراد‏\n(۳) ران\nکہ\n)١۱(‏ چّ زفرار :-\n:- مارک پ رگمزرنے سے لے صرف اک ین نکزۓ آوز\nصرفں کا ام ام باند سے ء مچنی دہ عمرہکو ری کے ساتھ جع ن ہکھرے۔ ای رن\nکرنے وا ےکو مفم سیت ہیں _\n1 واما اذا جاء۔وقت خروجة والمال ثی یںافلیس لە ان یص رف ا ی غیرہ سر اق\nصرفه ا ی غیر الحج اٹم وعليه ا حچ واللەتعا یٰ اعلم (بدائع الصنائع ج۷×ص۰٢۱أ۷۷٠)‏\n2 دوہ جس ےک ہمہ جانے وائے کے لئ بی اح امم کے آکے بڑھناجائ نیس اسے میقزات کے ایں۔",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "رداق جھی اس کے ذمہ سی فرح ر سے گاء اگر جلاع رگیا نے ارک فرح او رگن گار",
+          "bbox": [
+            1124,
+            209,
+            2394,
+            293
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ینک حر کن سر اورعاس ر تارے کو گے ۔",
+          "bbox": [
+            1420,
+            534,
+            2375,
+            629
+          ]
+        },
+        {
+          "level": 1,
+          "text": "اقام",
+          "bbox": [
+            1648,
+            680,
+            1852,
+            810
+          ]
+        },
+        {
+          "level": 2,
+          "text": ":- مارک پ رگمزرنے سے لے صرف اک ین نکزۓ آوز",
+          "bbox": [
+            1124,
+            1375,
+            2086,
+            1468
+          ]
+        },
+        {
+          "level": 2,
+          "text": "صرفں کا ام ام باند سے ء مچنی دہ عمرہکو ری کے ساتھ جع ن ہکھرے۔ ای رن",
+          "bbox": [
+            1127,
+            1490,
+            2373,
+            1582
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "hajj-o-umrah-asan-tariqa-toc-007",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "اقسامِ حج",
+          "title_english": ""
+        },
+        {
+          "id": "hajj-o-umrah-asan-tariqa-toc-008",
+          "level": 3,
+          "type": "subheading",
+          "title_urdu": "حج افراد",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 23,
+      "printed_page": null,
+      "image": "pages/page-0023.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 36608,
+      "text_source": "hocr",
+      "text": "(‏ قران:-\nکے ساتھ عمرہکو بھی اول بی سے ش کرے ء دونو ں کی\nیک وقت نیت کرے اور امام باند ھھ ۔ ایے ں ٌککرنے وا لے کو تارن\nکت ہیں_\nوج بج\nپچ کے مامت عزرہ کو اس ظ رح کر ےک رات ب رگزرنے سے\nبی صرف عزز ہکا اطرام بافدتھ ون اع اعظرام مین رن کو ش یآ شدکھرے پر\nکلہ کر مہ ہگ کر افعالی عمرہ سے فرافت اور کر ھنٹردانے پاکٹو انے کے بعد\nا ام شقمکمر وے لیان وعلن وائیل نہ ا اود پچ رآ ھومیں یی افج کوک گھرمہ\nر یکا اھ ام با ند ھکر افعال ری اداکرے ۔ ایےے ر کر نے وا ےکو مع کت\nہیں۔\nآفاتی (یجنی ود جھ میقات کے عدودے باہرر چتاے جیے پاکتال\nبندوستا می ء سوڈالی وغیرہ )کو انار ےکہ ان تمنوں فنموں میں سے ج سکو\nچاے اخقیا رک نے ۔ قیسری صورت میں سجولت زیادہ ہے۔ لان افضلیت\nقرا نکی زیادہ سے شر طیلہ اس طویل اع ا مکی پابندیو کو اقیاط کے ساجھ\nپوراکر کے وریہ کر لینا ببترے ۔ اور غیر آفاقی یجن ایل عل اور ای لک لہ",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "ا ام شقمکمر وے لیان وعلن وائیل نہ ا اود پچ رآ ھومیں یی افج کوک گھرمہ",
+          "bbox": [
+            1129,
+            1197,
+            2376,
+            1301
+          ]
+        },
+        {
+          "level": 2,
+          "text": "آفاتی (یجنی ود جھ میقات کے عدودے باہرر چتاے جیے پاکتال",
+          "bbox": [
+            1114,
+            1562,
+            2230,
+            1670
+          ]
+        },
+        {
+          "level": 2,
+          "text": "چاے اخقیا رک نے ۔ قیسری صورت میں سجولت زیادہ ہے۔ لان افضلیت",
+          "bbox": [
+            1133,
+            1797,
+            2378,
+            1892
+          ]
+        },
+        {
+          "level": 2,
+          "text": "پوراکر کے وریہ کر لینا ببترے ۔ اور غیر آفاقی یجن ایل عل اور ای لک لہ",
+          "bbox": [
+            1127,
+            2023,
+            2378,
+            2119
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "hajj-o-umrah-asan-tariqa-toc-009",
+          "level": 3,
+          "type": "subheading",
+          "title_urdu": "حج قران",
+          "title_english": ""
+        },
+        {
+          "id": "hajj-o-umrah-asan-tariqa-toc-010",
+          "level": 3,
+          "type": "subheading",
+          "title_urdu": "حج تمتع",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 24,
+      "printed_page": null,
+      "image": "pages/page-0024.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 29082,
+      "text_source": "hocr",
+      "text": "مرف اف دک رکا رن آزو ز تن خی ں کر سان اگ کین گے کنا گار\nہوں گے اور وم گی واجب ہوگا۔لّ\n٠‏ ھھ\nکے فراائش\nف الس ںین ہیں:\n(1) 1غ\nکک ول ے یٹ کرنا اور ٹیر حٌّ لبیك اللھم لبیكت۔.\nاج فیدر\n(٢۲(‏ و توف ۶ نات\nنومیں یی امج کو زدال آقاب کے بعد سے وسویں زی ا مہ کی سج\n7 ص/,/,/ \"و اکر چہ اسیک می ہکیوں نہ ہو ہے وتوف\nعرفہ رکا بہت بڑڈا رگن سے اور سفت ىہ ہے کہ ذوالی کے فور بعد و توف\nشر و عکررے۔\n١٥0)‏ والیکی ومن ثیحکمە‌یفر دفقط)ولو قرن او تمتع جاز واساءوعليه دم جبر (تنویر\nالابصا رمع الدر البختار ج ٣ص ×٣‏ رشیدیه)",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "مرف اف دک رکا رن آزو ز تن خی ں کر سان اگ کین گے کنا گار",
+          "bbox": [
+            1132,
+            231,
+            2379,
+            322
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ہوں گے اور وم گی واجب ہوگا۔لّ",
+          "bbox": [
+            1790,
+            351,
+            2384,
+            443
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کے فراائش",
+          "bbox": [
+            1583,
+            544,
+            1933,
+            651
+          ]
+        },
+        {
+          "level": 2,
+          "text": "نومیں یی امج کو زدال آقاب کے بعد سے وسویں زی ا مہ کی سج",
+          "bbox": [
+            1133,
+            1335,
+            2232,
+            1424
+          ]
+        },
+        {
+          "level": 2,
+          "text": "7 ص/,/,/ \"و اکر چہ اسیک می ہکیوں نہ ہو ہے وتوف",
+          "bbox": [
+            1133,
+            1442,
+            2380,
+            1544
+          ]
+        },
+        {
+          "level": 2,
+          "text": "عرفہ رکا بہت بڑڈا رگن سے اور سفت ىہ ہے کہ ذوالی کے فور بعد و توف",
+          "bbox": [
+            1133,
+            1557,
+            2378,
+            1654
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "hajj-o-umrah-asan-tariqa-toc-011",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "حج کے فرائض",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 25,
+      "printed_page": null,
+      "image": "pages/page-0025.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 31604,
+      "text_source": "hocr",
+      "text": "(۳) طواف زیارت\nجو دسویں ذکی اج ہ کیا کی ے باد ہو میں ذیی اجکی عورع ڈوہٹے کک\nپای منڈروانے اکٹو انے کے ب دہکیا جانا سے ہی بھی ر کا ررکن سے ل\nواجبات بٌ\nکے مفیادکی اود بلا داسطہ واجبات جھ ہیں :\n(۱) ولفہ میس و توف کے وقت قیا مکرنا۔\nمزا کے فیا کرک شی نا کی ضی دا کور\nکر نا اورک یکا ابد ا صفا ےکر نا اورر وہ پ رت مر نا۔\n(۳) ری جار (کمگریاں مارا)۔\nفان و رج کن رو اےڑے۔\n(ھ) علق یا قص ریشم بال من وانا اکٹ انا ۔ یجن چو تھائی سر کے با لکٹوانایا\nمنڈوانا واجب ے۔ اور پورے سر کے پالوں کا کو انا یا من وانا سنت\nےے۔\n0\n() وا حجفرضەثلاثة الاحرام والوقوف بعرفةوطواف الزیأرۃ (تدویر الابصارمع\nالدرالبختار ج٣ص‏ ٣٣ہ‏ رشیديه)",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "پای منڈروانے اکٹو انے کے ب دہکیا جانا سے ہی بھی ر کا ررکن سے ل",
+          "bbox": [
+            1319,
+            431,
+            2382,
+            519
+          ]
+        },
+        {
+          "level": 1,
+          "text": "واجبات بٌ",
+          "bbox": [
+            1627,
+            563,
+            1908,
+            697
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کر نا اورک یکا ابد ا صفا ےکر نا اورر وہ پ رت مر نا۔",
+          "bbox": [
+            1375,
+            1055,
+            2244,
+            1144
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "hajj-o-umrah-asan-tariqa-toc-012",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "واجباتِ حج",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 26,
+      "printed_page": null,
+      "image": "pages/page-0026.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 39412,
+      "text_source": "hocr",
+      "text": "رم آفائی (ی]تنی میقات سے باہر ر بے دانے ) کے لے طواف ودا ‏ عکرنا-\n0۵ کے واجہات لین علاء نے بہت زیاد ہمکیسے ہیں ء گر ور عقیقت وہ\nکے بفیادکی اور بلا واسطہ واجبات نین لہ وہ ںّّ کے افعال کے واجبات ہیں\nجن میں سے بل ام ام کے ہیں ء بٹھ طواف اور سی کے اور ٹہ و توف و غیرہ\nکے ہیں ۔ بیہاں صرف ان داجبات پر اکتناکیاگیا ہے جو سچّ کے ہلا داسطہ اور\nیادکی داجیات ہیں سلٰ\n٭ہ کبکھ\nرئش عمرہ\nعھرہ کے فرص دوہیں :\n(01 :71 ام بے آور سے ۔\n([۴) طرائے نج\n)0و( وواجبوقف جمعوالسی بین الصفا والمروڈور ا جار وطواف الصدرللافاق وا حلق\nاوالقصر قلتلکن واجبات امج فا محقيقةالخمسة الم ل کورقئ المتن وال ناما الباقفھی\nواجبات‌لەبواسطةلا ہا واجبات الطواف و حوہ (تنویر الابصار مع الد‌رالمختار ج۳\nصہ0۳أ)(\n(2) وش احرام وطواف وسی وحلق او تقصیرفاًلاحرام ش رط ومعظم الطواف رک ‌وغیرھبأً\nواجپ (الںرالبختار ج ۳ ص )۵٥۰‏",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "رم آفائی (ی]تنی میقات سے باہر ر بے دانے ) کے لے طواف ودا ‏ عکرنا-",
+          "bbox": [
+            1149,
+            206,
+            2379,
+            295
+          ]
+        },
+        {
+          "level": 1,
+          "text": "0۵ کے واجہات لین علاء نے بہت زیاد ہمکیسے ہیں ء گر ور عقیقت وہ",
+          "bbox": [
+            1127,
+            291,
+            2396,
+            408
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کے بفیادکی اور بلا واسطہ واجبات نین لہ وہ ںّّ کے افعال کے واجبات ہیں",
+          "bbox": [
+            1111,
+            431,
+            2323,
+            522
+          ]
+        },
+        {
+          "level": 2,
+          "text": "جن میں سے بل ام ام کے ہیں ء بٹھ طواف اور سی کے اور ٹہ و توف و غیرہ",
+          "bbox": [
+            1127,
+            550,
+            2376,
+            635
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کے ہیں ۔ بیہاں صرف ان داجبات پر اکتناکیاگیا ہے جو سچّ کے ہلا داسطہ اور",
+          "bbox": [
+            1126,
+            667,
+            2374,
+            745
+          ]
+        },
+        {
+          "level": 1,
+          "text": "رئش عمرہ",
+          "bbox": [
+            1609,
+            915,
+            1891,
+            1021
+          ]
+        },
+        {
+          "level": 2,
+          "text": ")0و( وواجبوقف جمعوالسی بین الصفا والمروڈور ا جار وطواف الصدرللافاق وا حلق",
+          "bbox": [
+            1142,
+            1454,
+            2381,
+            1528
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "hajj-o-umrah-asan-tariqa-toc-013",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "فرائضِ عمرہ",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 27,
+      "printed_page": null,
+      "image": "pages/page-0027.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 16674,
+      "text_source": "hocr",
+      "text": "حر کے واجبات\nجھرکے دو واجب ہیں :-\n(ا) صفاوم روہ کے در میانع سک یکرنا۔\n:عم کے بال <ل و انا ران\n1 واماأواجبأء ا فالسی بین الصفا والمروۃوا حلق اوالتقصیر کذای حیط ال رضی\n(عالبگیری ج ١‏ ص )۲۳٢‏",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "حر کے واجبات",
+          "bbox": [
+            1558,
+            230,
+            1964,
+            349
+          ]
+        },
+        {
+          "level": 2,
+          "text": ":عم کے بال <ل و انا ران",
+          "bbox": [
+            1620,
+            613,
+            2235,
+            689
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "hajj-o-umrah-asan-tariqa-toc-014",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "عمرہ کے واجبات",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 28,
+      "printed_page": null,
+      "image": "pages/page-0028.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 41988,
+      "text_source": "hocr",
+      "text": "چو حمرہکامنون طریتہ ال\nاحہںدلەو کفی وسلام علی عباددالذین اصطفی\nزم میس آ پکی خدمت میس نی اد اکر ن کی ٹ کیب سادہ اور آسان\nرق سے بیا نکر دپاہوں ج سکوساے رک ھک آپ فریعزز کو آسانی کے ساتھ ادا\nکر سکت ہیںء اور اگ ہیں اڑسی خی یا حادغہ یی نے ج سکی تفصمیل آپ اس تی\nنہ پائیں نو ائحمد رر کے ایام کے متحلقی اردوز پان یل جمارے علمائ ےکر ام نے\nبیو ںآتاہی ںتفصیل کے سا ھتکھی ہیں بوفت ضرورت ان سے استتفادہکیاجائے با\nبر اوراست علما کر ام سے متلہ پچ پچھاجائۓے۔\n5\nگھم 7/۵9\nرواگی سے چیہ اورکھ رس لکن کے بعد پچجھ دق ہکر نا بت سے مکھ ریامسور\nون وآ لح تی وین کل رس ا لقل ہا پیا الگاف وی در\nدوسرکی رکعت میں سور الاغخلاصص ( قل ھو الہ ) پڑھیں۔ سلام پچ رنے کے بعد\n1 ہے ایک خی ہے یٹس میں حضرت مفت صاحب نے ”و عم رفظم راو رآسان طط یق ”ا پنے ایک\nدوست کے نام 1984 مس قیط رکھییاتھ فا1 عام کے لے یہاں بھی شا لکیا جار بے",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "چو حمرہکامنون طریتہ ال",
+          "bbox": [
+            1393,
+            228,
+            2094,
+            343
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کر سکت ہیںء اور اگ ہیں اڑسی خی یا حادغہ یی نے ج سکی تفصمیل آپ اس تی",
+          "bbox": [
+            1124,
+            704,
+            2394,
+            807
+          ]
+        },
+        {
+          "level": 1,
+          "text": "گھم 7/۵9",
+          "bbox": [
+            1590,
+            1170,
+            1947,
+            1301
+          ]
+        },
+        {
+          "level": 2,
+          "text": "رواگی سے چیہ اورکھ رس لکن کے بعد پچجھ دق ہکر نا بت سے مکھ ریامسور",
+          "bbox": [
+            1125,
+            1338,
+            2228,
+            1431
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "hajj-o-umrah-asan-tariqa-toc-015",
+          "level": 1,
+          "type": "chapter",
+          "title_urdu": "حج و عمرہ کا مسنون طریقہ",
+          "title_english": ""
+        },
+        {
+          "id": "hajj-o-umrah-asan-tariqa-toc-016",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "گھر سے روانگی",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 29,
+      "printed_page": null,
+      "image": "pages/page-0029.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 40374,
+      "text_source": "hocr",
+      "text": "سور ال نیل ( لایلاف قریش امس وس کے بعد دعا اگیں او رکھرے لک\nہے\nافقكگ وك ئل للولا عول ولا كْهَاِلَا پادلہ الْعَاع الْکَظِیمٍِ\nالم مو وَالَلِيْقَةف الافل ۱\nاے الد وف میں چھاراسا شی ےا ار پک اکر سمازے۔\n۱ تام\nالف: ام ام سے پلیہ حجامت بزائیں۔\nت ات ا مکی نیت سے تل ماوضوکریں۔\nن: ام ا مکی چیادرس باند یس اور خو شب لگائییں_\nوم رکوڑھائ پکر دو رکعت ُفل نمازپڑ عیں۔ کی رکعت مل سور\nالکافروں اور دوس رک میں قل ہو الله پڑحیں۔\n: سلام کے بحدس کو لکر اب دل میس آپ صرف عمرہکی خی تک ری\nوپ ناکرا جا بے ہیں اور ہمارے پاکستائی لوگوں کے لے کی آسان ہے )\nاستوے ین\nياالد شش عمروکی نی تک اہول ا ںکومہرے لے اسان اور قھول فرما\nاگ آپ نے قرا نکر ناچاے ہیں تودل مل رو عرہ ایک سات ادا رن ےکی خی تکریی\nاو ڑیان ےہ کی کر :",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "افقكگ وك ئل للولا عول ولا كْهَاِلَا پادلہ الْعَاع الْکَظِیمٍِ",
+          "bbox": [
+            1133,
+            420,
+            2388,
+            578
+          ]
+        },
+        {
+          "level": 1,
+          "text": "الم مو وَالَلِيْقَةف الافل ۱",
+          "bbox": [
+            1315,
+            439,
+            2391,
+            624
+          ]
+        },
+        {
+          "level": 1,
+          "text": "اے الد وف میں چھاراسا شی ےا ار پک اکر سمازے۔",
+          "bbox": [
+            1253,
+            594,
+            2265,
+            744
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ت ات ا مکی نیت سے تل ماوضوکریں۔",
+          "bbox": [
+            1596,
+            1043,
+            2237,
+            1145
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "hajj-o-umrah-asan-tariqa-toc-017",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "احرام",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 30,
+      "printed_page": null,
+      "image": "pages/page-0030.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 50026,
+      "text_source": "hocr",
+      "text": "یااللد می سی اور عمرہ دوٹو کا اراد ہک ما ہہوں۔ ہہ دوٹوں مب رے لے آسمان فرمااور\nقول فرما\nاور اگ ہپ پّافرادک نا چا ہیں نذ صرف یک خی تک اور ز پان ے ی ہیں\nکم اے الد یل یکا اراد ہک جا ہہوں۔ پچ بین مرحیہ تلبیہ چپ رآیپڑمھییس لم بے :\nيك الَلهْمَ لَيِيكَلَبَيْك لا مر يِكلَكَلَبَيَك اي ال وَالبِعمَةَلَكَ\nوَالَمْلَكَلَ کر يَكَلَاءَ\nیں حاضر ہوں اے الد می حاضرہوں آ پکاکوکی شیک نی بیقک سب\nتھریف اور نت آپ کی کے لے ہے اور ساراجہان آپ بپ یکا سے آ پک اکوکی ش ریک\nھیں۔\nاس کے بعد درددش ریف پڑجیں:\nايک لی عل ئح وی ہج ِیْم وَعَلى ال\nلاو 029227) تی الَلهْم تا ِث لی تکس کی ای مم گمَا\n۷ھ و\nرت ظ لی بَا يہ 0071) مِيْم اك عمیل تبیل\nمک ہر مہ اور مجر ام می داغلہ\nک ہکرس میں واشل ہونے سے پ لات لکرنا مسفون ہے ہسامان سفر کے لئے\nمناسب جل ہکا بندوبس کر کے سب سے پایلے مد حر ام یس آنا اور باب السلام سے\nداشل ہونایہ دوئوں سب ہے ممچر ح ام یس داشل ہونے کے بعد جب ببیت الد",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "اور اگ ہپ پّافرادک نا چا ہیں نذ صرف یک خی تک اور ز پان ے ی ہیں",
+          "bbox": [
+            1125,
+            422,
+            2377,
+            526
+          ]
+        },
+        {
+          "level": 1,
+          "text": "ايک لی عل ئح وی ہج ِیْم وَعَلى ال",
+          "bbox": [
+            1127,
+            1327,
+            2386,
+            1485
+          ]
+        },
+        {
+          "level": 1,
+          "text": "لاو 029227) تی الَلهْم تا ِث لی تکس کی ای مم گمَا",
+          "bbox": [
+            1127,
+            1438,
+            2389,
+            1586
+          ]
+        },
+        {
+          "level": 1,
+          "text": "رت ظ لی بَا يہ 0071) مِيْم اك عمیل تبیل",
+          "bbox": [
+            1404,
+            1503,
+            2345,
+            1641
+          ]
+        },
+        {
+          "level": 1,
+          "text": "مک ہر مہ اور مجر ام می داغلہ",
+          "bbox": [
+            1364,
+            1676,
+            2165,
+            1820
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ک ہکرس میں واشل ہونے سے پ لات لکرنا مسفون ہے ہسامان سفر کے لئے",
+          "bbox": [
+            1121,
+            1833,
+            2294,
+            1935
+          ]
+        },
+        {
+          "level": 2,
+          "text": "داشل ہونایہ دوئوں سب ہے ممچر ح ام یس داشل ہونے کے بعد جب ببیت الد",
+          "bbox": [
+            1122,
+            2067,
+            2379,
+            2161
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "hajj-o-umrah-asan-tariqa-toc-018",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "مکہ مکرمہ اور مسجدِ حرام میں داخلہ",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 31,
+      "printed_page": null,
+      "image": "pages/page-0031.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 45574,
+      "text_source": "hocr",
+      "text": "پر نطریڈڑے نے ین مر عبہ ارہ آ بل الال الله اہر پڑعیس اور جھ دعا\nاڑیںا اگھیں۔ دعاسے پیل اور دعاکے بعد درودش ریف پڑجی٢ں۔‏\nگے : اس وق ت بے ہ وکر دعا اسنا مم تب سے مم حر ام میس داخل ہونے\nکے بعد تیب امسحجر پڑ ھن کے ہھاۓ طوا فک ری کی کہ مسور مرا مکاتحیہ طواف بی\nہے البنۃ اگ طوا فکمرنے سے فرخض نماز فا ہونے یا ص تب وقت کے لٹل جانے یا\nجساعت کے فوت ہو ےکا اندبیشہ ہو کسی وج سے فور طوا کرت کا اراددشہ ہو\nتحیہ الم سد پڑھنا چا اش رطیلہ وق تر وونہ ہو-\nطواف\nبیت الد کے سام جس طرف جج اسودے اس طر فکھڑے ہہ وکر واہنا\nمونڑھا تر اسود ک ےکنارے کے مقائل ہو اور سمارا تر اسود دائہٹی طرف رسے ا\nک ور طظزرت بآ اور تاور لا کر\nنے ائریش مخ کی زضاف یی کے لے مرے ہت سکم کے دا کا زا دک رجا\nہوں ا سکومررے لے سان فرمااور قبول فرما\nپھر داھیں طرف انتا گی ںکہ خر اسود پالصنل سام آجاۓ اب تج راسودکی\nری رت کن فان ضط اکس ین یفاک تن خیب نے\nلے اٹھاۓ جات ہیں( مت یکیانو ں کک ہاتھھ اٹھکیں ) ہاتھ اٹھاتے وقت ہہ پڑععمیں\nبج الله ابر کا لال الله َال بر پھر اج کی دونوں ہتھیلیو ںکی",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "اڑیںا اگھیں۔ دعاسے پیل اور دعاکے بعد درودش ریف پڑجی٢ں۔‏",
+          "bbox": [
+            1444,
+            319,
+            2383,
+            415
+          ]
+        },
+        {
+          "level": 2,
+          "text": "گے : اس وق ت بے ہ وکر دعا اسنا مم تب سے مم حر ام میس داخل ہونے",
+          "bbox": [
+            1126,
+            458,
+            2390,
+            553
+          ]
+        },
+        {
+          "level": 2,
+          "text": "پھر داھیں طرف انتا گی ںکہ خر اسود پالصنل سام آجاۓ اب تج راسودکی",
+          "bbox": [
+            1132,
+            1766,
+            2233,
+            1859
+          ]
+        },
+        {
+          "level": 2,
+          "text": "بج الله ابر کا لال الله َال بر پھر اج کی دونوں ہتھیلیو ںکی",
+          "bbox": [
+            1132,
+            2109,
+            2390,
+            2205
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "hajj-o-umrah-asan-tariqa-toc-019",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "طواف",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 32,
+      "printed_page": null,
+      "image": "pages/page-0032.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 52936,
+      "text_source": "hocr",
+      "text": "پیشت اپنے چر ےکی طر فک رکے مہ نی تکری کہ یس نے اپنے دووں پا تر اسود\nپر کے بیںء اب ایق نمیو ںکو پوسہ دی اود پا تد یھو ڑکر دائیس طرف مڑی ہریت الد\nکے درواز ےکی طرف می٠‏ یت اللد آپ کے پایں مونڈ کی طرف رہ گا\nطواف تیم سے باہ رکم دوران طواف میم اور بیت الل کے در میان یں سے\n0 کک\nکیانوں تک اپنے دونوں ہاتھو کو اٹھائیںء پھر جج راسو دکو پوسہ دی ء اور اگ چو مکی\nوچ رے پوس دنا عکن نہ ہو فو دور ہی سے دوثوں پتھو ںکو تر اسو وکی طرف اص\nرب اجھاھیں یی بے اٹھاۓ ے اور ہاھو ںکو پوسہ دیس٤‏ اور آخ کی بار طواف کے\nاخقام پر ای طس متلام(پوسہ مک رمیں سات پچروں می سک ل مھ مرح الام (بوسہ)\nہو جا گا۔ طواف کے تچروں مم کوک ی بھی دعا انگ سکتے ہیں لہ اد ھا یں ءحلاوت\nاور درود ریف پڑت ر ہیں٠‏ چککمہ انس سے چیہ آپ عالت ام ام یش ہوں گے\nاور می تج یکر گے اس لے طواف کے رو ںکرنے سے پیل اضطباع (متنی چادر\nکو دای ٹل میں سے بکال ہائی نکند سے پر ڈال دس اور داہن اکند ا کھلا رتۓ\nدی )۷ری طواف کے پییلہ تن چچروں میں رم لکریں میچنی شانے اک کر پلائۓے\nہوۓ پھ تجزی کے ساتھ ساتھ قدم قریب قریب رک کر یہ تین تر کے بعد\nعام وت پر دعائیں ماگتے ہو عاہجزی اور تنزل کے ساد بیس ىہ اضطباع اور\nری صرف مردوں کے لے سنت ےہ عورتوں کے لے ھھیں۔ طواف تت کر کے\nمقام ابرائیم پر آنلیںء اگر وہاں جچگہ نہ لے فو حم شریف میس جہاں سبولت ہو دو",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "کے درواز ےکی طرف می٠‏ یت اللد آپ کے پایں مونڈ کی طرف رہ گا",
+          "bbox": [
+            1141,
+            425,
+            2379,
+            525
+          ]
+        },
+        {
+          "level": 2,
+          "text": "طواف تیم سے باہ رکم دوران طواف میم اور بیت الل کے در میان یں سے",
+          "bbox": [
+            1129,
+            539,
+            2378,
+            635
+          ]
+        },
+        {
+          "level": 2,
+          "text": "0 کک",
+          "bbox": [
+            1126,
+            652,
+            2379,
+            745
+          ]
+        },
+        {
+          "level": 2,
+          "text": "وچ رے پوس دنا عکن نہ ہو فو دور ہی سے دوثوں پتھو ںکو تر اسو وکی طرف اص",
+          "bbox": [
+            1128,
+            874,
+            2378,
+            975
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اور می تج یکر گے اس لے طواف کے رو ںکرنے سے پیل اضطباع (متنی چادر",
+          "bbox": [
+            1127,
+            1450,
+            2377,
+            1543
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ہوۓ پھ تجزی کے ساتھ ساتھ قدم قریب قریب رک کر یہ تین تر کے بعد",
+          "bbox": [
+            1126,
+            1784,
+            2380,
+            1878
+          ]
+        },
+        {
+          "level": 2,
+          "text": "عام وت پر دعائیں ماگتے ہو عاہجزی اور تنزل کے ساد بیس ىہ اضطباع اور",
+          "bbox": [
+            1127,
+            1897,
+            2378,
+            1991
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 33,
+      "printed_page": null,
+      "image": "pages/page-0033.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 45410,
+      "text_source": "hocr",
+      "text": "رکعت نماز بڑعیں مکی رکعت میں ” سورۃ الکافرون“ اور دوسری میں سور؟\nالاخلاصش (قل هو اللہ ) پڑمحیں۔ خیال رے کہ دو رآحعت مونڑ ھے ڈھایک\nکر نڑعھیں ۔ اضطباع کے ساتجھ پنڑع ناک دو ےء اضطباع فو صرف طواف مل\nہو تا سے اس کے بعد زمر مبھڑےجھڑے قبلہ رغ ہ کر خوب بپیں اور و مار یں\nزمم کا 0 شس نیت سے بپیاجات ۓےگاالن شاء ا۲د ددم ادا ریو -\nتبیہ : تم راسودکا جو منایا اھ (گاکر چنا اور پچھر ہاتھو ںکو جو منا یہ سب زی انس\nوت نت میں ج بل یکونکایف نہ ہو یکونکلیف دیناھر ام ے۔ کل(ایام\nیس )کہ ججراسود پر خوشبوگی ہوک ہوکی ےء لبفد ا اگ آپ حالت ام ام ٹیش ہیں نو\nتم راسودکوپوسہ نہ دی ءامی ط رح کن یل ملتزم الف رض قھام بیت ال ک مکی مہ\nسے تہ میں او نہ لوس دی کی کیہ سمارے کے سمارے بریت اللہ پر خحو شب ھگگی ہوئی\nاور محرم کے لے خوضنبو سے پر می کر ناہو ہے البنہ جب ات ام سے ٹل میں لو\nجو ھک یکتابوں می ںککھاہے ای ط رم طوا فکی اک ریی۔\nصنادم ووکے در میان سا\nالف: سئ کے لے جات وفت مجر اسودکا امتلام(بوسہ پک یں یہ اکہ طواف\nمی سکیا جا ماس بی نداں امتلام گاج کہ مس جب ے۔\nنی اتلا مر کے جاب ااصفائیش سے صفاکی طرف میں یائسی اور تہ سے مل",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "وت نت میں ج بل یکونکایف نہ ہو یکونکلیف دیناھر ام ے۔ کل(ایام",
+          "bbox": [
+            1134,
+            911,
+            2384,
+            1012
+          ]
+        },
+        {
+          "level": 2,
+          "text": "یس )کہ ججراسود پر خوشبوگی ہوک ہوکی ےء لبفد ا اگ آپ حالت ام ام ٹیش ہیں نو",
+          "bbox": [
+            1132,
+            1026,
+            2383,
+            1125
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اور محرم کے لے خوضنبو سے پر می کر ناہو ہے البنہ جب ات ام سے ٹل میں لو",
+          "bbox": [
+            1132,
+            1366,
+            2323,
+            1464
+          ]
+        },
+        {
+          "level": 2,
+          "text": "صنادم ووکے در میان سا",
+          "bbox": [
+            1444,
+            1621,
+            2071,
+            1736
+          ]
+        },
+        {
+          "level": 2,
+          "text": "نی اتلا مر کے جاب ااصفائیش سے صفاکی طرف میں یائسی اور تہ سے مل",
+          "bbox": [
+            1135,
+            1996,
+            2392,
+            2098
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "hajj-o-umrah-asan-tariqa-toc-020",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "صفا و مروہ کے درمیان سعی",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 34,
+      "printed_page": null,
+      "image": "pages/page-0034.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 46464,
+      "text_source": "hocr",
+      "text": "گے بھی جائڑے۔ اب صفاپر اتنابچڑ ا سکہ بیت اللہ نظ رآ کے پھر قبلہ ر ںخکھرے\nحی مت\nاشن مج ریرش کے ٤‏ مار م ورگ ورمیا نع مات پا ر”ى٤ارا‏ وہک ر+اہون\nا ںکومیرے لے آسان فرمااور قبول فرہا\nجع پھر دونوں پاتھ اس رح اٹھائگیں جس رح دعا بیس اٹھاۓ جاۓے\nہیں( نما زکی گب رتح ری کی حطر نہ اٹھاگیں ) جعیساکہ ہت ے ٹاواتف لو کر تے\nہیں اور گر و كملیل شن پار پاواز بلند اور درود شریف آہستہ پڑعیںء او رورغ\nشور نے پا دا اگیں۔\nو تا نے سیت مکی رن تی ارپین\nود جب مبزرتگ کے سون کے قریب آتقر ببآچھباتقتھ کے ناسل پر تل یں\nوئ یآزقزن رۓ اش ھز رج سنۓ وک رین ارذ مرنے سی تونق کے\nبعد بھی بقرر چھ بات کے دوڑتے ہیں پچ ر اس کے بععد اپقی صی ر فا سے میس بیہاں\nکک ہ روہ پر خ جاگیں۔ مردہ پر ڑب ھکر ببیت اڈ دکی طرف رع کر کےکھیڑے\nہوں اور جس ط رج صفاپر اھ اٹاک گی رد و لکی ہے دیماتی کل یہاں پھ یکریں\nیہ لیک مل ب گیا۔ اس کے بععد صفا سے مرو دکی طرف وائیں میں یہاں بھی\nسہز سقون نے سے پجھ سے دوڑناش رو عکمروسسں اور دوسرے سز ستوان کے یھ بعد\nکک دوڑ ےی ہو ے یں پچ رام بات سے جا مت یک صفاپر چجڑھ جائیں اب بھی پیل",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "حی مت",
+          "bbox": [
+            1544,
+            252,
+            2382,
+            424
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ہیں اور گر و كملیل شن پار پاواز بلند اور درود شریف آہستہ پڑعیںء او رورغ",
+          "bbox": [
+            1134,
+            900,
+            2384,
+            997
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کک دوڑ ےی ہو ے یں پچ رام بات سے جا مت یک صفاپر چجڑھ جائیں اب بھی پیل",
+          "bbox": [
+            1128,
+            2029,
+            2393,
+            2130
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 35,
+      "printed_page": null,
+      "image": "pages/page-0035.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 49252,
+      "text_source": "hocr",
+      "text": "کی ط رع ہاتھ ای اکر گبیر و یل اور دعاکرمیںء مہ دوس را گر یراہ وگیا۔ اسی طرح\nمات چچگر پور ےکمریں۔ آ پکاسانذاں گر مروہ یرش ہوگا۔ اس کے بجر مطاف\nیس اکر یاچہاں بھی سجوات ہو دو رکعت نل پڑھناپہترےء اگر اھر ام عمردیاج تح\nکان تاب خزن کے الال کن کے ال ہدنز وائژن ار ات سے\nکٹواییں ء اب کا عم ٥کرنے‏ دالا عھر سے فاررغ ب ھگیاء ام ا مکی پابندیاں شتم\nبیس ء اجر ا مکی چیادری عو لکر اپناعاملباس بلئیں اود ال کک ہک مر کمہ ش ریف\nقا مکمرریں۔\nایام ںج(ج آٹھویں ذدالجہ سے شروں ہو گے کا افنظا رک یں۔ اس دوران می آر\nذوال يہ کک حرم شی فک حاضری اور نل طواف جکن تکرن کو سعاد تکبری\nکجھیںہ اور اگ کوئی مفرد با یا قاران ہے تو ان دونو کا احرام باقی سے لیچتی سی\nکرنے کے بعد عکتی(س من دانا) اور تصر(ص رکے پا لکٹوانا) خی کر ےگااان دووں\nپر لاز یہ ےکہ اع ا مگ پانلدبیوں کے ساتق ھب ہکم مہ میس قا مکمرمیی۔\nکاببلادنعی۔-۔۔۔-۔۔۔ آتھ ڈی | 7\nآرج لو آ خیاب کے بعد سب حابگی حالت اع ام بیس مھ جائیں گے\nالف: ”جع جس نے عم وک کے ام ا مکھول دیاتھااب دوبارہ اھ ام باند ھھ گا اگر\nاھ ذکی اہ سے لے ارام باندھ لی ن بھی چاتڑے۔ ١ت‏ ا مکا ریہ ام ام کے\nبان ش لگزر چا البن یہاں شسل اوضو سے فاررغ ہ ھکر طوا فکرنازیادہ میترے",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "بیس ء اجر ا مکی چیادری عو لکر اپناعاملباس بلئیں اود ال کک ہک مر کمہ ش ریف",
+          "bbox": [
+            1123,
+            759,
+            2389,
+            865
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کجھیںہ اور اگ کوئی مفرد با یا قاران ہے تو ان دونو کا احرام باقی سے لیچتی سی",
+          "bbox": [
+            1123,
+            1208,
+            2384,
+            1317
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کاببلادنعی۔-۔۔۔-۔۔۔ آتھ ڈی | 7",
+          "bbox": [
+            1300,
+            1574,
+            2208,
+            1702
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "hajj-o-umrah-asan-tariqa-toc-021",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "حج کا پہلا دن۔ آٹھ ذی الحجہ",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 36,
+      "printed_page": null,
+      "image": "pages/page-0036.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 39196,
+      "text_source": "hocr",
+      "text": "اور طواف کے دوگگازہ نماز کے بعد دو رکعت نل عید ڑم ھکر صرسے چاد کو پٹاکر ول\nتحرف کی فی کر وت لان\nاے اد ٹیش تخب رکید ضاکے ےکا اراد ٥ک‏ اہول ا سک وم رے لے اسان فرما\nاور ٹول فرہا\nافعال امام سے فار کر می لی وہاں جہاں چائیں تھریں۔ البقد سر\nیف ےٹک تو امن نے\nب: آٹھوی تار کی ظہر سے فومیں ذکی ام کین ےکک می میس بای نمازیی\nپڈ نا اور اس را تکو می بیس قیا مک ناسنت ے۔\nجکادو مر ادن\nالف: آج وع کے بعد جب بی دموپ کگبیل جا نو می سے عرفا تکوروانہ\nبرواں۔\nپ! بی ےلگ ففدال قب سے بش زع لکزین,: اکر خ وت مل تو\nو کر ناکاٹی ہے اکی رح تار ا ںکر کے زوال کے بعد عرفات بی ایام ںی کے کے\nمور نرہ میں ظب راو حص رکی نماز الٹھی پڑ ھک مییران ع فات مس جہاں چایں توف\n7ت زآرظلےے رقل رھگ راگ ای سر ان ےک اض\nمل( جہاں بڑے بڑے سیا بتھ رو ںکا فرش سے ہے جناب رسول مقبول صلی اللرعلی\nوسلم کے و تو فک کہ سے ۷و تو فک لیں۔",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "جکادو مر ادن",
+          "bbox": [
+            1583,
+            1128,
+            1922,
+            1250
+          ]
+        },
+        {
+          "level": 2,
+          "text": "پ! بی ےلگ ففدال قب سے بش زع لکزین,: اکر خ وت مل تو",
+          "bbox": [
+            1125,
+            1504,
+            2378,
+            1603
+          ]
+        },
+        {
+          "level": 2,
+          "text": "7ت زآرظلےے رقل رھگ راگ ای سر ان ےک اض",
+          "bbox": [
+            1126,
+            1841,
+            2394,
+            1942
+          ]
+        },
+        {
+          "level": 2,
+          "text": "وسلم کے و تو فک کہ سے ۷و تو فک لیں۔",
+          "bbox": [
+            1726,
+            2072,
+            2377,
+            2172
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "hajj-o-umrah-asan-tariqa-toc-022",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "حج کا دوسرا دن",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 37,
+      "printed_page": null,
+      "image": "pages/page-0037.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 47272,
+      "text_source": "hocr",
+      "text": "نے روب آقا ب کک دعاء ذکر اللہ استتنغفارء درود ش ریف میں مشخول رہیں\nہا ںکتک ہو کے لہ رخ ہوک ربھھڑ ےکھرے دعاھیں ما گت رہیںء اگ خحوک جائی سے\nمت پیٹ یا لیے لیے دعائیں ما گت رہیںہ ذکر و اڈکا کرت ر ہیں پر جب قوت بحال\nہو جا ۓل وکھٹزے ہہ وکر ذکر الد اسنغفارء درود اور دعائمیں مشخول ہو جاگیں, اگ رکوئی\nمدان عرفات میس س بھی جاے نب تھی و توف جج ہ گا\nتبیہ : اگر جبل رححت کے پاس جانے میس دشواری ہہو یا وائھی کے وفت خیمہ\nلاٹ کرنا مشعل ہو ججیاکہ آ جکل مو نی سا سے نو اپنے خیعمہ ہی میں و توف\nکریں, ال تی اور مشوع وخحضوع ے۔\nیادرکھناچا ہب ےکہ مسجد خمرہ مید ان عرفات کے پالن لکنارے پر واج سے\nا کی مر دیو ار کے یی ےکا حصہ عرفات سے خارجع ہے۔ اس کو ”لن عرنہ“ کہا\nجاتاہے ہہ حصہ عرفات میں داشل یں ہے لزا یہاں وتوف مت میں ہے آ کل\nبت سے نے معن عرنہ میس نصب ہوتے ہیں اگر لوگ و قوف کے وقت ان تیھوں\n- ۹ -+--‏ 2 و\"\nخزفات ین ماأئل :کین نا نکا ںین و گان\nضس معلموں کے کے پھ وہاں شہ ری ء عرفات کے پپورے مییدران یش\nجس بجلہ چاہیں شس ر کھت ہیں می بھی یاد رن چا کہ عرفات می اگ امام کے\nسے نہر عص رکی دونوں خمازمیں انٹھی نہ پڑھھ یں او رکسی وجہ سے امام کے ساتھ",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "مدان عرفات میس س بھی جاے نب تھی و توف جج ہ گا",
+          "bbox": [
+            1504,
+            647,
+            2382,
+            747
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کریں, ال تی اور مشوع وخحضوع ے۔",
+          "bbox": [
+            1677,
+            1019,
+            2393,
+            1112
+          ]
+        },
+        {
+          "level": 2,
+          "text": "یادرکھناچا ہب ےکہ مسجد خمرہ مید ان عرفات کے پالن لکنارے پر واج سے",
+          "bbox": [
+            1138,
+            1134,
+            2228,
+            1232
+          ]
+        },
+        {
+          "level": 2,
+          "text": "جس بجلہ چاہیں شس ر کھت ہیں می بھی یاد رن چا کہ عرفات می اگ امام کے",
+          "bbox": [
+            1128,
+            1922,
+            2379,
+            2019
+          ]
+        },
+        {
+          "level": 2,
+          "text": "سے نہر عص رکی دونوں خمازمیں انٹھی نہ پڑھھ یں او رکسی وجہ سے امام کے ساتھ",
+          "bbox": [
+            1125,
+            2035,
+            2376,
+            2133
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 38,
+      "printed_page": null,
+      "image": "pages/page-0038.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 47266,
+      "text_source": "hocr",
+      "text": "\"+۳\" 0ک\nوت مم کی نماز اپنے اپنے وفت پر ادا ریی۔\nو خروب آخاب کے بعد مییرالن عرفات سے عرولف ہکی طرف روانہ\nہوجاگیں۔ مخر بک نماز ببہای شہڑعمیں اود نہ ای راستہ ٹیش پڑعلیں بللہ جب مردلفہ\nجایسں( اب عشاء کا وفت داشخل ہواسے ) نے صرف ایک ہی اذان اور ایک ہی\nاقاممت کے ساقھ پیل صرف مخر بکی فرص نماز یڑ ھیوس اور اس کے بعد عشثاء کے\nفری پڑعیں اوردوٹوں نمازوں کے در میان سذت او ففل نہ پڑھمیں۔ععشظاہکی ف رس\nنمازے فارغ ہونے کے بعد مخر بکی سلییں اور پچھ رثا ہکی میں اور ور میں\nدنہ یس مخرب وعشا مکی نمازیں المھی بڑ ھن کے لے جماعت ش رط نیش دونوں\nنمازری تا بھی ڑ ھی حاستی ہیں۔\nکا تس ادن دیس ذیی اہ\n(رالف): اس دن سب سے پہلا واجب و توف مز ولفہ ے اکا وت\nطلوخع تج ر( نع صادق )سے ل ےکر سورؾ فننے سے چجھ دیر پیل کک سے جب تم\nصادقی ہو جاۓ نو اگ سحجوات سے شسل ہو سکنزاے ف ےس لکرس ور صرف وضو\nکمرب٘ہ نمازپڑ ھکر دعائوں یں مشغول ہو جائیں اور سور ج لکن سے یھ ویر پلہ من یکو\nزاین مکی اور داز ےسا لین: اگ کوک ی او کے تھی زی مو کر\nمی چلا جا فو بھی واجب و توف اداہو جا تا ےء مر دلفہ کے تمام میبر ان مں جہاں",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "جایسں( اب عشاء کا وفت داشخل ہواسے ) نے صرف ایک ہی اذان اور ایک ہی",
+          "bbox": [
+            1126,
+            657,
+            2307,
+            749
+          ]
+        },
+        {
+          "level": 1,
+          "text": "کا تس ادن دیس ذیی اہ",
+          "bbox": [
+            1451,
+            1348,
+            2058,
+            1476
+          ]
+        },
+        {
+          "level": 2,
+          "text": "طلوخع تج ر( نع صادق )سے ل ےکر سورؾ فننے سے چجھ دیر پیل کک سے جب تم",
+          "bbox": [
+            1127,
+            1624,
+            2379,
+            1717
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "hajj-o-umrah-asan-tariqa-toc-023",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "حج کا تیسرا دن۔ دس ذی الحجہ",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 39,
+      "printed_page": null,
+      "image": "pages/page-0039.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 47454,
+      "text_source": "hocr",
+      "text": "بی چاے و تو فکر سنا سے بجزوادگی حر کے( جو مکی جانب سے اور مدلشہ سے\nمار نع ہے دہال و توف نہکھریں۔\nیا رکھنا اب ےکلہ علوممتں سحودیہ سی صادق ہوتے وقت وپ پلا دیق\nہے۔ اس لئ اس سے یل معلم کے سکیل سے مکی ما نہپنڈعھیں ء او رنہ ال پر اعد\nریس بلہ فو پک آوازکا اتظا رکھریی۔\nربا جب مرولفہ سے مفی کے لے رواش بہوں و سنت بہ ےکلہ چھرہ\nتی ہے ران کی ری سے آے سا ت فلز نتحمو کی کتف لی تہ وارنے\nسن کے برابر عردلفہ سے اٹھاکر سساتھھ نے جائیں اگ ری دوصرکی تہ سے لیس نو بھی\nجانتڑہے۔ہاقی دفوں کے جمرا تک رمی کے ل جےکنکریاں مردلفہ سے نے جاناسنت یا\nمصخجب نیس سے جہاں سے اٹھائیں درست سے المبنہ بھمرات کے اس سے نہ اٹھائیل\nاورنہ بی ال ینکرریاں استعا لکرس جو بے یقن ناک ہوں اگ سمارے دفو ںکی ربی کے\nلے موہ سے سن اکم و بی کنگریاں اٹھائیں نے بھی درست سے اک ون می مس\nآکرپہلاکام ر یکر یں۔\nپہلا بھرہجھ مد خیف کے نزدیک سے ال کو چھرہ اولی نکچ ہیں دوص را انس\nسے تھوڑاساادور اکی رات پر آتا سے اسے جھرو سعی کت ہیں تی ماجھ روم بکرم ہکی\nجانب مغ کے آخر میں ہے ا سکوجھمرہ مھ یکاجا تاہے ہآ کے دن صرف چھرہ می\nمی (بڑے شحیطا نکی در یکرکی سے )اور ا سکا مسفون وقت سور ج لکنے سے زوال\n\"اوج اورزوال سے مرو بتک ھی مہا اور جا نج رق بل ہا ار ہو تا سے",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "ہے۔ اس لئ اس سے یل معلم کے سکیل سے مکی ما نہپنڈعھیں ء او رنہ ال پر اعد",
+          "bbox": [
+            1126,
+            537,
+            2380,
+            639
+          ]
+        },
+        {
+          "level": 2,
+          "text": "جانتڑہے۔ہاقی دفوں کے جمرا تک رمی کے ل جےکنکریاں مردلفہ سے نے جاناسنت یا",
+          "bbox": [
+            1125,
+            1102,
+            2378,
+            1201
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اورنہ بی ال ینکرریاں استعا لکرس جو بے یقن ناک ہوں اگ سمارے دفو ںکی ربی کے",
+          "bbox": [
+            1128,
+            1328,
+            2376,
+            1430
+          ]
+        },
+        {
+          "level": 2,
+          "text": "لے موہ سے سن اکم و بی کنگریاں اٹھائیں نے بھی درست سے اک ون می مس",
+          "bbox": [
+            1129,
+            1441,
+            2377,
+            1541
+          ]
+        },
+        {
+          "level": 2,
+          "text": "سے تھوڑاساادور اکی رات پر آتا سے اسے جھرو سعی کت ہیں تی ماجھ روم بکرم ہکی",
+          "bbox": [
+            1128,
+            1782,
+            2379,
+            1879
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 40,
+      "printed_page": null,
+      "image": "pages/page-0040.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 47270,
+      "text_source": "hocr",
+      "text": "اور زوالی سے پپیلے رٹ یکرنے میس شھرت اڈدبا مکی وجہ ے لیت وفعہ اموات گی\nداش و حالی ہین: این کے خحروب تاب کوک نشی ہےء ا سے فاکدہ\nانٹھائیں مغرب کے بعد رب یکر اھر وو ے گر تفہ بباروں اور عورتوں کے لے\n٣‏ ج بعد بھی رہ یکر نا جانئتڑ ے٤‏ اگ رکوکی تد رست جو ان عروب آ اپ کے\nبعدر ٹ یکرے وواجب اداہو جا ےگا اگ چہ کر ودے ات یگخیائکش کے پاوجو دس یکو ىہ\nجائز می یک دہ اپنے ا پکو بلاکت کے مضہ یادے وے۔\nیاد رکھنا چا ےکہ ناپا کک ریوں سے ری یکر ناکھر دہ ہے اس لے کیتر سے\nک ہکنکریو ںکو دجو یا جاۓ اور اگر پاک یکا نشین ہو نو بغیر دو ۓ بھی استعا لکر کت\n×٠‏ رہ نی کے حالاب سک ا کم ای باتھھ کے فاصلہ پ رکھٹرنہو نا ا نے ہاگ\nناصلہزیادہ ہو جج یکوکی رع خی ء پھر بسم اللہ اللہ اکر کی ۔کرسید ھ ہاتھ\n0 00 00090 سر\nاکر دوکنکریاں ایک ساتجھ جشیگی جاکیں فو وہ یک ب یکن بی شحار ہ کی سسات عد دلو راکرنا\nضروری ہے جھرہجٹی سے فارغ ہوک دعاماکے لغ ابقی قا مگاہ یر چے جکئیں۔\nو قارن اور شع پر واجب ےک جمرہ ٹیک ری سے فارح ہوک اس وقت\nکک علق اور قصرن کرے ج بکک واجب قر بای ن ہکرے چوکلہ مفرد با پھ قربانٰ\nواجب یں اس لے وو اس ے فارغ ہ کر علق یاقص کر سک سے میں جب قارن اور",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 41,
+      "printed_page": null,
+      "image": "pages/page-0041.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 47382,
+      "text_source": "hocr",
+      "text": "تع ری ے فارغ ہو جاۓ و اگ سہوات سے آرج قربال یکر سکناے فآ کر نے اور\nاگ ادا مکی وجہ سے آج قر بای مکل ہو یاوقن تک یی ہو فو با ضرورت اپنے آ پکو\nمشنقت میں نہ ڈانےء آرج یی توکل پا پر سوں یشی بار ہومیں جارس کک قربال یکر سا\nہے الب جب کک تقر بای ن کرے اھ ام سے ار یں ہوگا اس لے احرا مکی\nپابندیوں کے ساتھ وش تگزارے گا۔ جب تر بل یکرمیں و اس کے بعد علق یا قصر\nکک ریہ اب آپ سے اع ا مکی پاندیاں اٹ ھگلیِںء اب سلا+واکپڑاپہننا اور خوشبولگاا\nسب پچ علالی ے گر بی سے مبانشرت اود لوس وکنار اس وق ت کک جائز یں\nج بتک طو اف زیارت نکر یں۔\nطوافڑیارت\nذو امت سے فارح ہ کر طواف ببیت الڈ دککرے بہ طواف فرخ سے\nا لکو طوافِ زیار تک ہیں طوافِ زیارت پاطواف فر کا 1ففل وقشت دسویں\nذئی الہ ہےء لین بارہومیں جار ز کو مخرب ہونے سے پلک ککرے فو بھی جاک\nہے بار ہو یں مار کی مغرب کے بعد طو اف زیار کر نار ودے_ طواف زیارت\nکرنے کے بعد بیو بی سے مبانشرت بھی علال ہو جاٹی ے۔ جو عورت عالمتِ تج یا\nناس میں ہو اس کے لے طوا فکر نا ائز یں دسومی مار کو یااس سے پیلے تئش\nیا نطااس رو\" گیا اور بار ہوم مار کک تھی فراخت نہ ہو لی و طواف زیارت\nمخ مکریں اود الس ماتجر پہ نس کے ذس ےکوگی دم بھی لازم نیج ب کک جیٹس",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "اگ ادا مکی وجہ سے آج قر بای مکل ہو یاوقن تک یی ہو فو با ضرورت اپنے آ پکو",
+          "bbox": [
+            1125,
+            317,
+            2379,
+            409
+          ]
+        },
+        {
+          "level": 2,
+          "text": "طوافڑیارت",
+          "bbox": [
+            1581,
+            1147,
+            1923,
+            1246
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ذئی الہ ہےء لین بارہومیں جار ز کو مخرب ہونے سے پلک ککرے فو بھی جاک",
+          "bbox": [
+            1125,
+            1507,
+            2376,
+            1600
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "hajj-o-umrah-asan-tariqa-toc-024",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "طوافِ زیارت",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 42,
+      "printed_page": null,
+      "image": "pages/page-0042.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 44306,
+      "text_source": "hocr",
+      "text": "دنفال سے پاک نہ ہو جاۓ طواف زیارت نیس ہو سکتا اور طواف زیارت کے یر\nومن وائیی غیں ہو سلتیء گر والیں ہو جاتۓے جب بھی عح رجھریہ خر لازم در ےگا اور\nدوبارہ حاضر ہوکر طوا کر نا پڈڑے گا اس لے تین و نطاس سے پاک ہہو نے کااتظار\nاق ے۔\nصنادوم ووکے در میا نج کے لے سا\nوی کی من یما ادوپ ید کے\nاور نہ طواف زیارت میں اضطباع اور رم لکرے البت ضر اشن نے طراف\nقروم کے ساتھ سی نی ںکی اور دہ نقارن وع جنہوں نے و قوف عرفات سے پسلے\nصرف عم رہکی سج یک سے کیا سک تی لک ان پر داجب ‏ ےکہ طواف زیارت کے\nبرض یککرینۓ اور طواف گے ان نیشن چیک رر دن مین کل گی یکر 1ص یکا طرظ\nیپ بیان ہو چکا سے طواف زیارت اور گی سے ار ہکم پھر می چلاجائۓ-\nگیارہو ذدا مج\nاف رون طواف یا تعلی ہے من ہار نک می نکر کان\nگیا ہو ری جار کوککرے اود ہبہ ےک ظہرسے لے اس سے فارغ و جائیں۔\nبد بح کی رگ کا تخب وت زوال کے بعد شروں ہوکر مضرب کک سے\nسورج ڈوہنے کے بعد رہ یکر اھر وہ ہے البنتہ عورفوں ء ضیف مردول اور پھاروں",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "دنفال سے پاک نہ ہو جاۓ طواف زیارت نیس ہو سکتا اور طواف زیارت کے یر",
+          "bbox": [
+            1121,
+            204,
+            2379,
+            301
+          ]
+        },
+        {
+          "level": 2,
+          "text": "صنادوم ووکے در میا نج کے لے سا",
+          "bbox": [
+            1306,
+            675,
+            2198,
+            797
+          ]
+        },
+        {
+          "level": 2,
+          "text": "وی کی من یما ادوپ ید کے",
+          "bbox": [
+            1126,
+            825,
+            2229,
+            924
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اور نہ طواف زیارت میں اضطباع اور رم لکرے البت ضر اشن نے طراف",
+          "bbox": [
+            1127,
+            933,
+            2369,
+            1032
+          ]
+        },
+        {
+          "level": 2,
+          "text": "قروم کے ساتھ سی نی ںکی اور دہ نقارن وع جنہوں نے و قوف عرفات سے پسلے",
+          "bbox": [
+            1125,
+            1057,
+            2380,
+            1154
+          ]
+        },
+        {
+          "level": 1,
+          "text": "گیارہو ذدا مج",
+          "bbox": [
+            1562,
+            1521,
+            1971,
+            1657
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "hajj-o-umrah-asan-tariqa-toc-025",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "صفا و مروہ کے درمیان حج کے لئے سعی",
+          "title_english": ""
+        },
+        {
+          "id": "hajj-o-umrah-asan-tariqa-toc-026",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "گیارہویں ذی الحجہ",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 43,
+      "printed_page": null,
+      "image": "pages/page-0043.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 43526,
+      "text_source": "hocr",
+      "text": "کے لے مغرب کے بعد بھی جائز سے اگ رکوکی تد رست جو ان مرد بھی مغرب کے\nبعد بار ہو مار کی نا صادقی سے پپیلے پیل رٹ یکرے تو واجب اداہو جاجاےء دم\nدینانیس پڑا لین تخررست مر کے لے ای اکر ناھھرووے_\nنج آن کے دن ىچن گیا ہدیس مار نکی ری اس تر جیب ےک ری کہ لے بھمرہ\nاولی کے پا اکر سا تہکمگریوں سے ری ااس ری سکرس جس ط رح دسومیں\nجار کو جمرو ٹیک رک گے ہیں اس ری سے فاررغ ہ کر مع سے ہٹ مائیں\nرق رما ت زا زم سک و رمتخولی ا پان ےی یر مض یکو\nآئییںہ بیہاں پر بھی اسی طرح سا تکنگرییوں سے رب یکرمیں جس رپ ہر سے\nیں ور گے نآ رگس فل جواراکوز لغ کر مر گروں اھر\nعٹی پر یں تاکز کرت ری 2 پر وما\nکے لئ کھہرے اغیرسید سے اپنے قا مگاہ پہیاجہاں چاہیں چے جائیں۔\nپاز )ا ذدا مج\nالف: اگ قربانی یا طوا فگیار ہو یں جر تٗ 7ے فس22ھء\nپا ہو متار نک وک لی اور ظہرسے پیل ال سے فارغ ہو جائیں۔\nب: زوال کے بعد پالئل ای رح جنوں جھرا تکی ری ری جس طرح\nگار ہوم ذو ہک کی ے۔",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "عٹی پر یں تاکز کرت ری 2 پر وما",
+          "bbox": [
+            1128,
+            1215,
+            2381,
+            1313
+          ]
+        },
+        {
+          "level": 1,
+          "text": "پاز )ا ذدا مج",
+          "bbox": [
+            1579,
+            1457,
+            1927,
+            1593
+          ]
+        },
+        {
+          "level": 2,
+          "text": "پا ہو متار نک وک لی اور ظہرسے پیل ال سے فارغ ہو جائیں۔",
+          "bbox": [
+            1421,
+            1733,
+            2377,
+            1831
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "hajj-o-umrah-asan-tariqa-toc-027",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "بارہویں ذی الحجہ",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 44,
+      "printed_page": null,
+      "image": "pages/page-0044.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 49300,
+      "text_source": "hocr",
+      "text": "× اب تی وی مارح گی ری کے لئ می بیس ید قا مکرنے یا ہککرن کا\nآ پکو اختیار ہے البتہ قیا مکرنا اففل ہے۔ اکر چاہیں نو تچ ہار ہوی جار گار\nسے فارغ ہونے کے بعدکمہ ممظحمہ جاسکت ہہیںہ بش رطبکہ خروب آقتاب سے پلیہ پیل\nمکی حدددڑے شکل جاییںء اگ باہو جار رن کا سورج می یں خروب گیا تاب\nمئٹی سے کل نعمر وہ سے اگ رکوکی خروب کے بح دم ہککر مہ چچلاگیان ھکر اہت کے سماتھ\nجانئڑے اور اگر مخ اک ام ا ا ا\nواجب ہوگئیء ری کے اضر جانا جائز نیہ اگر بی ری کے چلاگیا توم واجب ہ وگیا\nالبتہ تیر ہوک تار کی سی مس یہ سبولت ‏ ےک ذدال سے پچ پپیلے بھی جانڑے۔\nطو اف وراعغ\nمیقات سے باہر رنے دانے ہر عاگی پر داجب ہ ےکلہ ج بگل ہکم مہ سے\nواپیں ا ےگئیں فو رححعت یکا طوا فکرمیں اور یی یکاخ رک داجب سے اس طواف\nدداع کے لل ےکوکی حیت ضروری یں ے۔ اکر وامپہی سے بے کوئی طوان و\nکرکیاے و وہ بھی طوافِ وداع کے تائم منقام ہو اتا لین اففل رہ ےر مستفل\nنیت سے دائچی کے مین وفت پر بی طوا فکمریییء جو عورت ری کے سب ادرکان اور\nواجہات اداکر گی سے ء اور ال لکا تحرم روانہ ہونے گے اور عور تکو اس وقت میٹ یا\nناس ش رو ہو جا فو طوافب وداع اس عورت کے ڈے واجب کیہ ا کو چا ۓے\n۴ شی ا وک لو ود دروازے کے پا سںکنٹ کی ہوکر 02+7",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "آ پکو اختیار ہے البتہ قیا مکرنا اففل ہے۔ اکر چاہیں نو تچ ہار ہوی جار گار",
+          "bbox": [
+            1119,
+            309,
+            2372,
+            413
+          ]
+        },
+        {
+          "level": 2,
+          "text": "دداع کے لل ےکوکی حیت ضروری یں ے۔ اکر وامپہی سے بے کوئی طوان و",
+          "bbox": [
+            1126,
+            1508,
+            2370,
+            1604
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کرکیاے و وہ بھی طوافِ وداع کے تائم منقام ہو اتا لین اففل رہ ےر مستفل",
+          "bbox": [
+            1119,
+            1619,
+            2401,
+            1715
+          ]
+        },
+        {
+          "level": 2,
+          "text": "۴ شی ا وک لو ود دروازے کے پا سںکنٹ کی ہوکر 02+7",
+          "bbox": [
+            1128,
+            2077,
+            2381,
+            2172
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "hajj-o-umrah-asan-tariqa-toc-028",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "طوافِ وداع",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 45,
+      "printed_page": null,
+      "image": "pages/page-0045.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 31880,
+      "text_source": "hocr",
+      "text": "ہوجائے۔ محرم اور تقا نے پر می چھی لام نی لکیہ اس کے پاک ہہون ےکا انظا رکم میں بک\nجب چاڑیں جاسکت ہیں ال ںکو طو اف صصد رم یکہاجاتاے۔\n۱۶۱م 7 پاطدیاں\nممنوعات او رگ وبات ام ام درخ ذ یل یں :\nالف: خوشبو نہ خوشبودار صابن استتعا لکرناہ خوشبودار تم ہاک وکھاناہ پل اور\nپچھول و غیرہ قص دس وگھناء اکر بلا ارادوخوشو وہ ۓ فو ما کہ نھیں۔\nےا مرد کے لے کے ہو ےکبپڑے بہہمتا۔\n٠0‏ مردو کو سر اور چچرہڈھاگناء موزے اور ایماج تا پہمناجھ قدم کے ہچ یں\nارک ہوکی کیم ککو چم انے اور عور کو صرف چبرہ اس ط رح ڈھ ان نانکہ نقاب\nچرہکوہے۔\nمگیصگمل اتالد\nو نان ن کانا۔\nیم ماپ کپڑ ےکی جوں مارنا۔\nر ور اران\nرب جا کر نایاپوس وکنا رر نل\nک: -نسمت“تگاکے جافو رکا شا رک نایاشکار کی مد دکرنا۔\nلٹ لڑاکی ہگ ڑرر\n٠۰\n273",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "۱۶۱م 7 پاطدیاں",
+          "bbox": [
+            1545,
+            447,
+            1953,
+            589
+          ]
+        },
+        {
+          "level": 2,
+          "text": "٠0‏ مردو کو سر اور چچرہڈھاگناء موزے اور ایماج تا پہمناجھ قدم کے ہچ یں",
+          "bbox": [
+            1122,
+            1059,
+            2378,
+            1154
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "hajj-o-umrah-asan-tariqa-toc-029",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "احرام کی پابندیاں",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 46,
+      "printed_page": null,
+      "image": "pages/page-0046.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 41070,
+      "text_source": "hocr",
+      "text": "مرکودہ بالا تام چیزو لگا پابندیاں اح ام یس لازم ہیں اس کے خلا فکرنا\nگناہ ہےء اس کےکغارہ کے لے اکشرصورتوں میں دم( موی قربالی واجب ہو عالی ے)\nسک یتفصیل بڑ یکتابوں میس دج کر یاعلاء سے پچ کر معلو مکی جاسکتی ہے۔\nرہ مورہ\nسرد کانحات شر موجودات رع لان رسول متقبول حطرت ‏ مر\nعم ےم کے روض اتد لک زیادت بالاعاع ١‏ کے 2۳ , ۶-ھ و\nسے ہے رسول مکی محبت و عظمت دہ یز ہے جس کے بی رایمان درست بی نیس\nہواء اور ا کا تقاضا فطری طور سے تھی ہونا چا کہ دبا مقرسہ میس کے کے بعد\nروضیۂ اق در لک زیارت کے اق رداییل تہ ہو-\nخودسیر الم ین د دوعا مم نے ایق زیار تک خیب دیاے اورباوھ و قدرت\nکے زیارت نہکرنے والو لکو بے مروت اود الم“ فرمایاےء اود الس پر میم کہا ےک\nروضۂ ارس کے سام حاضریی اور سے حاض رہ وھکر سلا مکرنے کے وہ تیم الشان\nتمرات اود برکات یں جو دور سے درودوسلام پڑ نے سے حاصل میں ہوتے۔ لی خوش\nایب ےوہ 32 22 پک اس دوات سے و ازاجاۓ اور بد نت اور ے وا ے وہ ت-\nاس نت عشعھیسے محروم رو جاے۔",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "سرد کانحات شر موجودات رع لان رسول متقبول حطرت ‏ مر",
+          "bbox": [
+            1126,
+            704,
+            2229,
+            811
+          ]
+        },
+        {
+          "level": 2,
+          "text": "عم ےم کے روض اتد لک زیادت بالاعاع ١‏ کے 2۳ , ۶-ھ و",
+          "bbox": [
+            1129,
+            826,
+            2382,
+            924
+          ]
+        },
+        {
+          "level": 2,
+          "text": "خودسیر الم ین د دوعا مم نے ایق زیار تک خیب دیاے اورباوھ و قدرت",
+          "bbox": [
+            1128,
+            1281,
+            2383,
+            1379
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ایب ےوہ 32 22 پک اس دوات سے و ازاجاۓ اور بد نت اور ے وا ے وہ ت-",
+          "bbox": [
+            1125,
+            1729,
+            2382,
+            1829
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "hajj-o-umrah-asan-tariqa-toc-030",
+          "level": 1,
+          "type": "chapter",
+          "title_urdu": "مدینہ منورہ",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 47,
+      "printed_page": null,
+      "image": "pages/page-0047.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 48054,
+      "text_source": "hocr",
+      "text": "روضن اد پر حاضرکی دینازمانہ کے ساتھ اص یی ء اور نہ انل\nپکوئی رکن یا جزے ء بلہ بج ایک مستفل رکن اور عبادثی حقیقت رکتا سے جک\nمتا نبو تک رکا پ \"سی ٹوٹ پھوٹ ےگرے پڑے امت کیا حاض رب کی نو عحیت\nبی دوس رک سے ۔ البتہ کے ساتھ ز بیار ت کا تذکرہ اس لے کابوں می ںکر دیا\nجاتا ےک ہل ہکھر مہ کک کے کے بعد بھی اگ رکی کے دل بی رو شض اقدل\nاور مار رسول اللد ضف کی زیارت کے شوق و عبت کے شطہ شہ پچ ڑکے اور\nای لت گی رت ا کی کے للا ن کے تو ا نک فقاونت اور\nرسول اللد مفف کے ساج بے وفائی اود ا نکی عبت خ سک کی بہت بڑیی ول\nان ہے الفرتسش پر سفر عشق و عبت اور رسول اللہ ضا کے ساد جع\nاور ابی تق کا سر ہے۔ ایک حب صادقی ج ب کو چہ محبو بکی طرف تل\nپڑت ہے نواس کے د لکی کیفیت پچھ اور ہو جائی ہے ء خیالو ںکی دنا ی سکم ہو\nجاتاہےء اور ال کے و لکی نظروں سے ران حضور اقرس اف اور ساب\nکر امم ر شی اللہ نٹ مکادور جا تاے ‏ پاکیٹزد دود ءپاکجزہ ماحول ء صحا کرام ر شی\nاللد مج مکی بلنعد بصت ء ا نکی قربالی اور آپ كأڑ کی ایق امت پر رحم\n0 \"۱",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "متا نبو تک رکا پ \"سی ٹوٹ پھوٹ ےگرے پڑے امت کیا حاض رب کی نو عحیت",
+          "bbox": [
+            1121,
+            674,
+            2377,
+            772
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ان ہے الفرتسش پر سفر عشق و عبت اور رسول اللہ ضا کے ساد جع",
+          "bbox": [
+            1122,
+            1348,
+            2378,
+            1451
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اور ابی تق کا سر ہے۔ ایک حب صادقی ج ب کو چہ محبو بکی طرف تل",
+          "bbox": [
+            1127,
+            1466,
+            2373,
+            1567
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اللد مج مکی بلنعد بصت ء ا نکی قربالی اور آپ كأڑ کی ایق امت پر رحم",
+          "bbox": [
+            1136,
+            1916,
+            2371,
+            2019
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "hajj-o-umrah-asan-tariqa-toc-031",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "روضۂ اقدس کی حاضری",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 48,
+      "printed_page": null,
+      "image": "pages/page-0048.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 48632,
+      "text_source": "hocr",
+      "text": "کے رسول خافم کے ساتح ابی بے دفائیاں یاد لی ہیں اور ا کی ہنگھوں سے\nعبت وند امت کے آنسو ککنے گت ہیں اور ہیں شر و ہو جال ی ہیں۔\nوہ چنا کہ آپ اه دہ می سے جنہوں نے اللہ تی کے عم\nلیم ے مخلو یکو خلت سے روش کی طرف, فو کی عبادت سے ایک ال دک\nعباد تکی طرف. اور ظلم و استبراد سے عدل و انصا فکی طرف مت لکیا اور\nدن یکو الےے اصصول دی مجن سے انسا ی ذ جن اور انما ٰی صلا صھتڑیں قامت کک\nےرتا راقات لا ماگ اجتراست۔\nدر تقیقتآپ مل ہی عرب و خھم یش رابیل ہکا ذد یعہ ہیں ٠‏ آپ ہی\nکی ذات سے جس نے عرب وم اور مشرق و مخر بکو گے ملا دیاء اور شی وشظگر\nکر دیا۔ پچ ر آپ کے بعد خلفاۓ راشد بین اور حا ہکرام اور ان کے بعد آپ\nو نے دعوت و چاد ے ذرےۓ اک ور پرایت اور ا عرل\nوانصا فکود نیا ےگو ےگوہ میس پھیلایاء اور دور وراز مگو ںکو کر کے ال\nتعاٹی کے نام کا بول پل کیا۔ بڑی بڑی سلنیں تا مکیں اور ان میس پوری\nرح دین اسلا مکو ناف کر کے انساخی تکو راحت و رام پیا اہ ان یھ 7\nسے ہمارے سوء اعمال کی وجہ سے مسلمانو ںکی توحہ اسلا مکی ہفیادیی تحلیمات\nسے ہہ گی سے ہ ان میں رگ ونل اور زبان کے وہ خنے جج نکو آپ ڑم\nنے شتم فرمایا تا ئچھر سے پیر ۱ہو گے ہیں ء ج نکی وجہ سے ایک تیم امت داحدہ\nکشر تعد اد قومیوں می تنییم ہوگئیے۔",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "در تقیقتآپ مل ہی عرب و خھم یش رابیل ہکا ذد یعہ ہیں ٠‏ آپ ہی",
+          "bbox": [
+            1128,
+            990,
+            2218,
+            1090
+          ]
+        },
+        {
+          "level": 2,
+          "text": "رح دین اسلا مکو ناف کر کے انساخی تکو راحت و رام پیا اہ ان یھ 7",
+          "bbox": [
+            1128,
+            1666,
+            2374,
+            1768
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 49,
+      "printed_page": null,
+      "image": "pages/page-0049.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 49090,
+      "text_source": "hocr",
+      "text": "ار حول اللہ !امت عجد جا لب تکی طرف دوپارہ دائیں چا ری ے وہ\nنقر یپا ہر بات لمباسء وضع شع ء سیاست اور قانون وغیرہ می غیر مم اقوام\nورپ وغیر ہکی تفلی دک نے گی ہے جو خوو زیر دست 4نی افلاں واتار اور\nے می کے شکار ہیں ۔ مایا لہ خود وہ عرب جنپوں نے ہر ہر چز آپ\nام سے حاصص لکی ء اور ہر رح قوت و عزت سے بہرہ منعد ہوئے ان کے\nرغانرتیروق دع ا آز خر ورپ وغیرہ غی رمسلم اقوام سے قد موں میں\nڈال دینا چان ہیں ء اور ا نکو چائل فمفوں نیشلزم , سو شلزم کیو نوم کے\nجال ےکر رسے ہیں ہج سکی وجہ سے پور مت اسلامیہ عددگی اکتثریت کے\nاوج دلیعماند ہہ وکر ہر پاٹل قوم کے لے تزنوالہ نظ رآرتی ے۔\nعصر حاضر میں علاء و مشا کی بھ یکی غویں لین ہواۓ لن سکی وچہ\nسے ہر ایک ای ےگردچند افرا کو کر کے معفسشن ےہ دہ نادان اص کی اتاد\nاور وعد تکو اپتی عز تک بر بادی جھتتا ے٤‏ اور غیر ضروری علنی اور فروگی\nمسائل پ ایک دوسرے کے ساتھ اسے دست دگر یپان ہیں کہ الام کے\nاصول اور بخیادئی تحلمدات اورایما نگ مرو نز دز نکی پافا نے نال\nچھوڑ رکھا ہے ۔ بللہ لعض علاء سوء جھ ال مخرب پر فریقن ہیں ء ان کے نشش\nقدم پر جیل پڑے ہیں اور اور اس پر ش مگ یکرت ہیںء اور طر؟ے کہ وہ\nاسلائی تحلیرا کو مفرلی اقوام کے اند ان گگر پر لب یکر ےکی کوشش بھی\nکرت ہیںء اور ہو بہو عیسا کی علا مکی پیر و یکر تے ہو اپنے دین اور تعلیمات",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "ورپ وغیر ہکی تفلی دک نے گی ہے جو خوو زیر دست 4نی افلاں واتار اور",
+          "bbox": [
+            1126,
+            426,
+            2377,
+            525
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ے می کے شکار ہیں ۔ مایا لہ خود وہ عرب جنپوں نے ہر ہر چز آپ",
+          "bbox": [
+            1128,
+            540,
+            2376,
+            639
+          ]
+        },
+        {
+          "level": 2,
+          "text": "رغانرتیروق دع ا آز خر ورپ وغیرہ غی رمسلم اقوام سے قد موں میں",
+          "bbox": [
+            1125,
+            764,
+            2375,
+            865
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ڈال دینا چان ہیں ء اور ا نکو چائل فمفوں نیشلزم , سو شلزم کیو نوم کے",
+          "bbox": [
+            1125,
+            878,
+            2378,
+            978
+          ]
+        },
+        {
+          "level": 2,
+          "text": "سے ہر ایک ای ےگردچند افرا کو کر کے معفسشن ےہ دہ نادان اص کی اتاد",
+          "bbox": [
+            1126,
+            1332,
+            2382,
+            1428
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اسلائی تحلیرا کو مفرلی اقوام کے اند ان گگر پر لب یکر ےکی کوشش بھی",
+          "bbox": [
+            1124,
+            2008,
+            2373,
+            2107
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 50,
+      "printed_page": null,
+      "image": "pages/page-0050.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 49874,
+      "text_source": "hocr",
+      "text": "اسلا مکو شن یل کے بد لے ٹھ رہے ہیں ۔ اس بے وفائی اور امت واحد ہکو\nلف فرقو ںکی طرف تی مکرنے میں اگرچہ لی رو ںکی بھی خطا ے گر علاء\nومشا ک یکو اہی بھی اس میں شائل ہے ء اور عام مسلمانو ںکی بھی ۔\nوہس چنا ےک الےے ناگفہ بہ عالت می لک اکیا جاۓ تو وہ ال تخجیہ پر\nپنچنا ‏ ےکہ چو کہ اس کے لے سن تیر اور بم تکی ضرورت سے اس لے\nجس میں نے تو بت باندھ کی اور ند عز مک لماکہ ان شاء اللہ تما ٰیٰ اب سے\n\"7 رد و\nشعاری اور دی نکی مر بلنعدی کے لُ ےکا مکمروں گاء اور آنخ کی دم کک پورے\nدبین اسلا مکو پور می دنا یش ناف نکر ےک یکوش ليکروں گا۔ مہ بند ٤ۃ‏ خدا ا\nطرع کے خیالو ںکی دنیائ سم تھاکہ ایک بے وتوف نے اس ںکو چ کا ج سکی\nوجہ سے اس کے تخیا تکا ىہ ین سلملہ ٹو فگمیا اور اس سخت دل نے لو پچھا\nکہ کہا ں جار سے ہو ؟ ال نے جواب دا کہ مین طیبہ ۔ اس نے پھر چٹ رکا\nدو انے دبا لکیا سے ؟ کیا ناک کے ڈعی پر فریفن ہو گے ہو یاد رکھ جو عدشیں\nزیار تکی ت غیب میں آکی ہیں دہ س بکی سب یف ہیں۔ اور بلھ ادھر ادھر\n٤‏ یی و ور و رر وی تج\nین ےچ ون طر سے شف ور خر خلت رواات ا\n۷ 97 ری ہق 3\nفیاد پر الیک فیصل کر دی ہے ء جس کاغتاء صرف چەل ہے۔ جب آپ ما کے",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "ومشا ک یکو اہی بھی اس میں شائل ہے ء اور عام مسلمانو ںکی بھی ۔",
+          "bbox": [
+            1308,
+            424,
+            2378,
+            526
+          ]
+        },
+        {
+          "level": 2,
+          "text": "دبین اسلا مکو پور می دنا یش ناف نکر ےک یکوش ليکروں گا۔ مہ بند ٤ۃ‏ خدا ا",
+          "bbox": [
+            1129,
+            1107,
+            2376,
+            1203
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 51,
+      "printed_page": null,
+      "image": "pages/page-0051.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 45462,
+      "text_source": "hocr",
+      "text": "یح امیوں کے اجمادکا زین یھ یں پا نی و وت و رساات: کے عالی\nمتثاات نے چو خر فراڑتیں نع کے مضععلقی اس کا گناک تق رغاک کے ڈیر\nنے و اچچ یو خ امن بات کیا و لی ےک ا نکیا تر ماک کی ے۔\nچھر اس کے بعد سے زائر سو چا کہ اس ملا نک وکیا ہ وگیاکہ ان کو اتی سیا\nانت گنی نہ ػآل یىی روط نت از کی جا ری سے ملق یریگ مرجرد\nہیںء دہ اس کے خزدیک سد کے اط ےکور سی گر وہ ید یٹہیں پايٹل غی ر مہم\nاور روضة اططہرکی حاضر یکی فنیلت پر واج طور پر واالل تکرکی یں ء جکہ اس\n- 0‏ 0\nاع روایا تکو اس ملہ پ سپا لک جا ہے۔ روضة اطبر پر عاضرکی کی تر خیب\nمیں جو اعا دیٹ آٴکی ہیں اگر وہ نہ بھی ہو تیں و بھی حبت کا تقاضہ فطرکی طور پر\nبی سے کہ ماز مس کے کے بعد روضۃ اقد کی زیارت کے ایر وائیں تہ\nہو رسول اللہ مکی محبت نو وہ یز ہے جس کے فی ایان بی درست نہیں\nچنانجہ اللہ تعا یکا ارشاد سے جم س کا خلاصہ ىہ ےک :\nاے برا ان سےکہہ دی ےککہ اکر تمہارے باپ ‏ بٹے اور تمہارے بھالی\nاور تہاری بیویاں اور تہارا غاند ان اور دہ مال جو تم ن ےکمایا سے اور وہ( چلتا\nہوا )کاروہار م٘س کے بند ہونے سے تم ڈرتے ہو اور مکانات مج ن کو تم پپنر",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "یح امیوں کے اجمادکا زین یھ یں پا نی و وت و رساات: کے عالی",
+          "bbox": [
+            1128,
+            199,
+            2377,
+            294
+          ]
+        },
+        {
+          "level": 2,
+          "text": "نے و اچچ یو خ امن بات کیا و لی ےک ا نکیا تر ماک کی ے۔",
+          "bbox": [
+            1127,
+            427,
+            2374,
+            523
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اور روضة اططہرکی حاضر یکی فنیلت پر واج طور پر واالل تکرکی یں ء جکہ اس",
+          "bbox": [
+            1127,
+            877,
+            2376,
+            973
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 52,
+      "printed_page": null,
+      "image": "pages/page-0052.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 51168,
+      "text_source": "hocr",
+      "text": "آبِاِلَيْكُم قح اللووَر اہو جقَاهِفسَيِيْلہتَکزَمُواعَقی\nيَأَيِائأنِ ہواللةلا ری الم الیقزی\nیہ ساد زس شمبیس اللد تھی اور اس کے رسول مایا سے اور\nا لکی راہ یش چہا درنے سے زیادہ پیادی ہیں و انظا رکرہ یہاں ک٠‏ ککہ اللہ\nتوالی اپنا حم (ششنی عذ اب )گے دیں۔ اور اللہ تا لی ہد ایت نیس دیتا اس قو مکو\nجھ فاس(اودر ہے وفاد نا مان )ہو- (سورۃالتوبەآیت )۲٢‏\nنیز غ یکر مل کا ارشادے:\nغن نی تی مَألِك قَال قال رسول اللوصل اللەعليه وسلم\nون اَع کم عقی اَکُون اب یه من وَايِيه ولیہ والگایں\nجن حطرت ان رش ال عثہ سے روایت ے کہ رعول\nالہ نے فرمایا تم یس سےکوگی اس وقت کک مومن نیس ہو سلتا جب کک\nکہ یں اسے الس کے پاپہ بے اور تام لوگول سے زیادہ پیاراتہ ہو جال -\n( صحیح البخاری ومسلم)\nسک مطلب ہہ سےےکہ جب کک ایک آد یمیس رسول اولہ کی محبت\nالد تعالی کے سوا دناکی ہر زج کہ اپنے ماں باپ اود ائل و عیال بلہ کے\nپبنادیی و خی ری ایک ردایت کے مطا ہنی حود اق ذات سے گھی زیاددضہ ہو ام",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "آبِاِلَيْكُم قح اللووَر اہو جقَاهِفسَيِيْلہتَکزَمُواعَقی",
+          "bbox": [
+            1155,
+            216,
+            2220,
+            328
+          ]
+        },
+        {
+          "level": 2,
+          "text": "يَأَيِائأنِ ہواللةلا ری الم الیقزی",
+          "bbox": [
+            1448,
+            313,
+            2234,
+            423
+          ]
+        },
+        {
+          "level": 2,
+          "text": "الہ نے فرمایا تم یس سےکوگی اس وقت کک مومن نیس ہو سلتا جب کک",
+          "bbox": [
+            1130,
+            1466,
+            2377,
+            1570
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 53,
+      "printed_page": null,
+      "image": "pages/page-0053.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 48390,
+      "text_source": "hocr",
+      "text": "وش کل اف نس کو اکا نکی حفنفت و زان نکی لت در ےشن ا ضحل میں\nبوکتی۔ اور حبت کے لازئی تقاضول میں سے ایک مہ بھی ےک ہ استاشہ نہوت\nکب رکا پر حاضریی دک جا ےکی دکمہ ایک محب صادق ج موب کے رگک میں\nرنگ جااسے وو جس ط رع ہر ہر مل میس ا سک اتا کر جا ہےء ای ط رح دہ\nوپ کی نے موا تی ولا کز ار چا لکن جب وو ریغب\n۵0كءصء0909, مجبور اور ما لوس ہو جاماے تو وہ ا لک نشانیوں اور آخار ے دل\nہلا جاے ء چنانیہ ہے زائر سو چنا ےک بالفرض اگر وہ مٹ یکا ڈجی ربھی ہو جی کہ\nاس نادان کا خیال سے کیا یہ محبت کا تقاضہ نیل ےکلہ آخار محبوب سے ول\n70 0 و و و و ای ۳\nتی اعتزاش اور عقید سے روش اطہر پر عاضری 9 ا ای پ4\nلا بی ا\nمطلب بہ یی کہ مرنے والا تمام ااسات سے محروم ہو جاتا ہے بلہ دہ قبر\nاور بر زغ یش آرام وراحت اور ع اب وشبرہ با قآعدہ سو ںکرجاڑے۔ اور\nرسول اللہ خفف کی فو شان ہی دوسری سے ء ان پر تے مو ت کا ان صرف اتتادی\nس ےک دو جسمالی ضروریات تی ےکھانے پٹنے سے بے نیاز ہدک ات دا گی سے\nَ الر یق ال علی کی زم دک یگمذاررپاے۔\nخلاصہ یہکہ دہ ول یش ایک اص کیفیت سو سںکھجاے اور جو ار\nٹہ گی کے برکات سے ابھاٹی ع دک تج ید او رگناہہوں پر ند امت وش رمارییء",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "وپ کی نے موا تی ولا کز ار چا لکن جب وو ریغب",
+          "bbox": [
+            1127,
+            649,
+            2373,
+            750
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ہلا جاے ء چنانیہ ہے زائر سو چنا ےک بالفرض اگر وہ مٹ یکا ڈجی ربھی ہو جی کہ",
+          "bbox": [
+            1121,
+            883,
+            2375,
+            978
+          ]
+        },
+        {
+          "level": 2,
+          "text": "تی اعتزاش اور عقید سے روش اطہر پر عاضری 9 ا ای پ4",
+          "bbox": [
+            1124,
+            1215,
+            2396,
+            1313
+          ]
+        },
+        {
+          "level": 2,
+          "text": "رسول اللہ خفف کی فو شان ہی دوسری سے ء ان پر تے مو ت کا ان صرف اتتادی",
+          "bbox": [
+            1126,
+            1666,
+            2377,
+            1766
+          ]
+        },
+        {
+          "level": 2,
+          "text": "س ےک دو جسمالی ضروریات تی ےکھانے پٹنے سے بے نیاز ہدک ات دا گی سے",
+          "bbox": [
+            1123,
+            1785,
+            2374,
+            1881
+          ]
+        },
+        {
+          "level": 2,
+          "text": "َ الر یق ال علی کی زم دک یگمذاررپاے۔",
+          "bbox": [
+            1749,
+            1895,
+            2386,
+            1992
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 54,
+      "printed_page": null,
+      "image": "pages/page-0054.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 47978,
+      "text_source": "hocr",
+      "text": "انابت الی الد اور ٹہ وا تتغفا رکی ج اہر اس کے ول میس اھ جانی ہیں ء اور\nخی ول خلْظ درا نکی نر گرب کۓے جات عو نے ول\nمو جزن ہو جات ہیں ء اور اس وفت محبت و ندامت کے نے مےے جذ بات جو\nترفن رز ار تھے ۰۸ ۳۳:ج ور ھ2 اے\nلی اللد دغبرہ یس نیک جز بات می جو اضا یشحو سک تاے ‏ ف9 بجھ جات ےکلہ\nان می سے سو ہر ہر چیز ابی سے جو وین اسلام یس مطلوب اور مقصود ہے_ لپ ا\nاکر چہ ان اعادیٹ پر سند کے اط سے چب کلام بھ یکیا جا کے لین معنوبی اط\nسے فو وو وین اسلا مکی پپو ری گگمری اور می نظام کے ساتھ الیل جم آ نگ اور\nو و ا\nوفاکی اور فطرت کے تقاضو ں کو پوڑنے کا مرک مب ہوا اس لے وہ اس نت\nشی سے محروم ہوا\nاس اشاء ٹیش پچھر اس بد بت نے ا سکو بجھ ڑکا کیہ او دلو انے ! جو اب\nعون ا ریغ لاضاب 7ھ کن سے مخت صادق چپ رہتا ے اور\nس چا ےک جو اب دینے سے بحت و مہا ح ےکا بازا رگم ہو جا گاء اور اپنے\nوق عزی زکو اس اخقلای متلہ میں گنو ا وین خقل والوں کاکام نی بللہ زیادہ\nبحٹ و مباتوں سے با اوقات ایا ہو جا ےکہ بد ہی سے بد سی مسائل بھی\nنظمری اور اخنلائی بین جات ہیں۔ اس لے اس حب صادق نے دل سے اس\nتھے دای ول لی زے کماضت ہو ھا نک لات ےآ",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "خی ول خلْظ درا نکی نر گرب کۓے جات عو نے ول",
+          "bbox": [
+            1131,
+            310,
+            2384,
+            405
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اکر چہ ان اعادیٹ پر سند کے اط سے چب کلام بھ یکیا جا کے لین معنوبی اط",
+          "bbox": [
+            1128,
+            879,
+            2377,
+            974
+          ]
+        },
+        {
+          "level": 2,
+          "text": "سے فو وو وین اسلا مکی پپو ری گگمری اور می نظام کے ساتھ الیل جم آ نگ اور",
+          "bbox": [
+            1128,
+            991,
+            2381,
+            1090
+          ]
+        },
+        {
+          "level": 2,
+          "text": "و و ا",
+          "bbox": [
+            1129,
+            1104,
+            2378,
+            1197
+          ]
+        },
+        {
+          "level": 2,
+          "text": "شی سے محروم ہوا",
+          "bbox": [
+            2044,
+            1327,
+            2381,
+            1428
+          ]
+        },
+        {
+          "level": 2,
+          "text": "عون ا ریغ لاضاب 7ھ کن سے مخت صادق چپ رہتا ے اور",
+          "bbox": [
+            1128,
+            1552,
+            2391,
+            1655
+          ]
+        },
+        {
+          "level": 2,
+          "text": "وق عزی زکو اس اخقلای متلہ میں گنو ا وین خقل والوں کاکام نی بللہ زیادہ",
+          "bbox": [
+            1129,
+            1787,
+            2378,
+            1882
+          ]
+        },
+        {
+          "level": 2,
+          "text": "تھے دای ول لی زے کماضت ہو ھا نک لات ےآ",
+          "bbox": [
+            1133,
+            2115,
+            2388,
+            2210
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 55,
+      "printed_page": null,
+      "image": "pages/page-0055.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 48024,
+      "text_source": "hocr",
+      "text": "کردے اور پھر درود ریف پڑہتا ہو اخخیالو ںکی دنا یش چلاگیا اور اس طر٣‏ وہ\nشوق و اشتیا کی وادی مر بعد مورہ تج گیا_\nحاضری سے پیل تل کیا٠‏ صاف خر ےکپڑے نے ماکم ا نم\nصاف سفھر١ہ‏ ھکر وض وکیا مھ وی میں کر دو رکیزت ٹفل نماز پڑھی :پھر\nروش اطہ رکی طرف قدم بڑھ اکر محبوب کے تصور می ںکم ہ وگ یا کہ بھی وہ مسور\nسے جس میں آپ خ لف نشیف فرما ہوتےء ارد گرد صما کرام کا علظہ ہوا\nجن میں حضرت ابو کر صرلقء حطرت عمر فاروقیق ء حضرت عثان ذوالنور بی\nرت رو و دی ہر\nالد تعالی کے مقر کے پاس ۰ء اپتی لی او رکو تاب یکی معز ر تک تا اور ال\nلی کے ساٹ روز کر اللہ ثفالی سے ععانی ماگنا آو رج یکرمم ا گی ائن\nکے لیے مخفرس کی دعا فرماتے اس طر دہ گناہہوں سے پاک و صاف ہە چاتا-\nاب میں و نا پھر کے تصور و خلطیاں الد تع ٰیٰ اور اس کے رسول کے سا تج بے\nدفائیاں و بے و توفیا ںکر کے مناہوں کے سا قد ات بت آب کی مد مت\nاقدس میں آیا ہوں میں اللہ تما ٰیٰ ے تما مگناہوں اور تصورو ں کی معا ی اور\nجنشش ماکز ہوں آپ طط بھی میرے لے اون توالی سے جشش کی دعا فرہکئیں\n2\nوہ اس اصصور میں ڈوہا ہوا تھا اچاتک رآ وو روا اقدرس پر کھٹرا\nوٹھا ہے اود ا لک ز بان پر یہ آی تک بمہ ارگ ہوشی ے۔",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "روش اطہ رکی طرف قدم بڑھ اکر محبوب کے تصور می ںکم ہ وگ یا کہ بھی وہ مسور",
+          "bbox": [
+            1128,
+            653,
+            2380,
+            748
+          ]
+        },
+        {
+          "level": 2,
+          "text": "سے جس میں آپ خ لف نشیف فرما ہوتےء ارد گرد صما کرام کا علظہ ہوا",
+          "bbox": [
+            1131,
+            762,
+            2378,
+            865
+          ]
+        },
+        {
+          "level": 2,
+          "text": "الد تعالی کے مقر کے پاس ۰ء اپتی لی او رکو تاب یکی معز ر تک تا اور ال",
+          "bbox": [
+            1127,
+            1101,
+            2376,
+            1204
+          ]
+        },
+        {
+          "level": 2,
+          "text": "دفائیاں و بے و توفیا ںکر کے مناہوں کے سا قد ات بت آب کی مد مت",
+          "bbox": [
+            1125,
+            1551,
+            2377,
+            1655
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 56,
+      "printed_page": null,
+      "image": "pages/page-0056.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 51964,
+      "text_source": "hocr",
+      "text": "۶ ك7 سوھ\nَو اہم إِذ ظلمُْا اَنْقُمَهُم جَأَمُؤكَ فَاسَتَعْفَرُ واالله وَاستَعُفَرَلَهُمُ\nالؤسُوْ للَوََُو الک ابا جا سر رة انت ارت٥‏\nاور اگمر یہ لوگ جنپوں نے ایق جانوں پر ش۰ مکیا آپ کے پا آتے\n000 و00 و ا ہر\n\" و ضرور الثر تعا یکو بہت وہہ قول فرمانے دالا اور تہایت رگم والا\nات\nاس مین خیاپی تمبید کے بعد اب م ریہ طیبہ اورروضۃ اقّ رک اور\nمور نبوی کے متحلق چند احادیث پڑھ می :\n)(‏ کر ائی شر رضی الله عته قَال قَال رسُوْل اللوصل اللەعليه\n2ھ\nوشیا\nمجنی حضرت عبد اللہ بن عمرر شی اللہ عنہ سے روایت ےک رسول\nاللد خ نے فرما اکہ جو شخنص ا سک یکو ش ليکر کہ یرنہ مورہ یں اس\nکی :موا ایگایک دہکونض لکرے پینر ہیں خر نے کی\nکے لے میں ضرور شفاعع تکر ول گا جو و ینہ طیبہ میس مر جائے۔\n(ترمذی ابن ماجەو ترغیب و ترھیب)\nاگمرچہ انسمان کے انخقتیار می مہ کی کہ دہ چجہاں چاے مرے البتد بندہ\nآرزو اور وماکر سکیا ےہ او رکصسی ورجہ می ںکو شش بھ یکر سنا سے من جہاں",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "الؤسُوْ للَوََُو الک ابا جا سر رة انت ارت٥‏",
+          "bbox": [
+            1297,
+            282,
+            2383,
+            384
+          ]
+        },
+        {
+          "level": 2,
+          "text": ")(‏ کر ائی شر رضی الله عته قَال قَال رسُوْل اللوصل اللەعليه",
+          "bbox": [
+            1127,
+            1088,
+            2384,
+            1192
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کی :موا ایگایک دہکونض لکرے پینر ہیں خر نے کی",
+          "bbox": [
+            1130,
+            1636,
+            2391,
+            1744
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اگمرچہ انسمان کے انخقتیار می مہ کی کہ دہ چجہاں چاے مرے البتد بندہ",
+          "bbox": [
+            1129,
+            1965,
+            2229,
+            2061
+          ]
+        },
+        {
+          "level": 2,
+          "text": "آرزو اور وماکر سکیا ےہ او رکصسی ورجہ می ںکو شش بھ یکر سنا سے من جہاں",
+          "bbox": [
+            1130,
+            2071,
+            2381,
+            2170
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 57,
+      "printed_page": null,
+      "image": "pages/page-0057.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 45530,
+      "text_source": "hocr",
+      "text": "عم ضی سے وہیں جا کے پٹ جاۓ امیرالم مین حطرت عمرر ضی الد عنہ دعاما گت\n7-71\nالم ازژفین مَيَامذفاسَبِيِلِكوَاخل مَْيِالمَلَيِرَمُزِك\nاے الله گے ایقی راہ مل شہادت بھی نے اور سے رسول\nکے پاک شبر( وین طیبہ میس مرنا بھی نصیب فرما۔(صحیح الیخاری)\nایک عدیث ریف میں ےک میراجو امت پریعہ مور وی نلیفوں\nاور یو ں کو برداش تکر کے وہاں رسے گا نو میں قیامت کے دن ا کی\nشفاح تکر ول گا\n(تچ مل وغیرہ)\n(٣(‏ عَئآلِهْرَیِرَڈُر ضی اللہ عنه قَال قَالر سول الله صل اللہ عليه\nوسلم عَل أَثقَابِ المرِيَکةمَلَانِگڈُلَ يَنحُلَھَا عون ولا النَجَال\nرت ابو ہریرہ ر شی اللہ عنہ ے روایت ے کہ رسول اللد\nلا نے فیا کہ ×پیت نوہ کے زاستنوں پر ف رشن مقر ہیں ائن مین اون\nاور وچال داشل یں ہو گا ۔ (صحیح بخاری ومسلم)\nنیز باری و مل مکی لع ردایات میس یدییہ مور کے ساتق ھکلہ\nرم کی بھی پر خصوصیت بیا نکی گئی ہےککہ دجال اس میں داشل نی ہو",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "کے پاک شبر( وین طیبہ میس مرنا بھی نصیب فرما۔(صحیح الیخاری)",
+          "bbox": [
+            1182,
+            642,
+            2266,
+            745
+          ]
+        },
+        {
+          "level": 2,
+          "text": "(تچ مل وغیرہ)",
+          "bbox": [
+            1800,
+            1088,
+            2101,
+            1194
+          ]
+        },
+        {
+          "level": 2,
+          "text": "(٣(‏ عَئآلِهْرَیِرَڈُر ضی اللہ عنه قَال قَالر سول الله صل اللہ عليه",
+          "bbox": [
+            1127,
+            1231,
+            2384,
+            1337
+          ]
+        },
+        {
+          "level": 2,
+          "text": "وسلم عَل أَثقَابِ المرِيَکةمَلَانِگڈُلَ يَنحُلَھَا عون ولا النَجَال",
+          "bbox": [
+            1149,
+            1350,
+            2385,
+            1451
+          ]
+        },
+        {
+          "level": 2,
+          "text": "لا نے فیا کہ ×پیت نوہ کے زاستنوں پر ف رشن مقر ہیں ائن مین اون",
+          "bbox": [
+            1130,
+            1595,
+            2380,
+            1694
+          ]
+        },
+        {
+          "level": 2,
+          "text": "نیز باری و مل مکی لع ردایات میس یدییہ مور کے ساتق ھکلہ",
+          "bbox": [
+            1131,
+            1822,
+            2226,
+            1920
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 58,
+      "printed_page": null,
+      "image": "pages/page-0058.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 54378,
+      "text_source": "hocr",
+      "text": ")۳(‏ عن ابی ھریرۃ رضی الله عده قال قال رسول الله صلی الله\nعليه وسلم صَلاہٌ یی مَشچیی دا ما شن اب صَلَاوقَعا ِِوَا٥ِل‏\nلمَسجت ا راو\nبجی حطرت ابو ہریرہ رشٹی اللہ نہ سے روایت ے کہ ر ول ال\nنے فرما یاکہ می ری اس مسحد یں( یجن مسج نبدی میں ایک نماز دوسری\nتام درو ںکی ہترار نمازوں سے ال سے سواۓ مد ھ ام سے :\n(صحیح بغاری و مسلم)\nال حدیث شی دتیاکی تمام مساجبد کے مقاٹے میس مسر نیدی میس نماز\nکا اب بنرا رگنا بللہ ال سے بھی یھ زیادہ لا ماگیا ے۔ کہ صتظ ہی مجر\nرا مکو اس سے سم کر دیا۔\nایک دوسری حدیث میس ا لک وضاحت ول آئی کہ میرک ا\nو ای 6ک نماز دوسری تمام مساج دک ترار نمازوں سے ابر سے سوائے\nمد ھ ام کے اور مسج ھ ا مکی ایک نما می ری اس مس دکی سو نمازوں سے ؟ہظر\nسے ۔ شف اس صاب سے عام مممبروں کے مقاٹے میں مد ح ام میں نما کا\nاب ایک لاک گنا بلہ اس سے بھی یھ زیادو سے ۔\n(م( عُن ان رضی الله عده قَآل قَال رَسول الله صل الله عليه\nوسلم من صَلی فَمَسجیق اَربَمژی صَلَاہُلا تَفَونهُصَلَاةٌ تيب لَبرا\n2\nپر تر 5 ْ-\nشی الفَارِوَبرَأةَؤِنَ الَعَذَاب وَبَرَأڈ ڈو الیِقَاتي",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "عليه وسلم صَلاہٌ یی مَشچیی دا ما شن اب صَلَاوقَعا ِِوَا٥ِل‏",
+          "bbox": [
+            1129,
+            306,
+            2385,
+            404
+          ]
+        },
+        {
+          "level": 2,
+          "text": "لمَسجت ا راو",
+          "bbox": [
+            2105,
+            430,
+            2383,
+            523
+          ]
+        },
+        {
+          "level": 2,
+          "text": "تام درو ںکی ہترار نمازوں سے ال سے سواۓ مد ھ ام سے :",
+          "bbox": [
+            1265,
+            766,
+            2377,
+            870
+          ]
+        },
+        {
+          "level": 2,
+          "text": "را مکو اس سے سم کر دیا۔",
+          "bbox": [
+            1914,
+            1185,
+            2378,
+            1284
+          ]
+        },
+        {
+          "level": 2,
+          "text": "و ای 6ک نماز دوسری تمام مساج دک ترار نمازوں سے ابر سے سوائے",
+          "bbox": [
+            1126,
+            1417,
+            2382,
+            1510
+          ]
+        },
+        {
+          "level": 2,
+          "text": "مد ھ ام کے اور مسج ھ ا مکی ایک نما می ری اس مس دکی سو نمازوں سے ؟ہظر",
+          "bbox": [
+            1121,
+            1530,
+            2379,
+            1623
+          ]
+        },
+        {
+          "level": 2,
+          "text": "(م( عُن ان رضی الله عده قَآل قَال رَسول الله صل الله عليه",
+          "bbox": [
+            1123,
+            1858,
+            2384,
+            1966
+          ]
+        },
+        {
+          "level": 2,
+          "text": "وسلم من صَلی فَمَسجیق اَربَمژی صَلَاہُلا تَفَونهُصَلَاةٌ تيب لَبرا",
+          "bbox": [
+            1127,
+            1968,
+            2385,
+            2067
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 59,
+      "printed_page": null,
+      "image": "pages/page-0059.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 51134,
+      "text_source": "hocr",
+      "text": "نی حطضرت اس ر ضی الد عنہ سے ددایت ےکلہ ر سول الد\nنے فرما امہ جس نے میری اس مر میں سلسل چاللیس نمازیسش پنڑعحء\nاور ا لکی ایک نماز بھی فوت یں ہو کی فو اس کے لے دوخ سے اور عذ اب\nسے و لفاثی سے مات انور شیا ٹ لن دکی جار ےکی 0\n(رواأ مد والطبران ف الأوسط)\n(۵) نآ هُرَيرَةرضی اللهەعنه قَالَ قَال رس ول الله صل اللەعليه\nوسلم کا با بقع .یتترق رَرَعَة ن زیاش اوک رو منترن غل\nبجی حفرت ابو ہربرر شی اللہ عنہ سے روایت ے کہ رسول اللہ\nنے فرمایاکہ میر ےگھر (لئنی ججرہ ریف جس میں اب ٹ یکر مم ضظم\nآرام فرمارے ہیں )اور منبر کے در میان جنت کے باغوں مل ے ایک پان\nہے اود مرا مر میرے حوش ہے (یچی آخرت میں مرا میرح و شکوڑ\n\"0\"\n(۹) عَِمَغيِقَالَ قَال رَسول اللەصل الله عليه وسلم لَايَوِیُ\nآغڈل الَرِفنَِأ دا اخَاع تَا غ للخ الْماء\nتی حضرت سعد رشی ال عدہ سے روایت ے کہ رسول\nنے را کک کی یی میس رتے والنوں کے ماخ کرو ریب",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "(۵) نآ هُرَيرَةرضی اللهەعنه قَالَ قَال رس ول الله صل اللەعليه",
+          "bbox": [
+            1125,
+            756,
+            2386,
+            868
+          ]
+        },
+        {
+          "level": 2,
+          "text": "\"0\"",
+          "bbox": [
+            1853,
+            1537,
+            2373,
+            1633
+          ]
+        },
+        {
+          "level": 2,
+          "text": "(۹) عَِمَغيِقَالَ قَال رَسول اللەصل الله عليه وسلم لَايَوِیُ",
+          "bbox": [
+            1129,
+            1674,
+            2386,
+            1777
+          ]
+        },
+        {
+          "level": 2,
+          "text": "آغڈل الَرِفنَِأ دا اخَاع تَا غ للخ الْماء",
+          "bbox": [
+            1471,
+            1781,
+            2389,
+            1882
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 60,
+      "printed_page": null,
+      "image": "pages/page-0060.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 53046,
+      "text_source": "hocr",
+      "text": "تمرے ما وہ ایاگل جا ے گا مال انی بس ش کے\n(صحیح بغاری و مسلم)\nھ) سح نئن شر رضی الله عنه قَال قَال رسول الله صل الله عليه\nوسلم مَن كکرَار ری تَعْنَمَوْفِاكََ کمن ریف عَمَاق\nنی ضرت عبد اللہ ابین عمرر شی اللہ عنہ سے رایت ےک رصول\nال خأل نے فرما کیہ جس نے ں کیا نر اس نے می رکا قب کی ڈیاد تک می رئا\nقسے سا تا کی ارت کر نون تی نک طرح\nہے جک نے می را حیات مل میرک زیار تگیا۔(دار قطئی, طبرای, ہیدقق)\nای عد ی کوحضرت عاطب ر شی الد عنہ نے گی میک مم ما سے رواب تکیاے۔\n(دیکیتے ا علاء افٴضن ج١۱‏ ص۹۹م)\n(۸) شر انن مر رضی اللەعدہ قآل قآل رسول الله صل الله عليه\nوسلم من 7ار قب وَجَتَمْله ماع\nنی حضرت عبد ارڈ بین عمرر شی الد عنہ سے دوایت ےک ر ول\nلد نے فربایا :نجس نے میری تی رکی ذیاد ت کا اس کے یئ میری\nشفاعت واجب ہ وگئی 5\n(مسندہزاروابن خزیمەوالدار قطی وی إعلاءالسنن فأ!محریٹحس حیح وقںص+حھذا\nالحدیث ابن السکن وعبں ا حق و تقی الدلن السبکی کذا فی نیل الاوطار۔ إعلاء السان ج۰\nص٣۷۰)‏",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "تمرے ما وہ ایاگل جا ے گا مال انی بس ش کے",
+          "bbox": [
+            1433,
+            226,
+            2398,
+            349
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ھ) سح نئن شر رضی الله عنه قَال قَال رسول الله صل الله عليه",
+          "bbox": [
+            1125,
+            442,
+            2382,
+            536
+          ]
+        },
+        {
+          "level": 2,
+          "text": "وسلم مَن كکرَار ری تَعْنَمَوْفِاكََ کمن ریف عَمَاق",
+          "bbox": [
+            1355,
+            557,
+            2383,
+            652
+          ]
+        },
+        {
+          "level": 2,
+          "text": "قسے سا تا کی ارت کر نون تی نک طرح",
+          "bbox": [
+            1127,
+            895,
+            2377,
+            994
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ای عد ی کوحضرت عاطب ر شی الد عنہ نے گی میک مم ما سے رواب تکیاے۔",
+          "bbox": [
+            1149,
+            1121,
+            2390,
+            1225
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 61,
+      "printed_page": null,
+      "image": "pages/page-0061.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 52282,
+      "text_source": "hocr",
+      "text": ")۹( طرت عبر اللر بین عمررشی اللہ عدہ سے روایت ے کہ رعول\nالد ایم نے فی الج صلی ری 2 ارت سے لے آنے اوران کعاادہ\nا لک او رکوکی نیت شہ ہو فو ٹجھ پر خقن ‏ ےکہ میس ا سکی شفاعح تک ول -\n(رواہ الطبرا ی والدار قطئی وابن البغری وصمححہ ابن السکن۔ إعلاء السان ج۱۰۶ ص۸ہ۰۹)\n()٠٠(‏ نر تکمرفاروق رشی الد عنہ ے روایت سے کہ می نے رسول الو سام\nسے سنا ہے وہ فرماتے ج ےکمہ نیس نے می ری قی کی بایوں فرمایاکہ می رما\nزا کی بن ان کے ا تن کو ہو ن ٹر\n(روا أبو داودالطیالسی وف الاب عن عبد الله بن مسعودو ال ی ھریرۃو انس بن مالك وابں\nعباس و على بن ابی طالب وغیرھم صارت عمۃہم قویة وقں ذکر ھا صاحب وفاء الوفاء\nباسائیں‌ھا إعلاءالسان ج۰ص۱۰۸)\n)١۱(‏ رت ری ال عنہ سے دوایت ےکہ رسول اللہ ضا نے\nفرا اک جو خی دیع مورہ اک می ری زیارت ٹا بک نیت ےکرے و وہ\nمیرے پڑوس میس ہوگا اور یش قیامت کے دن ال کا سفار گی ہول گا-\n( تبٹی وغیر۔ د کے وفاء الوفاء ج٢‏ ص۳۲۵ یز د یت ا علاء افضن ح ۱۰ ص۶۹۸)\n)۳۲( یکر نکی تا سے عاتے کے آعطد ز نکی مک ای\nدیکھنا خضرت بلالی ر شی الد خنہ کے لئ مکل ہوگہاء اس لئ آزاد ہکیاگہ\nزندگی کے سے دن باقی ہیں جہاد مس گزاروںء چہاد میں ش رک کیلع گل\nکے انآ مرف ون زی یک رن کے اید وی غاب یی کا",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "الد ایم نے فی الج صلی ری 2 ارت سے لے آنے اوران کعاادہ",
+          "bbox": [
+            1126,
+            326,
+            2375,
+            415
+          ]
+        },
+        {
+          "level": 2,
+          "text": "()٠٠(‏ نر تکمرفاروق رشی الد عنہ ے روایت سے کہ می نے رسول الو سام",
+          "bbox": [
+            1122,
+            628,
+            2379,
+            720
+          ]
+        },
+        {
+          "level": 2,
+          "text": ")١۱(‏ رت ری ال عنہ سے دوایت ےکہ رسول اللہ ضا نے",
+          "bbox": [
+            1127,
+            1195,
+            2379,
+            1296
+          ]
+        },
+        {
+          "level": 2,
+          "text": "فرا اک جو خی دیع مورہ اک می ری زیارت ٹا بک نیت ےکرے و وہ",
+          "bbox": [
+            1126,
+            1304,
+            2376,
+            1404
+          ]
+        },
+        {
+          "level": 2,
+          "text": "میرے پڑوس میس ہوگا اور یش قیامت کے دن ال کا سفار گی ہول گا-",
+          "bbox": [
+            1260,
+            1431,
+            2380,
+            1520
+          ]
+        },
+        {
+          "level": 2,
+          "text": ")۳۲( یکر نکی تا سے عاتے کے آعطد ز نکی مک ای",
+          "bbox": [
+            1114,
+            1626,
+            2379,
+            1720
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 62,
+      "printed_page": null,
+      "image": "pages/page-0062.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 41028,
+      "text_source": "hocr",
+      "text": "کر الف مکی زیارت ہو گی آپ نے ار شاد فرمایاکہ بلال م ہکیا جخاہ بے\nدفائی و بے مرو نی ےکا می ری زیار تک رن ےکا وقت نہیں آ )؟ خف تے\nھی خفرت پل رش اول ع کی ہک ھک ل کی بایت کین وخ فزدو تھے فور\nاونٹ پر سوار ہوکر ور ینہ مطوروردانہ ہوۓ اور روض اتد ک پر حاض رہ وکر زار\nبظاررورخ گے ( دی فضائل اعمال حکایات ا ماہہ اور پر امرار بنتدے)\n)٣(‏ حفرت عمبد ایڈر بک گمررشھی الد عشہ سے ردایت سےکہ ر سول اللہ ا سم\nفرمااۃ\nمَن کالب ّ ول تار رُیْافْقَُنَ فقَذُجَفَای\nجس ویو کک\nرصع (سورق ۶ج ٣/‏ اکر\n(رواابن عدی ث الکامل وغیرہ)\nاس مسلہ پر ری کٹ شفاء السقام فی زیأرۃخیر الانام اور\nوفاء الوفاء جلں دوم اور اقلاءالیان کر انتا ین مو وو یج\nجو زیاددتفصبیل جانناچاے وہ اس مل ہکو کور ہکزابوں میں پڑھ نلے۔",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "دفائی و بے مرو نی ےکا می ری زیار تک رن ےکا وقت نہیں آ )؟ خف تے",
+          "bbox": [
+            1128,
+            278,
+            2374,
+            410
+          ]
+        },
+        {
+          "level": 2,
+          "text": ")٣(‏ حفرت عمبد ایڈر بک گمررشھی الد عشہ سے ردایت سےکہ ر سول اللہ ا سم",
+          "bbox": [
+            1129,
+            764,
+            2379,
+            860
+          ]
+        },
+        {
+          "level": 2,
+          "text": "مَن کالب ّ ول تار رُیْافْقَُنَ فقَذُجَفَای",
+          "bbox": [
+            1442,
+            966,
+            2105,
+            1074
+          ]
+        },
+        {
+          "level": 1,
+          "text": "جس ویو کک",
+          "bbox": [
+            1126,
+            997,
+            2237,
+            1183
+          ]
+        },
+        {
+          "level": 2,
+          "text": "رصع (سورق ۶ج ٣/‏ اکر",
+          "bbox": [
+            1482,
+            1201,
+            2376,
+            1301
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 63,
+      "printed_page": null,
+      "image": "pages/page-0063.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 48424,
+      "text_source": "hocr",
+      "text": "یریم اف کے روش قد لکازیارت اور\nوہال درور و سلام پڑعنا\nینف یکر خلت رذ ضۃ اڈ فک انت اوران\nآپ مل پردرود و سام پڑھنا ال یپ رت او ورس رت کے اتد\nآپ کے سا وفادار یکا شید تھی ہے ء اور الس ش کیا تک ےکلہ\n70 سس رت\nکے بفیر وا ہیں لوٹ آنا نہ صرف آپ ڑا کے ساتھ حب تک یک بلکہ بہت\nبڑی بے وفائی اور آپ فظ کے مج کی ادانگی می سکوستاہی سے ءکی کہ دور\nرین والوں کے ل ےکم کر مہ میں کپینے کے بعد یع مورہ نستتا اتنا قریب\nہوجاتا سے جی اک کسی شمر یس کیہ کے بعد اس شر کے مطلف مقامات۔ اگر صوبہ\nسرع دک اکو کی باشدہ سے جس کے وال کی ق رک اتی ٹس ہے اود وہ عم رپھر میں\nایک ہار را رکلو یٹ رکا سف مک ےکر ابی میلک ای لہج جا کہ اس کے\nوال کی قب وہاں سے امیس پیا کل میٹر سے ذامے پر ہو اور پھر بھی اس کے\nدل بی اپنے واللد کے قب کی زیار تکاشوق اور ولولہ پیر انہ و جاےء اور ال\nکرت تر تو نے تی کے از ےی می کا انی اتکی اشن\nکے ول میں اپنے وال دک یکوکی عحبت نیٹ یا بہت ب یم ہے اور ىہ ای اللہ کے",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "یریم اف کے روش قد لکازیارت اور",
+          "bbox": [
+            1188,
+            202,
+            2321,
+            357
+          ]
+        },
+        {
+          "level": 2,
+          "text": "وہال درور و سلام پڑعنا",
+          "bbox": [
+            1478,
+            431,
+            2038,
+            534
+          ]
+        },
+        {
+          "level": 2,
+          "text": "آپ مل پردرود و سام پڑھنا ال یپ رت او ورس رت کے اتد",
+          "bbox": [
+            1130,
+            657,
+            2383,
+            766
+          ]
+        },
+        {
+          "level": 2,
+          "text": "آپ کے سا وفادار یکا شید تھی ہے ء اور الس ش کیا تک ےکلہ",
+          "bbox": [
+            1130,
+            776,
+            2335,
+            876
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ہوجاتا سے جی اک کسی شمر یس کیہ کے بعد اس شر کے مطلف مقامات۔ اگر صوبہ",
+          "bbox": [
+            1132,
+            1342,
+            2391,
+            1444
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "hajj-o-umrah-asan-tariqa-toc-032",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "نبی کریم صلی اللہ علیہ وسلم کے روضۂ اقدس کی زیارت اور وہاں درود و سلام پڑھنا",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 64,
+      "printed_page": null,
+      "image": "pages/page-0064.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 42824,
+      "text_source": "hocr",
+      "text": "ساتھ بے دفاگی اور اس کے جن می سکو ماب یکر نے والا ہے ای رح اگ رکوکی\nٹراروں کلو میٹ رکا سف کر کے ن کرجا ہے اور لاکھوں روپے خر جک جا سے پھر\nبھی وہ بفی کسی عذزر کے صرف چند سوک ومیٹر کے فا سے پر وا رین طیب غییں\nانان اتی ال کے نے مس اپنے عبربان فمبر مج رسول اول مم وھ\nاتی جاٹوں سے تھی زیادہ عہربان ےکی محبت بہ تک سے اور دہ آپ ظّ سے\nساتھ بے دفائی و بے مروثی اور آپ لم کےعص کی ادا می می ںکو ماب مر نے\nوالا ے۔\nاب آپ ا کی زیارت سے متحلق چند داب ذک رک جا جہوں ا ن کا\nال رئ۔\n٠ '‏ 1\nمر ینہ مطورہ اور روضے اف در دے اداب\n)0م می مورو کا سفر عشق و عبت کا سر سے مہ خوق و اشقاقی اور\nعیب اللہ مر سول اللہ خأ کی وادکی ےء ىہ سر توب ذوقی و شوقی اور عحبت\nے ہونا جاۓۓء آپ ار ے یہاں عاضر ہونا ے ان اپیےے ے زیادہ اور\nوب ذوںٹی وشوثی ے ررور و سلام پڑھنا چاجۓۓ-\n)۲( جب وین طیب کی آبادی ممحد وی کے بنار اور گنر خطرام نظر\nآۓ اس وشت اور زیادہ ذوٹی وشوی اور بد ری بت ورشت کے ساتمھ وروو\nوسلام پڑعنا رن",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "بھی وہ بفی کسی عذزر کے صرف چند سوک ومیٹر کے فا سے پر وا رین طیب غییں",
+          "bbox": [
+            1124,
+            424,
+            2378,
+            522
+          ]
+        },
+        {
+          "level": 2,
+          "text": "انان اتی ال کے نے مس اپنے عبربان فمبر مج رسول اول مم وھ",
+          "bbox": [
+            1126,
+            536,
+            2377,
+            637
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اتی جاٹوں سے تھی زیادہ عہربان ےکی محبت بہ تک سے اور دہ آپ ظّ سے",
+          "bbox": [
+            1126,
+            649,
+            2375,
+            751
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ساتھ بے دفائی و بے مروثی اور آپ لم کےعص کی ادا می می ںکو ماب مر نے",
+          "bbox": [
+            1128,
+            761,
+            2377,
+            864
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اب آپ ا کی زیارت سے متحلق چند داب ذک رک جا جہوں ا ن کا",
+          "bbox": [
+            1130,
+            987,
+            2226,
+            1090
+          ]
+        },
+        {
+          "level": 2,
+          "text": "مر ینہ مطورہ اور روضے اف در دے اداب",
+          "bbox": [
+            1273,
+            1247,
+            2227,
+            1366
+          ]
+        },
+        {
+          "level": 2,
+          "text": "عیب اللہ مر سول اللہ خأ کی وادکی ےء ىہ سر توب ذوقی و شوقی اور عحبت",
+          "bbox": [
+            1125,
+            1503,
+            2382,
+            1603
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ے ہونا جاۓۓء آپ ار ے یہاں عاضر ہونا ے ان اپیےے ے زیادہ اور",
+          "bbox": [
+            1127,
+            1620,
+            2378,
+            1719
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "hajj-o-umrah-asan-tariqa-toc-033",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "مدینہ منورہ اور روضۂ اقدس کے آداب",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 65,
+      "printed_page": null,
+      "image": "pages/page-0065.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 46660,
+      "text_source": "hocr",
+      "text": "() سے الانیاء کے موب شہر میں داشل ہوتے وقت پوری نو اش ء\nعاجزیی اور اککمار ی کی عالت ہو اور اللہ تال سے دعا ہو کہ ”یا اللہ ىہ تیرے\nرس جیرے حبی بک محدب شر ہے اور جیرے حبیب ماف نے میرے جم\nسے ال لکوعرام قرا دا اس می میرے دا سے اور می رکی عاض رت یک ج رم\nکے شرور وفٹن اور ہ رشحم کے عطر اب سے اما ن کا ذد بد بنا“ اور لت لت ہے دعا\nکر ےچ رو کی\nاے اللد اے میرے رب اپے جس فقل وکرم سے نے مج بی مبارک ون\nوکا من خرے عوی ما ضس شر رین ذافن 6ز ہو ون ٹل\nوکرم سے یہاں کی خاص برکتیں بھی عطا فرما اور ان تمام بانؤں سے میری\nطفاظت فرماجھ ہا لک برکات سے محرد یکا باعث ہو لی ہیں ۔\n(م) شر میں داشل ہونے کے بعد سامان سفر وغمی رہ کی حفاظت کاکولی\nیلد ولس تکر یی یا ا یکو ہر ےکی عچکہ یس رھیں۔\n(۵) اکر شر میں داشل ہونے سے پسلہ تل یا وضو او رکپڑے بد لے کا\nموق نین مل تن طرف وک نآ ز کین ور اف تفر ےکیے کان\nکر خوشبو لاۓ اور سب سے پپیلہ سید نہو یکی طرف سکون وو قار اور ادوپ\nواترام کے ساتھ جائۓء اور ىہ امو رکری کہ ىہ دہ بلنلد مقام اور در پار ے چہاں\nجریل این آتے ے ‏ اور اللہ تھی کے ورای فرشتے اس عالی مقام پر ادب\nواترام کے ساتھ حاضر ہوتے تے ‏ اور ییہاں وہ “فی سے جو قیامت کے روز",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "رس جیرے حبی بک محدب شر ہے اور جیرے حبیب ماف نے میرے جم",
+          "bbox": [
+            1128,
+            422,
+            2377,
+            526
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اے اللد اے میرے رب اپے جس فقل وکرم سے نے مج بی مبارک ون",
+          "bbox": [
+            1128,
+            874,
+            2346,
+            978
+          ]
+        },
+        {
+          "level": 2,
+          "text": "وکا من خرے عوی ما ضس شر رین ذافن 6ز ہو ون ٹل",
+          "bbox": [
+            1131,
+            987,
+            2376,
+            1082
+          ]
+        },
+        {
+          "level": 2,
+          "text": "وکرم سے یہاں کی خاص برکتیں بھی عطا فرما اور ان تمام بانؤں سے میری",
+          "bbox": [
+            1128,
+            1104,
+            2373,
+            1200
+          ]
+        },
+        {
+          "level": 2,
+          "text": "(۵) اکر شر میں داشل ہونے سے پسلہ تل یا وضو او رکپڑے بد لے کا",
+          "bbox": [
+            1125,
+            1554,
+            2380,
+            1654
+          ]
+        },
+        {
+          "level": 2,
+          "text": "موق نین مل تن طرف وک نآ ز کین ور اف تفر ےکیے کان",
+          "bbox": [
+            1123,
+            1667,
+            2376,
+            1760
+          ]
+        },
+        {
+          "level": 2,
+          "text": "جریل این آتے ے ‏ اور اللہ تھی کے ورای فرشتے اس عالی مقام پر ادب",
+          "bbox": [
+            1127,
+            2014,
+            2375,
+            2108
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 66,
+      "printed_page": null,
+      "image": "pages/page-0066.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 49692,
+      "text_source": "hocr",
+      "text": "ابی حالت میس قھام اوئشن اور آخربین لوگوں کے لے شفاع تر ے گی کہ\nجس روز ان افام سے پیل کی بھی تٹمبر اور فرش کو شفاعت کی طاقت\nواجازت شہ ہوگی اور انف کے ساتھ موا مر ( جح کا جنٹ ا ہوگا)۔ بیہاں\nانہوں نے یلیہ دۓ ہیں ء اکتاف کے ہیں ء نماز بی یڑ پڑھائیں ہیں ء سبرے\nلئ ہیں الو نک الد ما لی کے سانتے رویۓ پین گ نے مین (عم کی\nفلا و جات کے لے آ نس مبارک بہاۓ ڑیں-\n(۹) مجر نود ی میں داشل ہو نو باب ججریل سے داشل ہون تر سے ویے\nیس ور واوےی کیم داز ا شی جو سان راف سے وت پش\nاڈہ وَالطَلاً والسشلانم لی رشول الله کک ظاہر ‏ باشن کے پورے\nادب کے ساتھ داجنا پائوں پپیلے اندر ر سے اور اللہ تھا لی سے دعا کے کہ اَللَهُمُِ\nاز لو وَا مہ لئ اواب ز ماک اے ال'د مر ے مڑاہو لکو ماف\nارالۓ آوز ری لے رمّت کے ورداڑے کول دہے۔ اکلہ تھوڑے\nوفت کے لے بھی اعتکا فکی نی تک ناکاد ٹذ اب سے اس لے اس وقت بھی\nصرف دل ما زبانع سےکہہ دج کہ ٹس اعتکا فک نی تک تا ہوں جب کک\nاس مد میں در ہوں خبر ااعتکاف رے گا۔\n(ھ) پھر سب سے پیل مد شر ی فک اس بجلہ یس جاۓ جو روضۃ اطہر\nاور مضبر ریف کے درمیان سے اور جس کے متحلق رسول اللہ مم نے فرمایا",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "ابی حالت میس قھام اوئشن اور آخربین لوگوں کے لے شفاع تر ے گی کہ",
+          "bbox": [
+            1127,
+            200,
+            2377,
+            300
+          ]
+        },
+        {
+          "level": 2,
+          "text": "جس روز ان افام سے پیل کی بھی تٹمبر اور فرش کو شفاعت کی طاقت",
+          "bbox": [
+            1135,
+            310,
+            2381,
+            411
+          ]
+        },
+        {
+          "level": 2,
+          "text": "واجازت شہ ہوگی اور انف کے ساتھ موا مر ( جح کا جنٹ ا ہوگا)۔ بیہاں",
+          "bbox": [
+            1133,
+            422,
+            2388,
+            517
+          ]
+        },
+        {
+          "level": 2,
+          "text": "یس ور واوےی کیم داز ا شی جو سان راف سے وت پش",
+          "bbox": [
+            1130,
+            996,
+            2380,
+            1095
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اڈہ وَالطَلاً والسشلانم لی رشول الله کک ظاہر ‏ باشن کے پورے",
+          "bbox": [
+            1131,
+            1116,
+            2386,
+            1209
+          ]
+        },
+        {
+          "level": 2,
+          "text": "از لو وَا مہ لئ اواب ز ماک اے ال'د مر ے مڑاہو لکو ماف",
+          "bbox": [
+            1132,
+            1348,
+            2385,
+            1457
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اور مضبر ریف کے درمیان سے اور جس کے متحلق رسول اللہ مم نے فرمایا",
+          "bbox": [
+            1131,
+            2035,
+            2378,
+            2127
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 67,
+      "printed_page": null,
+      "image": "pages/page-0067.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 48526,
+      "text_source": "hocr",
+      "text": "ے کہ رڈ ئن ریاض ال جنت کے باشیچوں میں سے ایک باغیچہ ہے۔\n(بجاری وملم)\nیہاں ما کر اگ رگھرود وقت نہیں سے و دو رت نل تی امسچد\nپڑھے اود چان کہ آپ کا ول اس علیم لقت پر شر سے ابیز ہھ اس میم\nےر ار 2907 نے رظ لآ رو ور ری زور ساژن۔\nکی سے لے یرت ربج رح تو نے ین نیس تن\nاپنے ٹفل وکرم سے یہاں کک بپیادیاے اىی طرح ہیں آخرت میں بھی نی\nکریم لی شفاعت کی فضیلت اور نحت سے محروم شہ فرما اور میں\nآپ تل مکی جداعت او رگم وہ یس آپ ‏ ڑم کے عجننڑے کے یی جع فا\nاور گئیں آپ مکی محبت اور آ پکی سنت پر تقائم رکھئے ء اور ایمان و تی\nپر وت دتئئےء اور آخرت میں آپ کے ہو کوٹ سے وہ بای پا سے پ اکر بم\n0 00ٗ\n)۸(‏ اس کے بعد ممایت ادبء اجکی و اماری کے ساتجھ مواجہ ریف\nٹس آیے اور مواجہ ریف کے دلدار سے تین چار ہاتھ کے فاصلہ پر در میالیٰ\nجالی کے سام آپ مه کے رو برو حاضر ہو جایے۔ تبل ہک طرف پشت و\nنظریئچے رکھیں ادہر ادہر نہ دھیں ہاتھ پائوں بھی ساکن اود د تار سے رہیں اور\nیہ تو رکرمیں کہ میں خدمت اقدس میں حاضر ہوں اور آپ ‏ لام ری\nگمزارشء مر الام صن ر ہے ہیں پپارے ادب کے ساتھ سلام عرخ یج ۔",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "کریم لی شفاعت کی فضیلت اور نحت سے محروم شہ فرما اور میں",
+          "bbox": [
+            1124,
+            966,
+            2393,
+            1069
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اور گئیں آپ مکی محبت اور آ پکی سنت پر تقائم رکھئے ء اور ایمان و تی",
+          "bbox": [
+            1130,
+            1193,
+            2375,
+            1294
+          ]
+        },
+        {
+          "level": 2,
+          "text": "0 00ٗ",
+          "bbox": [
+            1990,
+            1415,
+            2386,
+            1514
+          ]
+        },
+        {
+          "level": 2,
+          "text": "یہ تو رکرمیں کہ میں خدمت اقدس میں حاضر ہوں اور آپ ‏ لام ری",
+          "bbox": [
+            1128,
+            1983,
+            2377,
+            2085
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 68,
+      "printed_page": null,
+      "image": "pages/page-0068.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 47188,
+      "text_source": "hocr",
+      "text": "(۹) سلام کے بارے میں لوگوں کے ذوق مفلف ہہوتے ہیں مض لوک\nمی اور طویل درودوسلام پپن کرت ہیںء اور لت حفضر_ اور ضر بی اچھا\nسے خصوص] عو ام کے لے جو ع لی ہالصنل نھیں جات ہاور لام کی لی چوڑی\nعبارتقیں نہ ا کو یاد ہوٹی ہیں اور نہ وہ ان کے صعمی و مطل بکو ھت ہیں اگر\nکاب د بل ھکر درود و سلام پڑ ھت ہیں و دھیا نکتا بک ععبارت می ر بت ے\nاور درود و سلام میں سو گی نہیں ر ہتی اس لے وہ مقر سلام بی ع رخ صکمریں۔\nعلف صاین اور صحابہ کرام کا عام براقی بھی بی تھا مشا حضرت\nبد ایل بن عمرر شی اللہ عنہ جب برید مورہ آے اور روضۂ اتد ک پر عاضر\nہوتے فو وہ آپ خأظ کے سان حاض رہ وکر صرف بیوں عر ض کر :\nاَلمَلائۂ عَلَيِكَ بَا رَمُوْزً اللہ اور حضرت اب وک صلی ر شی اللہ عنہ پر ان\nالفاظ ے سلام عرض کے آاَلفَّلَائٹ عَلَيْكَ نَا ابا گر اور ا والد\nححخرت عمرفاروق ر شی اللہ عنہ پر بیوں سلام عر کر آاَلمَلَائم عَلَيكَتا\nتَ‌ (مصنف عبدالرزاق والموطا۔ إعلاء السان ج۰٠‏ ص٭ہ)\nاور نضرت امام مالیک سے منقول ےکک دہ ول سلام رض رے اَلگلانھ\nعَلَيك ای الک وَرَخَةاللووبرَكَائّہ ۔\n(إعلاء السان ج۱۰ صہ٥ہ)‏",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "می اور طویل درودوسلام پپن کرت ہیںء اور لت حفضر_ اور ضر بی اچھا",
+          "bbox": [
+            1124,
+            308,
+            2383,
+            413
+          ]
+        },
+        {
+          "level": 2,
+          "text": "سے خصوص] عو ام کے لے جو ع لی ہالصنل نھیں جات ہاور لام کی لی چوڑی",
+          "bbox": [
+            1128,
+            426,
+            2381,
+            526
+          ]
+        },
+        {
+          "level": 2,
+          "text": "علف صاین اور صحابہ کرام کا عام براقی بھی بی تھا مشا حضرت",
+          "bbox": [
+            1129,
+            879,
+            2226,
+            974
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ہوتے فو وہ آپ خأظ کے سان حاض رہ وکر صرف بیوں عر ض کر :",
+          "bbox": [
+            1265,
+            1101,
+            2378,
+            1203
+          ]
+        },
+        {
+          "level": 1,
+          "text": "تَ‌ (مصنف عبدالرزاق والموطا۔ إعلاء السان ج۰٠‏ ص٭ہ)",
+          "bbox": [
+            1363,
+            1592,
+            2386,
+            1722
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 69,
+      "printed_page": null,
+      "image": "pages/page-0069.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 38624,
+      "text_source": "hocr",
+      "text": "خلاصہ ىہ کہ جو حظرات عر ی نہیں جات اور جن کو طول ورود\nدسلام یاد یں رج وہ اختقار کے ساتھ سلام عر کرس جب نیک ریم\nکے سا نے ہو نے یں سلام ع رخ کر میں :\nد اَلمَلاامُ عَلَيكَيَأرَمُول الله\nاے اللد کے رصول آپ پر سلام\nب۔ اَلملاهُ خَلَياكيَاكِيّبَالله\nنے الد گے وب آ اپ ھ سام\nت۔ اَلمَلام عَلَيكَرَامَيْدَالأٍَْیاء\nسلام ہو آپ ہس\nر- آلسَلامۂ عَلَْك ایا الک وَرَحَداللہ\nہے تح 0\nاکم یہ سارے یاد نہ د سے یا ات لا مکی مجھی بمت اور قوت نہ رے تو\nان چا رش مکی عبارقوں میں جو عبارت بھی اٹھی رح زان پہ حجارگی ہو جائے\nانی الفاظ یں سلام ع رخ کریں۔\n(۰) اس سے بعد ی کریم ظا سے شفاعت کی درخ است کی کہ\nگمناہوں کے بوچھ نے مر یکھ رکو نوڑ دیا سے شش آبج آپ کے سا گناہوں",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "کے سا نے ہو نے یں سلام ع رخ کر میں :",
+          "bbox": [
+            1661,
+            423,
+            2269,
+            526
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ب۔ اَلملاهُ خَلَياكيَاكِيّبَالله",
+          "bbox": [
+            1804,
+            796,
+            2393,
+            896
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ت۔ اَلمَلام عَلَيكَرَامَيْدَالأٍَْیاء",
+          "bbox": [
+            1747,
+            1025,
+            2393,
+            1125
+          ]
+        },
+        {
+          "level": 1,
+          "text": "سلام ہو آپ ہس",
+          "bbox": [
+            1651,
+            1158,
+            2298,
+            1302
+          ]
+        },
+        {
+          "level": 1,
+          "text": "ہے تح 0",
+          "bbox": [
+            1200,
+            1288,
+            2280,
+            1472
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اکم یہ سارے یاد نہ د سے یا ات لا مکی مجھی بمت اور قوت نہ رے تو",
+          "bbox": [
+            1127,
+            1512,
+            2228,
+            1606
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 70,
+      "printed_page": null,
+      "image": "pages/page-0070.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 47234,
+      "text_source": "hocr",
+      "text": "سے وک ما ہو اور اللہ تھا لی سے معا نی مزا ہوں تضموربھی می ری مفضرت\nرای ریاازن۔\n)١۱(‏ اس کے بعد مجن بزرگوںء عمزیزوں اور دوسنتوں نے آپ سے فر ئن\nکی ہو کہ ا نکی طرف سے آپ ‏ لف کو لام جیا ء اور کپ نے ان سے\nوعد ہک لیا ہو تا نکا سلام بھی آ پ آپ لف کو ای اگر ہر ای ککانام لینا مکل\nہو و اتزا ع رخ ض کر دیج کہ حور آپ پر ایمان رن دانے اور آ پک نام لیے\nدالے ہرے چتر بز رون عمزیزوں اور دوستوں نے بھی سلام عر سکیا سے\nان کا سلام بھی قبول فرمایے اور ان کے لے بھی اپنے رب سے مغفرت ما کے\nاور و بھی تضو رکی شفاعت کے طلب گار اور امیر وار ڈیں-\n)٣(‏ پھر قریا لیک ات داہنی جاب ہٹ کے آپ کے غلیقہ اول\nاور سب سے بڑڈے جان مار اور موب صھالی سید نا ابو کر صلی ر شی ایر عنہ\nکی غدمت میں سلام ع رض کین مفنلا یو ںکہہ دہج ۔\nالمَلا عَلَيك تَا أَابَکُر. الضِیزی_\nومسموم سُوْلِ اللہ_\nلام عَلَك تَا جب7 ول اللوف الْعَاروَرَخَدالووَتِرَقَانَ\nاگ سب کا یا دکر نا مکل ہو با یادنہ رس نو جس سلام کے الفاظ آسایٰ\nسے ادا ہو کے ودی کہ کر لام ع رک رمیں۔",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "کی ہو کہ ا نکی طرف سے آپ ‏ لف کو لام جیا ء اور کپ نے ان سے",
+          "bbox": [
+            1127,
+            536,
+            2390,
+            638
+          ]
+        },
+        {
+          "level": 2,
+          "text": "وعد ہک لیا ہو تا نکا سلام بھی آ پ آپ لف کو ای اگر ہر ای ککانام لینا مکل",
+          "bbox": [
+            1127,
+            649,
+            2379,
+            752
+          ]
+        },
+        {
+          "level": 1,
+          "text": "ومسموم سُوْلِ اللہ_",
+          "bbox": [
+            1719,
+            1684,
+            2360,
+            1868
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 71,
+      "printed_page": null,
+      "image": "pages/page-0071.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 47430,
+      "text_source": "hocr",
+      "text": "(۳) اس کے بعد حزید شا ایک ہاتھ دامنی ىی جاب ہٹ کے\nآپ ما کے خلیضہ خانی امب را مو مین سیدنا عم فاروقی ر شی اللہ عنہ کے رویرو\nاو عبت\nا۔ . اَلسَلَام عَلَْيكَتَآاَمِيْرَالُْؤُمنیی\nوب سس سی رَخمَةادلووَتِرَكَانَهُ _\nباج الفاظ آساٹی سے ادا ہو کے ود یک کر سلام ع رخ صکریی۔\nجنت | می\nجن اش ورینہ مور ہکا مشہور قبرستان ے۔ ہہ وریہ مورہ میں مسر\nٹہ وی اور روضنۃ اق دس کے بعد سب سے ایم مقام ہے۔ ہہ محل نو کی سے بہت\nثریب ے۔ رسول الد نے خود اپتنے مارک ہاتھوں سے اس ٹیل بہت\nسے عصحابہ کرام کو دفن فرمایا ے۔ آپ ‏ لف مکی اکر آزوانع مطبراتء\nالات الم مجن اور آپ سی صاتجزادیال اور ائل ببیبت کے بہت سے\nعتاز افراد بیہاں مد فون ڈیں ء اور نضرت لاح فؤر زور و ےر کل\nالقدر عحاہہ اور بے ار مالین و بج اہین اور بہت سے ائمہ عظامء اولیاء\nکرام اور میرے پیر و مرشد تچ الیریٹ حطرت مولان مجر زک رپا بھی نہیں\nآرام فرمارے ہیں۔ ہ یکر مم ما مرینہ مودہ کے قیام کے زہمانے مس یہاں\nبھی حاض ری دسینے رتے۔ آپ گی یہاں جا یے اور ان کے لے اپنے رب سے",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "آپ ما کے خلیضہ خانی امب را مو مین سیدنا عم فاروقی ر شی اللہ عنہ کے رویرو",
+          "bbox": [
+            1126,
+            310,
+            2380,
+            412
+          ]
+        },
+        {
+          "level": 1,
+          "text": "او عبت",
+          "bbox": [
+            1910,
+            436,
+            2392,
+            613
+          ]
+        },
+        {
+          "level": 1,
+          "text": "وب سس سی رَخمَةادلووَتِرَكَانَهُ _",
+          "bbox": [
+            1131,
+            596,
+            2381,
+            754
+          ]
+        },
+        {
+          "level": 2,
+          "text": "جنت | می",
+          "bbox": [
+            1647,
+            894,
+            1914,
+            1011
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ثریب ے۔ رسول الد نے خود اپتنے مارک ہاتھوں سے اس ٹیل بہت",
+          "bbox": [
+            1125,
+            1291,
+            2377,
+            1392
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کرام اور میرے پیر و مرشد تچ الیریٹ حطرت مولان مجر زک رپا بھی نہیں",
+          "bbox": [
+            1125,
+            1854,
+            2392,
+            1958
+          ]
+        },
+        {
+          "level": 2,
+          "text": "آرام فرمارے ہیں۔ ہ یکر مم ما مرینہ مودہ کے قیام کے زہمانے مس یہاں",
+          "bbox": [
+            1129,
+            1968,
+            2379,
+            2071
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "hajj-o-umrah-asan-tariqa-toc-034",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "جنت البقیع",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 72,
+      "printed_page": null,
+      "image": "pages/page-0072.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 42444,
+      "text_source": "hocr",
+      "text": "مففریں ورححت اور رح درحات گی دع ا کٹ ؛اور ان کے ساتھ اپنۓے لے بھی\nماک ری یک ''اے الد پان میرے وا داز اور صاع بے ممو رے ہی + ان\nگی جن بانوں سے فو راضی سے ان کاکوکی ذرہ بے بھی نصیب مر مان از خر ہے\nرب اگمر چہ میرے اعمال ان ئیے نیس بللہ ظاہری و پا نی گناہوں سے آلودہ\nہوں ترے ان سب بندوں سے تھے مت سے میں ای حبت بی کی\nبرکت سے فو بے بھی ان کے ساتھ شال فرما اور ے ابمان و تقذی پر موت\nصیب فرما''_\nسم رتا\n:\nن یکرمم ڈافکرے بین مفورہ نشررف لئے کے تعن سے سے\nجہاں قیام فرمایاادر سب سے پلیہ اپنے مارک ہاتھوں سے ج وکا مکیا ود سد تا\nکی تیر ے۔ ق رآن مجر میں اسی مسر سے متحلق اود تعال یکا ارشادے :\nماس عق الکغدی من اَل َو أَعف ان تكوۃ ذو\nلب وہ مد ج سک یاد یہ دن سے تققڑی( اور اخلاص )پر رکھی\nگئی سے وہ (مسد ) اسی لاک ےکلہ آپ(وہاں جنکیں اور )اس میں ( ماز کے\nلے )کھرے ہول ۔- (توبهآیت۸٠)‏\nیکریم خلا نود بھی سح قباجاتے تے۔\n(د یھ ہفاری وملم )",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "مففریں ورححت اور رح درحات گی دع ا کٹ ؛اور ان کے ساتھ اپنۓے لے بھی",
+          "bbox": [
+            1122,
+            202,
+            2379,
+            298
+          ]
+        },
+        {
+          "level": 2,
+          "text": "رب اگمر چہ میرے اعمال ان ئیے نیس بللہ ظاہری و پا نی گناہوں سے آلودہ",
+          "bbox": [
+            1126,
+            542,
+            2377,
+            640
+          ]
+        },
+        {
+          "level": 1,
+          "text": "سم رتا",
+          "bbox": [
+            1641,
+            1001,
+            1874,
+            1135
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ماس عق الکغدی من اَل َو أَعف ان تكوۃ ذو",
+          "bbox": [
+            1241,
+            1503,
+            2274,
+            1605
+          ]
+        },
+        {
+          "level": 2,
+          "text": "لب وہ مد ج سک یاد یہ دن سے تققڑی( اور اخلاص )پر رکھی",
+          "bbox": [
+            1123,
+            1622,
+            2194,
+            1724
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "hajj-o-umrah-asan-tariqa-toc-035",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "مسجدِ قبا",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 73,
+      "printed_page": null,
+      "image": "pages/page-0073.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 40044,
+      "text_source": "hocr",
+      "text": "اور اس میں جان ےکی فضیلت بھی بای ے جم کا خلاصہ ىہ ےکلہ ج\nتن کے لے رفا رے وو رفرگ لآرغو رض اے ساس\nنل رواات کے مطاْق چار رکعت ففل پڑھ نے و دہ اج و ڈو اپ میں عمرہ\nکمرنے وانے کے پر ایر ے۔\n( احمں‌وترمذی وابن ماجە و بیهقی ومستد رك وطبرا نی وغیرہ )\nاگر فرصت ہو اور موٹعح نلے ٹوش ان کم ایک پاد دہاں تی چاۓ اور دو\nار رکحت ففل پڑعیں اود دعاک بیی۔\nجل امر\nعددو پاڑے جن کے متعلق میک رم اٹک نے قرایا:\nدہ م سے محب تک رجا سے اور جم اس سے عحب تکرتے ہیں۔\n(بخاری لم )\nاس چھاڑ کے دا م نیس چیک اعد ہو یھی جس میں\nخود پل بھی زی ہوۓ تے ‏ اور تقر با متر جان شار صحاہکر ام مچھیا اس\nٹس شہید ہوۓ تہ جن میں آپ لا کے محبوب اور شخقی چا حضرت عمزہ\nری اللد عنہ تھی شے۔ پ سب گ+داء وہاں رفون ہیں خی کریم ما خود\nماس اہتمام سے ان مشہبیرو ںکی قبروں پر تثریف نے جات تے ید بین مورہ\nبس قام کے دوران وہاں بھی مسغون طربیقہ سے سلام ع رت لک یہ ان کے",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "نل رواات کے مطاْق چار رکعت ففل پڑھ نے و دہ اج و ڈو اپ میں عمرہ",
+          "bbox": [
+            1127,
+            424,
+            2379,
+            526
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ار رکحت ففل پڑعیں اود دعاک بیی۔",
+          "bbox": [
+            1782,
+            870,
+            2377,
+            973
+          ]
+        },
+        {
+          "level": 2,
+          "text": "جل امر",
+          "bbox": [
+            1646,
+            995,
+            1885,
+            1120
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ری اللد عنہ تھی شے۔ پ سب گ+داء وہاں رفون ہیں خی کریم ما خود",
+          "bbox": [
+            1121,
+            1808,
+            2373,
+            1909
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "hajj-o-umrah-asan-tariqa-toc-036",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "جبلِ احد",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 74,
+      "printed_page": null,
+      "image": "pages/page-0074.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 46538,
+      "text_source": "hocr",
+      "text": "لے اور اپنے لے الد تعا لی سے مخفرتء رحمت ءرئ در جات اور فلا ورضا\nکی دعاکر یی اور تصوصا اللہ تھی اور اس کے رسول ضط کے ساتجھ کی وفا\nدارگی اور وین پر احنقامت کے لے دعاکمریی۔\nمل بیئہ منورو بی قیام کے دورا کی اکر ناجاۓ ؟\n() انما نکی پارگی عح رکا ایک ایک مہ با مھتقی ہے۔ ہوشیار اور زیروک\nتض ررے و ات کی جو7 نہ ہو نے درے۔ عم رع زی کا جو لص\nایی نے لی گرا از انف تاکن خ تی گنی کات ور\nگھڑیاں میں ١ن‏ کو نیت کجھیں۔ خصوصا سال بعر کے اہم اوقمات ملا\nر مان الپارک و غیرہ یا مقدرس مقامات لا بت اللہ شرف اور پر ینہ مورہ\nون کون ور پیکی رت لن گے این ای۰ دز خظبرت ممیں :اور\nا کی پو ری قد رکرن ےک یکو شلکرمیی۔\nسم ون یکر نک جان نین جک کک رہ مین تبادررت وڈ\nوت مسر ال رام یس اور بربینہ منورہ یں مجر ٹیو بی می گنز اریہ اس میں نٹ\nمازیسی پڑععیںء درود ری فک یکشثز ریہ ق کن می ری علاو تک اور\nجب مناسب موئح لے سلام عر کر نے کے لے مواجہ شر یف چا اکم بی اور\nپور یکوشت لک ری ںکہ مد یہ مودہ کے قیا مکی مدت میس ہر ف رض نماز باجماعت\nنت ول کے امم یی مجن آداگریں۔",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "لے اور اپنے لے الد تعا لی سے مخفرتء رحمت ءرئ در جات اور فلا ورضا",
+          "bbox": [
+            1128,
+            202,
+            2375,
+            298
+          ]
+        },
+        {
+          "level": 1,
+          "text": "مل بیئہ منورو بی قیام کے دورا کی اکر ناجاۓ ؟",
+          "bbox": [
+            1192,
+            561,
+            2309,
+            701
+          ]
+        },
+        {
+          "level": 2,
+          "text": "تض ررے و ات کی جو7 نہ ہو نے درے۔ عم رع زی کا جو لص",
+          "bbox": [
+            1127,
+            825,
+            2376,
+            922
+          ]
+        },
+        {
+          "level": 2,
+          "text": "گھڑیاں میں ١ن‏ کو نیت کجھیں۔ خصوصا سال بعر کے اہم اوقمات ملا",
+          "bbox": [
+            1124,
+            1056,
+            2398,
+            1154
+          ]
+        },
+        {
+          "level": 2,
+          "text": "وت مسر ال رام یس اور بربینہ منورہ یں مجر ٹیو بی می گنز اریہ اس میں نٹ",
+          "bbox": [
+            1129,
+            1617,
+            2375,
+            1718
+          ]
+        },
+        {
+          "level": 2,
+          "text": "جب مناسب موئح لے سلام عر کر نے کے لے مواجہ شر یف چا اکم بی اور",
+          "bbox": [
+            1126,
+            1847,
+            2378,
+            1945
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "hajj-o-umrah-asan-tariqa-toc-037",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "مدینہ منورہ میں قیام کے دوران کیا کرنا چاہیے؟",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 75,
+      "printed_page": null,
+      "image": "pages/page-0075.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 44320,
+      "text_source": "hocr",
+      "text": "(۳) ا ر یریت مورہ میس مھ دس دن کے قیام کے لے سے بی اہ عمو\nآ٘ کل ات ہی دن مین منورہ کے قام کے لے لے ہیں نو ان میس پوری\nوش شک ری ہکم ا زم چالئیس نمازییں مسج وی یش ججماعت اور گبیر او\nکے ساتھ ادا کریں۔ عدیشوں میں اس کی بھی بڑی فضلت ال ے\nآپ ڑم نے اس کے متحلق فرمایاسے ج کا خلاصہ مہ ےک :\nزس ۴ ای ا اش حر ا نے سا\nپڑھھےک کوک نماز بھی فوت نہ ہو نو اس کے لے نم کے عفر اب اور نفاتی سے\nرات( خلاصی )لک اتی ہے ۔ ۱\n( زی اض طبرا یو غیر:)\n(م)( رین مورہ میں اگ بیاریء شن او رکوگی ناگو ارکی یی آے تو اس پر\nرر ےآاق فیا تل ے۔\nرنہ ممنوردے واٹچی\nسز کے آذاب کے سا مسر کی ہیں گآئیس اگ کرت وشت نی تو\nرن کل فان ارد فی ئن کے سان دنا گن کرین۔\nے الا یر رب جرے لوپ رعول لد زان گی اس چد\nاور ان کے اس شر اور شر والوں کے تقو کی ادا گی می جم سے جھکوتاجیاں\nہوگیں ا نکو اہن اص ففل وکرم سے مواف فرماء اور جے یہاں سے محروم\n٤‏ 8و اور میری ہہ حاضریی آنخریی عاضریی نہ ہو بللہ جب کک زئدہ",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "آپ ڑم نے اس کے متحلق فرمایاسے ج کا خلاصہ مہ ےک :",
+          "bbox": [
+            1381,
+            649,
+            2382,
+            751
+          ]
+        },
+        {
+          "level": 2,
+          "text": "زس ۴ ای ا اش حر ا نے سا",
+          "bbox": [
+            1128,
+            762,
+            2229,
+            862
+          ]
+        },
+        {
+          "level": 2,
+          "text": "رات( خلاصی )لک اتی ہے ۔ ۱",
+          "bbox": [
+            1576,
+            980,
+            2380,
+            1088
+          ]
+        },
+        {
+          "level": 2,
+          "text": "رنہ ممنوردے واٹچی",
+          "bbox": [
+            1497,
+            1353,
+            2007,
+            1470
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اور ان کے اس شر اور شر والوں کے تقو کی ادا گی می جم سے جھکوتاجیاں",
+          "bbox": [
+            1131,
+            1842,
+            2375,
+            1946
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ہوگیں ا نکو اہن اص ففل وکرم سے مواف فرماء اور جے یہاں سے محروم",
+          "bbox": [
+            1130,
+            1954,
+            2383,
+            2058
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "hajj-o-umrah-asan-tariqa-toc-038",
+          "level": 2,
+          "type": "heading",
+          "title_urdu": "مدینہ منورہ سے واپسی",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 76,
+      "printed_page": null,
+      "image": "pages/page-0076.webp",
+      "width": 1300,
+      "height": 920,
+      "size_bytes": 44872,
+      "text_source": "hocr",
+      "text": "رہوں گے بار پار یہاں آن ےکی و عطا خرماء اور اف مان ان\nرسول ال کی شفاعت اور آ پکا قرب نصیب فر ما“\nاس کے بعد مواجہ شریف میں آئیں اور سلام عر لکمربیںء پیل کی\nرح سد نا ابو جکر صدلی ر شی اللہ عنہ اور سید نا عمرفاروق ر شی اللر عحن ہکو بھی\nلام عر ضکریء پھر ہو کے و آخری بار آپ شف کے پاس آئیںء سلام\nعرش کرس اور دعاکرسسں کہ یا ال ىہ حاضرکی آخریی حاضریانہ ہو ا\nوت آپ کا دل فراق ے شگین اور گی ہر گامیں اقلا ر رن اوز\nآپ خفكق سے رخصت ہوں فو سے عز مکرمیں اور دعا کچ کب یککہ ون چاکر\n20ء ۰ ۰ .70\nکہ اگرچہ مر تم بوغررع سر آنے ہھ سمل سد\n7 ٹس اپیقی اصلاع اور وین کے کاموں میں شقول رہوں گا ءاور آپ\nپر درود و سلام بھی اکر وں گا ,فرش آ] فان مرا ورود و لام ماچیائیں کے\nآپ خلفظ بج سے خوش ہوں کے اور سلا مکاجھ اب د می گے\nلد قعالی ہھم س بکو ایقی و اپنے محیوب رسول خلقظ کی بی و بی معحبت نصیب\nفراۓ اور بھم س بکو ایمان و تق کی اور آپ مکی سنت پر تائم بر کے اور\nاس پر غاتتم فرماۓ۔",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "رسول ال کی شفاعت اور آ پکا قرب نصیب فر ما“",
+          "bbox": [
+            1510,
+            310,
+            2381,
+            412
+          ]
+        },
+        {
+          "level": 2,
+          "text": "وت آپ کا دل فراق ے شگین اور گی ہر گامیں اقلا ر رن اوز",
+          "bbox": [
+            1137,
+            870,
+            2371,
+            972
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کہ اگرچہ مر تم بوغررع سر آنے ہھ سمل سد",
+          "bbox": [
+            1129,
+            1210,
+            2390,
+            1317
+          ]
+        },
+        {
+          "level": 2,
+          "text": "پر درود و سلام بھی اکر وں گا ,فرش آ] فان مرا ورود و لام ماچیائیں کے",
+          "bbox": [
+            1132,
+            1439,
+            2273,
+            1543
+          ]
+        },
+        {
+          "level": 2,
+          "text": "آپ خلفظ بج سے خوش ہوں کے اور سلا مکاجھ اب د می گے",
+          "bbox": [
+            1405,
+            1553,
+            2383,
+            1655
+          ]
+        },
+        {
+          "level": 2,
+          "text": "لد قعالی ہھم س بکو ایقی و اپنے محیوب رسول خلقظ کی بی و بی معحبت نصیب",
+          "bbox": [
+            1127,
+            1666,
+            2376,
+            1769
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 77,
+      "printed_page": null,
+      "image": "pages/page-0077.webp",
+      "width": 1132,
+      "height": 1600,
+      "size_bytes": 71104,
+      "text_source": "hocr",
+      "text": "۷۸۷۷۷۱۷۸۷۰۸۱۵۲۱۱",
+      "detected_headings": [],
+      "toc_headings": []
+    }
+  ]
+}

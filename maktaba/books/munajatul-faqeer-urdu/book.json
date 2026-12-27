@@ -1,0 +1,6725 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-27T10:02:05Z",
+  "slug": "munajatul-faqeer-urdu",
+  "archive_item": "Maktaba-Mufti-Syed-Mukhtaruddin-Shah",
+  "archive_basename": "Munajatul-Faqeer-Urdu",
+  "source_url": "https://archive.org/details/Maktaba-Mufti-Syed-Mukhtaruddin-Shah",
+  "pdf_download_url": "https://archive.org/download/Maktaba-Mufti-Syed-Mukhtaruddin-Shah/Munajatul-Faqeer-Urdu.pdf",
+  "title_urdu": "مُنَاجَاةُ الْفَقِيرِ إِلَى مَوْلَاهُ الْغَنِيِّ الْخَبِيرِ (اردو)",
+  "title_english": "Munajat-ul-Faqeer (Urdu)",
+  "subtitle_urdu": "قرآن پاک و حدیث شریف کی مبارک دعائیں",
+  "subtitle_english": "Supplications from the Holy Quran and Hadith (Urdu)",
+  "author_urdu": "مفتی سید مختار الدین شاہ صاحب",
+  "author_english": "Mufti Syed Mukhtaruddin Shah",
+  "publisher": "تحریک ایمان وتقویٰ",
+  "language": "ur-ar",
+  "direction": "rtl",
+  "category": "Dua & Azkar",
+  "description_urdu": "قرآن پاک اور احادیث مبارکہ سے ماخوذ سات منزلوں کی مسنون دعاؤں، روزمرہ کی دعاؤں، استخارہ، اسماء الحسنیٰ اور منزل کا اردو ترجمہ مع عربی متن۔",
+  "description_english": "Urdu translation with Arabic text of Quranic and Prophetic supplications arranged into seven daily parts, plus daily prophetic prayers, Istikhara, Asma-ul-Husna, and Manzil.",
+  "page_count": 207,
+  "page_offset": 9,
+  "text_source": "hocr",
+  "text_pages_count": 174,
+  "total_webp_bytes": 24869006,
+  "cover_image": "cover.webp",
+  "toc_count": 12,
+  "toc": [
+    {
+      "id": "munajatul-faqeer-urdu-toc-001",
+      "order": 1,
+      "level": 1,
+      "type": "preface",
+      "title_urdu": "پیش لفظ",
+      "title_english": "",
+      "printed_page": null,
+      "pdf_page": 5,
+      "image": "pages/page-0005.webp"
+    },
+    {
+      "id": "munajatul-faqeer-urdu-toc-002",
+      "order": 2,
+      "level": 1,
+      "type": "chapter",
+      "title_urdu": "پہلی منزل : جمعہ کے دن کی",
+      "title_english": "",
+      "printed_page": 1,
+      "pdf_page": 10,
+      "image": "pages/page-0010.webp"
+    },
+    {
+      "id": "munajatul-faqeer-urdu-toc-003",
+      "order": 3,
+      "level": 1,
+      "type": "chapter",
+      "title_urdu": "دوسری منزل : ہفتہ کے دن کی",
+      "title_english": "",
+      "printed_page": 26,
+      "pdf_page": 35,
+      "image": "pages/page-0035.webp"
+    },
+    {
+      "id": "munajatul-faqeer-urdu-toc-004",
+      "order": 4,
+      "level": 1,
+      "type": "chapter",
+      "title_urdu": "تیسری منزل : اتوار کے دن کی",
+      "title_english": "",
+      "printed_page": 47,
+      "pdf_page": 56,
+      "image": "pages/page-0056.webp"
+    },
+    {
+      "id": "munajatul-faqeer-urdu-toc-005",
+      "order": 5,
+      "level": 1,
+      "type": "chapter",
+      "title_urdu": "چوتھی منزل : پیر کے دن کی",
+      "title_english": "",
+      "printed_page": 69,
+      "pdf_page": 78,
+      "image": "pages/page-0078.webp"
+    },
+    {
+      "id": "munajatul-faqeer-urdu-toc-006",
+      "order": 6,
+      "level": 1,
+      "type": "chapter",
+      "title_urdu": "پانچویں منزل : منگل کے دن کی",
+      "title_english": "",
+      "printed_page": 90,
+      "pdf_page": 99,
+      "image": "pages/page-0099.webp"
+    },
+    {
+      "id": "munajatul-faqeer-urdu-toc-007",
+      "order": 7,
+      "level": 1,
+      "type": "chapter",
+      "title_urdu": "چھٹی منزل : بدھ کے دن کی",
+      "title_english": "",
+      "printed_page": 109,
+      "pdf_page": 118,
+      "image": "pages/page-0118.webp"
+    },
+    {
+      "id": "munajatul-faqeer-urdu-toc-008",
+      "order": 8,
+      "level": 1,
+      "type": "chapter",
+      "title_urdu": "ساتویں منزل : جمعرات کے دن کی",
+      "title_english": "",
+      "printed_page": 132,
+      "pdf_page": 141,
+      "image": "pages/page-0141.webp"
+    },
+    {
+      "id": "munajatul-faqeer-urdu-toc-009",
+      "order": 9,
+      "level": 1,
+      "type": "chapter",
+      "title_urdu": "روز مرہ کی مسنون دعائیں",
+      "title_english": "",
+      "printed_page": 157,
+      "pdf_page": 166,
+      "image": "pages/page-0166.webp"
+    },
+    {
+      "id": "munajatul-faqeer-urdu-toc-010",
+      "order": 10,
+      "level": 1,
+      "type": "chapter",
+      "title_urdu": "استخارہ کرنے کا طریقہ",
+      "title_english": "",
+      "printed_page": 178,
+      "pdf_page": 187,
+      "image": "pages/page-0187.webp"
+    },
+    {
+      "id": "munajatul-faqeer-urdu-toc-011",
+      "order": 11,
+      "level": 1,
+      "type": "chapter",
+      "title_urdu": "اسماء الحسنیٰ اور دعا کا طریقہ",
+      "title_english": "",
+      "printed_page": 182,
+      "pdf_page": 191,
+      "image": "pages/page-0191.webp"
+    },
+    {
+      "id": "munajatul-faqeer-urdu-toc-012",
+      "order": 12,
+      "level": 1,
+      "type": "chapter",
+      "title_urdu": "منزل",
+      "title_english": "",
+      "printed_page": 186,
+      "pdf_page": 195,
+      "image": "pages/page-0195.webp"
+    }
+  ],
+  "headings_by_page": {
+    "5": [
+      {
+        "id": "munajatul-faqeer-urdu-toc-001",
+        "level": 1,
+        "type": "preface",
+        "title_urdu": "پیش لفظ",
+        "title_english": ""
+      }
+    ],
+    "10": [
+      {
+        "id": "munajatul-faqeer-urdu-toc-002",
+        "level": 1,
+        "type": "chapter",
+        "title_urdu": "پہلی منزل : جمعہ کے دن کی",
+        "title_english": ""
+      }
+    ],
+    "35": [
+      {
+        "id": "munajatul-faqeer-urdu-toc-003",
+        "level": 1,
+        "type": "chapter",
+        "title_urdu": "دوسری منزل : ہفتہ کے دن کی",
+        "title_english": ""
+      }
+    ],
+    "56": [
+      {
+        "id": "munajatul-faqeer-urdu-toc-004",
+        "level": 1,
+        "type": "chapter",
+        "title_urdu": "تیسری منزل : اتوار کے دن کی",
+        "title_english": ""
+      }
+    ],
+    "78": [
+      {
+        "id": "munajatul-faqeer-urdu-toc-005",
+        "level": 1,
+        "type": "chapter",
+        "title_urdu": "چوتھی منزل : پیر کے دن کی",
+        "title_english": ""
+      }
+    ],
+    "99": [
+      {
+        "id": "munajatul-faqeer-urdu-toc-006",
+        "level": 1,
+        "type": "chapter",
+        "title_urdu": "پانچویں منزل : منگل کے دن کی",
+        "title_english": ""
+      }
+    ],
+    "118": [
+      {
+        "id": "munajatul-faqeer-urdu-toc-007",
+        "level": 1,
+        "type": "chapter",
+        "title_urdu": "چھٹی منزل : بدھ کے دن کی",
+        "title_english": ""
+      }
+    ],
+    "141": [
+      {
+        "id": "munajatul-faqeer-urdu-toc-008",
+        "level": 1,
+        "type": "chapter",
+        "title_urdu": "ساتویں منزل : جمعرات کے دن کی",
+        "title_english": ""
+      }
+    ],
+    "166": [
+      {
+        "id": "munajatul-faqeer-urdu-toc-009",
+        "level": 1,
+        "type": "chapter",
+        "title_urdu": "روز مرہ کی مسنون دعائیں",
+        "title_english": ""
+      }
+    ],
+    "187": [
+      {
+        "id": "munajatul-faqeer-urdu-toc-010",
+        "level": 1,
+        "type": "chapter",
+        "title_urdu": "استخارہ کرنے کا طریقہ",
+        "title_english": ""
+      }
+    ],
+    "191": [
+      {
+        "id": "munajatul-faqeer-urdu-toc-011",
+        "level": 1,
+        "type": "chapter",
+        "title_urdu": "اسماء الحسنیٰ اور دعا کا طریقہ",
+        "title_english": ""
+      }
+    ],
+    "195": [
+      {
+        "id": "munajatul-faqeer-urdu-toc-012",
+        "level": 1,
+        "type": "chapter",
+        "title_urdu": "منزل",
+        "title_english": ""
+      }
+    ]
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "printed_page": null,
+      "image": "pages/page-0001.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 136280,
+      "text_source": "hocr",
+      "text": "ہے\nوم\nاو\n7 ری\n7 بم\n۰\nو\n:\n8\n۹\n3\n4\n0\n+ ۴\n۲\n0۸\nچ\nکا\nاب ٠‏",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "اب ٠‏",
+          "bbox": [
+            133,
+            3113,
+            538,
+            3178
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 2,
+      "printed_page": null,
+      "image": "pages/page-0002.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 71126,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 3,
+      "printed_page": null,
+      "image": "pages/page-0003.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 47794,
+      "text_source": "hocr",
+      "text": "ع\nجى.\nاو\n9 ولا 30083\n\"ریو\n7 ا\n1 ہف 0ب\nننرمیادی\nور غ انیل",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "\"ریو",
+          "bbox": [
+            134,
+            830,
+            2471,
+            1605
+          ]
+        },
+        {
+          "level": 1,
+          "text": "7 ا",
+          "bbox": [
+            141,
+            1342,
+            2072,
+            1953
+          ]
+        },
+        {
+          "level": 1,
+          "text": "1 ہف 0ب",
+          "bbox": [
+            441,
+            1388,
+            1991,
+            2021
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 4,
+      "printed_page": null,
+      "image": "pages/page-0004.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 90368,
+      "text_source": "hocr",
+      "text": "وس ری منزل : جفتد کے د نکی\nتیر مضنزل : اتقوار کے و نکی\nزل : پر کے و نکی",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "تیر مضنزل : اتقوار کے و نکی",
+          "bbox": [
+            1138,
+            1364,
+            1979,
+            1525
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 5,
+      "printed_page": null,
+      "image": "pages/page-0005.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 122370,
+      "text_source": "hocr",
+      "text": "کیل\nپشم اوالڑحا ین الَِبْر\nند نہ ککف تل مق با دہ الَزْن اص ٰ\nاااعد وم اور الال سے ما گے کے وشت ہنر ےکا طا ہرد با ط ریچ زد ٰ\nان ماری اورابی حمابی ےکی اورذات ہیں وو ہو با ےگیمونکہ اوہ\nہرپٹییش اوہ جال یں نآ پکومرف ال تھا کا نیع ربجساے اور جا\nا سکا ٹین ہنا ےکہ صرف دی تفع ونقصمان خوف دائن ہف ون ا ئا\nعّت وذات اورکائنا ت میں مرج رکائضیقی ال اور ماکک ے درد لیا\n2 رن ردنیادل'نمال ادرروعا مزویات اوروار کپ راک ہے سص :\nااآتہ ہوالیں کل ہرانمرسلے اورمصرت رم 0ت پزخفورت ۲\nسبوات اور عافیت کے تاکن کے ہلے ار تھے کے ساس ےگ کا تا لا\nے اورف! سے شیک اپردار او رہ ضر ولقصان اوہلے سو\n۴ ن کے نرورسے پچ ہک طل بگار رج کے بلائشہ دواعہرست اورپ\nيب منقام اور ال تھا لک قرباور روعای تر یکا ہت با زراھمے اع5گ 5",
+      "detected_headings": [],
+      "toc_headings": [
+        {
+          "id": "munajatul-faqeer-urdu-toc-001",
+          "level": 1,
+          "type": "preface",
+          "title_urdu": "پیش لفظ",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 6,
+      "printed_page": null,
+      "image": "pages/page-0006.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 100462,
+      "text_source": "hocr",
+      "text": "وت چو :ىت ب+ھو ےب لیو ہیتہمبینہ\nصلی اٹ رخلی کے نے ام سے با ک ےم ضرنا یا ےک دعواعرار تکاہننے\nکی اہیت اورا کی خضیلت راقرحود فک کب “وش اتی د\nمایا می ںمففصیبل ہے سا تج رم ڑتررے\n.۷۸ح گت\nخرن کرک اوراعادبی مہا رہ تن\nوارو دُعاو لک ایت\nگر بندو لک ذیات اور۶ ارک ضلٹفہوتے ہیں اور ہہٹة اك\nتا لی سے اہن ضورت اورعاج کا سوا لکر] ےر پھر فک د دس تک\nدا لکوبست ڑم ایت عاصل ہے اوران کے جن یڑل\nا) ہو یدع یں میں کاٹ تی یف ے ہزرل دگ اور( را بھی\nگی یں ۔ ایی ا نکی قیولی تکببت زیادہ فی دک ال ہے۔\n0 دعائیل دنا ا حز تک خاح وکامیاءہوںیشحل بی ںان شیش تقد\nرر اورآحز تل زوراوں مکی مو رخام تک گی ے وواضاق دماغ کےۓ\nا کی اتی قرآن وھد کی1 ک بک دعااس تد رما ممے\nت2 ےک نی اور اتد٠ٗرو‏ لویل زز میں کے ےکا سک سے\n3\n:\n4\nجح\n9\n-.\nس۶\n'\nر8\n2\nو\n:",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "خرن کرک اوراعادبی مہا رہ تن",
+          "bbox": [
+            487,
+            950,
+            2135,
+            1262
+          ]
+        },
+        {
+          "level": 1,
+          "text": "وارو دُعاو لک ایت",
+          "bbox": [
+            638,
+            1247,
+            1770,
+            1543
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 7,
+      "printed_page": null,
+      "image": "pages/page-0007.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 134068,
+      "text_source": "hocr",
+      "text": "۳ ان داوّل ے إ ما ول اورضورول اورھا ومناجا ٹف کا\nصحرقہ ذطط لی سیک ما بے ر اوراگ باب میس نال لے\nکہ بن ےلکیا نما نے اورک انا ما بت اون پان :\nسج امہ سیب نجس ال\nاسم ے ایس اش یی :ر۱ |\nجآ قرا نار نٹ کک ات گند ماک تد ساب وید | ۱\n: گیب انیس . وا سے ذزر یھ یدن ےکا لاٹ تما لاک ساتھ\nا ہستہ ہوجاب ہے مردہ ہردقت ال تعالی سے ڈل وک می ما 7\nر سا ے اور ال مدکی ماد اہی سے ےکلیش مو تا پت\nا کیا وع یں اور بہت ہے ا گن جو دغانا سو\nمال ہہ نے انتا مک ننوں میں فازنامات .\nکے تق ایت ڈاے آین:\nمر ا نیما درا می ہا رک ازدعا 7ر ا ا کاب\nیس یھ خر سور یسوم\n× واام کما حعت ملا مل ار انا الام م/ بے\nرل:ما ک وات “وک راف فیائل ساس دہ ۴\nگزرصییج ضر صسجيزر مسج بر صعیج ےہ",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "کہ بن ےلکیا نما نے اورک انا ما بت اون پان :",
+          "bbox": [
+            93,
+            589,
+            2038,
+            906
+          ]
+        },
+        {
+          "level": 1,
+          "text": ": گیب انیس . وا سے ذزر یھ یدن ےکا لاٹ تما لاک ساتھ",
+          "bbox": [
+            326,
+            1071,
+            2346,
+            1489
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ا ہستہ ہوجاب ہے مردہ ہردقت ال تعالی سے ڈل وک می ما 7",
+          "bbox": [
+            191,
+            1491,
+            1985,
+            1778
+          ]
+        },
+        {
+          "level": 1,
+          "text": "یس یھ خر سور یسوم",
+          "bbox": [
+            184,
+            2360,
+            1968,
+            2692
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 8,
+      "printed_page": null,
+      "image": "pages/page-0008.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 118018,
+      "text_source": "hocr",
+      "text": "ٰ ہی و ہا دی ہیں ۱\nنے تک ک2 گیںە :اور ن اٹاف کک رح سا تچھسوں ہیں\nیی نزلوں میس گیا ہے اک ہک اک فتہمی کیک بار رٹ لے\nدی جس نیما 1 :\nران دعاو لکی ریب یوں رک کی ہے\n۱( نز لکزعمد ناس مد ع کس الیانے پور سی شیا کپ در\nشرف پھر ری دعاول اىس کے یع ربچ درد دش ریف جا کے بد\nا حم تک داؤ نکداو ہنی پچ ردرددشریی تکرکمہ گیا ہےکیگ\n4-رتطریٗ روا لقری تل زِدە مال ےم ہُفضل\nبا کر انرک فا کی سای ' یں مج دہے\n۳٢‏ تر دعا ٹیس موں ماصدرث کی دھا س دووںبھرکی دعاو لیے\nیل ان دعا و لکو لیا ہے ج ان تھا کے شش ومعاف اور قذبہ\nکے انان تل یں اررجرے زان زمارہمٰاسب بی ےک\nدم بے ار سے توسبہ واسفذارکھرے رگن اہول اورخطا و اورگئ\nکرت بیو لک ہعا شش گے پھر دروم کیا ضردد بات او رر 1 گے\n۴ ہ رڈ ھائکےساتھ ا س کا اصل ماخ ادر اص لکنا بکی نان کیک\n: ہے اوراک با ہنی صعزت مولا ای رع پراائشدنما یک تج یلد\nپجہیر6 یج ہر۲ یج ہب رید رید",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 9,
+      "printed_page": null,
+      "image": "pages/page-0009.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 112194,
+      "text_source": "hocr",
+      "text": "ہے\nا ۳ جاراسش رت ےی و تم وق دض وی تش اکر دک سے\n۵) عائع دا نو کے لع دخاص اوقات اورخا خا عالات کید دہ\nککیدی ہی مالس قت اورٗیس عال میں جودھا انی امک ہے دہ ماگ یا\nلوہ ہارے زنک کے بہت سے جفے یل اکر ددم اکاعن یئل ہوماتے .\nمت او راہ م بات\nیم ١‏\nال کے سات ارد تیکجی ککداارے إلذاج د ما انی جاتے سو کے\nکہ مانگی ماے ع اسر می :ات کے سا ت مان ما ےپ کنل\nنکر کک وزا کم ا زمیک زا نے ساس ت ك\nرب الَْاءالڑھا کے بعرتمام دخائیںن ا دم ہائ لگی۔\nاك اك الغَوَابُ ال\nبنلہ کآرالی ن/ہفثرف\nدو نے ٢‏ ارگ الا× )ل2\nلطاع ۲۸ے نہ",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "مت او راہ م بات",
+          "bbox": [
+            796,
+            1267,
+            1858,
+            1577
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 10,
+      "printed_page": null,
+      "image": "pages/page-0010.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 123612,
+      "text_source": "hocr",
+      "text": "کات\nان لو وم ای\nمن 0822\nیش وا الكَكن الیَحِبْوٴ\nحم لہ کسی ا",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "حم لہ کسی ا",
+          "bbox": [
+            318,
+            931,
+            2103,
+            1501
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "munajatul-faqeer-urdu-toc-002",
+          "level": 1,
+          "type": "chapter",
+          "title_urdu": "پہلی منزل : جمعہ کے دن کی",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 11,
+      "printed_page": null,
+      "image": "pages/page-0011.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 126616,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 12,
+      "printed_page": null,
+      "image": "pages/page-0012.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 101142,
+      "text_source": "hocr",
+      "text": "سج ی2 الیم مع\n7 ا و نیو لئ گند ط ۳ تج 2 اوس\n7\nایی\nا تا ۳ ازع وکا\nیك سے یک و\nیں سں راخب ہی 21 ۹9\n۹ ا کے\nہسے سے ےس کے\nوَرسول الرحمة . اللھے ایی٥‏ مه 2\nإ اد یت در ا نے یں زی کاو دساری می",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "یك سے یک و",
+          "bbox": [
+            309,
+            906,
+            2086,
+            1565
+          ]
+        },
+        {
+          "level": 1,
+          "text": "یں سں راخب ہی 21 ۹9",
+          "bbox": [
+            153,
+            580,
+            244,
+            1197
+          ]
+        },
+        {
+          "level": 1,
+          "text": "۹ ا کے",
+          "bbox": [
+            209,
+            732,
+            242,
+            1198
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 13,
+      "printed_page": null,
+      "image": "pages/page-0013.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 122676,
+      "text_source": "hocr",
+      "text": "۳\n۶7 ےر\nذک ےک 2الت لد عَلو الو برا\nرالقول الہ یح \"ان ال ن'سحود)",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "ذک ےک 2الت لد عَلو الو برا",
+          "bbox": [
+            419,
+            2232,
+            2180,
+            2445
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 14,
+      "printed_page": null,
+      "image": "pages/page-0014.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 90224,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 15,
+      "printed_page": null,
+      "image": "pages/page-0015.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 101724,
+      "text_source": "hocr",
+      "text": ")۱0 ا ۰ -\n1نا اکا الم حون الْخْمٗ\nکے ہےر ا ہی ا ری ماد کا ۱\n‌۔مص سے مہ\nحَسنة تَا عَدَابَ القَار\nلس ںا کا ک1 بل اقب\nنان ار نے ہیں ڈ الال ول نکرھی/",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "کے ہےر ا ہی ا ری ماد کا ۱",
+          "bbox": [
+            334,
+            670,
+            2147,
+            1027
+          ]
+        },
+        {
+          "level": 2,
+          "text": "حَسنة تَا عَدَابَ القَار",
+          "bbox": [
+            770,
+            978,
+            2139,
+            1280
+          ]
+        },
+        {
+          "level": 1,
+          "text": "لس ںا کا ک1 بل اقب",
+          "bbox": [
+            305,
+            2497,
+            1893,
+            2970
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 16,
+      "printed_page": null,
+      "image": "pages/page-0016.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 116620,
+      "text_source": "hocr",
+      "text": "دارفا ہت یہی\n٠‏\n7\nا ج7 | 9 6ے سد\n4\nسط\nمر سر ظ رم“ وہ یی و ۷ں سے 98ہ\n٢آ‏ ریا |فرغ علیداصٹراوی لع دید\n-7\nقد\nت\n۹\nکا ؛٤‏ بت )ا ؛ اهت ہہ؟؛ فا ؛ ھ\n۰",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "کا ؛٤‏ بت )ا ؛ اهت ہہ؟؛ فا ؛ ھ",
+          "bbox": [
+            117,
+            1909,
+            213,
+            3052
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 17,
+      "printed_page": null,
+      "image": "pages/page-0017.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 139222,
+      "text_source": "hocr",
+      "text": "دنہ رنتائلانے ويََ_َا ا\nخْث َاصوغو وا\n2\nسواہ جے رت وك\nاد\nشطی مارک انا رام و\nعیبارہ : 7 24\n0\n۱\nسے",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 18,
+      "printed_page": null,
+      "image": "pages/page-0018.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 117792,
+      "text_source": "hocr",
+      "text": "شہں\nمر برا یمر حیدں اڈ 2\n.7 وڈ ان کی 25\nح۰ یی\n: ئک ان ڈرےیں الد دی ۷\n2",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 19,
+      "printed_page": null,
+      "image": "pages/page-0019.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 121524,
+      "text_source": "hocr",
+      "text": "سے وم\nسثت\n۱ ار ور\n1ر اٹ پا تو ہر سم ہ\nالله صیل ع یں و الہ المفعمں\nال زقٰ خفارمت ا زل لزما ص) مسر > اور امت سے رن\nےہ کی 30\nو و ےک و ام و یں سو ہر\nالہِفرّب عِیْلأك وم الؤامة\nان ارفۓع ل2 )بس مب جور جج\n(سمرہڑار والطراق الادوسط دخ را\n0\nراو مز سے ا میا ےل ان و ہےر 0\nال بح رصل علیٰ سید نا محمد وعلٰ\nابی ای خاصص رت ماڑل رما عحرت سیا یر پر اور آٴل\nیر مر ا ہر ہج ہک یکر\nلاسما محمد کہا یب وَثرصی زہ.\nُُ۔\nصصح ا صصح یع سی تن کے لے لیسحور ہے امیس سے م وف سس بھ\n) ال درو( یف 1\nا رڈ\nفہ گت\n30\n۱\n۱\nىك٭ تہ\nدج ہروا اد\n۶ے کے ہے ,3< ے۶ عم 3< کے ہم ہد کے ضم) ہم جرد",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "سثت",
+          "bbox": [
+            994,
+            464,
+            1330,
+            605
+          ]
+        },
+        {
+          "level": 1,
+          "text": "الله صیل ع یں و الہ المفعمں",
+          "bbox": [
+            375,
+            752,
+            2176,
+            953
+          ]
+        },
+        {
+          "level": 1,
+          "text": "الہِفرّب عِیْلأك وم الؤامة",
+          "bbox": [
+            508,
+            1158,
+            2184,
+            1351
+          ]
+        },
+        {
+          "level": 1,
+          "text": "ال بح رصل علیٰ سید نا محمد وعلٰ",
+          "bbox": [
+            345,
+            1957,
+            2178,
+            2189
+          ]
+        },
+        {
+          "level": 1,
+          "text": "لاسما محمد کہا یب وَثرصی زہ.",
+          "bbox": [
+            317,
+            2373,
+            2149,
+            2616
+          ]
+        },
+        {
+          "level": 1,
+          "text": "ا رڈ",
+          "bbox": [
+            2292,
+            1102,
+            2380,
+            1554
+          ]
+        },
+        {
+          "level": 1,
+          "text": "فہ گت",
+          "bbox": [
+            2332,
+            1071,
+            2394,
+            1556
+          ]
+        },
+        {
+          "level": 1,
+          "text": "ىك٭ تہ",
+          "bbox": [
+            2280,
+            1991,
+            2327,
+            2472
+          ]
+        },
+        {
+          "level": 1,
+          "text": "دج ہروا اد",
+          "bbox": [
+            2285,
+            1958,
+            2377,
+            2619
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 20,
+      "printed_page": null,
+      "image": "pages/page-0020.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 133978,
+      "text_source": "hocr",
+      "text": "ایل اک لے\n: :فا رک ےلات یچ انم دای ہے اھ\nسال ستنفا رت ہیں ۔سحفو یی ارتا لی علیر دم سک نے ف راج کول\nوق نے ساقودن ہی بڑھ ورسمام سے ےم یا ےک تو وت اہ",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "ایل اک لے",
+          "bbox": [
+            1349,
+            548,
+            2160,
+            1023
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 21,
+      "printed_page": null,
+      "image": "pages/page-0021.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 126842,
+      "text_source": "hocr",
+      "text": "مخت رت وو را کرنشن کے اق سے ارم ے\nبل ما ہےکودہ اہ بہشت میں سے ہے۔ ‏ (بسخاگ ضا فی\nجو کے\nتح ہے جیا\nنم ِی)\nےج ص و سصےم\nقد 2ا22 ۱ او\nداوداویات ڈو (\n6 اوت\nشازعق اف رہ\nا ,",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "جو کے",
+          "bbox": [
+            974,
+            701,
+            1546,
+            970
+          ]
+        },
+        {
+          "level": 1,
+          "text": "تح ہے جیا",
+          "bbox": [
+            319,
+            915,
+            1622,
+            1374
+          ]
+        },
+        {
+          "level": 1,
+          "text": "قد 2ا22 ۱ او",
+          "bbox": [
+            384,
+            1510,
+            2102,
+            2021
+          ]
+        },
+        {
+          "level": 2,
+          "text": "شازعق اف رہ",
+          "bbox": [
+            839,
+            2515,
+            1887,
+            2878
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ا ,",
+          "bbox": [
+            1649,
+            2488,
+            2227,
+            2839
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 22,
+      "printed_page": null,
+      "image": "pages/page-0022.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 98650,
+      "text_source": "hocr",
+      "text": "پت\nچ [ی, <\n.لد\nٰ یسیو :2 و\nے۔\n_ یار ارت , 31\n8 ع۸91\nة\nلعاف اش وی ات ۔ 3\nسو پ\nےے اٹ میں تج راہ لا ہرں سے ا ہماج سے .\nلاق اذ يک من عل اپ الیل 3\n٭'\n×+-\nس\n-\n7",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "_ یار ارت , 31",
+          "bbox": [
+            112,
+            897,
+            199,
+            1509
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 23,
+      "printed_page": null,
+      "image": "pages/page-0023.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 122614,
+      "text_source": "hocr",
+      "text": "واع ےر لکل 5اذ ِك",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 24,
+      "printed_page": null,
+      "image": "pages/page-0024.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 113488,
+      "text_source": "hocr",
+      "text": "227 عو ترطرا\nص۶رسم و\n:2ت ود\nذن نا ول ات\nجح ,ءھ۸\nانهَْاِق ا اعوذ اك ون شَرمًاعلتٹ\nکے ات ریب کم ریپ کم ای اع مال کے مسسشہ صے ہیں ے\n۰(1 جحر و ہہ",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "ذن نا ول ات",
+          "bbox": [
+            316,
+            1172,
+            1570,
+            1874
+          ]
+        },
+        {
+          "level": 1,
+          "text": "جح ,ءھ۸",
+          "bbox": [
+            2134,
+            879,
+            2346,
+            1935
+          ]
+        },
+        {
+          "level": 1,
+          "text": "۰(1 جحر و ہہ",
+          "bbox": [
+            2269,
+            1965,
+            2359,
+            2885
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 25,
+      "printed_page": null,
+      "image": "pages/page-0025.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 126832,
+      "text_source": "hocr",
+      "text": "ہس\nاس کو جم ہپ\n) جرب\nچو یم\nدولول ای زی ں یں جن کےمص ےمم یس عا میاصھی نام ما یں ہین\nاین اجھےے ےل کرنے اورررے اوریرے اعمال سے دا اکن کھانے\nو و رکوس اڑے ابردا سک دع سے کک کل و\n71 ای کاشیدارسبیاىن ہوداے ااں_لے وہ نے بے اعمالکےش ورہنسے\nاعما لکے تع\nیت میں وت و",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "اس کو جم ہپ",
+          "bbox": [
+            171,
+            249,
+            1757,
+            645
+          ]
+        },
+        {
+          "level": 1,
+          "text": "چو یم",
+          "bbox": [
+            347,
+            750,
+            2141,
+            1127
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اعما لکے تع",
+          "bbox": [
+            740,
+            1656,
+            2129,
+            1949
+          ]
+        },
+        {
+          "level": 1,
+          "text": "یت میں وت و",
+          "bbox": [
+            328,
+            2235,
+            2102,
+            2836
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 26,
+      "printed_page": null,
+      "image": "pages/page-0026.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 110726,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 27,
+      "printed_page": null,
+      "image": "pages/page-0027.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 125802,
+      "text_source": "hocr",
+      "text": "اع دی یہ\n۹ - سو لی\nَاززُّشٍیْ طََعَتَكَ وَطا792\nر رہ\n) حم اوسط ططبرال )\nص ےس ہہ ص۔ حم ا\nَ‫ بٰ ایق 22 و ہے ہہ\nالنهَمر مدق لِاهْمن الاٹخْلا کت\nنر مھ ایک ار کے کت کے یر کر ٥‏\nیی شا تام رہ ‌عی",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "اع دی یہ",
+          "bbox": [
+            335,
+            852,
+            1893,
+            1137
+          ]
+        },
+        {
+          "level": 1,
+          "text": "َاززُّشٍیْ طََعَتَكَ وَطا792",
+          "bbox": [
+            737,
+            982,
+            2176,
+            1289
+          ]
+        },
+        {
+          "level": 2,
+          "text": "النهَمر مدق لِاهْمن الاٹخْلا کت",
+          "bbox": [
+            319,
+            2179,
+            2193,
+            2452
+          ]
+        },
+        {
+          "level": 2,
+          "text": "نر مھ ایک ار کے کت کے یر کر ٥‏",
+          "bbox": [
+            373,
+            2403,
+            1987,
+            2635
+          ]
+        },
+        {
+          "level": 1,
+          "text": "یی شا تام رہ ‌عی",
+          "bbox": [
+            341,
+            2542,
+            2192,
+            2926
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 28,
+      "printed_page": null,
+      "image": "pages/page-0028.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 97946,
+      "text_source": "hocr",
+      "text": "(سلمہ۔ ابر داد تر گا وط )\nیں\nو\nا 7ت یی\nا وک و سے ماک ہیں اوہ ات فام بھی بایں سے _\nنجوس ا",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "ا 7ت یی",
+          "bbox": [
+            300,
+            2154,
+            1074,
+            2866
+          ]
+        },
+        {
+          "level": 2,
+          "text": "نجوس ا",
+          "bbox": [
+            131,
+            2702,
+            2239,
+            2977
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 29,
+      "printed_page": null,
+      "image": "pages/page-0029.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 125862,
+      "text_source": "hocr",
+      "text": ": من ما کاڈ ون مال\nسیٹگا\nیر و ےتا یٰ عَلي 5ال 1َسلم\nوَاَنْتَ السْكَانُ َعليک البلاغ 2ک\nبی دہ ذات ہے سس سے مہ ما 7\nحول ویک کون نہ\nلآ\nفا : حفرت امام دی ادن تعالیعزرنے حور ادرک حر\nکم لے نکیا ضرا دای فو اپ نے بہت سی تاد اوک\nاد نی ہیں یی نف رما تا دہ جوصسب خاؤ کو شال ہوودے\nاس وی ی ال علیہ دآلہ و وسھرنےیہھاعل ڈرا ۵ (7ك)",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": ": من ما کاڈ ون مال",
+          "bbox": [
+            719,
+            330,
+            2073,
+            694
+          ]
+        },
+        {
+          "level": 1,
+          "text": "یر و ےتا یٰ عَلي 5ال 1َسلم",
+          "bbox": [
+            330,
+            610,
+            2102,
+            1077
+          ]
+        },
+        {
+          "level": 2,
+          "text": "حول ویک کون نہ",
+          "bbox": [
+            700,
+            1550,
+            1748,
+            1888
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 30,
+      "printed_page": null,
+      "image": "pages/page-0030.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 123950,
+      "text_source": "hocr",
+      "text": "ے\nوا\n58 َ مج\n۱ انرك خی یں سے سے 3\nپےالٹر رت مت یں لی زار۶ ۳ط\nضحبں کا ارات خی مرا ول ارام\n7 2\nا کی ن الف و نعل رہ ۲\n.کی\nسے سور سی ا\nہد ہے وچ ہے ٭ہ ۷ ےے سے ۱ : ۱\n2 ۳۰\nسس ںوی\nسس\n4\nکر ہصچوتو۔ سوی امت\nا ؛رے جو فا رت ا1ی\n۹\n٭",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "58 َ مج",
+          "bbox": [
+            651,
+            867,
+            1816,
+            1549
+          ]
+        },
+        {
+          "level": 1,
+          "text": "پےالٹر رت مت یں لی زار۶ ۳ط",
+          "bbox": [
+            367,
+            1513,
+            2071,
+            2028
+          ]
+        },
+        {
+          "level": 2,
+          "text": "سے سور سی ا",
+          "bbox": [
+            360,
+            2330,
+            2092,
+            2658
+          ]
+        },
+        {
+          "level": 1,
+          "text": "کر ہصچوتو۔ سوی امت",
+          "bbox": [
+            111,
+            2124,
+            161,
+            2725
+          ]
+        },
+        {
+          "level": 1,
+          "text": "ا ؛رے جو فا رت ا1ی",
+          "bbox": [
+            108,
+            1986,
+            206,
+            2834
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 31,
+      "printed_page": null,
+      "image": "pages/page-0031.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 141614,
+      "text_source": "hocr",
+      "text": "جا الفقیر ہے )3 ھاگ ید و\nوو ال ووم ینید\n271 0ے\nای ںای ال ید :\nو ا\nسے\nعَتّتَ یب یع\nزی ست ہے او رہز سان والا ہے۔\nیت\nسس رہ دہ ہی اد بس\n1\nمال\nمو",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "ای ںای ال ید :",
+          "bbox": [
+            322,
+            675,
+            2085,
+            1116
+          ]
+        },
+        {
+          "level": 1,
+          "text": "سس رہ دہ ہی اد بس",
+          "bbox": [
+            319,
+            2156,
+            1719,
+            2686
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 32,
+      "printed_page": null,
+      "image": "pages/page-0032.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 120934,
+      "text_source": "hocr",
+      "text": "سو جا\n۱ گا والںشن فن دا اک ۱\nتر یں او رغمامم میردں او ری او باب مم سے\nچٹ\nیج\nلام\nس یہ لی ین شی ار الع مل\nآ کی سے رب لع الین سب رام سک یجاب ےہ پر ہے درد انا\n1 دا من عَبلِ الات لن\n>\n٤‏ ود ال ناماو م٠‏ نیل\nمیں کن او یسب رس وو می ١‏\nٰ ۰ لالیژن الشاچمد الن راد ای\nزع ْ و 17\nدر\nکک\n۔\n1)\nنا ات : ٣‏ زا(؟\n)\"0\nكیا ذيك رج جال عفن\nںوی",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "ٰ ۰ لالیژن الشاچمد الن راد ای",
+          "bbox": [
+            339,
+            1978,
+            2142,
+            2454
+          ]
+        },
+        {
+          "level": 1,
+          "text": "ںوی",
+          "bbox": [
+            2016,
+            2002,
+            2232,
+            2603
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 33,
+      "printed_page": null,
+      "image": "pages/page-0033.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 130386,
+      "text_source": "hocr",
+      "text": "رو\n9 کی وَارفم\nدرکكةُ المَْيَاءاَعط ٠‏ لی اَخرة\nَلَكولگما انت الا ور وی\nہے حہ :\nسان رك لا\nاس پر لگلائے ہیں اور",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "سان رك لا",
+          "bbox": [
+            373,
+            1949,
+            2056,
+            2424
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 34,
+      "printed_page": null,
+      "image": "pages/page-0034.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 74386,
+      "text_source": "hocr",
+      "text": "یس تیر\nنے",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 35,
+      "printed_page": null,
+      "image": "pages/page-0035.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 128322,
+      "text_source": "hocr",
+      "text": "۳ ا\nچوہب ہن+وو ے٦‏ ٣اطت‏ ص2ج 2\nذزِْالكَيٰكْسَالنّتِ\nرسرکائل تع رر چا\nدنواللهہِ الَحین الم\nضر ٭ ا صے'\nو تم\n۴۱ سیت\nا لے لم 1 ا لا لت\nوك\nمور 5فاو",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "رسرکائل تع رر چا",
+          "bbox": [
+            591,
+            663,
+            1809,
+            964
+          ]
+        },
+        {
+          "level": 1,
+          "text": "ا لے لم 1 ا لا لت",
+          "bbox": [
+            320,
+            1251,
+            2062,
+            1701
+          ]
+        },
+        {
+          "level": 1,
+          "text": "مور 5فاو",
+          "bbox": [
+            795,
+            1641,
+            2015,
+            2184
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "munajatul-faqeer-urdu-toc-003",
+          "level": 1,
+          "type": "chapter",
+          "title_urdu": "دوسری منزل : ہفتہ کے دن کی",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 36,
+      "printed_page": null,
+      "image": "pages/page-0036.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 106462,
+      "text_source": "hocr",
+      "text": "پیم\nحلہ\nرا اوت یہ کی\nکے\nػ١‎\nسس ن ےک یک رجنا ادر ۓ وہ سے جن امیا اوران\n۶922 ب۔ 01227 و\nکم وا ا ں٥‏\nآسسۓ ہے ہ٭ہ۔\n(ص ارلیےر اور دؤڑا ٦‏\nجک\nنا کت میا1 فیا تد",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "را اوت یہ کی",
+          "bbox": [
+            167,
+            1528,
+            252,
+            1887
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کم وا ا ں٥‏",
+          "bbox": [
+            964,
+            2304,
+            1822,
+            2474
+          ]
+        },
+        {
+          "level": 1,
+          "text": "نا کت میا1 فیا تد",
+          "bbox": [
+            144,
+            2285,
+            250,
+            2808
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 37,
+      "printed_page": null,
+      "image": "pages/page-0037.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 142140,
+      "text_source": "hocr",
+      "text": "چیا چک ری , نیک\nاور گل صصح سودع عو وہ کت کے اور\nنَا و لِحَيه ادَاء وَاء پا\nسے ھی یھی یع سبب حر اوہ عفاضا ہن دا\nحعز متا ےر اش سے\nزی جت بویا عنام",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "حعز متا ےر اش سے",
+          "bbox": [
+            346,
+            2315,
+            1983,
+            2758
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 38,
+      "printed_page": null,
+      "image": "pages/page-0038.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 100046,
+      "text_source": "hocr",
+      "text": "سیت سر\nپس شس جج\nسے 2 وص تج -\nری\nبعو ڑاگ سا ور الا رکییم) لم\n۱ ست ‏ ٹا ماب ۱\nرت ایک ےار\nئا : یں بیس دالری کے یہ دا یا اریہ ا زمالی لع فا\nہچ جج لن مدع کہ ظا بد ہے رہ ا حر ریت\nسافصعار\nسای صوارامی\nزمر کھیسوہ ہبہ",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "سے 2 وص تج -",
+          "bbox": [
+            386,
+            418,
+            2117,
+            860
+          ]
+        },
+        {
+          "level": 1,
+          "text": "بعو ڑاگ سا ور الا رکییم) لم",
+          "bbox": [
+            200,
+            1635,
+            1676,
+            1973
+          ]
+        },
+        {
+          "level": 1,
+          "text": "۱ ست ‏ ٹا ماب ۱",
+          "bbox": [
+            324,
+            1946,
+            2110,
+            2323
+          ]
+        },
+        {
+          "level": 1,
+          "text": "رت ایک ےار",
+          "bbox": [
+            1004,
+            2205,
+            2102,
+            2571
+          ]
+        },
+        {
+          "level": 1,
+          "text": "زمر کھیسوہ ہبہ",
+          "bbox": [
+            2177,
+            2102,
+            2250,
+            2975
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 39,
+      "printed_page": null,
+      "image": "pages/page-0039.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 128354,
+      "text_source": "hocr",
+      "text": "ےا ا بن و\nاتاد",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 40,
+      "printed_page": null,
+      "image": "pages/page-0040.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 99440,
+      "text_source": "hocr",
+      "text": "4\nرھ (۸۵۱۱ م)\nآس رن جسیم صاہب ×\nسی نے\n2 ڈو ہو ۲ کور 9ب0\nرنب لا داز فزد اذ انت خبرالوارئن\nجک رب ٹپ جچھوڑ جچ ھکر | ۲ کو ےش\nقزر\nنھز جترگ یجز\n7ت\nو\nرت ُ بے صَلوْكَ ً لی پر\n09\" ۹",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "رھ (۸۵۱۱ م)",
+          "bbox": [
+            334,
+            485,
+            1651,
+            1044
+          ]
+        },
+        {
+          "level": 1,
+          "text": "نھز جترگ یجز",
+          "bbox": [
+            2226,
+            1202,
+            2295,
+            1814
+          ]
+        },
+        {
+          "level": 1,
+          "text": "رت ُ بے صَلوْكَ ً لی پر",
+          "bbox": [
+            344,
+            2679,
+            2169,
+            3095
+          ]
+        },
+        {
+          "level": 1,
+          "text": "09\" ۹",
+          "bbox": [
+            2237,
+            2081,
+            2326,
+            3077
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 41,
+      "printed_page": null,
+      "image": "pages/page-0041.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 139798,
+      "text_source": "hocr",
+      "text": "اتا انرك امو امَنواصس لوا ئ ٹوا\nمہ\nسلسے اببان دالو لم ہے سسسڈا ‏ کے\nعد ہے 9“\nشا هك ا ین ہت مَکَدركَ\nلم ہمہرسے پر در وگار ا\nبت و لو الک ال حر ۵ َال\n: اہول حن اور تھوں 7 رای کی\nےر می\nپ پفرنوں ارت کس وں اور ام صر لقوں\n٥َالمالجٴن‏ وم سمخ إ رن من نی وی\nاور غما مکش ہیدوں ادریب لوگول حا نب سے ادر دردرل ؟رںل ہاے\nںٍ‌ ۱ پا کچ کم و\nتب لایع لی یں اشح لب مد\nرب اللھا ین پ را سج جاڈے واج ابا 7م 2\nور کے\nاب . پت ١‏",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "اتا انرك امو امَنواصس لوا ئ ٹوا",
+          "bbox": [
+            323,
+            442,
+            2134,
+            724
+          ]
+        },
+        {
+          "level": 1,
+          "text": "شا هك ا ین ہت مَکَدركَ",
+          "bbox": [
+            313,
+            854,
+            2101,
+            1230
+          ]
+        },
+        {
+          "level": 2,
+          "text": "بت و لو الک ال حر ۵ َال",
+          "bbox": [
+            660,
+            1277,
+            1962,
+            1510
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 42,
+      "printed_page": null,
+      "image": "pages/page-0042.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 129712,
+      "text_source": "hocr",
+      "text": "ےہ ار\nیں پر مس+ ساگ ہیر\n۱ الاو خائم اك بای میں کنا سید المرسان و\nبن طیرانیر ,2 سببت ےس و آۓے اور سب رم ون ہے\nےم می ےی مت\nج درسوںر\n۱ ہیں جکراء ہے اورخ وستحجنری دینے داسے ہیں اور نے\nأ اليرَاج لی رََِعَلِيْهِ المَكمُ\nآخرت مو یک بمانے داےے ہیں ایر رفتش ن تراغ ؟ یں اوران رسلا ام ہو سب 7\nقائن: ؛ حر\" تم بڑ ارز سے مردی بے کہ دہاسسس رح دود\nٹڑ سے تھے اد ائنمول نے رسول الی صلی انشعلیہ در مک مازضنازہ\nساپک درود سا ۳ ادرللے پر نعل فیا ا تھا۔(معارض اتا\n۱ نے\nاَلٰلهَجر اۓ اھر اغقری ذٹی ہناد ین تر\nا ہے 3نٌ!؛ ےہ سے قد سے پر کی ا کک ین",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "ےم می ےی مت",
+          "bbox": [
+            1258,
+            718,
+            2291,
+            1115
+          ]
+        },
+        {
+          "level": 2,
+          "text": "۱ نے",
+          "bbox": [
+            951,
+            2454,
+            2060,
+            2772
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ا ہے 3نٌ!؛ ےہ سے قد سے پر کی ا کک ین",
+          "bbox": [
+            401,
+            2857,
+            2230,
+            3174
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 43,
+      "printed_page": null,
+      "image": "pages/page-0043.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 137234,
+      "text_source": "hocr",
+      "text": "ڑا ماج ال\n1 کے ۱ ہت تا را ہت و کپ\nسے ۰ ے.س4۔ سے ایك ہے اس\nشا واخر دیعو نج529 مت\nیمر ں٦‏ ے*٭2۳8\nتی را\nس7\n7- و جو سے پسپجر\nہی نورَاوْعن\nسے (ہرم کے ) ندی کسی سپ زر اتا\n9 2 ے ٢‏\n'چے مہےوےرہک کر رضم +دھ کر واج بج جھصز!۔۷۷٣‏ 1ے ج7۸",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "1 کے ۱ ہت تا را ہت و کپ",
+          "bbox": [
+            134,
+            141,
+            2349,
+            458
+          ]
+        },
+        {
+          "level": 1,
+          "text": "شا واخر دیعو نج529 مت",
+          "bbox": [
+            539,
+            381,
+            2079,
+            722
+          ]
+        },
+        {
+          "level": 2,
+          "text": "تی را",
+          "bbox": [
+            376,
+            1524,
+            915,
+            1679
+          ]
+        },
+        {
+          "level": 1,
+          "text": "ہی نورَاوْعن",
+          "bbox": [
+            926,
+            1526,
+            1727,
+            1698
+          ]
+        },
+        {
+          "level": 1,
+          "text": "سے (ہرم کے ) ندی کسی سپ زر اتا",
+          "bbox": [
+            323,
+            2769,
+            1995,
+            3075
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 44,
+      "printed_page": null,
+      "image": "pages/page-0044.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 119000,
+      "text_source": "hocr",
+      "text": "سس ےج\nہے یں سک ود\n٥َاِجْکَلْل‏ تُورَا وف عَصٍی دُورَا وَفْ\nمد سے إ رک رزے _ اوہ ھا رواےہ\nلح د راو می تُورَاوَی شُحِریٔ\nیرم ےگرشت میں اور اور ےش\nار ٣ص‏ مو موم\nوا وی ری نورا دق اسافق دو\nواج وٗر اور مسر ی زربان شی اور\nوَاجّكَل فی یی تُوْرَا َعْظِۂْلىْىُوْرا\nاور رگا عان میں ن یٹس ررے او رج ےکو ور 7 خطا کر\nوَاجْتَلی نر ( ہار یئےسلم)\nالا بی رام مخمازکے یی مس دکی طف عبات ہے او رسک\nوشقت بس نامسن رن لے .سے مراد رابت ادرک وصمو بے ہے .\nج کا نصلق حطر سے سے من تی دنا تی سنا عم س وجب دظیرہ اور\nہت کر سے با کک امت بے اہ اعت\n۷٣١ ۱۸۸ ۸۸2\nئ۸ ۸۸۸7۷۱۸۸ ۸۸۸۱۶۷۹۱۸۸\n۲",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "وا وی ری نورا دق اسافق دو",
+          "bbox": [
+            351,
+            1095,
+            2094,
+            1393
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ہت کر سے با کک امت بے اہ اعت",
+          "bbox": [
+            310,
+            2757,
+            2069,
+            3066
+          ]
+        },
+        {
+          "level": 1,
+          "text": "ئ۸ ۸۸۸7۷۱۸۸ ۸۸۸۱۶۷۹۱۸۸",
+          "bbox": [
+            2168,
+            1132,
+            2269,
+            2290
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 45,
+      "printed_page": null,
+      "image": "pages/page-0045.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 141290,
+      "text_source": "hocr",
+      "text": "س حت ہے یور ۳ یں ے مہاہ کیا ا پا\nک ایر ےی یہ از انی نطا ری شکل میں روش ی الام در ےا\nراو یکا یکو دی سے اہل کو فی\nہک\n9 ہے یں و ہم\nايل لت\n7207\nوک\nامو ا\nاح اع نے کے تا\nلی و ِكوِنْا) یں ان",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "ايل لت",
+          "bbox": [
+            513,
+            831,
+            2029,
+            1308
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اح اع نے کے تا",
+          "bbox": [
+            356,
+            1681,
+            2077,
+            2159
+          ]
+        },
+        {
+          "level": 1,
+          "text": "لی و ِكوِنْا) یں ان",
+          "bbox": [
+            325,
+            2504,
+            2204,
+            3009
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 46,
+      "printed_page": null,
+      "image": "pages/page-0046.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 121622,
+      "text_source": "hocr",
+      "text": "استیممہىس+منڈ\nھ9 ہےی و کر\nجا آزز یِلَ ؤال لا 5\n۱ تھے وت اس\nٰ 3 ڈ۶ ٤‏ عق و\nٰ ہے رت یں کس کا اور ین شر\n۱ حن یبَاء زِكَ\nاب مکنئے می اور یھر ہے ان\nسس فہ\nا\nٰ 1 کت 007\nگ کے سی ام 5كا نت -_\nخرمنز ات 2 227",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "جا آزز یِلَ ؤال لا 5",
+          "bbox": [
+            319,
+            267,
+            2306,
+            745
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ٰ 3 ڈ۶ ٤‏ عق و",
+          "bbox": [
+            854,
+            1136,
+            2340,
+            1384
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ٰ ہے رت یں کس کا اور ین شر",
+          "bbox": [
+            422,
+            1255,
+            2314,
+            1560
+          ]
+        },
+        {
+          "level": 1,
+          "text": "گ کے سی ام 5كا نت -_",
+          "bbox": [
+            355,
+            2183,
+            2315,
+            2612
+          ]
+        },
+        {
+          "level": 1,
+          "text": "خرمنز ات 2 227",
+          "bbox": [
+            363,
+            2538,
+            2145,
+            2963
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 47,
+      "printed_page": null,
+      "image": "pages/page-0047.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 133878,
+      "text_source": "hocr",
+      "text": "ادرم نی آخرت دسمت ماد ہے می میں ججھے لو کرجا ا ہے\nمم\n8 اوت\nْنَم ماع ریا در اق",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "ْنَم ماع ریا در اق",
+          "bbox": [
+            401,
+            2206,
+            2072,
+            2593
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 48,
+      "printed_page": null,
+      "image": "pages/page-0048.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 101770,
+      "text_source": "hocr",
+      "text": "رت اغْفْرۂً انِحَذْرَكَ اي الگز\nآے سے رب ؛ مم شس ے او ربج پر سح دزیا ترستتے سے تھ\nھ سے 5+۔حھ\nالا مہ\nان ا لیب\nسے سض وا تا و ےی وتااہ کہ\n: لف اش بل سے سے\n77\n] وََعُوْ هن تَحَارس سذ 2\n1\n٣ ٣ٍ\nیجس چش ا70 تاج‎",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "رت اغْفْرۂً انِحَذْرَكَ اي الگز",
+          "bbox": [
+            373,
+            997,
+            2088,
+            1292
+          ]
+        },
+        {
+          "level": 2,
+          "text": "الا مہ",
+          "bbox": [
+            989,
+            1470,
+            1625,
+            1686
+          ]
+        },
+        {
+          "level": 1,
+          "text": ": لف اش بل سے سے",
+          "bbox": [
+            306,
+            2203,
+            2185,
+            2566
+          ]
+        },
+        {
+          "level": 1,
+          "text": "] وََعُوْ هن تَحَارس سذ 2",
+          "bbox": [
+            294,
+            2484,
+            2119,
+            2953
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 49,
+      "printed_page": null,
+      "image": "pages/page-0049.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 130186,
+      "text_source": "hocr",
+      "text": "ےی سلٌ ےی\n5ڈ ووتكَةِ ا\nاے ار ! تو گ”ۓراوراستپرمں یت ہس ےو\nواغُقِرَل قلاخ هد\nران لسّمب)\n06---2\nلئے فی کوَايِيَةا اَل",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "5ڈ ووتكَةِ ا",
+          "bbox": [
+            1095,
+            304,
+            1948,
+            714
+          ]
+        },
+        {
+          "level": 2,
+          "text": "واغُقِرَل قلاخ هد",
+          "bbox": [
+            707,
+            1793,
+            2035,
+            2099
+          ]
+        },
+        {
+          "level": 2,
+          "text": "لئے فی کوَايِيَةا اَل",
+          "bbox": [
+            484,
+            2471,
+            2164,
+            2817
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 50,
+      "printed_page": null,
+      "image": "pages/page-0050.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 112654,
+      "text_source": "hocr",
+      "text": ". سے\nےی ست دا ٤‏ تے و ابا ہہ\nدپ ے2 زعا ٤تت‏ مہ یی\n1 یارے )\nتسد کر ٤ھ‏ ص مم\nکش سپ الک ر0\nلح َال یک ہی",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "دپ ے2 زعا ٤تت‏ مہ یی",
+          "bbox": [
+            296,
+            223,
+            1533,
+            459
+          ]
+        },
+        {
+          "level": 1,
+          "text": "کش سپ الک ر0",
+          "bbox": [
+            1267,
+            472,
+            2111,
+            647
+          ]
+        },
+        {
+          "level": 1,
+          "text": "لح َال یک ہی",
+          "bbox": [
+            413,
+            459,
+            2077,
+            770
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 51,
+      "printed_page": null,
+      "image": "pages/page-0051.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 137812,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 52,
+      "printed_page": null,
+      "image": "pages/page-0052.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 110000,
+      "text_source": "hocr",
+      "text": "تج\n)نیس زر بیازہے",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 53,
+      "printed_page": null,
+      "image": "pages/page-0053.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 130514,
+      "text_source": "hocr",
+      "text": "ره",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 54,
+      "printed_page": null,
+      "image": "pages/page-0054.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 121144,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 55,
+      "printed_page": null,
+      "image": "pages/page-0055.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 128026,
+      "text_source": "hocr",
+      "text": "ے وہ ا/طرب وو رن ( ول و یں\nسے سے\nسا نر ىك رت الْعزَةِعَمَا\nاریت ان را تقر ددرت وت\n\"ً0 سے و و ا سووھ یَّ\nملادم علی الم رس وَالْحَمُدِلَهِ سک بھی ےھت سم\n۱ سب کک سرد اع سپ قرف و اه ےے_ و سے\nامن انڈرآن رالسفنّت)\nج کہ وڈ ود ہے یئ دہ رد ید ر۳ پت",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "ے وہ ا/طرب وو رن ( ول و یں",
+          "bbox": [
+            499,
+            1774,
+            2099,
+            2109
+          ]
+        },
+        {
+          "level": 2,
+          "text": "سا نر ىك رت الْعزَةِعَمَا",
+          "bbox": [
+            802,
+            1865,
+            2093,
+            2167
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اریت ان را تقر ددرت وت",
+          "bbox": [
+            360,
+            1992,
+            1929,
+            2343
+          ]
+        },
+        {
+          "level": 1,
+          "text": "ملادم علی الم رس وَالْحَمُدِلَهِ سک بھی ےھت سم",
+          "bbox": [
+            249,
+            2293,
+            2096,
+            2681
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 56,
+      "printed_page": null,
+      "image": "pages/page-0056.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 122760,
+      "text_source": "hocr",
+      "text": "ےن تار اار\n: 7 ١ں‏ 7 رو ہا )سے سس\nال اف ث ناکد\nنیصری مل مک (الوار ےو نک\nپشب ال الِحْمٰن ال مھ حمجھر",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "ال اف ث ناکد",
+          "bbox": [
+            559,
+            258,
+            1947,
+            685
+          ]
+        },
+        {
+          "level": 1,
+          "text": "نیصری مل مک (الوار ےو نک",
+          "bbox": [
+            561,
+            632,
+            1872,
+            944
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "munajatul-faqeer-urdu-toc-004",
+          "level": 1,
+          "type": "chapter",
+          "title_urdu": "تیسری منزل : اتوار کے دن کی",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 57,
+      "printed_page": null,
+      "image": "pages/page-0057.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 138836,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 58,
+      "printed_page": null,
+      "image": "pages/page-0058.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 130624,
+      "text_source": "hocr",
+      "text": "سے فو كا٦‏ 242 ٭جور۹ی دا :۲ تچ آج فا 6 ہہ\nسان زنر امک\n3\n:\nلیف انی می\nسی درعوں اور ف) م ہسموں اور تام مرلھوں\nکدفی\"خ\nکی بی رپوا ور در\nمرد بح کن مجعد الٹر ہے چت سے یں سے ما 7\nره امام المَتقن 227 دس\n: 4 1 ا\nبر لاکن ہر0 پائد مہ رو ای پک ہے رو",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "کدفی\"خ",
+          "bbox": [
+            315,
+            1313,
+            2123,
+            1832
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 59,
+      "printed_page": null,
+      "image": "pages/page-0059.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 130166,
+      "text_source": "hocr",
+      "text": "ےس کر ۳۱ے\nرَیا اما اغبْر\nو ہے\nالْرًاحجمِهٰن\nسب رگ مکرئے و الول سے برا ھکر رصم :زغزاے والا سے : ۱\n(الزہزن ۰۹)",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "رَیا اما اغبْر",
+          "bbox": [
+            1451,
+            1421,
+            2164,
+            1590
+          ]
+        },
+        {
+          "level": 2,
+          "text": "الْرًاحجمِهٰن",
+          "bbox": [
+            1004,
+            1814,
+            1581,
+            1994
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 60,
+      "printed_page": null,
+      "image": "pages/page-0060.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 122274,
+      "text_source": "hocr",
+      "text": "جم دو کہ\nسے",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 61,
+      "printed_page": null,
+      "image": "pages/page-0061.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 141976,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 62,
+      "printed_page": null,
+      "image": "pages/page-0062.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 122142,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 63,
+      "printed_page": null,
+      "image": "pages/page-0063.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 131604,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 64,
+      "printed_page": null,
+      "image": "pages/page-0064.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 132896,
+      "text_source": "hocr",
+      "text": "حعخفقم\n۳ کے\nا\nنیع اذ يك من عل اب الَارفنة\nسے\nتد ہہت ”سے ہے\nٌ التَرِوَلْتَْدا القُة اپ افش\nم\n۱ جک بآم اب سے > ادا\nا لمت لَققرِ ذو وی کے\nکے سے اود شفے ری کی ہما ان وا ہس\n: اف می لمت نو 5اعود را",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "تد ہہت ”سے ہے",
+          "bbox": [
+            274,
+            816,
+            1925,
+            1100
+          ]
+        },
+        {
+          "level": 2,
+          "text": ": اف می لمت نو 5اعود را",
+          "bbox": [
+            272,
+            1795,
+            2236,
+            2141
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 65,
+      "printed_page": null,
+      "image": "pages/page-0065.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 123560,
+      "text_source": "hocr",
+      "text": "امم علیْن ین بر اك وَ مك\nےہ\nنے قِكَ",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "نے قِكَ",
+          "bbox": [
+            834,
+            1520,
+            1684,
+            1927
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 66,
+      "printed_page": null,
+      "image": "pages/page-0066.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 113184,
+      "text_source": "hocr",
+      "text": "حا سط!؛>\nلاجر يَصتَكُ ارجا اد\n۶َ\nتے )اه کیا ہ وت و ہو ایارعا وق سے 6\n4\nےھ",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "تے )اه کیا ہ وت و ہو ایارعا وق سے 6",
+          "bbox": [
+            93,
+            1722,
+            464,
+            2844
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 67,
+      "printed_page": null,
+      "image": "pages/page-0067.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 138570,
+      "text_source": "hocr",
+      "text": "٤ ۹‏ کٹ\nا لعل بر\nبل ہی\nمَإِحَة ( رگا\nیس نت ثت کا ۔\nاه اٍ : ان كَيِنْت حمَاتن کس\n2 8ے ٭ 7 کدے پ۳٣‏ .۹۱\nلال الفلِ لور عْرَصسَال ولا\"\nمض لی انرك لے",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "مَإِحَة ( رگا",
+          "bbox": [
+            389,
+            202,
+            1147,
+            653
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اه اٍ : ان كَيِنْت حمَاتن کس",
+          "bbox": [
+            297,
+            744,
+            2124,
+            1205
+          ]
+        },
+        {
+          "level": 2,
+          "text": "لال الفلِ لور عْرَصسَال ولا\"",
+          "bbox": [
+            336,
+            1170,
+            2127,
+            1601
+          ]
+        },
+        {
+          "level": 1,
+          "text": "مض لی انرك لے",
+          "bbox": [
+            324,
+            1550,
+            2117,
+            2020
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 68,
+      "printed_page": null,
+      "image": "pages/page-0068.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 116332,
+      "text_source": "hocr",
+      "text": "سے سو 2ہ 8\n: 4 : ن2 وس -.2 یر ۱\nٰ سم سم",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "سے سو 2ہ 8",
+          "bbox": [
+            203,
+            94,
+            2262,
+            525
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 69,
+      "printed_page": null,
+      "image": "pages/page-0069.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 147648,
+      "text_source": "hocr",
+      "text": "اوخ\nاسم سد\nالم",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "اوخ",
+          "bbox": [
+            1247,
+            1870,
+            2173,
+            2413
+          ]
+        },
+        {
+          "level": 1,
+          "text": "الم",
+          "bbox": [
+            387,
+            2540,
+            1255,
+            2768
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 70,
+      "printed_page": null,
+      "image": "pages/page-0070.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 116228,
+      "text_source": "hocr",
+      "text": "سکم\nپا ہس\n۔\nہے ہے صے صسں حسم ےر ہے ے۔\nدَاَسالِك ام الع فی2 و الک گے\nوت وا ردا سی اری\nهی الا وََسالْكَ الْغخیغَن الكٌایں\nاو ہج سے ما نکیا بھدں موگؤں سے ہے ہما کم دھانا\n۱ (کنرا ہےں",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "پا ہس",
+          "bbox": [
+            295,
+            457,
+            2072,
+            1055
+          ]
+        },
+        {
+          "level": 1,
+          "text": "دَاَسالِك ام الع فی2 و الک گے",
+          "bbox": [
+            329,
+            1639,
+            2173,
+            1943
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 71,
+      "printed_page": null,
+      "image": "pages/page-0071.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 124920,
+      "text_source": "hocr",
+      "text": "7ے ۱ ناخرای\nہم کے ی-\n0 )ھوا و َيتاق\n۱\nلت ۰\nوتبرصضی رن اطیب)\nئل : ٹر ے خیالا تکر اچ خیالاتس پپرکنے کے یے نین ڑا ہے ۔",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "7ے ۱ ناخرای",
+          "bbox": [
+            337,
+            1058,
+            1056,
+            1449
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ہم کے ی-",
+          "bbox": [
+            669,
+            1783,
+            1341,
+            2146
+          ]
+        },
+        {
+          "level": 1,
+          "text": "0 )ھوا و َيتاق",
+          "bbox": [
+            378,
+            1859,
+            2114,
+            2273
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 72,
+      "printed_page": null,
+      "image": "pages/page-0072.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 115804,
+      "text_source": "hocr",
+      "text": "ات ے\n0ھ لے\nھن\n۱ أللْهُمٌ بَا رك لَْوْتِوَوْْمَابََن وت\nاڈ : ححزت وائشہ نی اش تال ع ہا سے ایک طوبل عدرینیں\nا ردایست کہ اں ھا مک روڑا زم پہے کے\n١ع‏ الزوام)",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "ات ے",
+          "bbox": [
+            861,
+            1408,
+            1291,
+            1592
+          ]
+        },
+        {
+          "level": 1,
+          "text": "۱ أللْهُمٌ بَا رك لَْوْتِوَوْْمَابََن وت",
+          "bbox": [
+            347,
+            2136,
+            2187,
+            2383
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ا ردایست کہ اں ھا مک روڑا زم پہے کے",
+          "bbox": [
+            350,
+            2685,
+            2190,
+            2921
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 73,
+      "printed_page": null,
+      "image": "pages/page-0073.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 120910,
+      "text_source": "hocr",
+      "text": "0ئ 2 +ھ یی 2اط( ے٥‏\nی اعوذ یک شژن وی النائیائٹ",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 74,
+      "printed_page": null,
+      "image": "pages/page-0074.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 115552,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 75,
+      "printed_page": null,
+      "image": "pages/page-0075.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 128746,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 76,
+      "printed_page": null,
+      "image": "pages/page-0076.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 108928,
+      "text_source": "hocr",
+      "text": "۲ م 8 ۰\nاتْحَمِ الراحمیں\nٰ\nفائک: یہ درو ر ری رت من لصری ریم اش سے مرڑی بے دہ\nا طرع درورپ سے گے۔ ‏ ( القولالرع)",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "فائک: یہ درو ر ری رت من لصری ریم اش سے مرڑی بے دہ",
+          "bbox": [
+            340,
+            2462,
+            2127,
+            2659
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 77,
+      "printed_page": null,
+      "image": "pages/page-0077.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 93448,
+      "text_source": "hocr",
+      "text": "سے س :0\nرقرآ نجیرسو‌رة الشَفَت)",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "رقرآ نجیرسو‌رة الشَفَت)",
+          "bbox": [
+            444,
+            1848,
+            1057,
+            1959
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 78,
+      "printed_page": null,
+      "image": "pages/page-0078.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 120288,
+      "text_source": "hocr",
+      "text": "٠‏ وتضنزل وثڈ ےیل\nنشورالو امن الرَحِجر\nسًٍّ معخقم\n۱\n۷ 0 و ے ےهٌ و کا ںا\nایی اَسمکلت بات لک الَْحَمْد ل اِلة\n0 لسائر سج سے ال نا ت کےےکوسسیلہ سے سوا لک اہو ںک تما تٹرلقیںعرف\n: وہےج بحم ہے رہد ید ہے رر ۳د ر3 ۔",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "٠‏ وتضنزل وثڈ ےیل",
+          "bbox": [
+            658,
+            734,
+            2307,
+            1171
+          ]
+        },
+        {
+          "level": 2,
+          "text": "نشورالو امن الرَحِجر",
+          "bbox": [
+            782,
+            932,
+            1823,
+            1096
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ایی اَسمکلت بات لک الَْحَمْد ل اِلة",
+          "bbox": [
+            369,
+            2622,
+            2142,
+            2812
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "munajatul-faqeer-urdu-toc-005",
+          "level": 1,
+          "type": "chapter",
+          "title_urdu": "چوتھی منزل : پیر کے دن کی",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 79,
+      "printed_page": null,
+      "image": "pages/page-0079.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 121090,
+      "text_source": "hocr",
+      "text": "الپ رص عی سیدار",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 80,
+      "printed_page": null,
+      "image": "pages/page-0080.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 115560,
+      "text_source": "hocr",
+      "text": "عم\nا رام سید\nو 7 ا\nبی اس عطر جیما رش ہش سی\n( ران )\nےر ور\nسس وا کسرو۔ رھ وصبہبےر۔ اوھ -۔۰؛۷۷ھ٭ 0\nرہ لے ال ات مارک ای اک موٴالقظلمان\nلا لے او اکوگی اک نہیں وت سے تیر ذات باک ہے مج ےت سے",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "ا رام سید",
+          "bbox": [
+            611,
+            284,
+            1799,
+            505
+          ]
+        },
+        {
+          "level": 1,
+          "text": "و 7 ا",
+          "bbox": [
+            360,
+            391,
+            2189,
+            946
+          ]
+        },
+        {
+          "level": 1,
+          "text": "بی اس عطر جیما رش ہش سی",
+          "bbox": [
+            367,
+            685,
+            2039,
+            998
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 81,
+      "printed_page": null,
+      "image": "pages/page-0081.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 121956,
+      "text_source": "hocr",
+      "text": "فا۷ن: حفت و تل ما لی الصا د ا ملا کی دُواتے۔\nنت وٹ تھا مل ال یلم فیا تی ںکہ لی کا ودنا ما پا :\nڈھامرک تال ہے فو تبول ون ہے اور مالعا ےقاڑے .\nینس بن شی زع یا ولیہ الصلاج دامسلام )کی دع رہے.\nیک عدیث کی ہپ ےک جو بیما رگا میں مرتیہ ان لکوڑھھے و رکا\nمت ما ا ڑے . دنزبرت فضا وخ وا لئے ہیں ہمشحطات وصا تب یں\nزا ا ) الدارافوں\nیب ار\nیت",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "نت وٹ تھا مل ال یلم فیا تی ںکہ لی کا ودنا ما پا :",
+          "bbox": [
+            187,
+            654,
+            2107,
+            880
+          ]
+        },
+        {
+          "level": 2,
+          "text": "زا ا ) الدارافوں",
+          "bbox": [
+            746,
+            1367,
+            2097,
+            1572
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 82,
+      "printed_page": null,
+      "image": "pages/page-0082.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 113956,
+      "text_source": "hocr",
+      "text": ". ہے سے نا در کرد\n۲ - 0۱\" ے* جح ےو\n٣\n7-7۰\nا دج\n. عمج\n\"۳۲1\n٦\n7 اس‎\nوب 7ئ\nنو",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": ". ہے سے نا در کرد",
+          "bbox": [
+            2193,
+            378,
+            2296,
+            1138
+          ]
+        },
+        {
+          "level": 1,
+          "text": "۲ - 0۱\" ے* جح ےو",
+          "bbox": [
+            2244,
+            473,
+            2306,
+            1154
+          ]
+        },
+        {
+          "level": 1,
+          "text": "وب 7ئ",
+          "bbox": [
+            2148,
+            2062,
+            2238,
+            2372
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 83,
+      "printed_page": null,
+      "image": "pages/page-0083.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 116144,
+      "text_source": "hocr",
+      "text": "کا وت مت وی پل مک کے زعا ہرہچ مت)ه لیا ا ٤‏ نے و لپیا\n۱ 4 ۱ 4 ۱\nسے 2ھ\nو سو لك الو\n20د\nہبيھہ 07 کہ ۶و۶ ٴ2 او اد 7\n(تریڈیگ دنا داین ماہسۂژ ی9 )\nا :یا اہم ےکی ایس دس اعد نے\nمات ربا ہے۔\nاے بجی\nر۴۷",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "کا وت مت وی پل مک کے زعا ہرہچ مت)ه لیا ا ٤‏ نے و لپیا",
+          "bbox": [
+            144,
+            252,
+            1867,
+            438
+          ]
+        },
+        {
+          "level": 2,
+          "text": "و سو لك الو",
+          "bbox": [
+            1339,
+            518,
+            2047,
+            694
+          ]
+        },
+        {
+          "level": 1,
+          "text": "20د",
+          "bbox": [
+            2174,
+            1453,
+            2220,
+            1671
+          ]
+        },
+        {
+          "level": 1,
+          "text": "ہبيھہ 07 کہ ۶و۶ ٴ2 او اد 7",
+          "bbox": [
+            418,
+            1533,
+            2084,
+            1756
+          ]
+        },
+        {
+          "level": 1,
+          "text": "ا :یا اہم ےکی ایس دس اعد نے",
+          "bbox": [
+            396,
+            2097,
+            2064,
+            2304
+          ]
+        },
+        {
+          "level": 1,
+          "text": "ر۴۷",
+          "bbox": [
+            2177,
+            1822,
+            2219,
+            2085
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 84,
+      "printed_page": null,
+      "image": "pages/page-0084.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 114028,
+      "text_source": "hocr",
+      "text": "بے\nٰ سو‫ٹ\n2-22 یا\nفا : حصضرت جار ری ال عنہ سے روابت ہ ےک رای کعفض\nتو صلی الما لعل ال مکی دم ت یک عاض جوا اوت\nِ یکنا موق یہکما۔ وَاذنباہ اذ لو بات وَاذوْبَا زم کے ےکنا\nےن ےنا ےم ناما\" تصنو رص لی الع الہ و ےن\nسے فیا اک ہو ںکہر اله مك 1ئ اضصولنے یہ اج پ\nصتی علیہ ول کے فا ہد ول نے پ ولآ ب٣ا‏\nخددل یکر نے ڈرا یچ ہو۔ فو نے بی رد ایل ا علی وہ\nین نے ف مایا سی کر سی مصمدد ع)\nاَلْلهُم عنخحرامرك\n: ص ےت\nٰ\n۱ کش مھ سے ط\n27ت",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "ٰ سو‫ٹ",
+          "bbox": [
+            562,
+            215,
+            2171,
+            598
+          ]
+        },
+        {
+          "level": 1,
+          "text": "2-22 یا",
+          "bbox": [
+            375,
+            308,
+            2018,
+            769
+          ]
+        },
+        {
+          "level": 1,
+          "text": "ِ یکنا موق یہکما۔ وَاذنباہ اذ لو بات وَاذوْبَا زم کے ےکنا",
+          "bbox": [
+            360,
+            1066,
+            2151,
+            1453
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ےن ےنا ےم ناما\" تصنو رص لی الع الہ و ےن",
+          "bbox": [
+            387,
+            1192,
+            2016,
+            1420
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ین نے ف مایا سی کر سی مصمدد ع)",
+          "bbox": [
+            355,
+            1774,
+            2020,
+            2052
+          ]
+        },
+        {
+          "level": 1,
+          "text": ": ص ےت",
+          "bbox": [
+            991,
+            1987,
+            2118,
+            2346
+          ]
+        },
+        {
+          "level": 1,
+          "text": "27ت",
+          "bbox": [
+            344,
+            2321,
+            1994,
+            2803
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 85,
+      "printed_page": null,
+      "image": "pages/page-0085.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 131226,
+      "text_source": "hocr",
+      "text": "ٰا مال : اد ایی قرض کے یحور از مکی اع یسل\nنےحمزت می رینی لٹ رتھالی عدک ررض بائی. ادر اگ ہگاھد یہاڑکے\nبرابرگھی قرع ہہوگا. تو ادا ہ جا گار رڈدگا])\nے ' کسی کے\nشی کے\nرضشوں کہم ہج )ہم ےا اھ\nالم دارج الْهجھ گانثفت ااشم\nنا اف ۱ ڑے رو رکرنے واۓ رک اع کرد دا کے\nہ-\nسہسہ بان اور رم کھاٹنۓ و الے لم تو بی مھ بر چم فیا ےن ےا\n5\n0ار ید ےر ا 9م صدے نو 27 می بے *\nً حرج ہیا ات تنحم یناقی\nنت\nا ریو ےک ھ۷ مہو وَالٌ\n٠‏ کر م سو",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "الم دارج الْهجھ گانثفت ااشم",
+          "bbox": [
+            283,
+            1196,
+            2074,
+            1399
+          ]
+        },
+        {
+          "level": 1,
+          "text": "ً حرج ہیا ات تنحم یناقی",
+          "bbox": [
+            281,
+            1953,
+            2208,
+            2384
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ا ریو ےک ھ۷ مہو وَالٌ",
+          "bbox": [
+            282,
+            2358,
+            1291,
+            2541
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 86,
+      "printed_page": null,
+      "image": "pages/page-0086.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 119668,
+      "text_source": "hocr",
+      "text": "تیۃا غرم یں پ\nمت تب سس ستتشت\nادن : یگناہوں او ڑھفو لکامول اور ال سے بک ایے جج\nمئے\nإ اه نے مل تال |\nمہ صحم (حرمذڈگا ۱\nدد3ائ دی لد",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "إ اه نے مل تال |",
+          "bbox": [
+            216,
+            2156,
+            2100,
+            2632
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 87,
+      "printed_page": null,
+      "image": "pages/page-0087.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 113560,
+      "text_source": "hocr",
+      "text": "الا مو راک ون شس یرون",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 88,
+      "printed_page": null,
+      "image": "pages/page-0088.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 123454,
+      "text_source": "hocr",
+      "text": "یں تج سو\n: : گج\nومن سرمہئجی ( (مزگ ازراوۃ شال ور\nمحفوظا ر نے کے ہے ال تھا کی نا مال عبات وب کنیا ت ےگا تھ\nہزرہ کی سن ہے ور ز لا مہ کر ملاک مہ حجاس ےگا۔ (معارف ا سث)\n۱ 2\nتیر\nکے کو ا حر لو\nڈی و اعود",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 89,
+      "printed_page": null,
+      "image": "pages/page-0089.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 131562,
+      "text_source": "hocr",
+      "text": "بر\nات تا ا ات تا اا7 پ\nالْحَرَن و الهَرَمِۂَاَعُوْد نز\nگل اک د یرہ یں مل ان سے اور حت بڑھابے سے : سےالٹرس را یناہ 1\n4 - کب و9 و ہے ےٌَڑ'7 ,9 4 كُ/۔ ب\nٌ ۶ ۰\n3 واعود ك2 نان\nہرں اس بات ےکر نے ہق تگ٣طان‏ 7ھ ور خلا او رہ کے اور ری\n7< ے سر ےر / 2ھ\nد5\nامت فی سك مد 7او اعوہذ سن\nبناہ لیا بہوں ال بات سی کیج ماد یں یھ سور مال اور جری اہ با روں\nعحوصوںم ص ۹ہ ٤‏\nان امت لں یع\nاگ ات سے کک ہرسٹلے عجا ول سے ڈےنے سے مردل\n(الود او و و نال وو 0(\nا اہی درو سر گر مرعان آک2\nےگ یا ایل ڈودب کے پ یمیا کراکس زرل لزان“\nا ھا ا انم\nمرنے دل لہ تل ایا مد بدرایمان او رتورر واستغذارکام دخ\nیں طا. دو ریا ول اکا یں ایک ظوایت سے مرکے دلو کات آ\nھف\nو کناٹ سا کے الذا انی بش ریکزو ری کے فاظ سے ہمت ان 0\nیه جیرچیہرمینچیحہینچیجخبرڈیھر و\nکہ ملا\n24\n7\n۶\n7\n6\n1 7ی\nلیریس ری\n: ہے ون",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "ات تا ا ات تا اا7 پ",
+          "bbox": [
+            170,
+            252,
+            1864,
+            486
+          ]
+        },
+        {
+          "level": 1,
+          "text": "الْحَرَن و الهَرَمِۂَاَعُوْد نز",
+          "bbox": [
+            285,
+            381,
+            2034,
+            655
+          ]
+        },
+        {
+          "level": 1,
+          "text": "ا اہی درو سر گر مرعان آک2",
+          "bbox": [
+            360,
+            1949,
+            2139,
+            2280
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ےگ یا ایل ڈودب کے پ یمیا کراکس زرل لزان“",
+          "bbox": [
+            323,
+            2166,
+            2044,
+            2372
+          ]
+        },
+        {
+          "level": 1,
+          "text": "1 7ی",
+          "bbox": [
+            2113,
+            726,
+            2197,
+            1583
+          ]
+        },
+        {
+          "level": 1,
+          "text": "لیریس ری",
+          "bbox": [
+            2115,
+            696,
+            2199,
+            1661
+          ]
+        },
+        {
+          "level": 1,
+          "text": ": ہے ون",
+          "bbox": [
+            1956,
+            1850,
+            2191,
+            2935
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 90,
+      "printed_page": null,
+      "image": "pages/page-0090.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 105298,
+      "text_source": "hocr",
+      "text": "1 :\nو\nجم بپ ۴\n(الإرازر و ان(\nَّٰ٭ِ_\nرتا بر3 لئ ےئ دم ری",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "جم بپ ۴",
+          "bbox": [
+            2305,
+            2896,
+            2347,
+            3061
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 91,
+      "printed_page": null,
+      "image": "pages/page-0091.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 119032,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 92,
+      "printed_page": null,
+      "image": "pages/page-0092.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 111796,
+      "text_source": "hocr",
+      "text": "سے مھ لا ہے اور اس سے مھ یج س کا بے خر ہسے۔\nامن : متمان درد لیف کے ہیے پیل اورتھوذخ یکر صلی ان\nعلے ,3 کا خا ہس حطبیہہ او رحب ہے۔",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "امن : متمان درد لیف کے ہیے پیل اورتھوذخ یکر صلی ان",
+          "bbox": [
+            362,
+            2494,
+            2171,
+            2679
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 93,
+      "printed_page": null,
+      "image": "pages/page-0093.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 124632,
+      "text_source": "hocr",
+      "text": "اے الا میں مھ سے عد لین ہوں توب سے ہرگ سس بک\nک ۱ع کر گر کک کپ کک گی\nلاف کرےگا الس میں شہ بی گہلی ںکہ میں پیش رہوں وج سکس می نکر\nیں کو جو کے و وک ہے ا\nاذوٰته اه شَُمه اوُحَلندڑہ اذلَتكے\nان لے امھ ااں را ہل اگہاہو ا سک وکرڑے للا ےکاعکم دیا ہیا\nی1۶ ےی ہے کی می کی مہ ہے می\nاجعَلا لص لاپ وس کاپ وش بے\nری کی بنا راع کی ہ وت اس کے جع میں تھ ا سکوسیشت اور یاہی اوراس یت\n4.9 کے ہے ۳ و ا 1ڈ و\nتشے ية پا لت رخ\nکا ذرلچہ ہناد ےکہ ا کی دعہ سے تدا کو ایا قرب بنانے\nفام ؛ ان توق العبادکی ادی اور ارت ذم سے بے سہتشر بن\nھا نی سے نت نکی ادائیگی سے افنسائن عاج نہ جائے .",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "تشے ية پا لت رخ",
+          "bbox": [
+            496,
+            2219,
+            1809,
+            2394
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 94,
+      "printed_page": null,
+      "image": "pages/page-0094.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 136124,
+      "text_source": "hocr",
+      "text": "شظظم٥,‏ ہ\nاعت\nٹس",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "اعت",
+          "bbox": [
+            1006,
+            474,
+            1337,
+            617
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 95,
+      "printed_page": null,
+      "image": "pages/page-0095.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 120572,
+      "text_source": "hocr",
+      "text": "ف\nج٤‏\n0\nپسود\nہ3\nرو\nلے الٹر ! تومرے د لکول ویک نک عطرئنے درا کرد سے اوریچا سے\nصن قس ا ارک رلوب\nود ان مر سا\nبلک َو امن الن مآ ای مَحْمَدِك\n٦ 2‏\nزاین صیان ما٢‏ پا\n0ائھجبرصیجبرصیج بر یح 6ر\n0\nہچ ۷\n7 ۱ یرہ 52\n1.\n. 7\nے\nغربع شاک ۔ کے یک",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "ود ان مر سا",
+          "bbox": [
+            337,
+            2169,
+            1981,
+            2613
+          ]
+        },
+        {
+          "level": 1,
+          "text": "ہچ ۷",
+          "bbox": [
+            2098,
+            1469,
+            2293,
+            2379
+          ]
+        },
+        {
+          "level": 1,
+          "text": "7 ۱ یرہ 52",
+          "bbox": [
+            2120,
+            1443,
+            2333,
+            2530
+          ]
+        },
+        {
+          "level": 1,
+          "text": "غربع شاک ۔ کے یک",
+          "bbox": [
+            2257,
+            2666,
+            2307,
+            3110
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 96,
+      "printed_page": null,
+      "image": "pages/page-0096.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 107980,
+      "text_source": "hocr",
+      "text": "خنی صفت میمت ےق سک ہر ور\nجع سے آرلسحتذریاے ٠اذ‏ وف پا غرانات سر ادے موا نالیثظ مم\nکہ",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "خنی صفت میمت ےق سک ہر ور",
+          "bbox": [
+            367,
+            1582,
+            2112,
+            1907
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 97,
+      "printed_page": null,
+      "image": "pages/page-0097.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 128342,
+      "text_source": "hocr",
+      "text": "اَم\n: (ممہ جار جم اوسط دی\nفَام, یم دشر اور درد کے لے بہنزی د ھا ہے خو دخ یک یل\n>< َ ےپ“\nہے\n(سٹكل۔]ا) محمل\nو۔۔۔>\nال سیں/ محمد و مت لت\nمیں\n۱9ے .ح٠‏ ھ 7ک ۹ ۔\nال هار ما لصُون یہ دجو هن عن ار\nتی یی وم سے با نے فو جن وین نوائتق ےک رکا",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "اَم",
+          "bbox": [
+            724,
+            446,
+            1122,
+            639
+          ]
+        },
+        {
+          "level": 2,
+          "text": "فَام, یم دشر اور درد کے لے بہنزی د ھا ہے خو دخ یک یل",
+          "bbox": [
+            321,
+            954,
+            2097,
+            1149
+          ]
+        },
+        {
+          "level": 2,
+          "text": "(سٹكل۔]ا) محمل",
+          "bbox": [
+            582,
+            1540,
+            1400,
+            1701
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ال سیں/ محمد و مت لت",
+          "bbox": [
+            667,
+            1875,
+            2134,
+            2071
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ال هار ما لصُون یہ دجو هن عن ار",
+          "bbox": [
+            330,
+            2670,
+            2113,
+            2868
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 98,
+      "printed_page": null,
+      "image": "pages/page-0098.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 111614,
+      "text_source": "hocr",
+      "text": "فا ۱ ارعراتّطلان رۓ ۸م رخ چحفوران زس سل نت\nخلیہ وآلہ ول مک ذبارت ول ؛ اقوںنے ی۶ب تی شکا فک\nحایس صلی اٹ رخلمی وآ موم نے نکوبہ درد د شیب پڑت اکوفپایا۔\n(الغتول الپ رخ )\n8چت\nکے\n. فرآن بی رسورة الصقت)",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 99,
+      "printed_page": null,
+      "image": "pages/page-0099.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 100406,
+      "text_source": "hocr",
+      "text": "اد ۶ ب مل\n7ا\nیں یی وی\n8 ۱ سے",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "8 ۱ سے",
+          "bbox": [
+            801,
+            1894,
+            1749,
+            2325
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "munajatul-faqeer-urdu-toc-006",
+          "level": 1,
+          "type": "chapter",
+          "title_urdu": "پانچویں منزل : منگل کے دن کی",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 100,
+      "printed_page": null,
+      "image": "pages/page-0100.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 115216,
+      "text_source": "hocr",
+      "text": "ما سے\nِ سُاہ\nلغ ٠‏ سے 7\nشُطان اور ا ےر یکن ف - \"\nفان ؛ پر یہ\nاوفتطو وا نے . 7",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "اوفتطو وا نے . 7",
+          "bbox": [
+            1185,
+            1887,
+            2143,
+            2143
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 101,
+      "printed_page": null,
+      "image": "pages/page-0101.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 133272,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 102,
+      "printed_page": null,
+      "image": "pages/page-0102.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 128156,
+      "text_source": "hocr",
+      "text": "12",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 103,
+      "printed_page": null,
+      "image": "pages/page-0103.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 118284,
+      "text_source": "hocr",
+      "text": "انا : عزین اش تسا لی علیہ 7ل مل ما ارشاد ہہ ےکر کے پا\nصۂرڈ کے لے کھ نو دہ ای دھاءر رک 1 دورد ڑ ھ لیاارے دواں\nکے بے باح ب کیہ نہوگی . (انقول المیری |",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 104,
+      "printed_page": null,
+      "image": "pages/page-0104.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 119178,
+      "text_source": "hocr",
+      "text": "ِ‌ْٗ \"9\" -ّ۔\n0 رس سو وغلے ۔ااصلوق سر ےہ ھا\nمم 2 اکر دو رکٹ ہے\nا ہیں گک۶وو+و ےے کٹ 4ھ ماد\nرت الصزئي على الَفَوْمِ الد ین\nلے میریے رب ! ان شر رن بچ فائتت ری بر ات\nفالغ ١‏ ظا رں ادرشرلپنردل پر طااب ےن کے بی ےحعنت اط\nپل نا وعل الال اھ سے رال رت )٣٣‏\nصن لی قحلا مم\nاے ار درو( ہت ہر یرہ\n۹۱",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "ِ‌ْٗ \"9\" -ّ۔",
+          "bbox": [
+            2184,
+            547,
+            2229,
+            833
+          ]
+        },
+        {
+          "level": 1,
+          "text": "0 رس سو وغلے ۔ااصلوق سر ےہ ھا",
+          "bbox": [
+            424,
+            827,
+            2052,
+            1224
+          ]
+        },
+        {
+          "level": 2,
+          "text": "پل نا وعل الال اھ سے رال رت )٣٣‏",
+          "bbox": [
+            434,
+            1846,
+            2079,
+            2145
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اے ار درو( ہت ہر یرہ",
+          "bbox": [
+            417,
+            2365,
+            2073,
+            2651
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 105,
+      "printed_page": null,
+      "image": "pages/page-0105.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 117198,
+      "text_source": "hocr",
+      "text": "بس ا\nوَکَحِمتَ عَلْ\n٠‏ و\nسے چت وق\nتا 2 کت\nمیم\n: . یہر ّح بت\n23 1\nال ا",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "سے چت وق",
+          "bbox": [
+            782,
+            503,
+            1913,
+            1142
+          ]
+        },
+        {
+          "level": 1,
+          "text": "تا 2 کت",
+          "bbox": [
+            268,
+            492,
+            1995,
+            1439
+          ]
+        },
+        {
+          "level": 2,
+          "text": ": . یہر ّح بت",
+          "bbox": [
+            386,
+            1065,
+            913,
+            1272
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 106,
+      "printed_page": null,
+      "image": "pages/page-0106.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 125286,
+      "text_source": "hocr",
+      "text": "( انا ی شیہدان مان )\nشرلیی ررزی و سان دو\nکہ\nہطں۔ں۔ ا 2 ےس\nلک مَا زَةیّتَ شی مِمًا اجب تَاجْمَلَه\nای رس کل لی و رگ لے ثراب انیأ٠ے‏",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "ہطں۔ں۔ ا 2 ےس",
+          "bbox": [
+            1045,
+            2665,
+            2218,
+            2860
+          ]
+        },
+        {
+          "level": 2,
+          "text": "لک مَا زَةیّتَ شی مِمًا اجب تَاجْمَلَه",
+          "bbox": [
+            363,
+            2695,
+            2195,
+            2900
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 107,
+      "printed_page": null,
+      "image": "pages/page-0107.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 132858,
+      "text_source": "hocr",
+      "text": "6 ا کو\nو ا و یع 9ے ہ ک> کے ہے س)) 2د\nاه افَيِمْلَنَا-نْ حَشيِك مَا نل\nجما؛۶\n٭د کر\nپا > 7 ٌ 4۴2\nاد بن مَعَا وك دن فا عَيِكَ مَاملشا",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "6 ا کو",
+          "bbox": [
+            968,
+            827,
+            1493,
+            989
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اه افَيِمْلَنَا-نْ حَشيِك مَا نل",
+          "bbox": [
+            520,
+            1023,
+            2082,
+            1209
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اد بن مَعَا وك دن فا عَيِكَ مَاملشا",
+          "bbox": [
+            362,
+            1418,
+            2099,
+            1593
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 108,
+      "printed_page": null,
+      "image": "pages/page-0108.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 128824,
+      "text_source": "hocr",
+      "text": "وم\n4و کا\nاو ول مَندضْتَ ره لا ِ\nکیہ\nرض تا",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "4و کا",
+          "bbox": [
+            425,
+            1833,
+            1462,
+            2313
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 109,
+      "printed_page": null,
+      "image": "pages/page-0109.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 119568,
+      "text_source": "hocr",
+      "text": "ا 2۶2\n5 و ٰ'۔ ا\n٠ :‏ ۱ ْ8\nہا 240 ۱ مر ےی .0| ے",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 110,
+      "printed_page": null,
+      "image": "pages/page-0110.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 116464,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 111,
+      "printed_page": null,
+      "image": "pages/page-0111.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 121912,
+      "text_source": "hocr",
+      "text": "وَمَالمٌ)\n: کر ٠‏ /: 5ت\n٦ 2‏\n۲\nابائغ)\nسک دان ٦‏\nرن0",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "وَمَالمٌ)",
+          "bbox": [
+            1247,
+            757,
+            1647,
+            954
+          ]
+        },
+        {
+          "level": 1,
+          "text": "سک دان ٦‏",
+          "bbox": [
+            385,
+            2235,
+            725,
+            2359
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 112,
+      "printed_page": null,
+      "image": "pages/page-0112.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 119382,
+      "text_source": "hocr",
+      "text": "( اارواویں نے وو)\n۲۳\nغشی 7 َِحمَيَ بی ص4 کل ارک\nسَٗک۔\nفا ا\nرط",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "غشی 7 َِحمَيَ بی ص4 کل ارک",
+          "bbox": [
+            413,
+            1421,
+            1831,
+            1677
+          ]
+        },
+        {
+          "level": 1,
+          "text": "فا ا",
+          "bbox": [
+            302,
+            2380,
+            1314,
+            2832
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 113,
+      "printed_page": null,
+      "image": "pages/page-0113.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 115172,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 114,
+      "printed_page": null,
+      "image": "pages/page-0114.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 111924,
+      "text_source": "hocr",
+      "text": "َعَْ الما ال خر ذ عون\nوا و ادر پر صضہ انا سب اسان کاو جا ا\n۰ جج وف ہپ گے ٭ ۸ وود ۹ و۔\nمہ الِخَارَ> و حجمبع مو ٌ رت\n7 قبویہ ےر ری 6 و\n7ئ ٰ بمسسورم اک : (کناھول)\nحخقم\nالو ای",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "َعَْ الما ال خر ذ عون",
+          "bbox": [
+            472,
+            306,
+            2031,
+            674
+          ]
+        },
+        {
+          "level": 2,
+          "text": "مہ الِخَارَ> و حجمبع مو ٌ رت",
+          "bbox": [
+            450,
+            875,
+            2265,
+            1240
+          ]
+        },
+        {
+          "level": 2,
+          "text": "7ئ ٰ بمسسورم اک : (کناھول)",
+          "bbox": [
+            553,
+            1315,
+            2141,
+            1682
+          ]
+        },
+        {
+          "level": 2,
+          "text": "الو ای",
+          "bbox": [
+            1728,
+            1903,
+            2205,
+            2233
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 115,
+      "printed_page": null,
+      "image": "pages/page-0115.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 119786,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 116,
+      "printed_page": null,
+      "image": "pages/page-0116.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 119836,
+      "text_source": "hocr",
+      "text": "1 سمش ج7ت\n\"\nتل لے\n4",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "1 سمش ج7ت",
+          "bbox": [
+            425,
+            374,
+            2263,
+            1068
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 117,
+      "printed_page": null,
+      "image": "pages/page-0117.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 71534,
+      "text_source": "hocr",
+      "text": "سے ھ۵ ھ سے\nوت الْفلہنُ ٥0‏ (سررةۃالصانات)",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "وت الْفلہنُ ٥0‏ (سررةۃالصانات)",
+          "bbox": [
+            408,
+            471,
+            1627,
+            634
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 118,
+      "printed_page": null,
+      "image": "pages/page-0118.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 124016,
+      "text_source": "hocr",
+      "text": "نات ہہ و لیا 6 سے ے مور 0)۹ مہ سیارع ہ۴\nان اس نز\nیٹ کے دن\n7 سق' سر\nسو ال التَحْ8ن! یَحِيْم\nلق لعل انت کہ ال ہلوت\nو اص وَمَنْفَهنَ وَإَكَ الْحَمداَتَ\nسے\nوک الْحَینُ امک پوئی ال کھلور*",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "ان اس نز",
+          "bbox": [
+            521,
+            359,
+            1977,
+            717
+          ]
+        },
+        {
+          "level": 2,
+          "text": "یٹ کے دن",
+          "bbox": [
+            531,
+            658,
+            1560,
+            940
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "munajatul-faqeer-urdu-toc-007",
+          "level": 1,
+          "type": "chapter",
+          "title_urdu": "چھٹی منزل : بدھ کے دن کی",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 119,
+      "printed_page": null,
+      "image": "pages/page-0119.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 137328,
+      "text_source": "hocr",
+      "text": "(ا وگراڑ)\nمُت ال وَْجْمَنْ\nا و کے پ7 ساپ لوفیت پا\nیا یه1 کک سے بے ا میک وں ال تا\nنے ؟ ہر ےے ارں پر\nدی اور ک6 ریہ عا یم ہ لگں میس اور پک",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "مُت ال وَْجْمَنْ",
+          "bbox": [
+            332,
+            2165,
+            1761,
+            2507
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ا و کے پ7 ساپ لوفیت پا",
+          "bbox": [
+            356,
+            2523,
+            1794,
+            2726
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 120,
+      "printed_page": null,
+      "image": "pages/page-0120.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 115448,
+      "text_source": "hocr",
+      "text": "8خ\n۰۳\n٠ض‎\n5×9\nث سج یدع ہے وو\n٣ك‏\nاہ",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 121,
+      "printed_page": null,
+      "image": "pages/page-0121.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 118128,
+      "text_source": "hocr",
+      "text": "1 رن )\nال : لے تھال نے نے پارے ن کریم صلی وع سارک\n7ا ا اکرنے میں ریا و1حزت\n0 کی مطزتیں اورعلا ىا سو یق ہے۔",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "7ا ا اکرنے میں ریا و1حزت",
+          "bbox": [
+            332,
+            2504,
+            1935,
+            2712
+          ]
+        },
+        {
+          "level": 1,
+          "text": "0 کی مطزتیں اورعلا ىا سو یق ہے۔",
+          "bbox": [
+            352,
+            2657,
+            2073,
+            2972
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 122,
+      "printed_page": null,
+      "image": "pages/page-0122.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 120562,
+      "text_source": "hocr",
+      "text": "یک لویل دعار\nنی مزا بی ا کا یع نا آیا ہے ۔ ال ر نشور )",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "نی مزا بی ا کا یع نا آیا ہے ۔ ال ر نشور )",
+          "bbox": [
+            635,
+            1583,
+            2073,
+            1772
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 123,
+      "printed_page": null,
+      "image": "pages/page-0123.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 126978,
+      "text_source": "hocr",
+      "text": "2",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 124,
+      "printed_page": null,
+      "image": "pages/page-0124.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 121938,
+      "text_source": "hocr",
+      "text": "نات ا و یارعا و نے ےی یر 9۱و آت کو قار\nکیک کرے ورود کے",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "کیک کرے ورود کے",
+          "bbox": [
+            1275,
+            1532,
+            2081,
+            1915
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 125,
+      "printed_page": null,
+      "image": "pages/page-0125.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 118222,
+      "text_source": "hocr",
+      "text": "ر۱ ضا0 )\nدل اتال یک تنیں؟",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 126,
+      "printed_page": null,
+      "image": "pages/page-0126.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 114898,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 127,
+      "printed_page": null,
+      "image": "pages/page-0127.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 143936,
+      "text_source": "hocr",
+      "text": "۳ھ ا یی وش\nوروی رر سے\nانت",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "وروی رر سے",
+          "bbox": [
+            829,
+            1301,
+            1597,
+            1835
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 128,
+      "printed_page": null,
+      "image": "pages/page-0128.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 115556,
+      "text_source": "hocr",
+      "text": "ےججمشن 0 تی ف23\nَُ شف ا کل (رن ہہ و اإرداور)\nٰ\nانل : دنا داز تک ہت اور تما ھا تج اورعنر ود فو کے بے\n۱ ربسرن اور ھا ت وھا۔ے۔\nاَرلَهُحْ ای اَسَاَلَكَ فِقَل ارْحر\nس_-ح\nسب ورك\nاویزسکییو ںکی کت ات کے\nو ارذ ِقوْمِِ لوک ۲\nچھ و دبا",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "َُ شف ا کل (رن ہہ و اإرداور)",
+          "bbox": [
+            399,
+            466,
+            1845,
+            773
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اَرلَهُحْ ای اَسَاَلَكَ فِقَل ارْحر",
+          "bbox": [
+            782,
+            1398,
+            2103,
+            1671
+          ]
+        },
+        {
+          "level": 2,
+          "text": "سب ورك",
+          "bbox": [
+            337,
+            1425,
+            760,
+            1695
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اویزسکییو ںکی کت ات کے",
+          "bbox": [
+            435,
+            1999,
+            1694,
+            2214
+          ]
+        },
+        {
+          "level": 1,
+          "text": "و ارذ ِقوْمِِ لوک ۲",
+          "bbox": [
+            347,
+            2164,
+            2068,
+            2518
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 129,
+      "printed_page": null,
+      "image": "pages/page-0129.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 129694,
+      "text_source": "hocr",
+      "text": "4سا\nپت\nکہ\nفْ\nیاا ا اوتچ ما ٦ا‏\nفا\nکا ٤‏ نے اہ یا مت مت ٤‏ یا\n۶ ۰۹ 4",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 130,
+      "printed_page": null,
+      "image": "pages/page-0130.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 122296,
+      "text_source": "hocr",
+      "text": "جس ہہ یہ فلگددی۔ یہد سا\nٌّ ور جج\n۲ء ی ٤ھ‏ ھ دوے 8ہو عقاو یں کے 0ے\nکےا لیو الْحَمنی وَاَذخِلی الجَنة\nکے انشر رکنش دے او رمجچھ بر رح من ماضے اور یجھج نت مں راضل ماشے\nسی امط رای )\n1 ۰\nوو مت ہے کی\n9 0و ا ...و _ٰ :\nأللَهُج ان اسْالِنَ عِلمَا زَاِفْمَا٤‏ عَمَلا :\nاموچ (ئلاصمال) :\nناكم نا ذسعم رز یك یدلہ ا\nسای و ارْقطاء عمری\nڑھاہے اور میری. آ ھا مر مقدر ا ڈے\nکی\n: ى۳ گر\nلے -_ ۔ شرے ‏ ہے ہےە, خ کے ہے سے و ٹیو رە* ہے ہو ۳٢۲‏ یئم",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "جس ہہ یہ فلگددی۔ یہد سا",
+          "bbox": [
+            185,
+            197,
+            2458,
+            511
+          ]
+        },
+        {
+          "level": 1,
+          "text": "أللَهُج ان اسْالِنَ عِلمَا زَاِفْمَا٤‏ عَمَلا :",
+          "bbox": [
+            183,
+            1193,
+            2277,
+            1617
+          ]
+        },
+        {
+          "level": 1,
+          "text": "اموچ (ئلاصمال) :",
+          "bbox": [
+            165,
+            2085,
+            1355,
+            2505
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 131,
+      "printed_page": null,
+      "image": "pages/page-0131.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 130404,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 132,
+      "printed_page": null,
+      "image": "pages/page-0132.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 131424,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 133,
+      "printed_page": null,
+      "image": "pages/page-0133.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 127148,
+      "text_source": "hocr",
+      "text": "لن : مبردشکر اور تق اش کا انسن طرلر سے سوال ہے اوررست ماع أ؟\nھا دی ہے می راس یں 0 ے بی ہے ط2 دہ لیے آپ ےتھٹا\nاد نی رجھے اش تقالیٰ اکر و لک سے ژں میں بڑابنا د ےگا\nھک\n۱\nکر چو می لے\nرٹ الئی سی5ا مخوں\n۔۔-٭",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "رٹ الئی سی5ا مخوں",
+          "bbox": [
+            615,
+            1488,
+            2014,
+            1669
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 134,
+      "printed_page": null,
+      "image": "pages/page-0134.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 120678,
+      "text_source": "hocr",
+      "text": "ث2 وس رو سے ےس لی لہ\nہے حصفورصصلی ال تما علیہ و الہ و ہکھرنے حزت سم یش اش تمالا\nنکی درخواست ید ا نکوسکھای ھا ۔ (١صد)‏\nےک\nع و کا عو ہے\nکے دق اللِعرتز",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "ث2 وس رو سے ےس لی لہ",
+          "bbox": [
+            382,
+            266,
+            2174,
+            562
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 135,
+      "printed_page": null,
+      "image": "pages/page-0135.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 127580,
+      "text_source": "hocr",
+      "text": "ماس بس وب 6 70 ہےر رر\nفَلِرَِْ حَق ا اٌجبَ كَحِیْل مَآ اكَزتَ\nکیم ۹6+\n٤َلائمَاحِِرما‏ عُكٹُ\nیئ",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 136,
+      "printed_page": null,
+      "image": "pages/page-0136.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 119132,
+      "text_source": "hocr",
+      "text": "۱ (زاین چئ نت سبالیان)\nٰ فان : ھا وی ہے . ایان والو لک یی عااہت ہ ول چا ہی ۔",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 137,
+      "printed_page": null,
+      "image": "pages/page-0137.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 137328,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 138,
+      "printed_page": null,
+      "image": "pages/page-0138.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 129670,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 139,
+      "printed_page": null,
+      "image": "pages/page-0139.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 136878,
+      "text_source": "hocr",
+      "text": "دپتی تا انی وَكَقِن . - اپ وےٌ ا\nپو ےم اور مس کرس\n۳\nںٍ کے ےس رد ٤‏ 2 ہے تم\n7ے\nدا بے محاو ای\nوم\nکی سے مو 1\n۔ ۳\nوص ھےی\nرم .\nسا\n2۱\nقے[ و ہنت بت\nبرا۵\nرک",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "دا بے محاو ای",
+          "bbox": [
+            140,
+            1500,
+            225,
+            1959
+          ]
+        },
+        {
+          "level": 1,
+          "text": "قے[ و ہنت بت",
+          "bbox": [
+            133,
+            2073,
+            220,
+            2768
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 140,
+      "printed_page": null,
+      "image": "pages/page-0140.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 116536,
+      "text_source": "hocr",
+      "text": "سا2 اافتر مب\nعجہہے بارعا و - سان ؛ کیک سس\n( ال\"",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "عجہہے بارعا و - سان ؛ کیک سس",
+          "bbox": [
+            593,
+            195,
+            2255,
+            596
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 141,
+      "printed_page": null,
+      "image": "pages/page-0141.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 122926,
+      "text_source": "hocr",
+      "text": "کر ھی\nاق تمہ مسحات | ون\nبس اللہ البَعمٰن الرحیمر\n6د را وج کی۲8٤‏\nوت حَد بی بعد دََا مك\nا 21\n7",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "کر ھی",
+          "bbox": [
+            495,
+            515,
+            1888,
+            941
+          ]
+        },
+        {
+          "level": 2,
+          "text": "6د را وج کی۲8٤‏",
+          "bbox": [
+            427,
+            1233,
+            1471,
+            1522
+          ]
+        },
+        {
+          "level": 2,
+          "text": "وت حَد بی بعد دََا مك",
+          "bbox": [
+            257,
+            1447,
+            1850,
+            1791
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "munajatul-faqeer-urdu-toc-008",
+          "level": 1,
+          "type": "chapter",
+          "title_urdu": "ساتویں منزل : جمعرات کے دن کی",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 142,
+      "printed_page": null,
+      "image": "pages/page-0142.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 123886,
+      "text_source": "hocr",
+      "text": "سے سم\n۳\nص۔2\nیں لئ وفع 7",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "یں لئ وفع 7",
+          "bbox": [
+            345,
+            1979,
+            2076,
+            2429
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 143,
+      "printed_page": null,
+      "image": "pages/page-0143.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 132656,
+      "text_source": "hocr",
+      "text": "بہ و و‌ّ0\n5\n٠\nب0‎ ٢٣ 0\n2 رت 313 شف ڑ9 ۶ ا( م7 57 3 3 ر‎\n2\n>>\n29\n:\nنافی یىی\n-٭\nٰ .)سا اھعووہ - اث نے :\n: مومِناو امن وَالِمَو --\nاک ٣‏ ار\nتلم ری جرب رج ری",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "ب0‎ ٢٣ 0",
+          "bbox": [
+            2143,
+            1053,
+            2216,
+            1906
+          ]
+        },
+        {
+          "level": 1,
+          "text": "2 رت 313 شف ڑ9 ۶ ا( م7 57 3 3 ر‎",
+          "bbox": [
+            2159,
+            964,
+            2265,
+            2244
+          ]
+        },
+        {
+          "level": 1,
+          "text": ": مومِناو امن وَالِمَو --",
+          "bbox": [
+            212,
+            2334,
+            2204,
+            2778
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 144,
+      "printed_page": null,
+      "image": "pages/page-0144.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 118756,
+      "text_source": "hocr",
+      "text": "کگا۔ ساے بہمارے رب إ تی ے نُا والا ڑا ہمان\nانا : سے دُھارگدرے ہہت وین کے لیے لب خرت اور اتی\nتما سے مردی ے۔ القول نے ڈیا الاو نک تھے کہ دن کم\nصلق ارول سک کےا رکے لے ھا کر شراب کوک اس مک کے\n1 191 شر 2 7 ہی\nزفلا ماب رینی ال مک ڈرا خلا نے یں . پچ ول نے یی تٹگا\n(الرر ا شر )",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 145,
+      "printed_page": null,
+      "image": "pages/page-0145.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 108958,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 146,
+      "printed_page": null,
+      "image": "pages/page-0146.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 116104,
+      "text_source": "hocr",
+      "text": "کے جس ہے\nوک نلَطار اعد\n۔ ارہ\nو رو",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "کے جس ہے",
+          "bbox": [
+            665,
+            1313,
+            1066,
+            1484
+          ]
+        },
+        {
+          "level": 1,
+          "text": "وک نلَطار اعد",
+          "bbox": [
+            557,
+            1271,
+            1883,
+            1718
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 147,
+      "printed_page": null,
+      "image": "pages/page-0147.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 128008,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 148,
+      "printed_page": null,
+      "image": "pages/page-0148.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 118612,
+      "text_source": "hocr",
+      "text": "(سررة انناگ )\nفا0 : یہ شر نکر مرک فی نین موی میں ان مسورفو وین\nار ڑچھاحاے از لا کل خو دخ کرک کسی ا علیہ لہ سم\nنے دپے اوران کے زر بھ اتال ہرچ زی مز رےحفاظطت کا اور\nو و ( اإرواو زگۂ :سا۵ )",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 149,
+      "printed_page": null,
+      "image": "pages/page-0149.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 131096,
+      "text_source": "hocr",
+      "text": "8 وآ مر خی نا دُھلےے۔\n6 2ے\nاف فک اقَْالَ شَلِبتَابِدِکرل و",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "اف فک اقَْالَ شَلِبتَابِدِکرل و",
+          "bbox": [
+            324,
+            2278,
+            1866,
+            2593
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 150,
+      "printed_page": null,
+      "image": "pages/page-0150.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 122442,
+      "text_source": "hocr",
+      "text": "ع1 سأ ۲ پ۳۱ ک؟ ے مہ و نیا پی سر\nفص فک اتا دن اد2 7 کچ\nمچرت مود\n2 ٰ۔ ا 2\nبالیأہ تی بالْجل و\nسس مر\n600 جو و\nاللهْمِ اعی\nاَلتهْۃَِهَزفَلیٰ مِن اِبِنَات وَعَمَل وِنَ\nعمل رمار سے اور سےہر می\nزإِن مجھوٹ ے",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "ع1 سأ ۲ پ۳۱ ک؟ ے مہ و نیا پی سر",
+          "bbox": [
+            129,
+            188,
+            2296,
+            479
+          ]
+        },
+        {
+          "level": 1,
+          "text": "فص فک اتا دن اد2 7 کچ",
+          "bbox": [
+            348,
+            414,
+            2116,
+            787
+          ]
+        },
+        {
+          "level": 2,
+          "text": "مچرت مود",
+          "bbox": [
+            945,
+            887,
+            1499,
+            1055
+          ]
+        },
+        {
+          "level": 2,
+          "text": "بالیأہ تی بالْجل و",
+          "bbox": [
+            357,
+            1147,
+            1538,
+            1342
+          ]
+        },
+        {
+          "level": 1,
+          "text": "اَلتهْۃَِهَزفَلیٰ مِن اِبِنَات وَعَمَل وِنَ",
+          "bbox": [
+            353,
+            2268,
+            2137,
+            2491
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 151,
+      "printed_page": null,
+      "image": "pages/page-0151.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 121806,
+      "text_source": "hocr",
+      "text": "ناما الفقر مز\nاور و پھے صسیزل مں ہیا پر اہے\nا0ن : صغا یعب اورتقلت کے ہے وا ر بے ۔\nکی\nلے ان ج ڑڑے ڑے اہھادات پّنے نے نیک برغردں پر فردائے یں\nار\nہرىاوہ۔\nللَهْزٌ امن ءن مس لٰه وایِض ٤ون‏\nکو می وہ مات دے جن ری غاس ات × اور یرے أدۓ وہ",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "ا0ن : صغا یعب اورتقلت کے ہے وا ر بے ۔",
+          "bbox": [
+            774,
+            1298,
+            2130,
+            1453
+          ]
+        },
+        {
+          "level": 1,
+          "text": "للَهْزٌ امن ءن مس لٰه وایِض ٤ون‏",
+          "bbox": [
+            286,
+            2706,
+            2100,
+            2903
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 152,
+      "printed_page": null,
+      "image": "pages/page-0152.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 112730,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 153,
+      "printed_page": null,
+      "image": "pages/page-0153.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 132276,
+      "text_source": "hocr",
+      "text": "۶ حرسٹی",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 154,
+      "printed_page": null,
+      "image": "pages/page-0154.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 130430,
+      "text_source": "hocr",
+      "text": "ھرا اھ بھھو\nاَملِت ؛ اتی",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "اَملِت ؛ اتی",
+          "bbox": [
+            797,
+            504,
+            1407,
+            784
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 155,
+      "printed_page": null,
+      "image": "pages/page-0155.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 126746,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 156,
+      "printed_page": null,
+      "image": "pages/page-0156.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 123248,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 157,
+      "printed_page": null,
+      "image": "pages/page-0157.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 123652,
+      "text_source": "hocr",
+      "text": "یر رت 22 0.7 و یو ہے او ری\nانیھاھئ الہ اکب نے نے\nکی ذات ےبڈ ہے الک ذات سب بڑی سے اسر ذات سب بڑی ہے\nاڈ دنادحز تکا ملاع وفلاح کے بیے حا مع ھا سے بجحنوراق یل\nصلی ادٹرعلیہ وسکم نے ححضرت عی یفی ال ےر بل عزہ ےنس ماپ اکر ا\nراریگریاں ددل یا با لے بتاددوں جن می متھارے وین د دزاضلاغ\nہو ؟ عطرت مخ یریم ار وجیانے مو ضکیا یا رل الّر! ا را جال\nتر ردینی لیاظڑے) بہت ہیں مک یجھ فو دہ پا ہچ کھے ہی با د نے اناپ\nحدنز رض اننظلیہ ول بک نے بے وا بان۔ ‏ رکزالمالم",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 158,
+      "printed_page": null,
+      "image": "pages/page-0158.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 121184,
+      "text_source": "hocr",
+      "text": "ا فو “حرانزت\nات یا وت ہو ای پر 9)۱۲۹؟ ےج مس ہد لکارعا 6 ہے یچ\n2 10 :\nاڑا یہے ےے۔ ہوےر و 2ں رو 5\nرم ری نی توف املالھدی\nکے ؛رے ؛ میں كکچہ سے نان ھا ہوں ال ہای تک ٹج\n7 4 کڈ ک ے سے > ۶ھ سی\n5 تا اب لی نووما صا 2\nوَعَزْمََآَھُل الضْ وَج اَشُل الِحَشْی2\n: برض رج و الو ںکی سی ہہت اور ۶ٴ پٹ کرے والرول مکش 2\n٦‏ رر ےگس رھ ا ٭\n٤‏ ول اُھُل الس\n1\n۶ ای ا ٔص<ج ہے چا ہے ے‫ 1\n٤‏ ٤مان‏ اَل العلمہی الِقاك لج\nاور ان حسل سی سی صحردت میہاںگ کک می کے سے مجاعوں\nےن شلہہ)\n2",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "ات یا وت ہو ای پر 9)۱۲۹؟ ےج مس ہد لکارعا 6 ہے یچ",
+          "bbox": [
+            314,
+            243,
+            2336,
+            458
+          ]
+        },
+        {
+          "level": 1,
+          "text": "5 تا اب لی نووما صا 2",
+          "bbox": [
+            374,
+            1044,
+            2180,
+            1421
+          ]
+        },
+        {
+          "level": 1,
+          "text": ": برض رج و الو ںکی سی ہہت اور ۶ٴ پٹ کرے والرول مکش 2",
+          "bbox": [
+            192,
+            1577,
+            2292,
+            1944
+          ]
+        },
+        {
+          "level": 1,
+          "text": "٤‏ ٤مان‏ اَل العلمہی الِقاك لج",
+          "bbox": [
+            172,
+            1970,
+            2281,
+            2366
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 159,
+      "printed_page": null,
+      "image": "pages/page-0159.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 133940,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 160,
+      "printed_page": null,
+      "image": "pages/page-0160.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 137218,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 161,
+      "printed_page": null,
+      "image": "pages/page-0161.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 134060,
+      "text_source": "hocr",
+      "text": "2-20\nهك الْحَمْدٌ بَا َْتَاَهْلهتَمَلَ\nسلے ال ! ےئ ا یہ عم ہے بج تر سشان کرض ستا ہےے.\nوَسَلمعَ یی سینا میں کا یٹک\nوکا",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 162,
+      "printed_page": null,
+      "image": "pages/page-0162.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 128362,
+      "text_source": "hocr",
+      "text": "فا عم بن نر ےسا یچاہتا ہوکہ\nاٹ رجل شا: نکی ریم کریے پچرسپب سے زادہ اضنل ہرجر| زوا یلق\nمیں سے رم ہو, اولیں دنین اور لات مقر نآ ما ان والاولے",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "فا عم بن نر ےسا یچاہتا ہوکہ",
+          "bbox": [
+            417,
+            1093,
+            2160,
+            1390
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 163,
+      "printed_page": null,
+      "image": "pages/page-0163.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 141222,
+      "text_source": "hocr",
+      "text": "او اما اخ دے 9م 2 کے 72\nمب خ اماک\nرآ مج\nقَا غْفْز لاو ارَحَجُھ\n١‏ حا من نلسبب ری وع ن مصی نکامجرلہ)",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "او اما اخ دے 9م 2 کے 72",
+          "bbox": [
+            218,
+            356,
+            1876,
+            734
+          ]
+        },
+        {
+          "level": 1,
+          "text": "مب خ اماک",
+          "bbox": [
+            367,
+            249,
+            2211,
+            692
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 164,
+      "printed_page": null,
+      "image": "pages/page-0164.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 126648,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 165,
+      "printed_page": null,
+      "image": "pages/page-0165.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 145124,
+      "text_source": "hocr",
+      "text": "کی ازواج مات اد ری کی ذ جات پر\n7 مک\nوس لاہ علی المر سن ہ1 اليحم ڈور",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "وس لاہ علی المر سن ہ1 اليحم ڈور",
+          "bbox": [
+            335,
+            2658,
+            2156,
+            2894
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 166,
+      "printed_page": null,
+      "image": "pages/page-0166.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 109326,
+      "text_source": "hocr",
+      "text": "مممول رعاگل\nدا وت ای [(۵2)یں) مہ سی ارعا ا 3\nالشالبیہ\nا\nقکہ\n۳ك\n13\n٦\n.1\n۱ 0 و 4ف تی غ ,ا\n4\nروز مر کے لف آوڈاستے اور\nجو ال لی صسمون ہوا یں\nمشا رپ لیا ےکرام ڈیا ای کر رز ڈول زن کیم ضف اہو الک ڑ نار\nجس خی تیب ےآ پور یں ہوں ے | قب ساس ےکا مول میں رد\n: آسائی رون ہے ذو سے | کا ش ار اٹ کاکشت رت سے پر کے دانوں\nکن عا نت ےگا\n7 ۰ ۶ 7-۰ ۰ 02٦\n٥\n۳ ہے۹ ف7 رع ں0\n٠‏\n۱ ر3\n-چ 4\nرہ کے 7ع د)٢-‏ ب77 ۲۹3٢-ھے1[7‏ د۹۹ بے\n۹+\n۰\nا۔ وٹ دال ہو ےکا ھا\nا ما وَالِمَلَامعَلی رسُول\nیہرد2 سر یہ :\nا 6ے اج ا 6 او و39",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "۱ 0 و 4ف تی غ ,ا",
+          "bbox": [
+            127,
+            667,
+            321,
+            1549
+          ]
+        },
+        {
+          "level": 1,
+          "text": "۳ ہے۹ ف7 رع ں0",
+          "bbox": [
+            137,
+            2387,
+            190,
+            2927
+          ]
+        },
+        {
+          "level": 1,
+          "text": "۱ ر3",
+          "bbox": [
+            1861,
+            1809,
+            1956,
+            3169
+          ]
+        },
+        {
+          "level": 1,
+          "text": "-چ 4",
+          "bbox": [
+            2028,
+            2547,
+            2083,
+            3184
+          ]
+        },
+        {
+          "level": 1,
+          "text": "رہ کے 7ع د)٢-‏ ب77 ۲۹3٢-ھے1[7‏ د۹۹ بے",
+          "bbox": [
+            2103,
+            1158,
+            2318,
+            3183
+          ]
+        },
+        {
+          "level": 1,
+          "text": "یہرد2 سر یہ :",
+          "bbox": [
+            113,
+            1688,
+            182,
+            2282
+          ]
+        },
+        {
+          "level": 1,
+          "text": "ا 6ے اج ا 6 او و39",
+          "bbox": [
+            128,
+            1568,
+            236,
+            2451
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "munajatul-faqeer-urdu-toc-009",
+          "level": 1,
+          "type": "chapter",
+          "title_urdu": "روز مرہ کی مسنون دعائیں",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 167,
+      "printed_page": null,
+      "image": "pages/page-0167.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 117952,
+      "text_source": "hocr",
+      "text": "یش تکالہ رسای نازل ہد لٹ رسکی پے\nاللی اَلِلهُمٌن امن یمن ذعِكَ\nسلے انیٹرہ میک سے تحسیسرا ف نل انتا ہوں.\nکھااش کک ا\nلسم الد وَعّلٰ بُرَکة الله",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "اللی اَلِلهُمٌن امن یمن ذعِكَ",
+          "bbox": [
+            498,
+            921,
+            2129,
+            1142
+          ]
+        },
+        {
+          "level": 2,
+          "text": "لسم الد وَعّلٰ بُرَکة الله",
+          "bbox": [
+            555,
+            1522,
+            1939,
+            1744
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 168,
+      "printed_page": null,
+      "image": "pages/page-0168.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 126410,
+      "text_source": "hocr",
+      "text": "رآ 2\nاو بات اوت 7 ََحَی َ ظ\n۱ مہ ہےے ٹیگ ہے سے و نگ موجہ ہے وٹ مپچہ سے و ٹڈ میدھے ک وھ",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "او بات اوت 7 ََحَی َ ظ",
+          "bbox": [
+            93,
+            2745,
+            2174,
+            3145
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 169,
+      "printed_page": null,
+      "image": "pages/page-0169.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 118686,
+      "text_source": "hocr",
+      "text": "۹ ری\nلحم اڈ ان ئی اَخَانَا بَا امَائت\nجرد بس سرد کید ا لا سر\nمایا کیا در پالخربایں ( زا ااورمنراسکے لے ) سی سے امس لوٹ جا ہے .\n( مھا ری)\n٭۔ ا ا ور :",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "۹ ری",
+          "bbox": [
+            1432,
+            379,
+            2131,
+            630
+          ]
+        },
+        {
+          "level": 2,
+          "text": "لحم اڈ ان ئی اَخَانَا بَا امَائت",
+          "bbox": [
+            400,
+            596,
+            2055,
+            810
+          ]
+        },
+        {
+          "level": 1,
+          "text": "جرد بس سرد کید ا لا سر",
+          "bbox": [
+            388,
+            675,
+            2089,
+            963
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 170,
+      "printed_page": null,
+      "image": "pages/page-0170.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 125822,
+      "text_source": "hocr",
+      "text": "(اار داد این ما2 )",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 171,
+      "printed_page": null,
+      "image": "pages/page-0171.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 123874,
+      "text_source": "hocr",
+      "text": "۰ ےر لے ٰٰ\nال سلاہر ری وس رك ارت\nارب اور مرا رسب اٹ ہت\n(الریزی).\n9 سز ت وک زار ؛\nو ے2 2 و ے میو+ 2 7\nاللهِحر اسَْهرَعَوْر ا اه امِن رَوْفَايِنا\nکے الر! ہمارک ہر دەدارگ فیا اور ہماری براہمٹ بلدخو ٹی اوراظم نان سے برل ڑے\n: رز مصمداظر )\nون ےط علب\nہ یو و 7-\nِن شر وے شمھر\nان کے ش سے صسیسری بناہ ما تھے ہیں ۔\n(مسیراعیرضغئ ال داوَد)",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "۰ ےر لے ٰٰ",
+          "bbox": [
+            770,
+            347,
+            1943,
+            522
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ال سلاہر ری وس رك ارت",
+          "bbox": [
+            683,
+            449,
+            1959,
+            619
+          ]
+        },
+        {
+          "level": 2,
+          "text": "9 سز ت وک زار ؛",
+          "bbox": [
+            1544,
+            885,
+            2168,
+            1071
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اللهِحر اسَْهرَعَوْر ا اه امِن رَوْفَايِنا",
+          "bbox": [
+            467,
+            1052,
+            2186,
+            1223
+          ]
+        },
+        {
+          "level": 1,
+          "text": "ون ےط علب",
+          "bbox": [
+            1568,
+            1458,
+            2163,
+            1674
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 172,
+      "printed_page": null,
+      "image": "pages/page-0172.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 127808,
+      "text_source": "hocr",
+      "text": "مسنونومشکل\nبات رت تو سس ۳٦۱)ج‏ لا ٤تت‏ اه فیا سی 6",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "بات رت تو سس ۳٦۱)ج‏ لا ٤تت‏ اه فیا سی 6",
+          "bbox": [
+            185,
+            200,
+            1911,
+            392
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 173,
+      "printed_page": null,
+      "image": "pages/page-0173.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 131782,
+      "text_source": "hocr",
+      "text": "ے یلسن ۴ ٭۔ سوہ سے ای\n1 خر الفارڈیع زی سے ٹس ( ابر داد تفر تسالی دو)\nو 2ک یا رُعا یی :\n7 دہ اللہ گوََزتْ عَل ال وَ[َ”حَولَ\nمیں اکا سے سا1ا اشک پ مرا ور ہے",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "1 خر الفارڈیع زی سے ٹس ( ابر داد تفر تسالی دو)",
+          "bbox": [
+            321,
+            267,
+            2421,
+            594
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 174,
+      "printed_page": null,
+      "image": "pages/page-0174.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 134298,
+      "text_source": "hocr",
+      "text": "گےے",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 175,
+      "printed_page": null,
+      "image": "pages/page-0175.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 126404,
+      "text_source": "hocr",
+      "text": "( مل رارراتِٰ)\n0۵\" بی یاہوائی سم کی مار :\nدم الله مُجَرمَا هَاءَمَرْلفَا ار\nاٹ کے نام کے ساتھھ بی ا سکا سنا اور ا سا مسنے از\n,۵ھ\nلعفوٰس رَُحوورزیرں :بش",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 176,
+      "printed_page": null,
+      "image": "pages/page-0176.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 111488,
+      "text_source": "hocr",
+      "text": "۷ م٤۔‏ رذ سے امس یک ڈعا۔ :\nا اک مات عا\n۹۔ یم کن\nا بارل لنا یوار و",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "۹۔ یم کن",
+          "bbox": [
+            1067,
+            2079,
+            1895,
+            2464
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ا بارل لنا یوار و",
+          "bbox": [
+            583,
+            2348,
+            1848,
+            2585
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 177,
+      "printed_page": null,
+      "image": "pages/page-0177.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 125876,
+      "text_source": "hocr",
+      "text": "٣‏ ک یک شس تک ےک مار\nےے 527ج 9 دے 7ر )197ر >\nاَسَمُود ع الله یلم ة امائیل وَخَو اٹم\nضی٠‏ ار ےے سرد کرما ہول تھھار رے دن کا ھیاری عصضست\nے۴ ا و 3ت7 دواء, :\nاتی ال ا ۲ 4 -۳-",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "اَسَمُود ع الله یلم ة امائیل وَخَو اٹم",
+          "bbox": [
+            306,
+            1622,
+            2054,
+            1830
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اتی ال ا ۲ 4 -۳-",
+          "bbox": [
+            1100,
+            2548,
+            2055,
+            2767
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 178,
+      "printed_page": null,
+      "image": "pages/page-0178.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 137122,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 179,
+      "printed_page": null,
+      "image": "pages/page-0179.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 134556,
+      "text_source": "hocr",
+      "text": "لحَمَوَهوعَنیٰ\nز رگ اریت اُ سک تب سے ار دہ ززرٰۃ جاوہرسبے ا ے 7 نما ہیں ساری تر\nسس ےو ےا ہون\nحخل سی یں پر\n( تقرمف سن ان مامہ )\nرمیا یں\nے ۱\nہنۓے. سرب یں ہے ل2یُحمك اللہ",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "لحَمَوَهوعَنیٰ",
+          "bbox": [
+            330,
+            827,
+            1142,
+            1044
+          ]
+        },
+        {
+          "level": 2,
+          "text": "حخل سی یں پر",
+          "bbox": [
+            905,
+            1219,
+            1982,
+            1415
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ہنۓے. سرب یں ہے ل2یُحمك اللہ",
+          "bbox": [
+            481,
+            2593,
+            2071,
+            2748
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 180,
+      "printed_page": null,
+      "image": "pages/page-0180.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 124652,
+      "text_source": "hocr",
+      "text": "ت جب نو ش یآ رہ ۱ ور الله ال ون الَِّحِہْر\n2 ایپ ہر وم ر6\n! فمّھ الله ۶ الحھد لِله بس\nغ8 کیک یپوی\nہے کر 7رپ اےےَ“ رو سو کے جس 2\nاس ان لال2 ال ال وَحل کل\" ك|ٛٔ\n5 شی اك کم اَل رو\nچرچ ہے دہ سس ھا\n0سا و رھ می کوک و 7ی 7\nاللهَجِ اِجكَلی مِن التوٌابنە",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "ت جب نو ش یآ رہ ۱ ور الله ال ون الَِّحِہْر",
+          "bbox": [
+            377,
+            872,
+            2209,
+            1107
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 181,
+      "printed_page": null,
+      "image": "pages/page-0181.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 121512,
+      "text_source": "hocr",
+      "text": "8 رس ۶۵0\nمال نے کے بد : الْحَيد٤‌لنه‏\n)۳۵ د ود پیل مد یر\n9 رلْ لفن وَزہٴ مه\nااتا ا سے ات کی ری :\n( ارراو ي۷٤‏\n0 کیب\nو ے ہے اث سم ور سم 7۶7٦ء‏\nےلگ ) لَحَمْد کیا کو سَيْيَه اَْنَإِكَ\nکے تم ال ۶طؤ1 ٌ\nھف\n۹\nکا ٤‏ بے با٢‏ ؛ با ؛ سے ٤‏ شیا وو می\n٭\n2۹",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "8 رس ۶۵0",
+          "bbox": [
+            248,
+            260,
+            2089,
+            793
+          ]
+        },
+        {
+          "level": 2,
+          "text": "9 رلْ لفن وَزہٴ مه",
+          "bbox": [
+            366,
+            1082,
+            1912,
+            1318
+          ]
+        },
+        {
+          "level": 1,
+          "text": "ےلگ ) لَحَمْد کیا کو سَيْيَه اَْنَإِكَ",
+          "bbox": [
+            360,
+            1669,
+            2131,
+            1970
+          ]
+        },
+        {
+          "level": 1,
+          "text": "کے تم ال ۶طؤ1 ٌ",
+          "bbox": [
+            423,
+            1924,
+            2110,
+            2327
+          ]
+        },
+        {
+          "level": 1,
+          "text": "کا ٤‏ بے با٢‏ ؛ با ؛ سے ٤‏ شیا وو می",
+          "bbox": [
+            164,
+            1501,
+            257,
+            2804
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 182,
+      "printed_page": null,
+      "image": "pages/page-0182.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 116266,
+      "text_source": "hocr",
+      "text": "لی خیا ماس وک\nر۰\nالْحَمْل لن نی کمَا لی ما اواری پە\nوک راس الک لی سی نے بج مرا سخطا فریایاجس سے می ین بیدہ دا رکا\n\"2۷٥4‏ ٌَ 7ص\nعو فی و ا مل په ای\nہرں پروی سے سامان نینت بّْ ہے۔\n١(‏ تر نا۶۱ )\n۶ اذا ن۶5 اپب : ٦‏\nوت دک بب می شیا\nجار\nای لی ا کہ پل ہی یھ َو\n7 لہ تو قوٌّإِل پاِڈو۔ ٣‏",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "وت دک بب می شیا",
+          "bbox": [
+            383,
+            2161,
+            1954,
+            2472
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ای لی ا کہ پل ہی یھ َو",
+          "bbox": [
+            460,
+            2382,
+            2151,
+            2635
+          ]
+        },
+        {
+          "level": 2,
+          "text": "7 لہ تو قوٌّإِل پاِڈو۔ ٣‏",
+          "bbox": [
+            613,
+            2566,
+            2160,
+            2819
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 183,
+      "printed_page": null,
+      "image": "pages/page-0183.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 132426,
+      "text_source": "hocr",
+      "text": "۶۰7۶ئًٌ×ع ؛هو کے ہی\nمَفَا مُا مَحجِوْدان الَذِیٌ وَعَأْنَه اك\nہماج س کا نرنے ان کے ہے دع ہ فزمایا ے . ہے\nکہ ا الا سا ا رای ٹک البارنا\nلہ زخلف المییاد\n9 انت\n2 ا رط وں ا :7 رم\nپچ الله اللهحَْحيْبنا الشطان وَحَبُْ",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "مَفَا مُا مَحجِوْدان الَذِیٌ وَعَأْنَه اك",
+          "bbox": [
+            326,
+            1758,
+            2112,
+            1948
+          ]
+        },
+        {
+          "level": 2,
+          "text": "لہ زخلف المییاد",
+          "bbox": [
+            788,
+            2164,
+            1684,
+            2345
+          ]
+        },
+        {
+          "level": 2,
+          "text": "پچ الله اللهحَْحيْبنا الشطان وَحَبُْ",
+          "bbox": [
+            280,
+            2711,
+            2108,
+            2887
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 184,
+      "printed_page": null,
+      "image": "pages/page-0184.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 112164,
+      "text_source": "hocr",
+      "text": "۱ ہن روا\n4 تخت کے جوز( 2۵ای ات بت یں چ\n٠‏ وء ا کر\nالشَْیِطِانَ مَا رَرَونتا ( ہار یسل )\n×وئہتشھ 4سس بھی کی\n6 و مر\nاع پاش من الكَيِان اليَسِخْہ\nپل یھ جا اگ رخص با ار مر\nعائے۔ لیخت حعص جا کے تومازہ کر سے اوریپڑے۔\nسو ا دی دَاذہ هب عَبِ لی\n: کی جا ا و ہے وم\nو اْحجِرٔیمِن السیظان\nبے\nسن نان امہ )",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "6 و مر",
+          "bbox": [
+            1396,
+            837,
+            2153,
+            1079
+          ]
+        },
+        {
+          "level": 1,
+          "text": "اع پاش من الكَيِان اليَسِخْہ",
+          "bbox": [
+            362,
+            992,
+            2086,
+            1356
+          ]
+        },
+        {
+          "level": 1,
+          "text": "پل یھ جا اگ رخص با ار مر",
+          "bbox": [
+            373,
+            1298,
+            2101,
+            1577
+          ]
+        },
+        {
+          "level": 2,
+          "text": "عائے۔ لیخت حعص جا کے تومازہ کر سے اوریپڑے۔",
+          "bbox": [
+            383,
+            1606,
+            2100,
+            1853
+          ]
+        },
+        {
+          "level": 1,
+          "text": "سو ا دی دَاذہ هب عَبِ لی",
+          "bbox": [
+            349,
+            1761,
+            2147,
+            2114
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 185,
+      "printed_page": null,
+      "image": "pages/page-0185.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 126288,
+      "text_source": "hocr",
+      "text": "فلا :ن یسل اٹلیڈ ال ہرمک ارشادہ ےکر سان دس ئےسطان\nبھھالیکی ۶یا رت ے وق تسا تہتجہیرعا۶رے اس می کا رٹ\n۰\n۹ پر .ھ7",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 186,
+      "printed_page": null,
+      "image": "pages/page-0186.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 127926,
+      "text_source": "hocr",
+      "text": "هُاہ بس ا ہروں\nوك برا اور وٹ فا\nسیت\nوڑےےا×\n۰\nوص ۓے ہوا\n6 دج ڑ3 ۷\nروف",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "وڑےےا×",
+          "bbox": [
+            1084,
+            213,
+            1496,
+            388
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 187,
+      "printed_page": null,
+      "image": "pages/page-0187.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 128566,
+      "text_source": "hocr",
+      "text": "سر اطا مل مق رق ال\nفان تلق فلت کیکٹھھ مصلت بدا دا ان ن ارک\nغشت ری عاض ۳دا اورعرش کیا الپ کا کان مج لگا ف رای کی ا چم\nدس ےس نے سی اطلاع ری ایا وی علا؛ پھ ریس ےآ دم نے سی خردی\nآپ نے ف لی یں ملا ایک او رین کا کے ابوالدردا رگ کے\nشرےےببت باندہوتے مج بآپ کے مکان کب اتی تیذا\nیھ ےمعلو ‏ تھاکہ ال تعالیٰ ایاگ می ں بر ےگا امیر امککا نعل حجاتے )کیپ\nنے نول الں مکی ادی لی زم سے س اہ ےک شعن ص می کے وقت ہے\nا مات بے شا کا کوک عبت ہیں سے کیم نے کات\nاھ ےا سی یکین تھاک یل محا نہیں ملس\nا (اسحمام وصصفات ابی )\nھ سرچ\n4س روز\n1 عوکر صلی یلیہ کہ یل مکاارسحادہ ےکہ ا نہد کی سوادت اک\n\"ا سے یہ ہپ ےکر دہ (سلیل امورمیں | لیر مل شا نہ سے استارہ روب\n( وک تکتار پے۔ اورالٹر یم (فیصد پہ را سنا بی رہے ار رس سک ٠‏\nرو ای ری ہر ہے کے یج ہر",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "سر اطا مل مق رق ال",
+          "bbox": [
+            136,
+            392,
+            1597,
+            736
+          ]
+        },
+        {
+          "level": 2,
+          "text": "( وک تکتار پے۔ اورالٹر یم (فیصد پہ را سنا بی رہے ار رس سک ٠‏",
+          "bbox": [
+            221,
+            2629,
+            2206,
+            2884
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "munajatul-faqeer-urdu-toc-010",
+          "level": 1,
+          "type": "chapter",
+          "title_urdu": "استخارہ کرنے کا طریقہ",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 188,
+      "printed_page": null,
+      "image": "pages/page-0188.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 134710,
+      "text_source": "hocr",
+      "text": "اوت ( یئ ےک دہ اضفلا رہ نگررے\nیک ردابیت میں ےکج رن ےکوی کام شوہ کے ا رکا وہ لات سے\nبچار ا ور کام ۱ سارک کیا الس ارادی زناکای ا ۓےحقوظ ر 7\nرپ ان علیہ ےا تارا اح یا شا فا کیج بب کراب رکام\nیآ نے تدوررکعت نما زفل جو او رما زسے مار ہوگررہ ڈعا رڑھو :\nالْهُمِ ا ا سَتَجَیرل پول ك5 سور\nو- عم ٭.و7٭\nسس 7\nسیجزر\nور >7 <ف)\nو صاروے ا ا ۰“\nکا ران 5 ان طل االَمُرَحَير ی\nہے !نٹ ر! اگ رآپ سے : ہے بے میےے یں\nم\n)ھ 4\nکے الٹر! اک رآپ رکا بت ہے\n۵ اکشحجبیرمسصج رہ یچ چیرد !\nق ہے س1 ں ںہ رب فِ؟۔ ہت ِ ۵ ۓ‌",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "الْهُمِ ا ا سَتَجَیرل پول ك5 سور",
+          "bbox": [
+            297,
+            1079,
+            2092,
+            1305
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کا ران 5 ان طل االَمُرَحَير ی",
+          "bbox": [
+            313,
+            2587,
+            2231,
+            2785
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 189,
+      "printed_page": null,
+      "image": "pages/page-0189.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 136070,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 190,
+      "printed_page": null,
+      "image": "pages/page-0190.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 99678,
+      "text_source": "hocr",
+      "text": "1 کا کے فیصلہ کے نیہ جلری )و اور از دو ھن مکاوقنت\nمان ہو توشر طر فخوب تع کر د غایڑعھال\nہر 9س“ پ مم ىھ دشث و )٭\n۱ للهجرٔۓی ٥‏ اخزلی رتصھز4)\nسے الد ! نک میرے لے پمند شش رما او ردب یج ہہت رپ بج تیجا من ٹکردررے ۔\nلوٹ ؛ 2 رو رنو ےک اسان دنا کک میں عدف پک کیک\nدک یکا ال تی وڈ یگ می کے نعل ربٹائی کیک ہو ان ڈھاں\n٦ 2‏ سنکت سرب زون سرن ہے زورشل' یو اور\nا صن سی نک سے سحولات یں ضا لکری زی ںیک رر ہے",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "۱ للهجرٔۓی ٥‏ اخزلی رتصھز4)",
+          "bbox": [
+            377,
+            1859,
+            1843,
+            2048
+          ]
+        },
+        {
+          "level": 2,
+          "text": "٦ 2‏ سنکت سرب زون سرن ہے زورشل' یو اور",
+          "bbox": [
+            330,
+            2535,
+            2097,
+            2770
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 191,
+      "printed_page": null,
+      "image": "pages/page-0191.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 115220,
+      "text_source": "hocr",
+      "text": "وی رھومیسں پت ایا کر سے ول\nکی ہت ہے کن ٤‏\nاسر صی :\nيٰ ٤ے‏ وج سے وھ مو می\nولا ہاپس وف اد وک راعلف)\nرو یکاہ ا اگ 8ء\nشَاللهالی لا إلٰةَإلاھو\nلِؤَحْمِنُ الوَحِہْر لَلَْكٌَ ١‏\nال لم المَؤْمِن ان آ2 و\nاجار امیر الحَاِن جن\nامم وش ماد الا",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "اجار امیر الحَاِن جن",
+          "bbox": [
+            284,
+            2407,
+            2159,
+            2805
+          ]
+        },
+        {
+          "level": 2,
+          "text": "امم وش ماد الا",
+          "bbox": [
+            843,
+            2561,
+            2168,
+            2926
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "munajatul-faqeer-urdu-toc-011",
+          "level": 1,
+          "type": "chapter",
+          "title_urdu": "اسماء الحسنیٰ اور دعا کا طریقہ",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 192,
+      "printed_page": null,
+      "image": "pages/page-0192.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 122842,
+      "text_source": "hocr",
+      "text": "ریصن\nالاب الهافض الرَاقع الم\nلُوْل السَیغ اليَِ یئک !\nلحَدُل اللَطیْںْ الخِرُ الِحَلِمْم\nالعَظِْمُ العَتُوْرُ الکو الع الْکبر\nالحؤظ الْث الحبیب الک الکرغ لے\nالژقیْبْ اچیب الواسِغ الحکی؛ کا\nال الباوٹ الكهھ الک الکیں آ3\nكاالقوی اليْْْ الو الین لُخیئ\nتوف ای لی اٹ اي\"\nا کا الچ اون المینُ\nالقادٹ 11 الَْیم .خر اَل .\nلتطقیجصراصفیو.ہیرچیبجچ ریچ یج",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "الاب الهافض الرَاقع الم",
+          "bbox": [
+            234,
+            293,
+            2047,
+            682
+          ]
+        },
+        {
+          "level": 2,
+          "text": "الژقیْبْ اچیب الواسِغ الحکی؛ کا",
+          "bbox": [
+            110,
+            1573,
+            2092,
+            1965
+          ]
+        },
+        {
+          "level": 1,
+          "text": "ا کا الچ اون المینُ",
+          "bbox": [
+            272,
+            2316,
+            2253,
+            2759
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 193,
+      "printed_page": null,
+      "image": "pages/page-0193.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 136998,
+      "text_source": "hocr",
+      "text": "ماما الف ر اس ےس\nو چا دل\nات ۸۳ا ا تن\nالخْرۂ الار الباطنْ الوا ی تَا\nابر الاب لتقم العفو الم\nمَالِكُ الب ذوالكَلال وَالكدام\nاللہظ الجَامِۂمٌ الفّی لی إَزۃ\nال لم التُوْر الَادیٰ ادن\nمم\nالبَاق الوَارثٌ الرّشل الصْبُوْرُ لال\n)ف\nفا :رمالا شا کل الَمآۂ اي موہ جا\nاتال بی سک یع سبچھ ام یں ہیں اسے یں نا ہوں سے پککرہ\nال تھا کے اسما مارک کےا اورالٹ الاک اس کے اموں سے\nانا ہت فی را دررڑعا لن اوررشری اور مو امیا ہیں ےل\nکن ےکا رای ہے ا سکا رتس ےگہ.ہل نام سے الاک پکارناہو\nای کے روح میں * پا اکا اضا نحری مر نخان ک نے\nا کراب رز يَارَحْمٰن پڑمیں٠|‏ حم ناس ےنپیکارنا ہو کو\n٤2 7‏ ھ۹+ بیغ كف۹۹: ہا",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "الخْرۂ الار الباطنْ الوا ی تَا",
+          "bbox": [
+            321,
+            345,
+            2137,
+            603
+          ]
+        },
+        {
+          "level": 2,
+          "text": "مَالِكُ الب ذوالكَلال وَالكدام",
+          "bbox": [
+            471,
+            838,
+            2104,
+            1053
+          ]
+        },
+        {
+          "level": 1,
+          "text": "ال لم التُوْر الَادیٰ ادن",
+          "bbox": [
+            328,
+            1086,
+            2257,
+            1491
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 194,
+      "printed_page": null,
+      "image": "pages/page-0194.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 98828,
+      "text_source": "hocr",
+      "text": "يَا تیر بڑھیں:\nرش ال یا ری لتق ڑے اہی نا ےکک رر\n۱ الک کے یکا کک ال رفا کوکیکارے وکا اسماے ا یی پک\nمیں اورا کیک ماق را فک نار ؤال کے سال وضاکی میں کے\nبَا نْفَيَن مِنَا ِنَكَ امک الہِيْع الْكَلِیُمُ\nکُُ >َتُِ عَلهَْانَكَ امت القُوَاب الَحمُوابن\nبن متا رالین\n: کر ضرف\n١‏ رز سر۵ ہما دی الف انی سار\nا مت ق ےر ا 0)3( ٹا ر۷9٣‏ ےت جار",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "١‏ رز سر۵ ہما دی الف انی سار",
+          "bbox": [
+            425,
+            1920,
+            2258,
+            2302
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 195,
+      "printed_page": null,
+      "image": "pages/page-0195.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 127902,
+      "text_source": "hocr",
+      "text": "منژرلںل\nحامد او صَليامَمسلمَاء\nفل میں جن قرآ نآیا تکو در کیاکیاہے وٹ نز کے :امم ے\nچے ۶ وف ہیں آقش وتی فیلات کےمقابلم سآیاتچرآئے او روہ ُا ںو\nسدبٹبانژيں وارر ون یں لقَینابہت زیادہخیراورؤڑس گلیات\nمس انف وو ںکاہقا من اہن ۔فززلرمل مق امیر ے ردیاز\nکون عاجت اوزخٹ الیم وی پھوڑ یہی کے لے تھا ا عا تہ زتحلیرقرایا\nہو۔ اس یرحب پص و آیات کا می مناید کے لئے یناہ شا ک کے\nجات حثابت ہے\nکیاکی مل ہے .ہیا تکس قدکی یی کے ساتھا ولا لاوش زی\nکیل ىہں۔القول ای لٹرچحفرتشاء ول الڈفرٹ :ہو تش٤‏\nتریف ا تے ہیں :تق آیات ہیں ہوجادوکے ان کو رف عکرق میں اور\nغیاطین او روروں اور درنرے جافوروں سے تاء عاصل ہو ہے\nاوبہشتی زاورمی ‏ حضرت راو یہ وراشرترۂ مرو ہما ےہیں:ا کت\nکی پآئی بکاش, ہوڈا آیات زی کک لیریس کے میں ڈال دیں اور\nپان بی مکی کی ری ینگ دی ء او راگ رگ میں اث ہوقوا نکوبان پھر\nگدکے چیارو ںگسنموں میں پرک میں یضریتولانا وپ ماز میق",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "منژرلںل",
+          "bbox": [
+            1002,
+            443,
+            1536,
+            643
+          ]
+        },
+        {
+          "level": 1,
+          "text": "ہو۔ اس یرحب پص و آیات کا می مناید کے لئے یناہ شا ک کے",
+          "bbox": [
+            494,
+            1417,
+            2060,
+            1618
+          ]
+        },
+        {
+          "level": 2,
+          "text": "غیاطین او روروں اور درنرے جافوروں سے تاء عاصل ہو ہے",
+          "bbox": [
+            558,
+            2171,
+            2056,
+            2323
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اوبہشتی زاورمی ‏ حضرت راو یہ وراشرترۂ مرو ہما ےہیں:ا کت",
+          "bbox": [
+            481,
+            2269,
+            1886,
+            2409
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کی پآئی بکاش, ہوڈا آیات زی کک لیریس کے میں ڈال دیں اور",
+          "bbox": [
+            478,
+            2382,
+            2073,
+            2535
+          ]
+        },
+        {
+          "level": 2,
+          "text": "پان بی مکی کی ری ینگ دی ء او راگ رگ میں اث ہوقوا نکوبان پھر",
+          "bbox": [
+            482,
+            2517,
+            2052,
+            2658
+          ]
+        }
+      ],
+      "toc_headings": [
+        {
+          "id": "munajatul-faqeer-urdu-toc-012",
+          "level": 1,
+          "type": "chapter",
+          "title_urdu": "منزل",
+          "title_english": ""
+        }
+      ]
+    },
+    {
+      "page_number": 196,
+      "printed_page": null,
+      "image": "pages/page-0196.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 114044,
+      "text_source": "hocr",
+      "text": "۱ مار ےگ رکا س قد کی ب1 وت\nا لئے اس منز کو یکر اص لکناب میں نشان ناک بانق لکراگر دنن\nتی اس لے فیال ہوا گرا سکوعلر ای تل با بی میں طع\nکرادیا ام ۓےآو ہولت ہو بالگ ۔\nیہ باتک قابل واظہ ےک لیات اور ھاؤوں میں زبادہ خل ھن\nال ےک و اوس کو بے عین توتہ اوذیخ یرت سے ڈعاڑھی جاے\nاتی منکوتی ہے۔ الک نام اورا سک ےکطام اگ یں بڑی ہلت ہے ۔\nوَادلَالوَی\nسوا الرَحُمٰن اليَِمیْوہ\nآلْحَمْدذُیلْہ رب الْلَيِيٌَّالّطن\nلسن علا کو ال ےئ 2ات2\nتََہّدٌ وَرَ 2 ضبن اِهُدتا الضرَإِہ!.\nمت اوھ 7ط ات ذن انمت حلسم\nعَيرالْعَصُوب عَليهِم ولا الطَاينہ\nیئم الله ا لن الرَحيْمہ\nامہ ذری اب1 َو ”می\n۱ للَمذََْتِنَ الَذِنْت یمرن يائتیب:\nاء دم ہے ج0 ایح ہر ریت",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "۱ مار ےگ رکا س قد کی ب1 وت",
+          "bbox": [
+            479,
+            240,
+            2000,
+            489
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ال ےک و اوس کو بے عین توتہ اوذیخ یرت سے ڈعاڑھی جاے",
+          "bbox": [
+            501,
+            975,
+            1956,
+            1146
+          ]
+        },
+        {
+          "level": 2,
+          "text": "لسن علا کو ال ےئ 2ات2",
+          "bbox": [
+            672,
+            1777,
+            1770,
+            1995
+          ]
+        },
+        {
+          "level": 2,
+          "text": "مت اوھ 7ط ات ذن انمت حلسم",
+          "bbox": [
+            658,
+            2034,
+            1750,
+            2243
+          ]
+        },
+        {
+          "level": 2,
+          "text": "یئم الله ا لن الرَحيْمہ",
+          "bbox": [
+            777,
+            2389,
+            1690,
+            2559
+          ]
+        },
+        {
+          "level": 1,
+          "text": "امہ ذری اب1 َو ”می",
+          "bbox": [
+            664,
+            2577,
+            1790,
+            2812
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 197,
+      "printed_page": null,
+      "image": "pages/page-0197.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 125328,
+      "text_source": "hocr",
+      "text": "کی ہت ص9 را ہت ٣9‏ 2\n۴۹ ۴۹ ہی \" 6۹\nنار و ہے و سے رہ سیب کہ\nوَيقِيْمُوْنَالصّلوۃ وَمِمّارزفنھم\nسے عم ےہ\nمھ\nتْفْقُوْنَهَوَالَذِننَ اس لوت ہما\nأنْلِليك رم أنْزل یف قَبِْع\nیلیر ۃوھم توق ون اوالای غل\nیچ ین ات ما الہ نہ\nوَالِهْكُمُ الُٰوَاحجڈ\"لال>ا3هُو\nالرَحْمن الِّحیْ مہ\nالال هَال شَاَنَ الَفَيُوْم\nانید ول کم لد عاقت\nالنت وَمَای الْكَْضِْمَْ٥َالَزْتٌ‏\nِتْقَمُعِنَكَ1لَيإِذنِیِمْلمَمَا بَثتَ\nآید يُه َوَمَاخَلَعَهَمررَلَاجحنُظوْنَ\nیوون عِل الا يمَا ا2 وسع\nريد السّموت وَالائض وَلد دخوذہ\nحِفْظهٰم] وَهُوَالَعِ الیم لا انرَاء\nىِ الزِينِ كَذْمَِلَ الزَخّذُمَِالَ\n5\n۲ ات 6 وف رہ\nادا\n2- اس ا ۔ ۱ اف",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "کی ہت ص9 را ہت ٣9‏ 2",
+          "bbox": [
+            178,
+            174,
+            2294,
+            368
+          ]
+        },
+        {
+          "level": 2,
+          "text": "یچ ین ات ما الہ نہ",
+          "bbox": [
+            648,
+            1041,
+            1828,
+            1213
+          ]
+        },
+        {
+          "level": 2,
+          "text": "النت وَمَای الْكَْضِْمَْ٥َالَزْتٌ‏",
+          "bbox": [
+            641,
+            1851,
+            1817,
+            2007
+          ]
+        },
+        {
+          "level": 1,
+          "text": "۲ ات 6 وف رہ",
+          "bbox": [
+            169,
+            554,
+            255,
+            1039
+          ]
+        },
+        {
+          "level": 1,
+          "text": "2- اس ا ۔ ۱ اف",
+          "bbox": [
+            145,
+            1785,
+            236,
+            2353
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 198,
+      "printed_page": null,
+      "image": "pages/page-0198.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 109700,
+      "text_source": "hocr",
+      "text": "فَمَنُ وِنْعُرَیالظاغوّت وَنُؤَمِ نر لهِ\nدید امسلی بالَعزوقالوضئ لا الْقصام\nلَهَارَارلْهُ سَِيٌْعَلِيْمٌہ اللْ یک\nلَذِنَِْاِمَمّإ يخْيِعْهُمَيِنَاشثتِ\nات الكُرزوَالَذِنَِحَتَرزَازْلكَھَہ\nالاغوِْت ا َِخْرجْوْتَهُمَتِنَ امنور اگ\nالظلمت| أو! ِّكَاَعَّحب النتَارَشُم\nھا حْيیدُوُنَہ زا تزآت٥ہ)‏\nلہ ماق کلت وَمَاف الات\nوان نید وأمإق اتیک وَنَحَفوه\nيحَا لم یو الله تَيَعُفرُلِسَن يَتَاء\nَنزہ ا مَح الرعوْيمَاأمْرل اه\nمِنرتِ+َوَالومِْرَنَحنٌَ اِمَنَیادله\nمه رَتَب رَرْمَلِةلَا رن",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "فَمَنُ وِنْعُرَیالظاغوّت وَنُؤَمِ نر لهِ",
+          "bbox": [
+            605,
+            464,
+            1729,
+            630
+          ]
+        },
+        {
+          "level": 2,
+          "text": "الظلمت| أو! ِّكَاَعَّحب النتَارَشُم",
+          "bbox": [
+            585,
+            1403,
+            1719,
+            1564
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ھا حْيیدُوُنَہ زا تزآت٥ہ)‏",
+          "bbox": [
+            593,
+            1559,
+            1606,
+            1717
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 199,
+      "printed_page": null,
+      "image": "pages/page-0199.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 118068,
+      "text_source": "hocr",
+      "text": "وَأَطَعَدَاعْعٰرانَاك ربَِاوَاليْاكَ الُصبڑ ہ\nکیا یلیٹ ادلے مال کيا اما\nکحبٹ وَكَليها مَااَتَسَیتٹریکا\nماخ تا ان سنا اوَا ات رتا\nرَلَا تم لْعَلَيِا إِصْرَاكِماحَمَاَت\nواعفرلنا“ وا رتا ارت مولانا دا ضرا\nعَلالْقُوَما اکر رمرپالبت ةآگز یآیات)\nت لام1 الهَإكهُووالمِکد\nوَأووا ال كَايِمَيِالِسُوا اَل(\nهُوَالْعَزْْوُالحَؤَيمُہ ( ۶٤ات۸۸‏\nقَںِ اللأهُتَليک انْمْأتِ ئُڑنِ الک\nسے یو\nسے ٭\nالَکَيدَلَكَ عَل لع دَدئڑہ",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "عَلالْقُوَما اکر رمرپالبت ةآگز یآیات)",
+          "bbox": [
+            617,
+            1612,
+            1754,
+            1768
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ت لام1 الهَإكهُووالمِکد",
+          "bbox": [
+            605,
+            1763,
+            1746,
+            1923
+          ]
+        },
+        {
+          "level": 2,
+          "text": "وَأووا ال كَايِمَيِالِسُوا اَل(",
+          "bbox": [
+            602,
+            1926,
+            1761,
+            2080
+          ]
+        },
+        {
+          "level": 2,
+          "text": "قَںِ اللأهُتَليک انْمْأتِ ئُڑنِ الک",
+          "bbox": [
+            611,
+            2236,
+            1741,
+            2396
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 200,
+      "printed_page": null,
+      "image": "pages/page-0200.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 119444,
+      "text_source": "hocr",
+      "text": "چا 4ھ لها رِتترلِغالهَا\nائیْلْرَتُمْرغ الَْمِن الْمَفّی\nوَتُخْر مغ الَيكَمِنَالَميْوَتَرَزُیٌ مَن\nگاایتٹرحتاب: (آ ی قرزن.آیت ۷۸۱۷۷)\nاك الہ لن علق اك زتِ\nوالْر ق سس آيَا یت اتی\nالمرش کی کا ےی\nیک شی ضر\nا الله الْخَلیوَالَرز یا2\n2> لْذَرَبْٗ الْفْلَمِیْنَ٥‏ ادْعُوا ارَتدُم\nضرا وص ےکک لاٹ رب الکن ہ\nاتا نلاس بلس\nاد نََحْمَ الله\nقربگی ون ال ْلُزخٌ رز الاک فآیتہ۵۷۵)\nکل ادعُواادلْ ا راد غواالَکان اتا\nکل کھ عو سو سس َجَهھر",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "چا 4ھ لها رِتترلِغالهَا",
+          "bbox": [
+            648,
+            257,
+            1896,
+            568
+          ]
+        },
+        {
+          "level": 2,
+          "text": "گاایتٹرحتاب: (آ ی قرزن.آیت ۷۸۱۷۷)",
+          "bbox": [
+            675,
+            779,
+            1844,
+            1078
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اك الہ لن علق اك زتِ",
+          "bbox": [
+            667,
+            1030,
+            1842,
+            1279
+          ]
+        },
+        {
+          "level": 1,
+          "text": "المرش کی کا ےی",
+          "bbox": [
+            654,
+            1275,
+            1697,
+            1678
+          ]
+        },
+        {
+          "level": 1,
+          "text": "ا الله الْخَلیوَالَرز یا2",
+          "bbox": [
+            659,
+            1596,
+            1838,
+            1962
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اتا نلاس بلس",
+          "bbox": [
+            677,
+            2113,
+            1852,
+            2396
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اد نََحْمَ الله",
+          "bbox": [
+            662,
+            2338,
+            1602,
+            2583
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 201,
+      "printed_page": null,
+      "image": "pages/page-0201.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 116474,
+      "text_source": "hocr",
+      "text": "ہوم حصے سج ٢١س‏\nبِصَلايك رَلَاتاؤثتھاراب بی\nذٰلِاكَ سَييْلام وَقُل الْحَمَديِلَوالَنِیَ\nالَمُك رَلَ ہمت لََرَلٌمِنَ الڈْنِ\nگے دک کا ( وین اس یل کیت۱۱۸۱)\nلی لَاطَْعَعْوْيَ-هَمَالَ الله لاٹ\nلق لے ال شیب اتی الگرنر\nوَکنْيَذْ عم الله للِٰداِحَر بَيْمَانَ\nا قَاِ شا حسَابْ رانک\nلَاْئْلعٌ الکَيْررْتَ”رَثْن زی اغیرل\nوَارْحَ َوَاَمَُ خَبْزالزَِینَ ہ\nزور ال وتون :آئِت ۱۱۸۱۴۱۱۵)\nمم اللہ الَِكْمن ‌اليِعیٔرہ\nوالضٌشّت صَقّاہ فَلزَِجرَاِتنَجُرا ہ\nتَاللبت وَتَرَامإكَلِهِک مَلواِحدٌہ\nو سے\n۰",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "ذٰلِاكَ سَييْلام وَقُل الْحَمَديِلَوالَنِیَ",
+          "bbox": [
+            626,
+            502,
+            1767,
+            669
+          ]
+        },
+        {
+          "level": 2,
+          "text": "الَمُك رَلَ ہمت لََرَلٌمِنَ الڈْنِ",
+          "bbox": [
+            626,
+            823,
+            1779,
+            981
+          ]
+        },
+        {
+          "level": 2,
+          "text": "ا قَاِ شا حسَابْ رانک",
+          "bbox": [
+            621,
+            1788,
+            1765,
+            1940
+          ]
+        },
+        {
+          "level": 2,
+          "text": "مم اللہ الَِكْمن ‌اليِعیٔرہ",
+          "bbox": [
+            714,
+            2411,
+            1669,
+            2566
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 202,
+      "printed_page": null,
+      "image": "pages/page-0202.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 3532,
+      "text_source": "hocr",
+      "text": "",
+      "detected_headings": [],
+      "toc_headings": []
+    },
+    {
+      "page_number": 203,
+      "printed_page": null,
+      "image": "pages/page-0203.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 110982,
+      "text_source": "hocr",
+      "text": "رب ارت وَالاَرَ ومَابيَتَهُما\nوَرَبب المَفَارقِ نَا عَوکا المَماء\nلذهَابِزِيَد لگزالب ٥مَحنَْاغْنُ‏\nکن مَيیطن کارد هلَاتَکَکَنوں ری\nال السُل وَيشدَ فو من لی\nاپ ہوا مع اب ایگ\nلَهَن خَولی الْحَطنَة نَأَتَِکه يِھاگِ\nاکن حَلقن ام دن طؤن لازبہ\n(شورچ اللفقت :آئیت ١تا‏ 0(\nمعَمَر لوالا ان امُتَمتُم\nات تد رادِن اَضْها ارت وَالاِيُؾۂض\nمانشد وا تد ون الایفاطن سان\nمُراَ من تَا روَا ئُ تَالتَنْمہزب ہ\nتین ال رذن کا5 اتتقّت\nفا\nآے ئ ت2",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "اکن حَلقن ام دن طؤن لازبہ",
+          "bbox": [
+            638,
+            1642,
+            1832,
+            1848
+          ]
+        },
+        {
+          "level": 2,
+          "text": "مانشد وا تد ون الایفاطن سان",
+          "bbox": [
+            640,
+            2274,
+            1826,
+            2434
+          ]
+        },
+        {
+          "level": 1,
+          "text": "آے ئ ت2",
+          "bbox": [
+            159,
+            665,
+            244,
+            1038
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 204,
+      "printed_page": null,
+      "image": "pages/page-0204.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 114992,
+      "text_source": "hocr",
+      "text": "التَمَاءكْكَامَْ رَزُهَة قَالذَْانيای\nرَیْنَْمَاكُوْننەہ فرزائل ات م٢‏ م\nلوا شزَأآ]ا طن لان لی یں ارت\nالَمال نضرره ادا سلعلمیشکروں\nهو دلٰةالَذِت لالهَاَميْللِمَانْكَي\nاکر هْرَحْمٰنِاليميْۂشی\nالله ال لالہ( لمُوَآلَيِكَ المَذَمَْ\nالتَلمَالمُوْمِن لن الْعَزَنْوَالْجََاڑ\nیزسُبْحٰنَ الو عَمَائُتْرلَوْنَ ۔\nمَُاِلَهُالْخَا الَارِیُ انّْمُصَوْزاّے\nلسم اء ا سی یح لے ما الکلت\nاض َو نایم\nزور الئش ءآیت ۷۱ تا ۷۳)\nسارہ 76 اگ\n5\n-.\nا ما1 کا وت مہا کار وت ثکا ار\n۸ ۸ 24\nآ سے",
+      "detected_headings": [
+        {
+          "level": 1,
+          "text": "سارہ 76 اگ",
+          "bbox": [
+            152,
+            663,
+            239,
+            1137
+          ]
+        },
+        {
+          "level": 1,
+          "text": "ا ما1 کا وت مہا کار وت ثکا ار",
+          "bbox": [
+            154,
+            1158,
+            244,
+            2555
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 205,
+      "printed_page": null,
+      "image": "pages/page-0205.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 100206,
+      "text_source": "hocr",
+      "text": "بئو اللہ الخ الزَِیْوہ\nنأ ا اک اسمع َرَيِم الْجِن\nتَتَاؤََإَِا َمَتُرٌاِكَاعَجَيًا٥‏ دی\nکی الزمّد تَا متایدونی تر ارت\n1ح2 22177 ال ی جَذ رتا ما مد\nصَاحبَة زا ولا ”َاكَّدكَا نّتَعُولَ\nاع الما موجن :آت7۱ا۳)\nینم الله الزَکمن الزَحِیُوہ\nقَُلْ يَآبھاالْکَفِرؤن هَلََاِعَيدُما\nکَبْذْر ”و لاهَِدُرَِْمَاعَيْدُہ\nوَلَاَاَدَاعَايدكَاعبَدْ ث مه وَلَااتُُم\nیدن مَاعْبدَ٥لَتم‏ د ا کا\nدنی ہ رضرہاغازیں)\n1 بضو اللہ المَخُن اليِّحیٔمہ\nبی ہے شر رس\nكَُنْهُرَارلَةُاَحَذٌ الله الضَمَدُہ\nتَمَيَلِنْةرلَہْ يلَدْ”رَلَ ہب نَە",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "نأ ا اک اسمع َرَيِم الْجِن",
+          "bbox": [
+            661,
+            547,
+            1797,
+            701
+          ]
+        },
+        {
+          "level": 2,
+          "text": "کی الزمّد تَا متایدونی تر ارت",
+          "bbox": [
+            673,
+            849,
+            1800,
+            1017
+          ]
+        },
+        {
+          "level": 2,
+          "text": "اع الما موجن :آت7۱ا۳)",
+          "bbox": [
+            662,
+            1330,
+            1792,
+            1502
+          ]
+        },
+        {
+          "level": 2,
+          "text": "یدن مَاعْبدَ٥لَتم‏ د ا کا",
+          "bbox": [
+            628,
+            2100,
+            1789,
+            2261
+          ]
+        },
+        {
+          "level": 2,
+          "text": "1 بضو اللہ المَخُن اليِّحیٔمہ",
+          "bbox": [
+            758,
+            2410,
+            1761,
+            2608
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 206,
+      "printed_page": null,
+      "image": "pages/page-0206.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 101764,
+      "text_source": "hocr",
+      "text": ",2 کس مرو پا ہےر یک سہ ا\nقل اعوذْيربِ الّایں”ملاِت النایں ٥‏\nں ہے کے سوہ وص پچ\nال الكَّا ٣ن‏ مَزَلوَاِ الَکتًایںہ\nالدی نوسوسش فََُدُژیالتَایرےە\nمِنَ الُجِدنَےَوَالتًایں ہ (ثٗائص)\n6.>.ج555 22228",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "ال الكَّا ٣ن‏ مَزَلوَاِ الَکتًایںہ",
+          "bbox": [
+            607,
+            1914,
+            1898,
+            2069
+          ]
+        },
+        {
+          "level": 2,
+          "text": "الدی نوسوسش فََُدُژیالتَایرےە",
+          "bbox": [
+            601,
+            2095,
+            1886,
+            2266
+          ]
+        }
+      ],
+      "toc_headings": []
+    },
+    {
+      "page_number": 207,
+      "printed_page": null,
+      "image": "pages/page-0207.webp",
+      "width": 1224,
+      "height": 1584,
+      "size_bytes": 26660,
+      "text_source": "hocr",
+      "text": "و تس\nوہ رگار دا اسرکافتاج ہو سے مر\nاذ .نز لع او *\nپھر",
+      "detected_headings": [
+        {
+          "level": 2,
+          "text": "اذ .نز لع او *",
+          "bbox": [
+            985,
+            1191,
+            2126,
+            1530
+          ]
+        }
+      ],
+      "toc_headings": []
+    }
+  ]
+}
