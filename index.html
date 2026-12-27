@@ -17,7 +17,7 @@
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Gulzar&family=Inter:wght@400;500;600;700&family=Lateef:wght@400;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet" />
   <style>
     :root {
       --bg-app: #f8fafc;
@@ -71,9 +71,23 @@
       overflow: hidden;
       background: var(--bg-app);
     }
+    :root {
+      --font-urdu: 'Calibri', 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif;
+      --urdu-lh: 1.82;
+    }
+    html[dir="rtl"] body {
+      font-family: var(--font-urdu);
+    }
+    html[dir="rtl"] #desktopSidebar {
+      border-right-width: 0;
+      border-left-width: 1px;
+    }
+    html[dir="rtl"] #btnTopBack svg {
+      transform: scaleX(-1);
+    }
     .font-urdu {
-      font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', 'Jameel Noori Nastaleeq', serif;
-      line-height: 2.05;
+      font-family: var(--font-urdu);
+      line-height: var(--urdu-lh);
     }
     .font-arabic {
       font-family: 'Noto Naskh Arabic', 'Amiri', serif;
@@ -206,6 +220,7 @@
         </div>
 
         <div class="flex items-center gap-1.5 shrink-0">
+          <button id="btnUiLangToggle" type="button" title="Switch App UI Language (Urdu / English)" class="px-2.5 py-1.5 rounded-lg text-xs font-bold border surface ink-primary hover:opacity-85 transition-opacity">English</button>
           <select id="langSelectTop" aria-label="Display language" class="text-xs font-semibold rounded-lg px-2 py-1.5 border surface ink-primary focus:outline-none">
             <option value="ur">اردو</option>
             <option value="en">English</option>
@@ -374,8 +389,36 @@
           </div>
 
           <div class="rounded-2xl p-4 sm:p-5 border surface space-y-4">
-            <h2 class="text-base font-bold ink-primary">Appearance & Preferences</h2>
-            <div class="flex items-center justify-between gap-3">
+            <h2 class="text-base font-bold ink-primary" data-i18n="settings_appearance">Appearance &amp; Preferences</h2>
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <div class="text-sm font-semibold ink-primary" data-i18n="settings_ui_lang">App Interface Language</div>
+                <div class="text-xs ink-muted" data-i18n="settings_ui_lang_sub">Switch full app UI between Urdu (default) and English</div>
+              </div>
+              <div class="flex gap-1 p-1 rounded-xl elevated">
+                <button type="button" data-uilang-opt="ur" class="uilang-opt-btn px-3 py-1.5 text-xs font-semibold rounded-lg">اردو</button>
+                <button type="button" data-uilang-opt="en" class="uilang-opt-btn px-3 py-1.5 text-xs font-semibold rounded-lg">English</button>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t" style="border-color:var(--border-subtle)">
+              <div>
+                <div class="text-sm font-semibold ink-primary" data-i18n="settings_urdu_font">Urdu Typography Font</div>
+                <div class="text-xs ink-muted" data-i18n="settings_urdu_font_sub">Calibri is default; choose any classic Urdu font</div>
+              </div>
+              <select id="selectUrduFontSettings" aria-label="Urdu Typography Font" class="px-3 py-1.5 rounded-xl text-xs font-semibold border surface ink-primary focus:outline-none">
+                <option value="calibri">Calibri (Default / ڈیفالٹ)</option>
+                <option value="jameel">Jameel Noori Nastaleeq (جمیل نوری نستعلیق)</option>
+                <option value="nastaliq">Noto Nastaliq Urdu (نوٹو نستعلیق)</option>
+                <option value="naskh">Noto Naskh Arabic (نوٹو نسخ)</option>
+                <option value="amiri">Amiri (امیری)</option>
+                <option value="scheherazade">Scheherazade New (شہر زاد)</option>
+                <option value="gulzar">Gulzar (گلزار)</option>
+                <option value="lateef">Lateef (لطیف)</option>
+              </select>
+            </div>
+
+            <div class="flex items-center justify-between gap-3 pt-3 border-t" style="border-color:var(--border-subtle)">
               <div>
                 <div class="text-sm font-semibold ink-primary">Theme</div>
                 <div class="text-xs ink-muted">White light theme is default</div>
@@ -518,7 +561,17 @@
         </div>
         <div class="flex items-center gap-1.5">
           <button id="btnToggleNightInvert" type="button" class="px-2.5 py-1 rounded-md border surface ink-primary font-semibold">Night Scan Invert: Off</button>
-          <button id="btnToggleTextFont" type="button" class="px-2.5 py-1 rounded-md border surface ink-primary font-semibold">Font: Naskh</button>
+          <select id="selectUrduFontReader" aria-label="Urdu Font" class="px-2 py-1 rounded-md border surface ink-primary text-xs font-semibold focus:outline-none">
+            <option value="calibri">Calibri (Default)</option>
+            <option value="jameel">Jameel Noori Nastaleeq</option>
+            <option value="nastaliq">Noto Nastaliq Urdu</option>
+            <option value="naskh">Noto Naskh Arabic</option>
+            <option value="amiri">Amiri</option>
+            <option value="scheherazade">Scheherazade New</option>
+            <option value="gulzar">Gulzar</option>
+            <option value="lateef">Lateef</option>
+          </select>
+          <button id="btnToggleTextFont" type="button" class="px-2.5 py-1 rounded-md border surface ink-primary font-semibold">Font: Calibri</button>
           <button id="btnToggleImmersive" type="button" class="px-2.5 py-1 rounded-md border surface ink-primary font-semibold">Immersive</button>
         </div>
       </div>
@@ -800,6 +853,7 @@
       const state = {
         view: 'library',
         prevView: 'library',
+        uiLang: storage.get('uiLang', 'ur'),
         displayLang: storage.get('displayLang', 'ur'),
         theme: storage.get('theme', 'light'),
         sidebarCollapsed: storage.get('sidebarCollapsed', false),
@@ -825,7 +879,7 @@
         readerPaper: storage.get('readerPaper', 'white'),
         readerZoom: storage.get('readerZoom', 100),
         readerNightInvert: storage.get('readerNightInvert', false),
-        readerTextFont: storage.get('readerTextFont', 'naskh'),
+        readerTextFont: storage.get('readerTextFont', 'calibri'),
         readerImmersive: false,
         jumpType: 'pdf',
         bookmarkedBooks: storage.get('bookmarkedBooks', []),
@@ -883,6 +937,204 @@
         });
       }
 
+      const URDU_FONTS = {
+        calibri:      { labelEn: 'Calibri',      labelUr: 'کیلیبری (Calibri)',      css: "'Calibri', 'Segoe UI', 'Noto Naskh Arabic', Tahoma, sans-serif", lh: '1.82' },
+        jameel:       { labelEn: 'Jameel Noori', labelUr: 'جمیل نوری نستعلیق',       css: "'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif", lh: '2.18' },
+        nastaliq:     { labelEn: 'Noto Nastaliq',labelUr: 'نوٹو نستعلیق اردو',      css: "'Noto Nastaliq Urdu', serif", lh: '2.22' },
+        naskh:        { labelEn: 'Noto Naskh',   labelUr: 'نوٹو نسخ عربی',          css: "'Noto Naskh Arabic', serif", lh: '1.90' },
+        amiri:        { labelEn: 'Amiri',        labelUr: 'امیری (Amiri)',          css: "'Amiri', 'Noto Naskh Arabic', serif", lh: '1.95' },
+        scheherazade: { labelEn: 'Scheherazade', labelUr: 'شہر زاد (Scheherazade)', css: "'Scheherazade New', 'Noto Naskh Arabic', serif", lh: '1.95' },
+        gulzar:       { labelEn: 'Gulzar',       labelUr: 'گلزار (Gulzar)',         css: "'Gulzar', 'Noto Nastaliq Urdu', serif", lh: '2.15' },
+        lateef:       { labelEn: 'Lateef',       labelUr: 'لطیف (Lateef)',          css: "'Lateef', 'Noto Naskh Arabic', serif", lh: '1.88' }
+      };
+      const URDU_FONT_KEYS = Object.keys(URDU_FONTS);
+
+      function applyUrduFont() {
+        const key = URDU_FONTS[state.readerTextFont] ? state.readerTextFont : 'calibri';
+        state.readerTextFont = key;
+        const f = URDU_FONTS[key];
+        document.documentElement.style.setProperty('--font-urdu', f.css);
+        document.documentElement.style.setProperty('--urdu-lh', f.lh);
+        const selR = document.getElementById('selectUrduFontReader');
+        const selS = document.getElementById('selectUrduFontSettings');
+        if (selR) selR.value = key;
+        if (selS) selS.value = key;
+        const btnF = document.getElementById('btnToggleTextFont');
+        if (btnF) btnF.textContent = (state.uiLang === 'ur' ? 'فونٹ: ' : 'Font: ') + (state.uiLang === 'ur' ? f.labelUr : f.labelEn);
+      }
+
+      const UI_COPY = {
+        ur: {
+          brandTitle: 'مکتبہ مفتی',
+          brandSub: 'مختار الدین شاہ رحمۃ اللہ علیہ',
+          navLibrary: 'لائبریری',
+          navSearch: '4-لسانی تلاش',
+          navSaved: 'محفوظ و ریکارڈ',
+          navSettings: 'ڈیٹا اور سیٹنگز',
+          mLibrary: 'لائبریری',
+          mSearch: 'تلاش',
+          mSaved: 'محفوظ',
+          mSettings: 'سیٹنگز',
+          mountBtn: 'فولڈر جوڑیں',
+          mountSidebar: 'کتابوں کا فولڈر جوڑیں',
+          heroBadge: 'ڈیجیٹل لائبریری • 4-لسانی فہرست',
+          heroTitle: 'مکتبہ حضرت مفتی سید مختار الدین شاہ صاحب رحمۃ اللہ علیہ',
+          heroSub: 'Maktaba Hazrat Mufti Syed Mukhtaruddin Shah Sahib (Rahmatullahi Alayh)',
+          statBooks: 'کتابیں',
+          statPages: 'صفحات',
+          statToc: '4-لسانی فہرست',
+          libSearchPh: 'کتاب کا نام یا موضوع لکھیں (اردو، انگریزی، عربی، رومن)...',
+          tocSearchBtn: 'فہرست تلاش',
+          globalSearchPh: '1,077 عنوانات اور مکمل کتابوں میں تلاش کریں (اردو، انگریزی، عربی، رومن)...',
+          tabBooks: 'پسندیدہ کتابیں',
+          tabPages: 'محفوظ صفحات',
+          tabNotes: 'ذاتی نوٹس',
+          tabHistory: 'مطالعے کا ریکارڈ',
+          modeScan: 'اسکین',
+          modeText: 'متن',
+          viewTitles: { library: 'مکتبہ لائبریری', search: '4-لسانی تلاش', saved: 'محفوظ و ریکارڈ', settings: 'ڈیٹا اور سیٹنگز' },
+          i18n: {
+            settings_appearance: 'ظاہری شکل اور ترجیحات',
+            settings_ui_lang: 'ایپ کی زبان',
+            settings_ui_lang_sub: 'پوری ایپ اردو (ڈیفالٹ) یا انگریزی میں دیکھیں',
+            settings_urdu_font: 'اردو فونٹ منتخب کریں',
+            settings_urdu_font_sub: 'کیلیبری (Calibri) ڈیفالٹ ہے؛ کوئی بھی بہترین اردو فونٹ چنیں'
+          }
+        },
+        en: {
+          brandTitle: 'Maktaba Mufti',
+          brandSub: 'Mukhtaruddin Shah',
+          navLibrary: 'Library',
+          navSearch: '4-Lang Search',
+          navSaved: 'Saved & History',
+          navSettings: 'Data & Settings',
+          mLibrary: 'Library',
+          mSearch: 'Search',
+          mSaved: 'Saved',
+          mSettings: 'Settings',
+          mountBtn: 'Mount Folder',
+          mountSidebar: 'Connect Local Folder',
+          heroBadge: 'Digital Library • 4-Language Index',
+          heroTitle: 'Maktaba Hazrat Mufti Syed Mukhtaruddin Shah Sahib (Rahmatullahi Alayh)',
+          heroSub: 'مکتبہ حضرت مفتی سید مختار الدین شاہ صاحب رحمۃ اللہ علیہ',
+          statBooks: 'Books',
+          statPages: 'Pages',
+          statToc: '4-Lang TOC',
+          libSearchPh: 'Filter books or jump to 4-language search (Urdu, English, Arabic, Roman)...',
+          tocSearchBtn: 'TOC Search',
+          globalSearchPh: 'Search 1,077 TOC headings in Urdu, English, Arabic or Roman Urdu...',
+          tabBooks: 'Bookmarked Books',
+          tabPages: 'Saved Pages',
+          tabNotes: 'Study Notes',
+          tabHistory: 'History',
+          modeScan: 'Scan',
+          modeText: 'Text',
+          viewTitles: { library: 'Maktaba Library', search: '4-Language Search', saved: 'Saved & History', settings: 'Data & Settings' },
+          i18n: {
+            settings_appearance: 'Appearance & Preferences',
+            settings_ui_lang: 'App Interface Language',
+            settings_ui_lang_sub: 'Switch full app UI between Urdu (default) and English',
+            settings_urdu_font: 'Urdu Typography Font',
+            settings_urdu_font_sub: 'Calibri is default; choose any classic Urdu font'
+          }
+        }
+      };
+
+      function applyUiLang() {
+        const isUr = state.uiLang === 'ur';
+        const c = UI_COPY[isUr ? 'ur' : 'en'];
+        document.documentElement.lang = isUr ? 'ur' : 'en';
+        document.documentElement.dir = isUr ? 'rtl' : 'ltr';
+
+        const toggleBtn = document.getElementById('btnUiLangToggle');
+        if (toggleBtn) toggleBtn.textContent = isUr ? 'English' : 'اردو';
+
+        const brandDivs = document.querySelectorAll('#desktopSidebar .brand-text > div');
+        if (brandDivs[0]) brandDivs[0].textContent = c.brandTitle;
+        if (brandDivs[1]) brandDivs[1].textContent = c.brandSub;
+
+        const navMap = { library: c.navLibrary, search: c.navSearch, saved: c.navSaved, settings: c.navSettings };
+        document.querySelectorAll('#desktopSidebar .nav-btn').forEach(btn => {
+          const sp = btn.querySelector('.nav-label');
+          if (sp && navMap[btn.dataset.nav]) sp.textContent = navMap[btn.dataset.nav];
+        });
+        const mMap = { library: c.mLibrary, search: c.mSearch, saved: c.mSaved, settings: c.mSettings };
+        document.querySelectorAll('#mobileBottomNav .m-nav-btn').forEach(btn => {
+          const sp = btn.querySelector('span');
+          if (sp && mMap[btn.dataset.nav]) sp.textContent = mMap[btn.dataset.nav];
+        });
+
+        if (!localFiles.connected) {
+          const tfb = document.getElementById('topFolderBadge');
+          const sfl = document.getElementById('sidebarFolderLabel');
+          if (tfb) tfb.textContent = c.mountBtn;
+          if (sfl) sfl.textContent = c.mountSidebar;
+        }
+
+        const heroWrap = document.querySelector('#viewLibrary > div:first-child');
+        if (heroWrap) {
+          const badge = heroWrap.querySelector('.accent-soft');
+          const h2 = heroWrap.querySelector('h2');
+          const sub = heroWrap.querySelector('p');
+          if (badge) badge.textContent = c.heroBadge;
+          if (h2) { h2.textContent = c.heroTitle; h2.className = 'text-lg sm:text-xl font-bold ink-primary' + (isUr ? ' font-urdu' : ''); }
+          if (sub) { sub.textContent = c.heroSub; sub.dir = isUr ? 'ltr' : 'rtl'; sub.className = (isUr ? 'text-xs sm:text-sm ink-muted' : 'font-urdu text-sm sm:text-base ink-secondary'); }
+          const statLabels = heroWrap.querySelectorAll('.grid > div > div:last-child');
+          if (statLabels[0]) statLabels[0].textContent = c.statBooks;
+          if (statLabels[1]) statLabels[1].textContent = c.statPages;
+          if (statLabels[2]) statLabels[2].textContent = c.statToc;
+        }
+
+        const lsi = document.getElementById('libSearchInput');
+        if (lsi) lsi.placeholder = c.libSearchPh;
+        const gsb = document.getElementById('btnOpenGlobalSearch');
+        if (gsb) gsb.textContent = c.tocSearchBtn;
+        const gsi = document.getElementById('globalSearchInput');
+        if (gsi) gsi.placeholder = c.globalSearchPh;
+
+        const savedMap = { books: c.tabBooks, pages: c.tabPages, notes: c.tabNotes, history: c.tabHistory };
+        document.querySelectorAll('.saved-tab-btn').forEach(btn => {
+          if (savedMap[btn.dataset.savedTab]) btn.textContent = savedMap[btn.dataset.savedTab];
+        });
+
+        const ms = document.getElementById('btnModeScan');
+        const mt = document.getElementById('btnModeText');
+        if (ms) ms.textContent = c.modeScan;
+        if (mt) mt.textContent = c.modeText;
+
+        document.querySelectorAll('[data-i18n]').forEach(el => {
+          const k = el.getAttribute('data-i18n');
+          if (c.i18n[k]) el.textContent = c.i18n[k];
+        });
+
+        document.querySelectorAll('.uilang-opt-btn').forEach(btn => {
+          const active = btn.dataset.uilangOpt === state.uiLang;
+          btn.className = 'uilang-opt-btn px-3 py-1.5 text-xs font-semibold rounded-lg ' + (active ? 'accent-bg' : 'ink-secondary');
+        });
+
+        const titleEl = document.getElementById('topBarTitle');
+        if (titleEl && state.view !== 'bookDetail' && c.viewTitles[state.view]) {
+          titleEl.textContent = c.viewTitles[state.view];
+        }
+
+        const lf = document.getElementById('libLangFilter');
+        if (lf && lf.options.length >= 4) {
+          lf.options[0].text = isUr ? 'تمام زبانیں' : 'All Langs';
+          lf.options[1].text = isUr ? 'اردو' : 'Urdu';
+          lf.options[2].text = isUr ? 'انگریزی' : 'English';
+          lf.options[3].text = isUr ? 'دو لسانی (عربی)' : 'Bilingual (AR)';
+        }
+        const ls = document.getElementById('libSortSelect');
+        if (ls && ls.options.length >= 5) {
+          ls.options[0].text = isUr ? 'ترتیب: ڈیفالٹ' : 'Sort: Default';
+          ls.options[1].text = isUr ? 'زیادہ صفحات' : 'Most Pages';
+          ls.options[2].text = isUr ? 'کم صفحات' : 'Fewest Pages';
+          ls.options[3].text = isUr ? 'زیادہ عنوانات' : 'Most TOC';
+          ls.options[4].text = isUr ? 'نام کے مطابق' : 'Title A-Z';
+        }
+        applyUrduFont();
+      }
+
       function applySidebar() {
         document.getElementById('desktopSidebar').classList.toggle('collapsed', !!state.sidebarCollapsed);
       }
@@ -919,7 +1171,7 @@
         } else {
           topBack.classList.add('hidden');
           brandIcon.classList.remove('hidden');
-          const titles = { library: 'Maktaba Library', search: '4-Language Search', saved: 'Saved & History', settings: 'Data & Settings' };
+          const titles = UI_COPY[state.uiLang === 'ur' ? 'ur' : 'en'].viewTitles;
           titleEl.textContent = titles[viewName] || 'Maktaba Library';
         }
 
@@ -970,10 +1222,19 @@
         }
 
         // Category pills
+        const CAT_UR = {
+          'All': 'سب کتب',
+          'Aqeedah': 'عقیدہ',
+          'Dawah & Apologetics': 'دعوت و مناظرہ',
+          'Fiqh': 'فقہ',
+          'Tasawwuf & Islah': 'تصوف و اصلاح',
+          'Dua & Azkar': 'دعا و اذکار',
+          'Islamic Political Thought': 'اسلامی سیاسی فکر'
+        };
         const cats = ['All', ...Array.from(new Set(APP_DATA.books.map(b => b.category)))];
         const pillsEl = document.getElementById('categoryPills');
         pillsEl.innerHTML = cats.map(c => `
-          <button type="button" data-cat="${escHtml(c)}" class="tab-pill ${state.selectedCategory === c ? 'active' : ''} px-3 py-1.5 rounded-full text-xs font-semibold shrink-0">${escHtml(c)}</button>
+          <button type="button" data-cat="${escHtml(c)}" class="tab-pill ${state.selectedCategory === c ? 'active' : ''} px-3 py-1.5 rounded-full text-xs font-semibold shrink-0">${escHtml(state.uiLang === 'ur' ? (CAT_UR[c] || c) : c)}</button>
         `).join('');
         pillsEl.querySelectorAll('[data-cat]').forEach(btn => {
           btn.addEventListener('click', () => {
@@ -1032,9 +1293,9 @@
                   <h3 class="text-sm font-bold leading-snug truncate ink-primary ${fontClassForLang(state.displayLang)}" dir="${dir}">${escHtml(getBookTitle(b))}</h3>
                   <div class="text-xs ink-muted truncate">${escHtml(getBookSecondaryTitle(b))}</div>
                   <div class="flex items-center gap-3 text-[11px] ink-muted pt-0.5">
-                    <span>${b.page_count} pages</span>
+                    <span>${b.page_count} ${state.uiLang === 'ur' ? 'صفحات' : 'pages'}</span>
                     <span>&bull;</span>
-                    <span>${b.toc_count} TOC</span>
+                    <span>${b.toc_count} ${state.uiLang === 'ur' ? 'عنوانات' : 'TOC'}</span>
                     ${pct > 0 ? `<span style="color:var(--accent)" class="font-semibold">${pct}% read</span>` : ''}
                   </div>
                 </div>
@@ -1066,8 +1327,8 @@
                     <div class="text-[11px] ink-muted truncate mt-0.5">${escHtml(getBookSecondaryTitle(b))}</div>
                   </div>
                   <div class="flex items-center justify-between text-[11px] ink-muted pt-2 border-t" style="border-color:var(--border-subtle)">
-                    <span>${b.page_count} pages</span>
-                    <span>${b.toc_count} TOC</span>
+                    <span>${b.page_count} ${state.uiLang === 'ur' ? 'صفحات' : 'pages'}</span>
+                    <span>${b.toc_count} ${state.uiLang === 'ur' ? 'عنوانات' : 'TOC'}</span>
                   </div>
                 </div>
               </article>
@@ -1274,7 +1535,7 @@
               <div class="flex flex-wrap items-center gap-1.5">
                 <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full accent-soft border">${escHtml(b.category)}</span>
                 <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full elevated ink-secondary">${b.page_count} Pages</span>
-                <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full elevated ink-secondary">${b.toc_count} TOC</span>
+                <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full elevated ink-secondary">${b.toc_count} ${state.uiLang === 'ur' ? 'عنوانات' : 'TOC'}</span>
                 <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full elevated ink-secondary">${b.total_webp_mb} MB WebP</span>
               </div>
               <h2 class="font-urdu text-xl sm:text-2xl font-bold ink-primary" dir="rtl">${escHtml(b.title_urdu)}</h2>
@@ -1376,7 +1637,7 @@
                 <img src="${APP_DATA.covers[slug]}" alt="${escHtml(b.title_english)}" class="w-11 h-14 object-cover rounded-lg border shrink-0" style="border-color:var(--border-subtle)" />
                 <div class="flex-1 min-w-0 cursor-pointer" data-saved-open="${slug}">
                   <div class="text-sm font-bold truncate ink-primary">${escHtml(getBookTitle(b))}</div>
-                  <div class="text-xs ink-muted truncate">${escHtml(b.title_english)} &bull; ${b.page_count} pages</div>
+                  <div class="text-xs ink-muted truncate">${escHtml(b.title_english)} &bull; ${b.page_count} ${state.uiLang === 'ur' ? 'صفحات' : 'pages'}</div>
                 </div>
                 <button type="button" data-unbm-book="${slug}" class="px-2.5 py-1.5 rounded-lg text-xs border surface ink-muted">Remove</button>
               </div>
@@ -1600,7 +1861,7 @@
         document.getElementById('readerNoteDot').classList.toggle('hidden', !hasNote);
 
         document.getElementById('btnToggleNightInvert').textContent = 'Night Scan Invert: ' + (state.readerNightInvert ? 'On' : 'Off');
-        document.getElementById('btnToggleTextFont').textContent = 'Font: ' + (state.readerTextFont === 'nastaliq' ? 'Nastaliq' : 'Naskh');
+        applyUrduFont();
 
         const scrub = document.getElementById('pageScrubber');
         scrub.max = b.page_count;
@@ -2065,7 +2326,51 @@
       document.getElementById('btnZoomIn').addEventListener('click', () => { state.readerZoom = Math.min(180, state.readerZoom + 15); storage.set('readerZoom', state.readerZoom); renderReader(); });
       document.getElementById('btnZoomOut').addEventListener('click', () => { state.readerZoom = Math.max(70, state.readerZoom - 15); storage.set('readerZoom', state.readerZoom); renderReader(); });
       document.getElementById('btnToggleNightInvert').addEventListener('click', () => { playSfx('click'); state.readerNightInvert = !state.readerNightInvert; storage.set('readerNightInvert', state.readerNightInvert); renderReader(); });
-      document.getElementById('btnToggleTextFont').addEventListener('click', () => { playSfx('click'); state.readerTextFont = state.readerTextFont === 'naskh' ? 'nastaliq' : 'naskh'; storage.set('readerTextFont', state.readerTextFont); renderReader(); });
+      document.getElementById('btnToggleTextFont').addEventListener('click', () => {
+        playSfx('click');
+        const idx = URDU_FONT_KEYS.indexOf(state.readerTextFont);
+        state.readerTextFont = URDU_FONT_KEYS[(idx + 1) % URDU_FONT_KEYS.length];
+        storage.set('readerTextFont', state.readerTextFont);
+        applyUrduFont();
+        if (state.readerOpen) renderReader();
+      });
+      document.getElementById('selectUrduFontReader').addEventListener('change', e => {
+        playSfx('click');
+        state.readerTextFont = e.target.value;
+        storage.set('readerTextFont', state.readerTextFont);
+        applyUrduFont();
+        if (state.readerOpen) renderReader();
+      });
+      document.getElementById('selectUrduFontSettings').addEventListener('change', e => {
+        playSfx('click');
+        state.readerTextFont = e.target.value;
+        storage.set('readerTextFont', state.readerTextFont);
+        applyUrduFont();
+        showToast(state.uiLang === 'ur' ? 'اردو فونٹ تبدیل ہو گیا' : 'Urdu font updated');
+      });
+      document.getElementById('btnUiLangToggle').addEventListener('click', () => {
+        playSfx('click');
+        state.uiLang = state.uiLang === 'ur' ? 'en' : 'ur';
+        state.displayLang = state.uiLang;
+        storage.set('uiLang', state.uiLang);
+        storage.set('displayLang', state.displayLang);
+        document.getElementById('langSelectTop').value = state.displayLang;
+        applyUiLang();
+        renderActiveView();
+        if (state.readerOpen) renderReader();
+      });
+      document.querySelectorAll('.uilang-opt-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          playSfx('click');
+          state.uiLang = btn.dataset.uilangOpt;
+          state.displayLang = state.uiLang;
+          storage.set('uiLang', state.uiLang);
+          storage.set('displayLang', state.displayLang);
+          document.getElementById('langSelectTop').value = state.displayLang;
+          applyUiLang();
+          renderActiveView();
+        });
+      });
       document.getElementById('btnToggleImmersive').addEventListener('click', () => { playSfx('click'); toggleImmersive(); });
       document.getElementById('btnExitImmersive').addEventListener('click', () => { playSfx('click'); toggleImmersive(); });
 
@@ -2141,6 +2446,7 @@
       document.getElementById('statPages').textContent = APP_DATA.meta.total_pages.toLocaleString();
       document.getElementById('statToc').textContent = APP_DATA.meta.total_toc_entries.toLocaleString();
       applyTheme();
+      applyUiLang();
       applySidebar();
       setView('library');
     })();

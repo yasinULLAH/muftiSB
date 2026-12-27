@@ -1,0 +1,312 @@
+name: Build & Release (APK + EXE)
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - '**.md'
+  workflow_dispatch:
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  version:
+    name: Compute version
+    runs-on: ubuntu-latest
+    outputs:
+      code: ${{ steps.ver.outputs.code }}
+      name: ${{ steps.ver.outputs.name }}
+      tag: ${{ steps.ver.outputs.tag }}
+    steps:
+      - name: Derive monotonic version from run number
+        id: ver
+        env:
+          RUN_NUMBER: ${{ github.run_number }}
+        run: |
+          CODE=$((RUN_NUMBER + 100))
+          NAME="1.0.${RUN_NUMBER}"
+          TAG="v${NAME}"
+          echo "code=${CODE}" >> "$GITHUB_OUTPUT"
+          echo "name=${NAME}" >> "$GITHUB_OUTPUT"
+          echo "tag=${TAG}"  >> "$GITHUB_OUTPUT"
+          echo "Version: ${NAME} (versionCode ${CODE}, tag ${TAG})"
+
+  apk:
+    name: Android APKs (offline + live)
+    runs-on: ubuntu-latest
+    needs: version
+    env:
+      APP_VERSION_CODE: ${{ needs.version.outputs.code }}
+      APP_VERSION_NAME: ${{ needs.version.outputs.name }}
+      KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+      KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+      KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+    outputs:
+      live_reused: ${{ steps.reuse.outputs.reused }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Gradle 8.7
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.7'
+
+      - name: Install Android SDK packages
+        run: |
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses >/dev/null 2>&1 || true
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install "platforms;android-34" "build-tools;34.0.0" > /dev/null
+          echo "$ANDROID_HOME/build-tools/34.0.0" >> "$GITHUB_PATH"
+
+      - name: Decode release keystore
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+        run: |
+          if [ -z "$KEYSTORE_BASE64" ]; then
+            echo "::warning::KEYSTORE_BASE64 secret is not set - APKs will be signed with a temporary debug key and cannot update in place."
+            exit 1
+          fi
+          printf '%s' "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/release.keystore"
+          echo "KEYSTORE_FILE=$RUNNER_TEMP/release.keystore" >> "$GITHUB_ENV"
+
+      - name: Decide whether the live APK can be reused
+        id: reuse
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          SHELL_HASH=$(find android -type f -not -path '*/src/bundled/*' -not -path '*/.gradle/*' -not -path '*/build/*' -print0 \
+            | sort -z | xargs -0 sha256sum | sha256sum | cut -d' ' -f1)
+          echo "$SHELL_HASH" > live-shell.txt
+          echo "Current android shell hash: $SHELL_HASH"
+          REUSED=0
+          PREV_SHELL_URL=$(gh api "repos/${{ github.repository }}/releases/latest" \
+            --jq '.assets[] | select(.name == "Maktaba-live-shell.txt") | .browser_download_url' 2>/dev/null || true)
+          if [ -n "$PREV_SHELL_URL" ]; then
+            curl -sSL "$PREV_SHELL_URL" -o prev-shell.txt
+            if [ "$(tr -d '[:space:]' < prev-shell.txt)" = "$SHELL_HASH" ]; then
+              PREV_APK_URL=$(gh api "repos/${{ github.repository }}/releases/latest" \
+                --jq '.assets[] | select(.name == "Maktaba-live.apk") | .browser_download_url' 2>/dev/null || true)
+              if [ -n "$PREV_APK_URL" ]; then
+                curl -sSL "$PREV_APK_URL" -o Maktaba-live.apk
+                echo "Reusing previous live APK (android shell unchanged)."
+                REUSED=1
+              fi
+            fi
+          fi
+          echo "reused=${REUSED}" >> "$GITHUB_OUTPUT"
+
+      - name: Bundle the full app into the offline flavor
+        run: |
+          set -e
+          ASSETS=android/app/src/bundled/assets
+          mkdir -p "$ASSETS"
+          cp index.html "$ASSETS/"
+          cp -r maktaba "$ASSETS/maktaba"
+          cp manifest.webmanifest icon-192.png icon-512.png icon-maskable-512.png "$ASSETS/"
+          cat > "$ASSETS/version.json" <<EOF
+          {"name":"Maktaba","version":"${APP_VERSION_NAME}","version_code":${APP_VERSION_CODE},"commit":"${GITHUB_SHA}","flavor":"bundled","built":"$(date -u +%Y-%m-%dT%H:%M:%SZ)"}
+          EOF
+          echo "Bundled assets size: $(du -sh "$ASSETS" | cut -f1)"
+
+      - name: Build APKs
+        run: |
+          if [ "${{ steps.reuse.outputs.reused }}" = "1" ]; then
+            gradle -p android --no-daemon --stacktrace assembleBundledRelease
+          else
+            gradle -p android --no-daemon --stacktrace assembleBundledRelease assembleLiveRelease
+          fi
+
+      - name: Collect APKs
+        run: |
+          set -e
+          mkdir -p dist
+          find android/app/build/outputs/apk -name '*-release.apk' -print
+          find android/app/build/outputs/apk -name '*-release.apk' | grep -i bundled | xargs -I{} cp {} "dist/Maktaba-v${APP_VERSION_NAME}-offline.apk"
+          if [ "${{ steps.reuse.outputs.reused }}" = "1" ]; then
+            cp Maktaba-live.apk dist/Maktaba-live.apk
+          else
+            find android/app/build/outputs/apk -name '*-release.apk' | grep -iv bundled | xargs -I{} cp {} dist/Maktaba-live.apk
+          fi
+          cp live-shell.txt dist/Maktaba-live-shell.txt
+          cat > dist/version.json <<EOF
+          {"name":"Maktaba","version":"${APP_VERSION_NAME}","version_code":${APP_VERSION_CODE},"commit":"${GITHUB_SHA}","built":"$(date -u +%Y-%m-%dT%H:%M:%SZ)"}
+          EOF
+          ls -la dist
+
+      - name: Verify APKs (zipalign + apksigner + certificate digest)
+        run: |
+          set -e
+          norm() { tr -d ' :'; tr 'A-F' 'a-f'; }
+          KS_DIGEST=$(keytool -list -v -keystore "$KEYSTORE_FILE" -alias "$KEY_ALIAS" -storepass "$KEYSTORE_PASSWORD" 2>/dev/null \
+            | grep 'SHA256:' | head -n1 | sed 's/.*SHA256: //; s/://g' | norm || true)
+          echo "Keystore SHA-256 digest: $KS_DIGEST"
+          for OUT in dist/*.apk; do
+            echo "=== Verifying $OUT ==="
+            zipalign -c 4 "$OUT"
+            apksigner verify --verbose --print-certs "$OUT" | tee "$OUT.verify.log"
+            APK_DIGEST=$(grep 'SHA-256 digest' "$OUT.verify.log" | head -n1 | sed 's/.*digest: //; s/[ :]//g' | norm)
+            echo "APK certificate SHA-256 digest: $APK_DIGEST"
+            if [ -n "$KS_DIGEST" ] && [ "$KS_DIGEST" != "$APK_DIGEST" ]; then
+              echo "::error::APK certificate digest does not match the local keystore!"
+              exit 1
+            fi
+          done
+
+      - name: Upload APK artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: apk-dist
+          path: dist/*
+          if-no-files-found: error
+
+  exe:
+    name: Portable Windows EXE
+    runs-on: windows-latest
+    needs: version
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Set up Rust stable
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Prepare embedded app payload (www)
+        shell: pwsh
+        env:
+          VERSION: ${{ needs.version.outputs.name }}
+          CODE: ${{ needs.version.outputs.code }}
+        run: |
+          New-Item -ItemType Directory -Force www | Out-Null
+          Copy-Item index.html www/index.html
+          Copy-Item -Recurse maktaba www/maktaba
+          $json = @{
+            name = "Maktaba"
+            version = $env:VERSION
+            version_code = [int]$env:CODE
+            commit = "${{ github.sha }}"
+            built = (Get-Date).ToUniversalTime().ToString("yyyy-MM-ddTHH:mm:ssZ")
+          } | ConvertTo-Json
+          Set-Content -Path www/version.json -Value $json -Encoding utf8
+          (Get-Content src-tauri/tauri.conf.json -Raw) -replace '"version": "1\.0\.0"', ('"version": "' + $env:VERSION + '"') |
+            Set-Content src-tauri/tauri.conf.json -Encoding utf8
+          "Payload size: " + [math]::Round((Get-ChildItem -Recurse www | Measure-Object Length -Sum).Sum / 1MB, 1) + " MB"
+
+      - name: Build portable EXE (Tauri, assets embedded)
+        run: cargo build --release --manifest-path src-tauri/Cargo.toml
+
+      - name: Collect EXE
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force dist | Out-Null
+          Copy-Item src-tauri/target/release/maktaba.exe dist/Maktaba-portable.exe
+          $mb = [math]::Round((Get-Item dist/Maktaba-portable.exe).Length / 1MB, 1)
+          "EXE size: $mb MB"
+          if ($mb -lt 100) { throw "EXE looks too small ($mb MB) - embedded payload missing?" }
+
+      - name: Upload EXE artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: exe-dist
+          path: dist/Maktaba-portable.exe
+          if-no-files-found: error
+
+  release:
+    name: GitHub Release + docs version bump
+    runs-on: ubuntu-latest
+    needs: [version, apk, exe]
+    env:
+      VERSION: ${{ needs.version.outputs.name }}
+      CODE: ${{ needs.version.outputs.code }}
+      TAG: ${{ needs.version.outputs.tag }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Checkout (full history for changelog)
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - name: Download artifacts
+        uses: actions/download-artifact@v4
+        with:
+          pattern: '{apk-dist,exe-dist}'
+          merge-multiple: true
+          path: rel
+
+      - name: Build SHA256SUMS.txt
+        run: |
+          cd rel
+          find . -maxdepth 1 -type f ! -name 'SHA256SUMS.txt' -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS.txt
+          cat SHA256SUMS.txt
+
+      - name: Write release notes
+        run: |
+          PREV_TAG=$(git describe --tags --abbrev=0 "${GITHUB_SHA}" 2>/dev/null || true)
+          if [ -n "$PREV_TAG" ]; then
+            CHANGES=$(git log --no-decorate --pretty='- %s (%h)' "${PREV_TAG}..${GITHUB_SHA}" || true)
+          else
+            CHANGES=$(git log --no-decorate --pretty='- %s (%h)' || true)
+          fi
+          {
+            echo "## Maktaba v${VERSION}"
+            echo ""
+            echo "**versionCode:** ${CODE}  •  **commit:** \`${GITHUB_SHA:0:7}\`  •  **date:** $(date -u '+%Y-%m-%d %H:%M UTC')"
+            echo ""
+            echo "### Downloads"
+            echo ""
+            echo "| File | Platform | Description |"
+            echo "|---|---|---|"
+            echo "| [Maktaba-v${VERSION}-offline.apk](https://github.com/${GITHUB_REPOSITORY}/releases/download/${TAG}/Maktaba-v${VERSION}-offline.apk) | Android | **Offline APK** - full app inside the file, works with no internet ever. Install the new APK to update (your data is kept). |"
+            echo "| [Maktaba-live.apk](https://github.com/${GITHUB_REPOSITORY}/releases/latest/download/Maktaba-live.apk) | Android | **Live APK** - install once and forget; needs internet only for the first launch, then the app's service worker caches everything and it updates itself from the web. |"
+            echo "| [Maktaba-portable.exe](https://github.com/${GITHUB_REPOSITORY}/releases/latest/download/Maktaba-portable.exe) | Windows | **Portable EXE** - single file, no install, works offline, runs from a USB stick. |"
+            echo "| [SHA256SUMS.txt](https://github.com/${GITHUB_REPOSITORY}/releases/download/${TAG}/SHA256SUMS.txt) | - | SHA-256 checksums of all files above. |"
+            echo ""
+            echo "### What's changed"
+            echo ""
+            if [ -n "$CHANGES" ]; then echo "$CHANGES"; else echo "- Initial release"; fi
+            echo ""
+            echo "### Which APK should I install?"
+            echo ""
+            echo "- **Live APK is the recommended daily driver**: it is a thin app that opens [https://yasinullah.github.io/muftiSB/](https://yasinullah.github.io/muftiSB/). After the first launch with internet, its service worker caches everything, so it also works fully offline, and new versions arrive automatically on the next launch - no reinstalling."
+            echo "- The **Offline APK** is the frozen, self-contained copy: the whole library (all books, pages and text) lives inside the file. It works from the very first second with airplane mode on and zero internet, forever. Updating = install the newer offline APK."
+            echo "- If an update is not visible yet in the live APK, GitHub Pages can cache assets for ~10 minutes: fully close and reopen the app once."
+            echo ""
+            echo "### Install notes"
+            echo ""
+            echo "- Both APK variants are signed with the same permanent release keystore, so each one installs straight over its own older versions without uninstalling and without losing app data."
+            echo "- The live APK uses a separate package id (\`.live\`), so it is a **separate Android app**: its data is **not** shared with the offline APK. Use the app's own **Backup / Restore** feature to move your notes, bookmarks and history between variants."
+            echo "- If an OEM installer (e.g. Infinix XOS) hangs on \\"Installing...\\" for a valid zipaligned APK, temporarily turning **Play Protect off** during installation fixes it."
+            echo "- The portable EXE is not code-signed, so Windows SmartScreen may ask for confirmation - click **More info → Run anyway**. It needs the WebView2 runtime, which is already built into Windows 10/11."
+            echo "- Verify downloads with \`sha256sum -c SHA256SUMS.txt\` (or \`Get-FileHash\` on Windows)."
+          } > body.md
+
+      - name: Create release and upload assets
+        run: |
+          gh release create "$TAG" --target "$GITHUB_SHA" --title "Maktaba v${VERSION}" --notes-file body.md --latest || true
+          gh release upload "$TAG" rel/* --clobber
+
+      - name: Write version back into the repo (version.json + sw.js cache version)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cat > version.json <<EOF
+          {"name":"Maktaba","version":"${VERSION}","version_code":${CODE},"commit":"${GITHUB_SHA}","built":"$(date -u +%Y-%m-%dT%H:%M:%SZ)"}
+          EOF
+          sed -i "s/^const CACHE_VERSION = .*/const CACHE_VERSION = 'v${VERSION}';/" sw.js
+          git add version.json sw.js
+          git commit -m "[skip ci] chore(release): v${VERSION}" || exit 0
+          for i in 1 2 3; do
+            if git pull --rebase --autostash origin main && git push origin main; then break; fi
+            sleep 10
+          done
