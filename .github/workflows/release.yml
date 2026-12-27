@@ -126,18 +126,12 @@ jobs:
           echo "$SHELL_HASH" > live-shell.txt
           echo "Current android shell hash: $SHELL_HASH"
           REUSED=0
-          PREV_SHELL_URL=$(gh api "repos/${{ github.repository }}/releases/latest" \
-            --jq ".assets[] | select(.name == \"${APP_NAME}-live-shell.txt\") | .browser_download_url" 2>/dev/null || true)
-          if [ -n "$PREV_SHELL_URL" ]; then
-            curl -sSL "$PREV_SHELL_URL" -o prev-shell.txt
-            if [ "$(tr -d '[:space:]' < prev-shell.txt)" = "$SHELL_HASH" ]; then
-              PREV_APK_URL=$(gh api "repos/${{ github.repository }}/releases/latest" \
-                --jq ".assets[] | select(.name == \"${APP_NAME}-live.apk\") | .browser_download_url" 2>/dev/null || true)
-              if [ -n "$PREV_APK_URL" ]; then
-                curl -sSL "$PREV_APK_URL" -o "${APP_NAME}-live.apk"
-                echo "Reusing previous live APK (android shell unchanged)."
-                REUSED=1
-              fi
+          if gh release view --json tagName >/dev/null 2>&1; then
+            if gh release download --pattern "${APP_NAME}-live-shell.txt" --output prev-shell.txt --clobber >/dev/null 2>&1 \
+              && [ "$(tr -d '[:space:]' < prev-shell.txt)" = "$SHELL_HASH" ] \
+              && gh release download --pattern "${APP_NAME}-live.apk" --output "${APP_NAME}-live.apk" --clobber >/dev/null 2>&1; then
+              echo "Reusing previous live APK (android shell unchanged)."
+              REUSED=1
             fi
           fi
           echo "reused=${REUSED}" >> "$GITHUB_OUTPUT"
