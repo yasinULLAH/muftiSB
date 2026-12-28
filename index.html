@@ -180,7 +180,41 @@
     #topBar { position: sticky; top: 0; z-index: 30; flex-shrink: 0; }
     #mobileBottomNav { position: sticky; bottom: 0; z-index: 30; flex-shrink: 0; }
     #mainScroll { min-height: 0; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
-    #app > div.flex-1 { min-height: 0; }
+    #app > div.flex-1 { min-height: 0; position: relative; }
+    @media (max-width: 1023.98px) {
+      #topBar {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 30;
+        transform: translate3d(0, calc(-1 * var(--chrome-top-offset, 0px)), 0);
+        opacity: var(--chrome-opacity, 1);
+        will-change: transform, opacity;
+      }
+      #mobileBottomNav {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 30;
+        transform: translate3d(0, var(--chrome-bot-offset, 0px), 0);
+        opacity: var(--chrome-opacity, 1);
+        will-change: transform, opacity;
+      }
+      #topBar.chrome-snapping,
+      #mobileBottomNav.chrome-snapping {
+        transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.22s ease;
+      }
+      #topBar.chrome-hidden,
+      #mobileBottomNav.chrome-hidden {
+        pointer-events: none;
+      }
+      #mainScroll {
+        padding-top: var(--mobile-topbar-h, calc(56px + env(safe-area-inset-top)));
+        padding-bottom: var(--mobile-bottomnav-h, calc(62px + max(0.5rem, env(safe-area-inset-bottom))));
+      }
+    }
     .dl-row { transition: background-color 0.14s ease; }
     .dl-row:hover { background: var(--bg-elevated); }
     .offline-chip { background: rgba(15, 118, 110, 0.12); color: var(--accent); border: 1px solid var(--accent-border); }
@@ -1527,6 +1561,7 @@
           });
         }
         applyUrduFont();
+        if (mobileChrome) mobileChrome.measure();
       }
 
       function applySidebar() {
@@ -1575,8 +1610,12 @@
           titleEl.textContent = titles[viewName] || 'Maktaba Library';
         }
 
-        if (!options.keepScroll) document.getElementById('mainScroll').scrollTop = 0;
+        if (!options.keepScroll) {
+          document.getElementById('mainScroll').scrollTop = 0;
+          if (mobileChrome) mobileChrome.reset(true);
+        }
         renderActiveView();
+        if (mobileChrome) mobileChrome.syncBounds();
       }
 
       function renderActiveView() {
@@ -3866,6 +3905,221 @@
         else { isRtl ? goNextPage() : goPrevPage(); }
       }, { passive: true });
 
+      // Mobile Scroll-Linked Gradual Hide / Reveal for Top Bar & Bottom Nav
+      const mobileChrome = (() => {
+        const mainScroll = document.getElementById('mainScroll');
+        const topBar = document.getElementById('topBar');
+        const bottomNav = document.getElementById('mobileBottomNav');
+        const mainCol = topBar ? topBar.parentElement : null;
+        const mqDesktop = window.matchMedia ? window.matchMedia('(min-width: 1024px)') : null;
+
+        let topH = 57;
+        let botH = 64;
+        let hidePx = 0;
+        let lastScrollTop = 0;
+        let lastDir = 0;
+        let isTouching = false;
+        let snapTimer = null;
+        let rafId = 0;
+        let pendingSmooth = false;
+
+        function isMobile() {
+          return mqDesktop ? !mqDesktop.matches : window.innerWidth < 1024;
+        }
+
+        function applyVars(smooth) {
+          if (!mainCol || !topBar || !bottomNav) return;
+          if (!isMobile()) {
+            hidePx = 0;
+            topBar.classList.remove('chrome-snapping', 'chrome-hidden');
+            bottomNav.classList.remove('chrome-snapping', 'chrome-hidden');
+            mainCol.style.removeProperty('--chrome-top-offset');
+            mainCol.style.removeProperty('--chrome-bot-offset');
+            mainCol.style.removeProperty('--chrome-opacity');
+            return;
+          }
+          const maxTop = Math.max(1, topH);
+          const clamped = Math.max(0, Math.min(maxTop, hidePx));
+          const progress = clamped / maxTop;
+          const topOff = progress >= 0.995 ? maxTop + 2 : clamped;
+          const botOff = progress >= 0.995 ? botH + 2 : progress * botH;
+          const opacity = progress >= 0.995 ? 0 : Math.max(0, 1 - progress * progress * progress);
+          const fullyHidden = progress >= 0.985;
+
+          topBar.classList.toggle('chrome-snapping', !!smooth);
+          bottomNav.classList.toggle('chrome-snapping', !!smooth);
+          topBar.classList.toggle('chrome-hidden', fullyHidden);
+          bottomNav.classList.toggle('chrome-hidden', fullyHidden);
+
+          mainCol.style.setProperty('--chrome-top-offset', topOff.toFixed(2) + 'px');
+          mainCol.style.setProperty('--chrome-bot-offset', botOff.toFixed(2) + 'px');
+          mainCol.style.setProperty('--chrome-opacity', opacity.toFixed(3));
+        }
+
+        function scheduleApply(smooth) {
+          if (smooth) pendingSmooth = true;
+          if (rafId) return;
+          rafId = window.requestAnimationFrame(() => {
+            rafId = 0;
+            const sm = pendingSmooth;
+            pendingSmooth = false;
+            applyVars(sm);
+          });
+        }
+
+        function syncBounds() {
+          if (!mainScroll || !isMobile()) return;
+          const maxScroll = Math.max(0, mainScroll.scrollHeight - mainScroll.clientHeight);
+          const curTop = Math.max(0, Math.min(maxScroll, mainScroll.scrollTop));
+          lastScrollTop = curTop;
+          if (maxScroll <= topH + 16 || curTop <= 1) {
+            if (hidePx > 0.5) {
+              hidePx = 0;
+              applyVars(true);
+            } else {
+              hidePx = 0;
+              applyVars(false);
+            }
+          } else if (hidePx > curTop) {
+            hidePx = curTop;
+            applyVars(false);
+          } else {
+            applyVars(false);
+          }
+        }
+
+        function measure() {
+          if (!mainCol || !topBar || !bottomNav) return;
+          if (!isMobile()) {
+            applyVars(false);
+            return;
+          }
+          const th = Math.ceil(topBar.offsetHeight || topBar.getBoundingClientRect().height || 57);
+          const bh = Math.ceil(bottomNav.offsetHeight || bottomNav.getBoundingClientRect().height || 64);
+          if (th > 20) topH = th;
+          if (bh > 20) botH = bh;
+          mainCol.style.setProperty('--mobile-topbar-h', topH + 'px');
+          mainCol.style.setProperty('--mobile-bottomnav-h', botH + 'px');
+          if (hidePx > topH) hidePx = topH;
+          syncBounds();
+        }
+
+        function reset(smooth) {
+          if (snapTimer) { clearTimeout(snapTimer); snapTimer = null; }
+          if (rafId) { window.cancelAnimationFrame(rafId); rafId = 0; pendingSmooth = false; }
+          const wasHidden = hidePx > 0.5;
+          hidePx = 0;
+          lastDir = 0;
+          if (mainScroll) lastScrollTop = Math.max(0, mainScroll.scrollTop);
+          applyVars(!!smooth && wasHidden);
+        }
+
+        function scheduleSnap() {
+          if (snapTimer) clearTimeout(snapTimer);
+          snapTimer = setTimeout(() => {
+            snapTimer = null;
+            if (isTouching || !mainScroll || !isMobile()) return;
+            if (rafId) { window.cancelAnimationFrame(rafId); rafId = 0; pendingSmooth = false; }
+            const maxTop = Math.max(1, topH);
+            const progress = hidePx / maxTop;
+            if (progress <= 0.01 || progress >= 0.99) return;
+            const maxScroll = Math.max(0, mainScroll.scrollHeight - mainScroll.clientHeight);
+            const curTop = Math.max(0, Math.min(maxScroll, mainScroll.scrollTop));
+            let target = 0;
+            if (maxScroll <= maxTop + 16 || curTop <= maxTop * 0.6) {
+              target = 0;
+            } else if (lastDir > 0) {
+              target = progress >= 0.3 ? maxTop : 0;
+            } else if (lastDir < 0) {
+              target = progress <= 0.7 ? 0 : maxTop;
+            } else {
+              target = progress >= 0.5 ? maxTop : 0;
+            }
+            hidePx = target;
+            applyVars(true);
+          }, 180);
+        }
+
+        function onScroll() {
+          if (!mainScroll || !isMobile()) return;
+          const maxScroll = Math.max(0, mainScroll.scrollHeight - mainScroll.clientHeight);
+          const curTop = Math.max(0, Math.min(maxScroll, mainScroll.scrollTop));
+          const dy = curTop - lastScrollTop;
+          lastScrollTop = curTop;
+
+          if (maxScroll <= topH + 16 || curTop <= 1) {
+            if (hidePx !== 0) {
+              hidePx = 0;
+              scheduleApply(!isTouching);
+            }
+            if (snapTimer) { clearTimeout(snapTimer); snapTimer = null; }
+            return;
+          }
+
+          if (Math.abs(dy) < 0.25) return;
+          lastDir = dy > 0 ? 1 : -1;
+
+          const prevHide = hidePx;
+          let nextHide = Math.max(0, Math.min(topH, hidePx + dy));
+          if (nextHide > curTop) nextHide = curTop;
+          hidePx = nextHide;
+
+          if (Math.abs(hidePx - prevHide) >= 0.1) {
+            const bigJump = !isTouching && Math.abs(dy) >= topH * 0.85;
+            scheduleApply(bigJump);
+          }
+
+          if (!isTouching) scheduleSnap();
+        }
+
+        if (mainScroll) {
+          mainScroll.addEventListener('scroll', onScroll, { passive: true });
+          mainScroll.addEventListener('touchstart', () => {
+            isTouching = true;
+            if (snapTimer) { clearTimeout(snapTimer); snapTimer = null; }
+            if (topBar) topBar.classList.remove('chrome-snapping');
+            if (bottomNav) bottomNav.classList.remove('chrome-snapping');
+          }, { passive: true });
+          const onTouchEnd = () => {
+            isTouching = false;
+            scheduleSnap();
+          };
+          mainScroll.addEventListener('touchend', onTouchEnd, { passive: true });
+          mainScroll.addEventListener('touchcancel', onTouchEnd, { passive: true });
+        }
+
+        const revealOnInteract = () => {
+          if (isMobile() && hidePx > 0) reset(true);
+        };
+        if (topBar) {
+          topBar.addEventListener('touchstart', revealOnInteract, { passive: true });
+          topBar.addEventListener('focusin', revealOnInteract);
+        }
+        if (bottomNav) {
+          bottomNav.addEventListener('touchstart', revealOnInteract, { passive: true });
+          bottomNav.addEventListener('focusin', revealOnInteract);
+        }
+
+        window.addEventListener('resize', measure, { passive: true });
+        window.addEventListener('orientationchange', () => setTimeout(measure, 120), { passive: true });
+        if (mqDesktop && mqDesktop.addEventListener) {
+          mqDesktop.addEventListener('change', measure);
+        }
+        if (typeof ResizeObserver === 'function') {
+          if (topBar && bottomNav) {
+            const barRo = new ResizeObserver(() => measure());
+            barRo.observe(topBar);
+            barRo.observe(bottomNav);
+          }
+          if (mainScroll) {
+            const contentRo = new ResizeObserver(() => syncBounds());
+            Array.from(mainScroll.children).forEach(ch => contentRo.observe(ch));
+          }
+        }
+
+        return { measure, reset, syncBounds };
+      })();
+
       // Init
       document.getElementById('statBooks').textContent = APP_DATA.meta.total_books.toLocaleString();
       document.getElementById('statPages').textContent = APP_DATA.meta.total_pages.toLocaleString();
@@ -3875,6 +4129,7 @@
       applySidebar();
       setView('library');
       renderDownloadManager();
+      window.requestAnimationFrame(() => mobileChrome.measure());
       scheduleAutoDownloadDefaultBook();
 
 
