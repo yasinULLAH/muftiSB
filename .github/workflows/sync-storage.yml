@@ -3,6 +3,8 @@ name: Sync to Google Drive & Kaggle
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: "0 4 * * *"
   workflow_dispatch:
     inputs:
       target:
