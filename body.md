@@ -1,23 +1,22 @@
-## Maktaba v1.0.12
+## Maktaba v1.0.13
 
 Digital Islamic library of Hazrat Mufti Syed Mukhtaruddin Shah Sahib (Rahmatullahi Alayh): 19 books, 3,627 compact WebP scans, 6.16M+ Unicode characters, 4-language search, per-book offline downloads and complete backup. Everything runs on the device, with no account and no tracking.
 
-**versionCode:** 112  |  **commit:** `ef4e151`  |  **built:** 2026-12-28 05:35 UTC
+**versionCode:** 113  |  **commit:** `827bc1d`  |  **built:** 2026-12-28 06:09 UTC
 
 ### Downloads
 
 | File | Platform | What it is |
 |---|---|---|
-| [Maktaba-v1.0.12-offline.apk](https://github.com/yasinULLAH/muftiSB/releases/download/v1.0.12/Maktaba-v1.0.12-offline.apk) | Android | **Offline APK**: the full app and all books are inside the file, works with no internet ever. Install the newer APK to update (your data is kept). |
+| [Maktaba-v1.0.13-offline.apk](https://github.com/yasinULLAH/muftiSB/releases/download/v1.0.13/Maktaba-v1.0.13-offline.apk) | Android | **Offline APK**: the full app and all books are inside the file, works with no internet ever. Install the newer APK to update (your data is kept). |
 | [Maktaba-live.apk](https://github.com/yasinULLAH/muftiSB/releases/latest/download/Maktaba-live.apk) | Android | **Live APK**: install once and forget. Needs internet only for the first launch, then updates itself from the web. |
 | [Maktaba-portable.exe](https://github.com/yasinULLAH/muftiSB/releases/latest/download/Maktaba-portable.exe) | Windows 10/11 | **Portable EXE**: one single file, no install, works offline, runs from a USB stick. |
-| [SHA256SUMS.txt](https://github.com/yasinULLAH/muftiSB/releases/download/v1.0.12/SHA256SUMS.txt) | All | SHA-256 checksums of every file above. |
+| [SHA256SUMS.txt](https://github.com/yasinULLAH/muftiSB/releases/download/v1.0.13/SHA256SUMS.txt) | All | SHA-256 checksums of every file above. |
 
 ### What's changed
 
-- updates (ef4e151)
-- feat: compact text disclaimer icon, icon-only text tools and disclaimer setting (8cd66ca)
-- docs: download links for v1.0.10 (40c6d33)
+- updates (9bf236b)
+- docs: download links for v1.0.12 (972174e)
 
 ### Which APK should I install?
 
