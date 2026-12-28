@@ -525,6 +525,14 @@
 
             <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t" style="border-color:var(--border-subtle)">
               <div class="min-w-0">
+                <div class="text-sm font-semibold ink-primary" data-i18n="settings_text_disclaimer">Text Beta Disclaimer Icon</div>
+                <div class="text-xs ink-muted" data-i18n="settings_text_disclaimer_sub">Show the subtle Beta info icon in text and immersive reading</div>
+              </div>
+              <button id="btnToggleTextDisclaimer" type="button" class="h-9 px-3 rounded-lg text-xs font-semibold border"></button>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t" style="border-color:var(--border-subtle)">
+              <div class="min-w-0">
                 <div class="text-sm font-semibold ink-primary" data-i18n="settings_backup">Backup &amp; Restore Study Data</div>
                 <div class="text-xs ink-muted" data-i18n="settings_backup_sub">Export or import bookmarks, notes, reading progress, downloads and all app settings</div>
               </div>
@@ -804,6 +812,22 @@
       </div>
     </div>
 
+    <div id="betaDisclaimerModal" data-modal-backdrop class="hidden fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 sheet-backdrop">
+      <div class="w-full max-w-sm rounded-2xl surface border p-4 sm:p-5 space-y-3 shadow-xl">
+        <div class="flex items-center justify-between gap-2">
+          <h3 id="betaDisclaimerTitle" class="text-sm font-bold ink-primary">Beta Disclaimer</h3>
+          <button id="btnCloseBetaDisclaimer" type="button" class="w-8 h-8 rounded-lg elevated ink-muted flex items-center justify-center shrink-0" aria-label="Close disclaimer">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+        <p id="betaDisclaimerBody" class="text-xs leading-relaxed ink-secondary"></p>
+        <div class="flex items-center justify-between gap-2 pt-1">
+          <button id="btnDontShowDisclaimer" type="button" class="text-xs font-semibold underline decoration-dotted ink-muted hover-row px-1 py-0.5 rounded">Don't show again</button>
+          <button id="btnOkBetaDisclaimer" type="button" class="h-9 px-4 rounded-xl text-xs font-semibold accent-bg">OK</button>
+        </div>
+      </div>
+    </div>
+
     <!-- In-Page Confirmation Modal -->
     <div id="confirmModal" data-modal-backdrop class="hidden fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 sheet-backdrop">
       <div class="w-full max-w-sm max-h-[90dvh] overflow-y-auto rounded-2xl surface border p-4 sm:p-5 space-y-4 shadow-xl">
@@ -1072,6 +1096,7 @@
         sidebarCollapsed: storage.get('sidebarCollapsed', false),
         sfxEnabled: storage.get('sfxEnabled', true),
         sfxVolume: storage.get('sfxVolume', 0.25),
+        showTextDisclaimer: storage.get('showTextDisclaimer', true),
         baseUrl: storage.get('baseUrl', ''),
         selectedCategory: 'All',
         libLangFilter: 'all',
@@ -1281,6 +1306,8 @@
             settings_theme_sub: 'سفید لائٹ تھیم ڈیفالٹ ہے',
             settings_sfx: 'آواز کے اثرات (SFX)',
             settings_sfx_sub: 'کلک اور صفحہ پلٹنے کی ہلکی آواز',
+            settings_text_disclaimer: 'متنی بیٹا وضاحت آئیکن',
+            settings_text_disclaimer_sub: 'متن اور فل اسکرین مطالعہ میں چھوٹا بیٹا آئیکن دکھائیں',
             settings_backup: 'بیک اپ اور بحالی',
             settings_backup_sub: 'بک مارکس، نوٹس، مطالعے کا ریکارڈ، ڈاؤن لوڈز اور تمام ایپ سیٹنگز محفوظ یا بحال کریں',
             settings_shortcuts: 'کی بورڈ شارٹ کٹس',
@@ -1361,6 +1388,8 @@
             settings_theme_sub: 'White light theme is default',
             settings_sfx: 'UI Sound Effects (SFX)',
             settings_sfx_sub: 'Subtle tactile click & page-turn audio',
+            settings_text_disclaimer: 'Text Beta Disclaimer Icon',
+            settings_text_disclaimer_sub: 'Show the subtle Beta info icon in text and immersive reading',
             settings_backup: 'Backup & Restore Study Data',
             settings_backup_sub: 'Export or import bookmarks, notes, reading progress, downloads and all app settings',
             settings_shortcuts: 'Keyboard Shortcuts',
@@ -2185,6 +2214,9 @@
         const sfxBtn = document.getElementById('btnToggleSfx');
         sfxBtn.textContent = state.sfxEnabled ? (ur ? 'آن' : 'On') : (ur ? 'آف' : 'Off');
         sfxBtn.className = 'h-9 px-3 rounded-lg text-xs font-semibold border ' + (state.sfxEnabled ? 'accent-bg' : 'surface ink-muted');
+        const disclaimerBtn = document.getElementById('btnToggleTextDisclaimer');
+        disclaimerBtn.textContent = state.showTextDisclaimer ? (ur ? 'آن' : 'On') : (ur ? 'آف' : 'Off');
+        disclaimerBtn.className = 'h-9 px-3 rounded-lg text-xs font-semibold border ' + (state.showTextDisclaimer ? 'accent-bg' : 'surface ink-muted');
 
         const statusBadge = document.getElementById('settingsFolderStatus');
         const detail = document.getElementById('folderStatsDetail');
@@ -2498,13 +2530,16 @@
                 </div>
               ` : ''}
               ${pageText ? `
-                <div class="flex items-start gap-2 rounded-xl px-3 py-2 text-xs leading-relaxed" style="background:rgba(217,119,6,.10);border:1px solid rgba(217,119,6,.28);color:inherit" role="note">
-                  <svg class="w-4 h-4 shrink-0 mt-0.5" style="color:#d97706" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m0 3.75h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-                  <span class="opacity-90"><b>Beta:</b> this text is AI-generated and still a work in progress, so it may not be 100% correct. Please refer to the original book (Scan mode) for verification and accuracy. <span class="font-urdu" dir="rtl">یہ متن تجرباتی (بیٹا) اور مصنوعی ذہانت سے تیار کردہ ہے، مکمل درست ہونا ضروری نہیں۔ تصدیق اور درستگی کے لیے اصل کتاب (اسکین موڈ) سے رجوع کریں۔</span></span>
-                </div>
-                <div class="flex items-center justify-end gap-2">
-                  <button id="btnCopyPageText" type="button" class="h-8 px-3 rounded-lg text-xs font-semibold border opacity-85 hover:opacity-100">${ur ? 'متن کاپی کریں' : 'Copy Text'}</button>
-                  <button id="btnDownloadPageText" type="button" class="h-8 px-3 rounded-lg text-xs font-semibold border opacity-85 hover:opacity-100">${ur ? 'ڈاؤن لوڈ .txt' : 'Download .txt'}</button>
+                <div class="flex items-center justify-end gap-1">
+                  ${state.showTextDisclaimer ? `<button id="btnTextBetaInfo" type="button" title="${ur ? 'بیٹا وضاحت' : 'Beta disclaimer'}" aria-label="${ur ? 'بیٹا وضاحت' : 'Beta disclaimer'}" class="w-8 h-8 rounded-lg border flex items-center justify-center opacity-75 hover-row" style="border-color:var(--border-subtle)">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11.25 11.25l.041-.02a.75.75 0 011.063.852l-.708 2.836a.75.75 0 001.063.853l.041-.021M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-9-3.75h.008v.008H12V8.25z"/></svg>
+                  </button>` : ''}
+                  <button id="btnCopyPageText" type="button" title="${ur ? 'متن کاپی کریں' : 'Copy Text'}" aria-label="${ur ? 'متن کاپی کریں' : 'Copy Text'}" class="w-8 h-8 rounded-lg border flex items-center justify-center opacity-75 hover-row" style="border-color:var(--border-subtle)">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path stroke-linecap="round" stroke-linejoin="round" d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+                  </button>
+                  <button id="btnDownloadPageText" type="button" title="${ur ? 'ڈاؤن لوڈ .txt' : 'Download .txt'}" aria-label="${ur ? 'ڈاؤن لوڈ .txt' : 'Download .txt'}" class="w-8 h-8 rounded-lg border flex items-center justify-center opacity-75 hover-row" style="border-color:var(--border-subtle)">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3"/></svg>
+                  </button>
                 </div>
                 <div class="whitespace-pre-wrap leading-loose break-words ${textFontCls}" dir="${b.direction}" style="font-size:${fontSizePx}px">${escHtml(pageText)}</div>
               ` : `
@@ -2519,6 +2554,8 @@
           if (copyBtn) copyBtn.addEventListener('click', () => copyText(pageText, ur ? 'صفحہ کا متن کاپی ہو گیا' : 'Page text copied'));
           const dlBtn = document.getElementById('btnDownloadPageText');
           if (dlBtn) dlBtn.addEventListener('click', () => downloadBlob(`${slug}_page_${pnum}.txt`, pageText, 'text/plain;charset=utf-8'));
+          const betaInfoBtn = document.getElementById('btnTextBetaInfo');
+          if (betaInfoBtn) betaInfoBtn.addEventListener('click', (e) => { e.stopPropagation(); openBetaDisclaimerModal(); });
           const mountBtn = document.getElementById('btnTextMount');
           if (mountBtn) mountBtn.addEventListener('click', () => document.getElementById('folderInput').click());
           const paperEl = stage.querySelector('[data-text-paper]');
@@ -2531,6 +2568,15 @@
             });
           }
         }
+      }
+
+      function openBetaDisclaimerModal() {
+        const ur = isUrUi();
+        document.getElementById('betaDisclaimerTitle').textContent = ur ? 'بیٹا وضاحت' : 'Beta Disclaimer';
+        document.getElementById('betaDisclaimerBody').textContent = ur ? 'یہ متن تجرباتی (بیٹا) اور مصنوعی ذہانت سے تیار کردہ ہے، مکمل درست ہونا ضروری نہیں۔ تصدیق اور درستگی کے لیے اصل کتاب (اسکین موڈ) سے رجوع کریں۔' : 'Beta: this text is AI-generated and still a work in progress, so it may not be 100% correct. Please refer to the original book (Scan mode) for verification and accuracy.';
+        document.getElementById('btnDontShowDisclaimer').textContent = ur ? 'دوبارہ نہ دکھائیں' : "Don't show again";
+        document.getElementById('btnOkBetaDisclaimer').textContent = ur ? 'ٹھیک ہے' : 'OK';
+        document.getElementById('betaDisclaimerModal').classList.remove('hidden');
       }
 
       function toggleImmersive() {
@@ -2590,8 +2636,9 @@
         } else {
           if (!state.readerImmersive) toggleImmersive();
           try {
-            if (overlay.requestFullscreen) await overlay.requestFullscreen();
-            else if (overlay.webkitRequestFullscreen) overlay.webkitRequestFullscreen();
+            const fsTarget = document.documentElement;
+            if (fsTarget.requestFullscreen) await fsTarget.requestFullscreen();
+            else if (fsTarget.webkitRequestFullscreen) fsTarget.webkitRequestFullscreen();
           } catch (e) {}
         }
         syncFullscreenUi();
@@ -3439,9 +3486,16 @@
         showToast(state.baseUrl ? 'Base URL saved' : 'Base URL cleared');
       });
       document.getElementById('btnToggleSfx').addEventListener('click', () => { state.sfxEnabled = !state.sfxEnabled; storage.set('sfxEnabled', state.sfxEnabled); playSfx('click'); renderSettings(); });
+      document.getElementById('btnToggleTextDisclaimer').addEventListener('click', () => {
+        state.showTextDisclaimer = !state.showTextDisclaimer;
+        storage.set('showTextDisclaimer', state.showTextDisclaimer);
+        playSfx('click');
+        renderSettings();
+        if (state.readerOpen && state.readerMode === 'text') renderReader();
+      });
       document.getElementById('sfxVolume').addEventListener('input', e => { state.sfxVolume = parseFloat(e.target.value); storage.set('sfxVolume', state.sfxVolume); });
 
-      const PREF_KEYS = ['uiLang', 'displayLang', 'theme', 'sidebarCollapsed', 'sfxEnabled', 'sfxVolume', 'baseUrl', 'libSort', 'libLayout', 'recentSearches', 'readerPaper', 'readerZoom', 'readerNightInvert', 'readerTextFont'];
+      const PREF_KEYS = ['uiLang', 'displayLang', 'theme', 'sidebarCollapsed', 'sfxEnabled', 'sfxVolume', 'showTextDisclaimer', 'baseUrl', 'libSort', 'libLayout', 'recentSearches', 'readerPaper', 'readerZoom', 'readerNightInvert', 'readerTextFont'];
 
       function collectBackupPreferences() {
         const prefs = {};
@@ -3492,6 +3546,7 @@
             sidebarCollapsed: v => typeof v === 'boolean',
             sfxEnabled: v => typeof v === 'boolean',
             sfxVolume: v => typeof v === 'number' && isFinite(v) && v >= 0 && v <= 1,
+            showTextDisclaimer: v => typeof v === 'boolean',
             baseUrl: v => typeof v === 'string',
             libSort: v => typeof v === 'string',
             libLayout: v => v === 'grid' || v === 'list',
@@ -3662,6 +3717,16 @@
       document.getElementById('btnExitImmersive').addEventListener('click', () => { playSfx('click'); toggleImmersive(); });
       const btnReaderFullscreen = document.getElementById('btnReaderFullscreen');
       if (btnReaderFullscreen) btnReaderFullscreen.addEventListener('click', () => { playSfx('click'); toggleBrowserFullscreen(); });
+      document.getElementById('btnCloseBetaDisclaimer').addEventListener('click', () => document.getElementById('betaDisclaimerModal').classList.add('hidden'));
+      document.getElementById('btnOkBetaDisclaimer').addEventListener('click', () => document.getElementById('betaDisclaimerModal').classList.add('hidden'));
+      document.getElementById('btnDontShowDisclaimer').addEventListener('click', () => {
+        state.showTextDisclaimer = false;
+        storage.set('showTextDisclaimer', false);
+        document.getElementById('betaDisclaimerModal').classList.add('hidden');
+        if (state.readerOpen && state.readerMode === 'text') renderReader();
+        renderSettings();
+        showToast(isUrUi() ? 'بیٹا وضاحت آئیکن آف کر دیا گیا' : 'Beta disclaimer icon turned off');
+      });
       document.addEventListener('fullscreenchange', handleFullscreenChange);
       document.addEventListener('webkitfullscreenchange', handleFullscreenChange);
       syncFullscreenUi();
