@@ -617,6 +617,10 @@
               <button id="btnModeScan" type="button" class="h-8 px-2 sm:px-2.5 rounded-md transition-all">Scan</button>
               <button id="btnModeText" type="button" class="h-8 px-2 sm:px-2.5 rounded-md transition-all">Text</button>
             </div>
+            <button id="btnReaderFullscreen" type="button" title="Full screen" aria-label="Full screen" style="display:none" class="w-9 h-9 rounded-lg border surface ink-primary items-center justify-center hover-row">
+              <svg id="iconFullscreenEnter" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3.75v4.5m0-4.5h4.5m-4.5 0L9 9M3.75 20.25v-4.5m0 4.5h4.5m-4.5 0L9 15M20.25 3.75h-4.5m4.5 0v4.5m0-4.5L15 9m5.25 11.25h-4.5m4.5 0v-4.5m0 4.5L15 15"/></svg>
+              <svg id="iconFullscreenExit" class="w-4 h-4" style="display:none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 9V4.5M9 9H4.5M9 9L3.75 3.75M9 15v4.5M9 15H4.5M9 15l-5.25 5.25M15 9h4.5M15 9V4.5M15 9l5.25-5.25M15 15h4.5M15 15v4.5m0-4.5l5.25 5.25"/></svg>
+            </button>
             <button id="btnReaderToc" type="button" title="Table of Contents" aria-label="Table of Contents" class="w-9 h-9 rounded-lg border surface ink-primary flex items-center justify-center hover-row">
               <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 6.75h12M8.25 12h12m-12 5.25h12M3.75 6.75h.007v.008H3.75V6.75zm.375 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zM3.75 12h.007v.008H3.75V12zm.375 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm-.375 5.25h.007v.008H3.75v-.008zm.375 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z"/></svg>
             </button>
@@ -1242,6 +1246,8 @@
           paper: 'صفحہ:',
           zoom: 'سائز:',
           immersive: 'فل اسکرین',
+          fullscreen: 'فل اسکرین',
+          exitFullscreen: 'فل اسکرین سے باہر',
           showControls: 'بٹن دکھائیں',
           mobileNote: 'نوٹ',
           mobileCite: 'حوالہ',
@@ -1320,6 +1326,8 @@
           paper: 'Paper:',
           zoom: 'Size:',
           immersive: 'Immersive',
+          fullscreen: 'Full screen',
+          exitFullscreen: 'Exit full screen',
           showControls: 'Show Controls',
           mobileNote: 'Note',
           mobileCite: 'Cite',
@@ -1445,6 +1453,7 @@
         setTxt('lblZoom', c.zoom);
         setTxt('btnToggleImmersive', c.immersive);
         setTxt('btnExitImmersive', c.showControls);
+        syncFullscreenUi();
         setTxt('lblMobileNote', c.mobileNote);
         setTxt('lblMobileCite', c.mobileCite);
         setTxt('lblMobileJump', c.mobileJump);
@@ -2267,6 +2276,7 @@
         const overlay = document.getElementById('readerOverlay');
         overlay.classList.remove('hidden', 'reader-immersive');
         document.getElementById('btnExitImmersive').classList.add('hidden');
+        syncFullscreenUi();
         if (!wasOpen) pushAppHistory('reader');
         renderReader();
       }
@@ -2274,6 +2284,12 @@
       function closeReader() {
         state.readerOpen = false;
         state.readerImmersive = false;
+        if (currentFullscreenElement()) {
+          try {
+            if (document.exitFullscreen) document.exitFullscreen();
+            else if (document.webkitExitFullscreen) document.webkitExitFullscreen();
+          } catch (e) {}
+        }
         const overlay = document.getElementById('readerOverlay');
         overlay.classList.add('hidden');
         overlay.classList.remove('reader-immersive');
@@ -2472,7 +2488,7 @@
           const textFontCls = b.direction === 'rtl' ? 'font-urdu text-right' : 'text-left';
           const headingsHere = bookToc.filter(t => t.pdf === pnum);
           stage.innerHTML = `
-            <div class="max-w-4xl w-full mx-auto rounded-2xl border p-4 sm:p-8 shadow-sm space-y-4 ${paperCls}" style="border-color:var(--border-subtle)">
+            <div data-text-paper="1" class="max-w-4xl w-full mx-auto rounded-2xl border p-4 sm:p-8 shadow-sm space-y-4 ${paperCls}" style="border-color:var(--border-subtle)">
               ${headingsHere.length ? `
                 <div class="pb-3 border-b space-y-1" style="border-color:var(--border-subtle)">
                   ${headingsHere.map(h => `
@@ -2505,6 +2521,15 @@
           if (dlBtn) dlBtn.addEventListener('click', () => downloadBlob(`${slug}_page_${pnum}.txt`, pageText, 'text/plain;charset=utf-8'));
           const mountBtn = document.getElementById('btnTextMount');
           if (mountBtn) mountBtn.addEventListener('click', () => document.getElementById('folderInput').click());
+          const paperEl = stage.querySelector('[data-text-paper]');
+          if (paperEl) {
+            paperEl.addEventListener('click', (e) => {
+              if (e.target.closest('button, a, input, select, textarea')) return;
+              const sel = window.getSelection ? window.getSelection() : null;
+              if (sel && String(sel).trim().length) return;
+              toggleImmersive();
+            });
+          }
         }
       }
 
@@ -2513,6 +2538,68 @@
         if (state.readerImmersive) document.getElementById('readerOptsBar').classList.add('hidden');
         document.getElementById('readerOverlay').classList.toggle('reader-immersive', state.readerImmersive);
         document.getElementById('btnExitImmersive').classList.toggle('hidden', !state.readerImmersive);
+      }
+
+      function isEmbeddedAppShell() {
+        if (window.MaktabaApp || window.__TAURI__ || window.__TAURI_INTERNALS__) return true;
+        const ua = navigator.userAgent || '';
+        if (/;\s*wv\)|MaktabaApp|Maktaba\/|Electron\//i.test(ua)) return true;
+        try {
+          if (navigator.standalone === true) return true;
+          const modes = ['standalone', 'fullscreen', 'minimal-ui', 'window-controls-overlay'];
+          if (window.matchMedia && modes.some(m => window.matchMedia('(display-mode: ' + m + ')').matches)) return true;
+        } catch (e) {}
+        if (document.referrer && document.referrer.indexOf('android-app://') === 0) return true;
+        return false;
+      }
+
+      function browserFullscreenSupported() {
+        if (isEmbeddedAppShell()) return false;
+        const el = document.documentElement;
+        return !!(document.fullscreenEnabled || document.webkitFullscreenEnabled) && !!(el.requestFullscreen || el.webkitRequestFullscreen);
+      }
+
+      function currentFullscreenElement() {
+        return document.fullscreenElement || document.webkitFullscreenElement || null;
+      }
+
+      function syncFullscreenUi() {
+        const btn = document.getElementById('btnReaderFullscreen');
+        if (!btn) return;
+        const show = browserFullscreenSupported();
+        btn.style.display = show ? 'inline-flex' : 'none';
+        const isFs = !!currentFullscreenElement();
+        const enter = document.getElementById('iconFullscreenEnter');
+        const exit = document.getElementById('iconFullscreenExit');
+        if (enter) enter.style.display = isFs ? 'none' : 'block';
+        if (exit) exit.style.display = isFs ? 'block' : 'none';
+        const isUr = isUrUi();
+        const label = isFs ? (isUr ? 'فل اسکرین سے باہر' : 'Exit full screen') : (isUr ? 'فل اسکرین' : 'Full screen');
+        btn.title = label;
+        btn.setAttribute('aria-label', label);
+      }
+
+      async function toggleBrowserFullscreen() {
+        const overlay = document.getElementById('readerOverlay');
+        const fsEl = currentFullscreenElement();
+        if (fsEl) {
+          try {
+            if (document.exitFullscreen) await document.exitFullscreen();
+            else if (document.webkitExitFullscreen) document.webkitExitFullscreen();
+          } catch (e) {}
+        } else {
+          if (!state.readerImmersive) toggleImmersive();
+          try {
+            if (overlay.requestFullscreen) await overlay.requestFullscreen();
+            else if (overlay.webkitRequestFullscreen) overlay.webkitRequestFullscreen();
+          } catch (e) {}
+        }
+        syncFullscreenUi();
+      }
+
+      function handleFullscreenChange() {
+        if (!currentFullscreenElement() && state.readerImmersive) toggleImmersive();
+        syncFullscreenUi();
       }
 
       function copyText(txt, toastMsg) {
@@ -3573,6 +3660,11 @@
       });
       document.getElementById('btnToggleImmersive').addEventListener('click', () => { playSfx('click'); toggleImmersive(); });
       document.getElementById('btnExitImmersive').addEventListener('click', () => { playSfx('click'); toggleImmersive(); });
+      const btnReaderFullscreen = document.getElementById('btnReaderFullscreen');
+      if (btnReaderFullscreen) btnReaderFullscreen.addEventListener('click', () => { playSfx('click'); toggleBrowserFullscreen(); });
+      document.addEventListener('fullscreenchange', handleFullscreenChange);
+      document.addEventListener('webkitfullscreenchange', handleFullscreenChange);
+      syncFullscreenUi();
 
       document.getElementById('btnOpenPageJump').addEventListener('click', () => { playSfx('click'); openJumpModal(); });
       document.getElementById('btnCancelJump').addEventListener('click', () => document.getElementById('jumpModal').classList.add('hidden'));
