@@ -145,6 +145,8 @@ jobs:
           sed -i '/pwa-register\.js/d' "$ASSETS/index.html"
           if grep -q 'pwa-register' "$ASSETS/index.html"; then echo "::error::service worker registration still present in bundled index.html"; exit 1; fi
           cp -r maktaba "$ASSETS/maktaba"
+          rm -rf "$ASSETS/maktaba/downloads"
+          cp -r fonts vendor "$ASSETS/"
           cp manifest.json favicon.ico apple-touch-icon.png icon-*.png "$ASSETS/"
           cat > "$ASSETS/version.json" <<EOF
           {"name":"${APP_NAME}","version":"${APP_VERSION_NAME}","version_code":${APP_VERSION_CODE},"commit":"${GITHUB_SHA}","flavor":"bundled"}
@@ -234,6 +236,9 @@ jobs:
           if ($html -match 'pwa-register') { throw "service worker registration still present in payload" }
           [IO.File]::WriteAllText("$PWD/www/index.html", $html, (New-Object Text.UTF8Encoding $false))
           Copy-Item -Recurse maktaba www/maktaba
+          Remove-Item -Recurse -Force www/maktaba/downloads -ErrorAction SilentlyContinue
+          Copy-Item -Recurse fonts www/fonts
+          Copy-Item -Recurse vendor www/vendor
           Copy-Item manifest.json, favicon.ico, apple-touch-icon.png www/
           Copy-Item icon-*.png www/
           $json = @{
@@ -311,7 +316,7 @@ jobs:
           {
             echo "## ${APP_NAME} v${VERSION}"
             echo ""
-            echo "Digital Islamic library of Hazrat Mufti Syed Mukhtaruddin Shah Sahib (RA): 19 books, 3,627 page scans, full Unicode text, 4-language search. Everything runs on the device, with no account and no tracking."
+            echo "Digital Islamic library of Hazrat Mufti Syed Mukhtaruddin Shah Sahib (Rahmatullahi Alayh): 19 books, 3,627 compact WebP scans, 6.16M+ Unicode characters, 4-language search, per-book offline downloads and complete backup. Everything runs on the device, with no account and no tracking."
             echo ""
             echo "**versionCode:** ${CODE}  |  **commit:** \`${GITHUB_SHA:0:7}\`  |  **built:** $(date -u '+%Y-%m-%d %H:%M UTC')"
             echo ""
@@ -330,14 +335,14 @@ jobs:
             echo ""
             echo "### Which APK should I install?"
             echo ""
-            echo "- **Live APK is the recommended daily driver.** It opens [${PAGES_URL}](${PAGES_URL}). After the first launch with internet its service worker caches the app, so it keeps working offline, and new versions arrive automatically on the next launch. In the app open **Data & Settings** and tap **Download Everything for Offline Use** to keep all 3,627 page scans on the phone too (about 390 MB)."
+            echo "- **Live APK is the recommended daily driver.** It opens [${PAGES_URL}](${PAGES_URL}). After the first launch with internet its service worker caches the app, so it keeps working offline, and new versions arrive automatically on the next launch. The Library tab has a Download and Offline manager to save one book, selected books, or all books, and automatically saves the default book for offline reading. Compact per-book .zip archives are available in the Library and Book Detail screens."
             echo "- **Offline APK** is the frozen, self-contained copy for archives and phones that will never see internet. Updating means installing the newer offline APK."
             echo "- If an update is not visible yet in the live APK, GitHub Pages may need about 10 minutes: fully close and reopen the app once."
             echo ""
             echo "### Install notes"
             echo ""
             echo "- Both APKs are signed with the same permanent release key, so each one installs straight over its own older versions without uninstalling and without losing data."
-            echo "- The live APK uses a separate package id (\`.live\`), so it is a **separate Android app**: its data is **not** shared with the offline APK, and both can live side by side. To move your notes, bookmarks and history between them, use **Backup / Restore** in the app."
+            echo "- The live APK uses a separate package id (\`.live\`), so it is a **separate Android app**: its data is **not** shared with the offline APK, and both can live side by side. To move your notes, bookmarks, reading history, downloads and all app settings between them, use **Backup / Restore** in the app."
             echo "- If an OEM installer (for example Infinix XOS) hangs on \"Installing...\" for a valid APK, temporarily turn **Play Protect off** during the installation."
             echo "- Android may ask you to allow installs from your browser or file manager the first time."
             echo "- The portable EXE is not code-signed, so Windows SmartScreen may ask for confirmation: click **More info**, then **Run anyway**. It uses the WebView2 runtime that is already part of Windows 10/11."

@@ -16,6 +16,7 @@ import android.os.Environment;
 import android.os.Handler;
 import android.os.Looper;
 import android.provider.MediaStore;
+import android.util.Base64;
 import android.util.Log;
 import android.view.Gravity;
 import android.view.View;
@@ -232,13 +233,20 @@ public class MainActivity extends Activity {
     }
 
     private void saveToDownloads(String name, String mime, String text) {
+        try {
+            saveBytes(name, mime, (text == null ? "" : text).getBytes("UTF-8"));
+        } catch (Throwable t) {
+            toastOnUi("Could not save file");
+        }
+    }
+
+    private void saveBytes(String name, String mime, byte[] bytes) {
         String safe = (name == null || name.length() == 0) ? "maktaba.txt" : name.replaceAll("[\\\\/:*?\"<>|]", "_");
         String type = (mime == null || mime.length() == 0) ? "application/octet-stream" : mime;
         int semi = type.indexOf(';');
         if (semi > 0) type = type.substring(0, semi);
         String where;
         try {
-            byte[] bytes = (text == null ? "" : text).getBytes("UTF-8");
             OutputStream os;
             if (Build.VERSION.SDK_INT >= 29) {
                 ContentValues values = new ContentValues();
@@ -358,6 +366,8 @@ public class MainActivity extends Activity {
         if ("svg".equals(ext)) return "image/svg+xml";
         if ("webp".equals(ext)) return "image/webp";
         if ("txt".equals(ext)) return "text/plain";
+        if ("woff2".equals(ext)) return "font/woff2";
+        if ("zip".equals(ext)) return "application/zip";
         return "application/octet-stream";
     }
 
@@ -490,6 +500,21 @@ public class MainActivity extends Activity {
                 @Override
                 public void run() {
                     saveToDownloads(name, mime, text);
+                }
+            }).start();
+        }
+
+        @JavascriptInterface
+        public void saveBase64File(final String name, final String mime, final String base64) {
+            new Thread(new Runnable() {
+                @Override
+                public void run() {
+                    try {
+                        byte[] bytes = Base64.decode(base64 == null ? "" : base64, Base64.DEFAULT);
+                        saveBytes(name, mime, bytes);
+                    } catch (Throwable t) {
+                        toastOnUi("Could not save file");
+                    }
                 }
             }).start();
         }

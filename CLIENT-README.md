@@ -18,7 +18,7 @@ Latest release: [v1.0.6](https://github.com/yasinULLAH/muftiSB/releases/tag/v1.0
 | [**Maktaba-portable.exe**](https://github.com/yasinULLAH/muftiSB/releases/latest/download/Maktaba-portable.exe) | ونڈوز 10 / 11 | **پورٹیبل EXE** - صرف ایک فائل، انسٹال کی ضرورت نہیں، انٹرنیٹ کے بغیر چلتی ہے، USB سے بھی چلتی ہے۔ |
 | [**براؤزر میں کھولیں (PWA)**](https://yasinullah.github.io/muftiSB/) | ہر ڈیوائس | ویب ایپ کھول کر *Install app* یا *Add to Home screen* دبائیں۔ پہلی وزٹ کے بعد انٹرنیٹ کے بغیر بھی چلتی ہے۔ |
 
-- لائیو APK میں *سیٹنگز* کھول کر *Download Everything for Offline Use* دبائیں تو تمام 3,627 صفحات بھی موبائل میں محفوظ ہو جاتے ہیں (تقریباً 390 MB)۔
+- لائیو APK میں *سیٹنگز* کھول کر *Download Everything for Offline Use* دبائیں تو تمام 3,627 صفحات بھی موبائل میں محفوظ ہو جاتے ہیں (تقریباً 285 MB)۔
 - لائیو APK ایک الگ اینڈرائیڈ ایپ ہے، اس کا ڈیٹا آف لائن APK سے الگ ہوتا ہے۔ نوٹس اور بک مارکس منتقل کرنے کے لیے ایپ کا *Backup / Restore* استعمال کریں۔
 - اگر انسٹال کے دوران "Installing..." پر رک جائے تو انسٹال کے وقت کچھ دیر کے لیے Play Protect بند کر دیں۔
 <!-- DOWNLOADS:END -->

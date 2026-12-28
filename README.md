@@ -10,7 +10,7 @@
 **Production-Ready, Mobile-First, 4-Language Islamic Digital Library & Research Platform**  
 **موبائل فرسٹ، چار زبانوں میں مکمل اسلامی ڈیجیٹل لائبریری اور تحقیقی پلیٹ فارم**
 
-`19 Verified Books` · `3,627 WebP Pages` · `3,558 Unicode Text Pages (4.88M+ Chars)` · `1,077 4-Language TOC Headings` · `100% Client-Side & Offline-Capable`
+`19 Verified Books` · `3,627 WebP Pages` · `3,610 Unicode Text Pages (6.16M+ Chars)` · `1,077 4-Language TOC Headings` · `100% Client-Side & Offline-Capable`
 
 🌐 **Live Web App (GitHub Pages):** [https://yasinullah.github.io/muftiSB/](https://yasinullah.github.io/muftiSB/)  
 💻 **GitHub Repository:** [https://github.com/yasinULLAH/muftiSB](https://github.com/yasinULLAH/muftiSB)
@@ -32,7 +32,7 @@ Latest release: [v1.0.6](https://github.com/yasinULLAH/muftiSB/releases/tag/v1.0
 
 **Which one should I pick?**
 
-- **Live APK** is the best daily driver. After the first launch with internet, its service worker caches the app so it keeps working offline, and every new version arrives automatically on the next launch. Open *Data & Settings* and tap *Download Everything for Offline Use* to keep all 3,627 page scans on the phone as well (about 390 MB).
+- **Live APK** is the best daily driver. After the first launch with internet, its service worker caches the app so it keeps working offline, and every new version arrives automatically on the next launch. Open *Data & Settings* and tap *Download Everything for Offline Use* to keep all 3,627 page scans on the phone as well (about 285 MB).
 - **Offline APK** is a frozen copy for archives and for phones that will never see the internet. To update it, install the newer offline APK over the old one.
 - Both APKs are signed with the same permanent release key, so each one installs over its own older versions without uninstalling and without losing data. The Live APK is a **separate Android app** (package `.live`): its data is not shared with the Offline APK, so use *Backup / Restore* in the app to move your notes and bookmarks between them.
 - If an update is not visible yet, GitHub Pages may need about 10 minutes - fully close and reopen the app once.
@@ -68,7 +68,7 @@ Latest release: [v1.0.6](https://github.com/yasinULLAH/muftiSB/releases/tag/v1.0
 ## 1. Overview / تعارف
 
 ### English
-**Maktaba Hazrat Mufti Syed Mukhtaruddin Shah Sahib** is a self-contained, single-file HTML5 digital library and research application built to modern Material-3 and mobile-first (React-Native-like on mobile) UX standards. It provides instant access to **19 verified works** of Hazrat Mufti Syed Mukhtaruddin Shah Sahib (Rahmatullahi Alayh), pairing **3,627 high-speed WebP scanned pages** with **3,558 pages of full Unicode text (4,881,697 characters)** and **1,077 Table of Contents (TOC) entries translated into all 4 languages**: Urdu, English, Arabic, and pure-ASCII Roman Urdu.
+**Maktaba Hazrat Mufti Syed Mukhtaruddin Shah Sahib** is a self-contained, single-file HTML5 digital library and research application built to modern Material-3 and mobile-first (React-Native-like on mobile) UX standards. It provides instant access to **19 verified works** of Hazrat Mufti Syed Mukhtaruddin Shah Sahib (Rahmatullahi Alayh), pairing **3,627 high-speed WebP scanned pages** with **3,610 pages of full Unicode text (6,156,439 characters)** and **1,077 Table of Contents (TOC) entries translated into all 4 languages**: Urdu, English, Arabic, and pure-ASCII Roman Urdu.
 
 The application runs **100% client-side** with zero backend server required. It works immediately as a standalone file (embedded catalog, covers, 4-language TOC, and excerpts) and seamlessly unlocks full scanned WebP pages and full-book Unicode text via its **3-Tier Asset Resolver**:
 1. **Local Folder Mount** (works offline from `file://` or any browser via folder picker),
@@ -76,7 +76,7 @@ The application runs **100% client-side** with zero backend server required. It 
 3. **Custom Remote Base URL** (CDN, GitHub Pages, Cloudflare R2, or static hosting).
 
 ### اردو تعارف
-**مکتبہ حضرت مفتی سید مختار الدین شاہ صاحب رحمۃ اللہ علیہ** ایک مکمل، جدید، اور موبائل فرسٹ ڈیجیٹل لائبریری ویب ایپلیکیشن ہے جو موبائل پر بالکل ایک نیٹو ایپ (React Native کی طرح) اور کمپیوٹر پر ایک پیشہ ورانہ ریسرچ پورٹل کی طرح کام کرتی ہے۔ اس میں حضرت مفتی صاحب کی **19 مستند کتب**، **3,627 تیز رفتار ویب پی (WebP) اسکین صفحات**، **3,558 یونیکوڈ متن کے صفحات (48 لاکھ 81 ہزار سے زائد حروف)**، اور **1,077 عناوین کی فہرست** شامل ہے جو بیک وقت **چار زبانوں** (اردو، انگریزی، عربی، اور رومن اردو) میں دستیاب ہے۔
+**مکتبہ حضرت مفتی سید مختار الدین شاہ صاحب رحمۃ اللہ علیہ** ایک مکمل، جدید، اور موبائل فرسٹ ڈیجیٹل لائبریری ویب ایپلیکیشن ہے جو موبائل پر بالکل ایک نیٹو ایپ (React Native کی طرح) اور کمپیوٹر پر ایک پیشہ ورانہ ریسرچ پورٹل کی طرح کام کرتی ہے۔ اس میں حضرت مفتی صاحب کی **19 مستند کتب**، **3,627 تیز رفتار ویب پی (WebP) اسکین صفحات**، **3,610 یونیکوڈ متن کے صفحات (61 لاکھ 56 ہزار سے زائد حروف)**، اور **1,077 عناوین کی فہرست** شامل ہے جو بیک وقت **چار زبانوں** (اردو، انگریزی، عربی، اور رومن اردو) میں دستیاب ہے۔
 
 یہ ایپ مکمل طور پر براؤزر میں چلتی ہے اور اسے کسی پیچیدہ سرور یا ڈیٹابیس کی ضرورت نہیں۔ آپ اسے آف لائن اپنے کمپیوٹر یا موبائل سے فولڈر منسلک (Mount Folder) کر کے بھی چلا سکتے ہیں اور کسی بھی ویب ہوسٹنگ پر اپلوڈ کر کے آن لائن بھی استعمال کر سکتے ہیں۔
 
@@ -159,7 +159,7 @@ The application runs **100% client-side** with zero backend server required. It 
 - **Recent Searches (`#recentSearchesWrap`)**: Automatically saves the last 8 queries to `maktaba_recentSearches` with one-tap re-run and a **Clear** button.
 - **Search Language Scope (`#searchLangPills`)**: Filter search across `All 4 Languages`, `اردو`, `English`, `العربية`, or `Roman Urdu`.
 - **Book Scope Filter (`#searchBookFilter`)**: Restrict search to `All 19 Books` or any single specific book.
-- **Full-Text Body Search Toggle (`#chkFullTextSearch`)**: When enabled (and books are mounted locally or served via HTTP/URL), scans the full **4.88M-character Unicode body text** across all loaded pages and shows context snippets with direct **Jump to Page (Text Mode)** links.
+- **Full-Text Body Search Toggle (`#chkFullTextSearch`)**: When enabled (and books are mounted locally or served via HTTP/URL), scans the full **6.16M-character Unicode body text** across all loaded pages and shows context snippets with direct **Jump to Page (Text Mode)** links.
 - **Direct Reader Jump**: Clicking any TOC result opens that exact book at the exact PDF page in the Reader; clicking any full-text match opens that exact page directly in Unicode Text Mode.
 
 ---

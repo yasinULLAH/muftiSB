@@ -20,7 +20,7 @@ Digital Islamic library of Hazrat Mufti Syed Mukhtaruddin Shah Sahib (RA): 19 bo
 
 ### Which APK should I install?
 
-- **Live APK is the recommended daily driver.** It opens [https://yasinullah.github.io/muftiSB/](https://yasinullah.github.io/muftiSB/). After the first launch with internet its service worker caches the app, so it keeps working offline, and new versions arrive automatically on the next launch. In the app open **Data & Settings** and tap **Download Everything for Offline Use** to keep all 3,627 page scans on the phone too (about 390 MB).
+- **Live APK is the recommended daily driver.** It opens [https://yasinullah.github.io/muftiSB/](https://yasinullah.github.io/muftiSB/). After the first launch with internet its service worker caches the app, so it keeps working offline, and new versions arrive automatically on the next launch. In the app open **Data & Settings** and tap **Download & Save Books for Offline Reading** to save one book, selected books or all books for offline reading; compact per-book .zip archives are also available, and the default book is saved automatically.
 - **Offline APK** is the frozen, self-contained copy for archives and phones that will never see internet. Updating means installing the newer offline APK.
 - If an update is not visible yet in the live APK, GitHub Pages may need about 10 minutes: fully close and reopen the app once.
 

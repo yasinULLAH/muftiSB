@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Maktaba - Hazrat Mufti Syed Mukhtaruddin Shah Sahib",
   "short_name": "Maktaba",
-  "description": "Digital Islamic library of Hazrat Mufti Syed Mukhtaruddin Shah Sahib: 19 books, 3,627 pages, 4-language search. Works fully offline.",
+  "description": "Digital Islamic library of Hazrat Mufti Syed Mukhtaruddin Shah Sahib: 19 books, 3,627 pages, compact WebP scans, downloadable book archives, full-text search and complete backup. Works fully offline.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

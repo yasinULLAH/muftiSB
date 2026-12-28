@@ -325,7 +325,7 @@ This project was built through an iterative, quality-audited pipeline that solve
 
 ### Phase 1: Acquisition & Page Rendering
 1. Collected all 19 books of Hazrat Mufti Syed Mukhtaruddin Shah Sahib (رحمۃ اللہ علیہ) from Archive.org / source PDFs.
-2. Rendered all **3,627 pages** to crisp, lightweight **WebP** images (`pages/page-0001.webp` .. `page-XXXX.webp`) + `cover.webp` thumbnails (~365 MB total, ideal for fast static hosting on GitHub Pages).
+2. Rendered all **3,627 pages** to crisp, lightweight **WebP** images (`pages/page-0001.webp` .. `page-XXXX.webp`) + `cover.webp` thumbnails (~277 MB total, ideal for fast static hosting on GitHub Pages).
 3. Computed exact `page_offset` values for every book so users can jump by either **PDF page** or **Printed page**.
 
 ### Phase 2: 4-Language Scholarly TOC Extraction & Translation
