@@ -20,15 +20,15 @@
 <!-- DOWNLOADS:START -->
 ## 📥 Download the App / ایپ ڈاؤن لوڈ کریں
 
-Latest release: [v1.0.8](https://github.com/yasinULLAH/muftiSB/releases/tag/v1.0.8)
+Latest release: [v1.0.10](https://github.com/yasinULLAH/muftiSB/releases/tag/v1.0.10)
 
 | Download | Platform | What it is |
 |---|---|---|
-| [**Maktaba-v1.0.8-offline.apk**](https://github.com/yasinULLAH/muftiSB/releases/download/v1.0.8/Maktaba-v1.0.8-offline.apk) | Android | **Offline APK** - the full app and all 19 books are inside the file. Works with no internet, ever. Install the newer APK to update (your data is kept). |
+| [**Maktaba-v1.0.10-offline.apk**](https://github.com/yasinULLAH/muftiSB/releases/download/v1.0.10/Maktaba-v1.0.10-offline.apk) | Android | **Offline APK** - the full app and all 19 books are inside the file. Works with no internet, ever. Install the newer APK to update (your data is kept). |
 | [**Maktaba-live.apk**](https://github.com/yasinULLAH/muftiSB/releases/latest/download/Maktaba-live.apk) | Android | **Live APK** - install once and forget. Needs internet only for the first launch, then updates itself from the web. **Recommended for daily use.** |
 | [**Maktaba-portable.exe**](https://github.com/yasinULLAH/muftiSB/releases/latest/download/Maktaba-portable.exe) | Windows 10 / 11 | **Portable EXE** - a single file, no installer, works offline, runs from a USB stick. |
 | [**Open in browser (PWA)**](https://yasinullah.github.io/muftiSB/) | Any device | Open the live web app, then use *Install app* / *Add to Home screen*. Works offline after the first visit. |
-| [SHA256SUMS.txt](https://github.com/yasinULLAH/muftiSB/releases/download/v1.0.8/SHA256SUMS.txt) | All | SHA-256 checksums to verify your download. |
+| [SHA256SUMS.txt](https://github.com/yasinULLAH/muftiSB/releases/download/v1.0.10/SHA256SUMS.txt) | All | SHA-256 checksums to verify your download. |
 
 **Which one should I pick?**
 

@@ -1,25 +1,23 @@
-## Maktaba v1.0.8
+## Maktaba v1.0.10
 
 Digital Islamic library of Hazrat Mufti Syed Mukhtaruddin Shah Sahib (Rahmatullahi Alayh): 19 books, 3,627 compact WebP scans, 6.16M+ Unicode characters, 4-language search, per-book offline downloads and complete backup. Everything runs on the device, with no account and no tracking.
 
-**versionCode:** 108  |  **commit:** `2ce8a47`  |  **built:** 2026-12-28 04:38 UTC
+**versionCode:** 110  |  **commit:** `1cdb099`  |  **built:** 2026-12-28 05:24 UTC
 
 ### Downloads
 
 | File | Platform | What it is |
 |---|---|---|
-| [Maktaba-v1.0.8-offline.apk](https://github.com/yasinULLAH/muftiSB/releases/download/v1.0.8/Maktaba-v1.0.8-offline.apk) | Android | **Offline APK**: the full app and all books are inside the file, works with no internet ever. Install the newer APK to update (your data is kept). |
+| [Maktaba-v1.0.10-offline.apk](https://github.com/yasinULLAH/muftiSB/releases/download/v1.0.10/Maktaba-v1.0.10-offline.apk) | Android | **Offline APK**: the full app and all books are inside the file, works with no internet ever. Install the newer APK to update (your data is kept). |
 | [Maktaba-live.apk](https://github.com/yasinULLAH/muftiSB/releases/latest/download/Maktaba-live.apk) | Android | **Live APK**: install once and forget. Needs internet only for the first launch, then updates itself from the web. |
 | [Maktaba-portable.exe](https://github.com/yasinULLAH/muftiSB/releases/latest/download/Maktaba-portable.exe) | Windows 10/11 | **Portable EXE**: one single file, no install, works offline, runs from a USB stick. |
-| [SHA256SUMS.txt](https://github.com/yasinULLAH/muftiSB/releases/download/v1.0.8/SHA256SUMS.txt) | All | SHA-256 checksums of every file above. |
+| [SHA256SUMS.txt](https://github.com/yasinULLAH/muftiSB/releases/download/v1.0.10/SHA256SUMS.txt) | All | SHA-256 checksums of every file above. |
 
 ### What's changed
 
-- chore: regenerate PWA assets with builder (f6870f5)
-- fix: hide archive download icon for books saved offline (26c49ac)
-- feat: compress library assets, add offline downloads and full backup (1504af7)
-- docs: download links for v1.0.6 (133a24e)
-- Create thisprojectcontext.md (a229107)
+- updates (1cdb099)
+- feat: add text-view immersive tap and browser fullscreen toggle (bddb1d5)
+- docs: download links for v1.0.8 (995cf8d)
 
 ### Which APK should I install?
 
