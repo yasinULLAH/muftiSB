@@ -1674,9 +1674,9 @@
                   <button type="button" data-bm-book="${b.slug}" aria-label="Bookmark book" class="w-9 h-9 rounded-xl elevated flex items-center justify-center shrink-0">
                     <svg class="w-4 h-4" fill="${isBm ? 'var(--accent)' : 'none'}" stroke="${isBm ? 'var(--accent)' : 'currentColor'}" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.593 3.322c1.1.128 1.907 1.077 1.907 2.185V21L12 17.25 4.5 21V5.507c0-1.108.806-2.057 1.907-2.185a48.507 48.507 0 0111.186 0z"/></svg>
                   </button>
-                  <button type="button" data-dl-archive="${b.slug}" aria-label="Download book archive" title="Download .zip" class="w-9 h-9 rounded-xl accent-soft border flex items-center justify-center shrink-0">
+                  ${state.offlineBooks[b.slug] ? '' : `<button type="button" data-dl-archive="${b.slug}" aria-label="Download book archive" title="Download .zip" class="w-9 h-9 rounded-xl accent-soft border flex items-center justify-center shrink-0">
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3"/></svg>
-                  </button>
+                  </button>`}
                 </div>
               </article>
             `;
@@ -1694,9 +1694,9 @@
                   <button type="button" data-bm-book="${b.slug}" aria-label="Bookmark book" class="card-bm-btn absolute top-1.5 right-1.5 w-9 h-9 rounded-full flex items-center justify-center shadow-sm">
                     <svg class="w-4 h-4" fill="${isBm ? 'var(--accent)' : 'none'}" stroke="${isBm ? 'var(--accent)' : 'currentColor'}" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.593 3.322c1.1.128 1.907 1.077 1.907 2.185V21L12 17.25 4.5 21V5.507c0-1.108.806-2.057 1.907-2.185a48.507 48.507 0 0111.186 0z"/></svg>
                   </button>
-                  <button type="button" data-dl-archive="${b.slug}" aria-label="Download book archive" title="Download .zip" class="card-bm-btn absolute bottom-2 right-1.5 w-9 h-9 rounded-full flex items-center justify-center shadow-sm">
+                  ${state.offlineBooks[b.slug] ? '' : `<button type="button" data-dl-archive="${b.slug}" aria-label="Download book archive" title="Download .zip" class="card-bm-btn absolute bottom-2 right-1.5 w-9 h-9 rounded-full flex items-center justify-center shadow-sm">
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3"/></svg>
-                  </button>
+                  </button>`}
                   ${state.offlineBooks[b.slug] ? `<span class="offline-chip absolute top-2 left-2 text-[10px] font-bold px-1.5 py-0.5 rounded-md">${ur ? 'آف لائن' : 'Offline'}</span>` : ''}
                   ${pct > 0 ? `<div class="absolute bottom-0 inset-x-0 h-1.5 bg-black/25"><div class="h-full accent-bg" style="width:${pct}%"></div></div>` : ''}
                 </div>
