@@ -30,12 +30,6 @@ KEYWORDS = [
     "education",
     "nlp",
     "text",
-    "json",
-    "translation",
-    "arabic",
-    "urdu",
-    "english",
-    "multilingual",
 ]
 
 
