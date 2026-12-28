@@ -1,5 +1,17 @@
 {
   "version": 1,
   "username": "yasinullah",
-  "dataset": {}
+  "dataset": {
+    "ref": "yasinullah/maktaba-hazrat-mufti-syed-mukhtaruddin-shah",
+    "title": "Maktaba Hazrat Mufti Syed Mukhtaruddin Shah",
+    "fingerprint": "59c1d6801e3a7399336aeaf4fca7d228902d6a6dc676256e4eae846e8ad1b0f7",
+    "data_files": 3687,
+    "data_bytes": 315005878,
+    "staged_files": 3691,
+    "staged_bytes": 315437972,
+    "created": true,
+    "last_synced_utc": "2026-12-28T07:31:34Z",
+    "commit": "d188ed945ca6fb351ee157ce64ac074a4c35b576",
+    "action": "versioned"
+  }
 }
