@@ -1,23 +1,23 @@
-## Maktaba v1.0.15
+## Maktaba v1.0.16
 
 Digital Islamic library of Hazrat Mufti Syed Mukhtaruddin Shah Sahib (Rahmatullahi Alayh): 19 books, 3,627 compact WebP scans, 6.16M+ Unicode characters, 4-language search, per-book offline downloads and complete backup. Everything runs on the device, with no account and no tracking.
 
-**versionCode:** 115  |  **commit:** `d188ed9`  |  **built:** 2026-12-28 07:20 UTC
+**versionCode:** 116  |  **commit:** `90d872f`  |  **built:** 2026-12-28 07:39 UTC
 
 ### Downloads
 
 | File | Platform | What it is |
 |---|---|---|
-| [Maktaba-v1.0.15-offline.apk](https://github.com/yasinULLAH/muftiSB/releases/download/v1.0.15/Maktaba-v1.0.15-offline.apk) | Android | **Offline APK**: the full app and all books are inside the file, works with no internet ever. Install the newer APK to update (your data is kept). |
+| [Maktaba-v1.0.16-offline.apk](https://github.com/yasinULLAH/muftiSB/releases/download/v1.0.16/Maktaba-v1.0.16-offline.apk) | Android | **Offline APK**: the full app and all books are inside the file, works with no internet ever. Install the newer APK to update (your data is kept). |
 | [Maktaba-live.apk](https://github.com/yasinULLAH/muftiSB/releases/latest/download/Maktaba-live.apk) | Android | **Live APK**: install once and forget. Needs internet only for the first launch, then updates itself from the web. |
 | [Maktaba-portable.exe](https://github.com/yasinULLAH/muftiSB/releases/latest/download/Maktaba-portable.exe) | Windows 10/11 | **Portable EXE**: one single file, no install, works offline, runs from a USB stick. |
-| [SHA256SUMS.txt](https://github.com/yasinULLAH/muftiSB/releases/download/v1.0.15/SHA256SUMS.txt) | All | SHA-256 checksums of every file above. |
+| [SHA256SUMS.txt](https://github.com/yasinULLAH/muftiSB/releases/download/v1.0.16/SHA256SUMS.txt) | All | SHA-256 checksums of every file above. |
 
 ### What's changed
 
-- fix(kaggle): limit dataset tags to supported maximum (d188ed9)
-- ci: sync repository to Google Drive and dataset to Kaggle (66777b7)
-- docs: download links for v1.0.13 (6a9b9ef)
+- ci: schedule daily storage sync to catch bot commits (90d872f)
+- chore(kaggle): record dataset sync [skip ci] (77b4898)
+- docs: download links for v1.0.15 (cb382cd)
 
 ### Which APK should I install?
 
