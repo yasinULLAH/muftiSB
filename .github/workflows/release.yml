@@ -1,13 +1,7 @@
 name: Build & Release (APK + EXE)
 
 on:
-  push:
-    branches: [main]
-    paths-ignore:
-      - '**.md'
-      - '.github/social-preview.png'
   workflow_dispatch:
-
 concurrency:
   group: release-${{ github.ref }}
   cancel-in-progress: true

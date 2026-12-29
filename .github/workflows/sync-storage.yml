@@ -1,10 +1,6 @@
 name: Sync to Google Drive & Kaggle
 
 on:
-  push:
-    branches: [main]
-  schedule:
-    - cron: "0 4 * * *"
   workflow_dispatch:
     inputs:
       target:
@@ -20,7 +16,6 @@ on:
         description: "Upload a new Kaggle version even if data is unchanged"
         type: boolean
         default: false
-
 concurrency:
   group: storage-sync-${{ github.ref }}
   cancel-in-progress: false
