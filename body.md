@@ -1,22 +1,22 @@
-## Maktaba v1.0.19
+## Maktaba v1.0.20
 
 Digital Islamic library of Hazrat Mufti Syed Mukhtaruddin Shah Sahib (Rahmatullahi Alayh): 19 books, 3,627 compact WebP scans, 6.16M+ Unicode characters, 4-language search, per-book offline downloads and complete backup. Everything runs on the device, with no account and no tracking.
 
-**versionCode:** 119  |  **commit:** `a1186b0`  |  **built:** 2026-12-30 07:13 UTC
+**versionCode:** 120  |  **commit:** `41da304`  |  **built:** 2026-12-30 07:27 UTC
 
 ### Downloads
 
 | File | Platform | What it is |
 |---|---|---|
-| [Maktaba-v1.0.19-offline.apk](https://github.com/yasinULLAH/muftiSB/releases/download/v1.0.19/Maktaba-v1.0.19-offline.apk) | Android | **Offline APK**: the full app and all books are inside the file, works with no internet ever. Install the newer APK to update (your data is kept). |
+| [Maktaba-v1.0.20-offline.apk](https://github.com/yasinULLAH/muftiSB/releases/download/v1.0.20/Maktaba-v1.0.20-offline.apk) | Android | **Offline APK**: the full app and all books are inside the file, works with no internet ever. Install the newer APK to update (your data is kept). |
 | [Maktaba-live.apk](https://github.com/yasinULLAH/muftiSB/releases/latest/download/Maktaba-live.apk) | Android | **Live APK**: install once and forget. Needs internet only for the first launch, then updates itself from the web. |
 | [Maktaba-portable.exe](https://github.com/yasinULLAH/muftiSB/releases/latest/download/Maktaba-portable.exe) | Windows 10/11 | **Portable EXE**: one single file, no install, works offline, runs from a USB stick. |
-| [SHA256SUMS.txt](https://github.com/yasinULLAH/muftiSB/releases/download/v1.0.19/SHA256SUMS.txt) | All | SHA-256 checksums of every file above. |
+| [SHA256SUMS.txt](https://github.com/yasinULLAH/muftiSB/releases/download/v1.0.20/SHA256SUMS.txt) | All | SHA-256 checksums of every file above. |
 
 ### What's changed
 
-- fix(reader): fix mobile matan scroll clipping & default to matan view (a1186b0)
-- docs: download links for v1.0.18 (6836505)
+- fix(highlight,reader): fix matan-h3 flex split, whole-word Urdu highlight & reliable scroll-to-match (41da304)
+- docs: download links for v1.0.19 (9f08ed8)
 
 ### Which APK should I install?
 
