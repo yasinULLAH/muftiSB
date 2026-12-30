@@ -481,7 +481,9 @@
     .m-nav-btn:active .m-nav-pill { transform: scale(0.92); }
     .m-nav-btn.active { color: var(--accent); font-weight: 700; }
     .m-nav-btn.active .m-nav-pill { background: var(--accent-soft); }
-    mark.hl { background: var(--gold-soft); color: inherit; padding: 0 2px; border-radius: 3px; font-weight: 600; }
+    mark.hl { background: var(--gold-soft); color: inherit; padding: 0; border-radius: 2px; font-weight: inherit; }
+    mark.hl.hl-focus { background: rgba(245, 158, 11, 0.36); outline: 2px solid var(--gold); outline-offset: 1px; border-radius: 3px; }
+    html[data-theme="dark"] mark.hl.hl-focus { background: rgba(245, 158, 11, 0.42); }
     .sheet-backdrop { background: rgba(15, 23, 42, 0.52); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); }
     /* Material 3 Responsive Dialogs -> Native Bottom Sheets on Mobile (<640px) */
     @keyframes m3SheetUp { from { transform: translateY(28px); opacity: 0.4; } to { transform: translateY(0); opacity: 1; } }
@@ -743,17 +745,15 @@
     .reader-paper-sepia .matan-h2 { border-inline-start-color: #b45309; background: rgba(180, 83, 9, 0.08); color: #451a03; }
     .reader-paper-dark .matan-h2 { border-inline-start-color: #14b8a6; background: rgba(20, 184, 166, 0.11); color: #f0fdfa; }
     .matan-h3 {
+      display: block;
       font-size: 1.07em;
       font-weight: 700;
-      line-height: 1.55;
+      line-height: 1.6;
       margin: 0.95em 0 0.35em;
       color: var(--accent-hover);
-      display: flex;
-      align-items: baseline;
-      gap: 0.45em;
       text-wrap: balance;
     }
-    .matan-h3::before { content: '◆'; font-size: 0.62em; color: var(--accent); flex-shrink: 0; }
+    .matan-h3::before { content: '◆'; font-size: 0.62em; color: var(--accent); margin-inline-end: 0.45em; display: inline; vertical-align: middle; }
     .reader-paper-sepia .matan-h3 { color: #92400e; }
     .reader-paper-sepia .matan-h3::before { color: #b45309; }
     .reader-paper-dark .matan-h3 { color: #99f6e4; }
@@ -2027,7 +2027,7 @@
         const diar = '[\\u064B-\\u065F\\u0670\\u06D6-\\u06ED]*';
         const parts = uniq.map(nt => {
           if (/[\u0600-\u06FF]/.test(nt)) {
-            return Array.from(nt).map(c => c === ' ' ? '\\s+' : normCharClass(c) + diar).join('');
+            return Array.from(nt).map(c => c === ' ' ? '\\s+' : normCharClass(c) + diar).join('') + '[\\u0621-\\u065F\\u0670-\\u06D3\\u06D5\\u200C]*';
           }
           return Array.from(nt).map(c => c === ' ' ? '\\s+' : c.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('');
         });
@@ -2044,10 +2044,13 @@
         const qClean = (rawQuery || '').trim();
         const terms = [];
         if (qClean) {
-          if (qClean.includes(' ')) terms.push(qClean);
-          qClean.split(/\s+/).forEach(t => {
-            if (t.length >= 2 || /[\u0600-\u06FF]/.test(t)) terms.push(t);
-          });
+          const partsQ = qClean.split(/\s+/).filter(Boolean);
+          if (partsQ.length > 1) {
+            terms.push(qClean);
+            partsQ.forEach(t => { if (normText(t).length >= 2) terms.push(t); });
+          } else if (partsQ.length === 1) {
+            terms.push(partsQ[0]);
+          }
         }
         if (Array.isArray(extraTerms)) {
           extraTerms.forEach(t => { if (t) terms.push(t); });
@@ -2089,8 +2092,13 @@
         const terms = [];
         const qClean = (rawQuery || '').trim();
         if (qClean) {
-          terms.push(qClean);
-          qClean.split(/\s+/).forEach(t => { if (t.length >= 2 || /[\u0600-\u06FF]/.test(t)) terms.push(t); });
+          const partsQ = qClean.split(/\s+/).filter(Boolean);
+          if (partsQ.length > 1) {
+            terms.push(qClean);
+            partsQ.forEach(t => { if (normText(t).length >= 2) terms.push(t); });
+          } else if (partsQ.length === 1) {
+            terms.push(partsQ[0]);
+          }
         }
         if (Array.isArray(expandedGroups)) {
           expandedGroups.forEach(g => g.forEach(alt => { if (alt && alt.length >= 2) terms.push(alt); }));
@@ -4479,9 +4487,25 @@
           const copyBtn = document.getElementById('btnCopyPageText');
           if (copyBtn) copyBtn.addEventListener('click', () => copyText(pageText, ur ? 'صفحہ کا متن کاپی ہو گیا' : 'Page text copied'));
           if (state.activeHighlightQuery) {
-            const firstHl = stage.querySelector('#readerMatanBody mark.hl, mark.hl');
-            if (firstHl && firstHl.scrollIntoView) {
-              setTimeout(() => { try { firstHl.scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (e) {} }, 60);
+            const bodyHl = stage.querySelector('#readerMatanBody mark.hl');
+            const firstHl = bodyHl || stage.querySelector('mark.hl');
+            if (firstHl) {
+              firstHl.classList.add('hl-focus');
+              let userScrolled = false;
+              const onUserMove = () => { userScrolled = true; };
+              stage.addEventListener('touchstart', onUserMove, { once: true, passive: true });
+              stage.addEventListener('wheel', onUserMove, { once: true, passive: true });
+              const centerHit = () => {
+                if (userScrolled || seq !== readerRenderSeq || !firstHl.isConnected) return;
+                const elRect = firstHl.getBoundingClientRect();
+                const stRect = stage.getBoundingClientRect();
+                if (!stRect.height) return;
+                const target = stage.scrollTop + (elRect.top - stRect.top) - (stage.clientHeight / 2) + (elRect.height / 2);
+                stage.scrollTop = Math.max(0, Math.round(target));
+              };
+              requestAnimationFrame(() => requestAnimationFrame(centerHit));
+              setTimeout(centerHit, 220);
+              if (document.fonts && document.fonts.ready) document.fonts.ready.then(centerHit);
             }
           }
           const dlBtn = document.getElementById('btnDownloadPageText');
@@ -5642,7 +5666,7 @@
         if (lastSearchQueryRaw) saveRecentSearch(lastSearchQueryRaw);
         state.activeHighlightQuery = lastSearchQueryRaw || '';
         state.activeHighlightSyns = lastSearchQueryRaw ? lastSearchJumpSyns : [];
-        if (btn.dataset.jumpMode) state.readerMode = btn.dataset.jumpMode;
+        state.readerMode = btn.dataset.jumpMode || 'text';
         openReader(btn.dataset.jumpSlug, parseInt(btn.dataset.jumpPage, 10) || 1);
       });
 
