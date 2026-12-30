@@ -1,25 +1,22 @@
-## Maktaba v1.0.17
+## Maktaba v1.0.18
 
 Digital Islamic library of Hazrat Mufti Syed Mukhtaruddin Shah Sahib (Rahmatullahi Alayh): 19 books, 3,627 compact WebP scans, 6.16M+ Unicode characters, 4-language search, per-book offline downloads and complete backup. Everything runs on the device, with no account and no tracking.
 
-**versionCode:** 117  |  **commit:** `d5ea0f4`  |  **built:** 2026-12-30 06:25 UTC
+**versionCode:** 118  |  **commit:** `44035b3`  |  **built:** 2026-12-30 06:46 UTC
 
 ### Downloads
 
 | File | Platform | What it is |
 |---|---|---|
-| [Maktaba-v1.0.17-offline.apk](https://github.com/yasinULLAH/muftiSB/releases/download/v1.0.17/Maktaba-v1.0.17-offline.apk) | Android | **Offline APK**: the full app and all books are inside the file, works with no internet ever. Install the newer APK to update (your data is kept). |
+| [Maktaba-v1.0.18-offline.apk](https://github.com/yasinULLAH/muftiSB/releases/download/v1.0.18/Maktaba-v1.0.18-offline.apk) | Android | **Offline APK**: the full app and all books are inside the file, works with no internet ever. Install the newer APK to update (your data is kept). |
 | [Maktaba-live.apk](https://github.com/yasinULLAH/muftiSB/releases/latest/download/Maktaba-live.apk) | Android | **Live APK**: install once and forget. Needs internet only for the first launch, then updates itself from the web. |
 | [Maktaba-portable.exe](https://github.com/yasinULLAH/muftiSB/releases/latest/download/Maktaba-portable.exe) | Windows 10/11 | **Portable EXE**: one single file, no install, works offline, runs from a USB stick. |
-| [SHA256SUMS.txt](https://github.com/yasinULLAH/muftiSB/releases/download/v1.0.17/SHA256SUMS.txt) | All | SHA-256 checksums of every file above. |
+| [SHA256SUMS.txt](https://github.com/yasinULLAH/muftiSB/releases/download/v1.0.18/SHA256SUMS.txt) | All | SHA-256 checksums of every file above. |
 
 ### What's changed
 
-- feat: sync v1.0.20 engine (split app_data, matan bundle, M3 progress, rich-text, quick toolbar, runtime cache & GEMINI.md) (d5ea0f4)
-- docs: add Urdu translation of Surah Al-Baqarah 2:127 (da378d3)
-- docs: add humble Surah Al-Baqarah 2:127 dua for acceptance (2b3b580)
-- ci: disable auto push/schedule trigger (approval-only workflow_dispatch) (7642561)
-- docs: download links for v1.0.16 (03ce789)
+- fix(ui,mobile): prevent search card clipping, fix grid/flex overflow & mobile UX polish (44035b3)
+- docs: download links for v1.0.17 (5059f24)
 
 ### Which APK should I install?
 
