@@ -413,3 +413,25 @@ Whenever new PDF books of Hazrat Mufti Syed Mukhtaruddin Shah Sahib (رحمۃ ا
 When starting a new Gemini chat with this file attached, you can simply paste:
 
 > *"Read `thisProjectContext.md` carefully—it has the complete architecture, schemas, rules, and pipeline for my Maktaba Hazrat Mufti Syed Mukhtaruddin Shah Sahib (رحمۃ اللہ علیہ) app. Keep all non-negotiable rules intact (رحمۃ اللہ علیہ honorific, white default theme, Calibri default Urdu font, Urdu-default RTL UI, inline SVGs, strictly additive edits). Here is what I want to do next: [describe new feature OR attach new PDF book(s) to add using Section 7's pipeline]."*
+
+---
+
+## 9. Twin-App Reference & v1.0.17 Architecture Upgrade (2026-12-30)
+
+- **Twin App:** `C:\phpserver\www\PeerZulfiqarSB` (*Maktaba Khutbaat-e-Faqeer*) shares the **exact same frontend engine, UI shell, reader, search engine, M3 progress system, and PWA runtime-cache architecture** as `muftiSB`, with completely separate author/honorific, dataset, `localStorage` (`maktaba_`), `IndexedDB` (`maktaba_offline_v1`), App ID (`com.yasinullah.maktaba`), URLs, icons, and `QUICK_TOPICS`. See [`GEMINI.md`](GEMINI.md) for the full sync vs project-specific matrix.
+- **Upgrades Synced from `PeerZulfiqarSB` v1.0.20 into `muftiSB`:**
+  - **Split `app_data.js` (`644.7 KB`, `660,199` B)** + lean **`index.html` (`388.69 KB`, `6,599` lines)** with streaming progress boot splash (`#bootSplash`) and `<script>` fallback.
+  - **Pre-paint `<head>` script** preventing English→Urdu reload flash and applying saved theme before first paint.
+  - **Auto-loaded full-text bundle `maktaba/matan_index.json.gz`** (**`2.48 MB`** / `2,599,380` B gzip-9, `10.13 MB` raw, covering all 19 books / 3,610 text pages; built by `tools/build_matan_bundle.py`).
+  - **Urdu Synonym Dictionary `maktaba/search_synonyms.json`** (**280 generic Islamic/Fiqh/Tasawwuf synonym groups / 732 terms**, zero author-specific terms).
+  - **Google-standard matan search**: exact phrase boost, repetition count, proximity bonus (`<140 chars`), diacritic-tolerant regex highlighting, smart snippets, idle norm warming, and auto-scroll highlight in Matan tab.
+  - **Material 3 global progress system (`gprog`)**: top linear bar, floating pill chip (`%`, MB, MB/s, ETA, cancel button), and inline progress cards.
+  - **Rich-Text Matan Formatter (`formatMatanPage()`)**: structured Islamic book typography + Rich Text On/Off toggle + 3-step line spacing (`compact` / `normal` / `spacious`).
+  - **Quick Reader Toolbar**: First/Last page, Zoom Out/Reset/In, Fit Width, Fit Screen, Rotate 90°, Night Invert, Fullscreen/Immersive.
+  - **PWA v2 Runtime Cache (`sw.js` `APP_VERSION = '1.0.17'`)**: lean shell precache (`pwa-cache-1.0.17`) + persistent runtime cache (`pwa-runtime-v1`, 600-entry LRU trim, fonts exempt), `/downloads/*.zip` bypass.
+  - **Bilingual `offline.html`** (Urdu RTL + English LTR, dark mode support).
+  - **Backup / Restore v3.0** (includes `readerMatanRich`, `readerMatanSpacing`, `autoDownloadDone`, and offline books list) & modal visibility safety.
+  - **CI Release Packaging (`.github/workflows/release.yml`)**: bundles `app_data.js` into both offline Android APK and embedded Windows Tauri EXE payloads.
+- **Updated Build Scripts:**
+  - `tools/build_matan_bundle.py`: generates `maktaba/matan_index.json.gz`.
+  - `tools/build_app_data.py`: generates `app_data.js` (including `synonyms` & optional `extra_toc`) and auto-updates `TOTAL` and `gzTotal` byte counts in `index.html`.

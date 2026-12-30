@@ -141,6 +141,7 @@ jobs:
           cp -r maktaba "$ASSETS/maktaba"
           rm -rf "$ASSETS/maktaba/downloads"
           cp -r fonts vendor "$ASSETS/"
+          if [ -f app_data.js ]; then cp app_data.js "$ASSETS/app_data.js"; fi
           cp manifest.json favicon.ico apple-touch-icon.png icon-*.png "$ASSETS/"
           cat > "$ASSETS/version.json" <<EOF
           {"name":"${APP_NAME}","version":"${APP_VERSION_NAME}","version_code":${APP_VERSION_CODE},"commit":"${GITHUB_SHA}","flavor":"bundled"}
@@ -233,6 +234,7 @@ jobs:
           Remove-Item -Recurse -Force www/maktaba/downloads -ErrorAction SilentlyContinue
           Copy-Item -Recurse fonts www/fonts
           Copy-Item -Recurse vendor www/vendor
+          if (Test-Path app_data.js) { Copy-Item app_data.js www/app_data.js }
           Copy-Item manifest.json, favicon.ico, apple-touch-icon.png www/
           Copy-Item icon-*.png www/
           $json = @{
