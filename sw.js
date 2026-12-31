@@ -103,16 +103,18 @@ self.addEventListener('fetch', (event) => {
   if (request.mode === 'navigate') {
     event.respondWith((async () => {
       const cache = await caches.open(CACHE_NAME);
-      try {
-        const response = await fetch(request);
-        if (response && response.ok) await cache.put(request, response.clone());
+      const cached = await matchAny(request);
+      const refresh = fetch(request).then((response) => {
+        if (response && response.ok) {
+          cache.put(request, response.clone()).catch(() => {});
+        }
         return response;
-      } catch (error) {
-        const cached = await matchAny(request);
-        if (cached) return cached;
-        const scopeIndex = new URL('index.html', self.registration.scope).toString();
-        return (await cache.match(scopeIndex, { ignoreSearch: true })) || (await offlineFallback());
-      }
+      }).catch(() => null);
+      if (cached) return cached;
+      const response = await refresh;
+      if (response && response.ok) return response;
+      const scopeIndex = new URL('index.html', self.registration.scope).toString();
+      return (await cache.match(scopeIndex, { ignoreSearch: true })) || (await offlineFallback());
     })());
     return;
   }
