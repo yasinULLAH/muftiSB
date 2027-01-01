@@ -6,7 +6,7 @@
 
 ## 1. Twin-App Architecture (CRITICAL — READ FIRST)
 
-This project (`C:\phpserver\www\muftiSB`) and **`C:\phpserver\www\PeerZulfiqarSB`** (*Maktaba Khutbaat-e-Faqeer*) are **twin apps sharing the exact same frontend engine, UI, reader, search engine, M3 progress system, and PWA runtime-cache architecture** — built for two different Islamic scholars with completely separate corpora, identities, and namespaces.
+This project (`C:\phpserver\www\muftiSB`) and **`C:\phpserver\www\PeerZulfiqarSB`** (*Maktaba Khutbaat-e-Faqeer*) are **twin apps sharing the exact same frontend engine, UI, reader, search engine, M3 progress system, and PWA runtime-cache architecture** — built for two different Islamic scholars with completely separate corpora, identities, and namespaces. **More sibling apps/projects will be added in future using the same core app engine**, with only the data, author/person, branding, namespace, and a few configuration details changed.
 
 | Shared Engine (Keep in Sync) | Project-Specific (NEVER Overwrite Across Apps) |
 |---|---|
@@ -21,7 +21,9 @@ This project (`C:\phpserver\www\muftiSB`) and **`C:\phpserver\www\PeerZulfiqarSB
 | `release.yml` bundling `app_data.js` into offline APK & embedded EXE | Matan author/publisher regex cues (e.g., `کربوغہ`/`مختار الدین` vs `بہاولپور`/`پیر ذوالفقار`) |
 
 > [!IMPORTANT]
-> Whenever upgrading features in **`PeerZulfiqarSB`** or **`muftiSB`**, port the shared app/engine changes to the twin app while **strictly preserving** every project-specific column item above and verifying **0 cross-brand leftovers**.
+> **Ask before syncing (STRICT):** Whenever you make feature, UI, engine, bug-fix, or PWA updates in this app (`muftiSB`), **ALWAYS ask the user whether to apply the same updates to the twin/sibling app(s)** — currently `C:\phpserver\www\PeerZulfiqarSB`, plus any future sibling apps — before finishing. Do not silently mirror changes across apps; wait for the user's confirmation.
+>
+> Whenever upgrading features in **`PeerZulfiqarSB`** or **`muftiSB`**, port the shared app/engine changes to the twin app only when confirmed, while **strictly preserving** every project-specific column item above and verifying **0 cross-brand leftovers**. Keep the same ask-before-sync rule active for every future sibling app.
 
 ---
 
@@ -36,7 +38,7 @@ This project (`C:\phpserver\www\muftiSB`) and **`C:\phpserver\www\PeerZulfiqarSB
 - **Twin Reference App:** `C:\phpserver\www\PeerZulfiqarSB`
 - **Android / Tauri App ID:** `com.yasinullah.maktaba` (Live APK flavor: `com.yasinullah.maktaba.live`)
 - **Storage Namespace:** `maktaba_` (`localStorage`) / `maktaba_offline_v1` (`IndexedDB`, store `files`)
-- **PWA Cache Version:** `sw.js` `APP_VERSION = '1.0.17'` (`pwa-cache-1.0.17` + `pwa-runtime-v1`); previous release `v1.0.16` (`version.json` `version_code: 116`)
+- **PWA Cache Version:** `sw.js` `APP_VERSION = '1.0.21'` (`pwa-cache-1.0.21` + `pwa-runtime-v1`); `version.json` `version_code: 121`
 - **Developer:** Yasin Ullah — Bannu Software Solutions (WhatsApp: `0336-1593533`)
 
 ### Rules (MUST Preserve)
@@ -64,13 +66,13 @@ This project (`C:\phpserver\www\muftiSB`) and **`C:\phpserver\www\PeerZulfiqarSB
 | **Total WebP Scans Size** | **276.84 MB** (`0.27 GB`) |
 | **Offline `.zip` Archives** | **282.79 MB** (19 archives in `maktaba/downloads/`) |
 | **Default Offline Book** | `aaina-i-iman` (auto-downloads on first launch) |
-| **Frontend Shell (`index.html`)** | **388.69 KB** (`398,018` bytes, `6,599` lines) |
+| **Frontend Shell (`index.html`)** | **505.59 KB** (`505,593` bytes, `8,258` lines) |
 | **Split App Data (`app_data.js`)** | **644.7 KB** (`660,199` bytes — 19 books, 19 covers, 1,077 TOC tuples, 280 synonym groups, 95 samples) |
 | **Custom `QUICK_TOPICS`** | `Tawhid / توحید`, `Talaq / طلاق`, `Nikah / نکاح`, `Zikr / ذکر اللہ`, `Hajj / حج`, `Akhlaq / اخلاق`, `Shirk / شرک`, `Dua / دعا` |
 
 ---
 
-## 4. Key Upgrades Synced from `PeerZulfiqarSB` (v1.0.20 Engine → `muftiSB` PWA v1.0.17)
+## 4. Key Upgrades Synced from `PeerZulfiqarSB` (v1.0.20 Engine → `muftiSB` PWA v1.0.21)
 
 1. **Split `app_data.js` + Visible Boot Splash (`#bootSplash`):** Cut `index.html` from `798 KB` → `389 KB`; streams `app_data.js` (`645 KB`) with live `%`, MB, MB/s, and ETA + `<script>` fallback.
 2. **Pre-Paint `<head>` Script:** Eliminates English→Urdu reload flash and applies saved theme before first paint.
@@ -82,6 +84,7 @@ This project (`C:\phpserver\www\muftiSB`) and **`C:\phpserver\www\PeerZulfiqarSB
 8. **Bilingual `offline.html`:** Urdu RTL + English LTR dark-mode-aware offline fallback card.
 9. **Backup / Restore v3.0 & Modal Safety:** Saves all 17 preferences (including `readerMatanRich` & `readerMatanSpacing`), `autoDownloadDone`, and offline books (auto re-download on restore). Confirmation modals stay strictly hidden until opened.
 10. **CI Release Fix (`.github/workflows/release.yml`):** Explicitly copies `app_data.js` into both offline Android APK (`android/app/src/bundled/assets/app_data.js`) and embedded Tauri Windows EXE (`www/app_data.js`).
+11. **v1.0.21 Feature Sync (`2027-01-01` from `PeerZulfiqarSB` v1.0.24–v1.0.27):** Matan line/paragraph/page quick copy toolbar; redesigned responsive modal dialogs, citation cards & TOC drawer; expanded keyboard shortcuts with searchable shortcut help; new settings controls for reading defaults, library/search defaults, storage & offline data, reduce motion, update check, and app install prompt. All muftiSB-specific identity, data, namespaces, URLs, and branding preserved (0 cross-brand leftovers).
 
 ---
 

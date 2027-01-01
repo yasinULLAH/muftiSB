@@ -484,18 +484,222 @@
     mark.hl { background: var(--gold-soft); color: inherit; padding: 0; border-radius: 2px; font-weight: inherit; }
     mark.hl.hl-focus { background: rgba(245, 158, 11, 0.36); outline: 2px solid var(--gold); outline-offset: 1px; border-radius: 3px; }
     html[data-theme="dark"] mark.hl.hl-focus { background: rgba(245, 158, 11, 0.42); }
-    .sheet-backdrop { background: rgba(15, 23, 42, 0.52); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); }
-    /* Material 3 Responsive Dialogs -> Native Bottom Sheets on Mobile (<640px) */
+    .sheet-backdrop { background: rgba(9, 14, 27, 0.54); backdrop-filter: blur(8px) saturate(120%); -webkit-backdrop-filter: blur(8px) saturate(120%); }
     @keyframes m3SheetUp { from { transform: translateY(28px); opacity: 0.4; } to { transform: translateY(0); opacity: 1; } }
-    @keyframes m3DialogIn { from { transform: scale(0.96); opacity: 0; } to { transform: scale(1); opacity: 1; } }
-    .m3-dialog-backdrop:not(.hidden) { display: flex; align-items: flex-end; justify-content: center; padding: 0; }
-    .m3-dialog-card { width: 100%; border-radius: 24px 24px 0 0; padding: 12px 18px calc(18px + env(safe-area-inset-bottom)); box-shadow: var(--shadow-lg); animation: m3SheetUp 0.22s var(--ease-m3); }
-    .m3-dialog-card::before { content: ''; display: block; width: 36px; height: 4px; border-radius: 999px; background: var(--border-strong); margin: 0 auto 12px; opacity: 0.85; }
-    @media (min-width: 640px) {
-      .m3-dialog-backdrop { align-items: center; padding: 16px; }
-      .m3-dialog-card { border-radius: 20px; padding: 20px; animation: m3DialogIn 0.16s var(--ease-m3); }
-      .m3-dialog-card::before { display: none; }
+    @keyframes m3DialogIn { from { transform: translateY(10px) scale(0.97); opacity: 0; } to { transform: translateY(0) scale(1); opacity: 1; } }
+    @keyframes m3BackdropIn { from { opacity: 0; } to { opacity: 1; } }
+    .m3-dialog-backdrop:not(.hidden) { display: flex; align-items: flex-end; justify-content: center; padding: 0; animation: m3BackdropIn 0.18s ease both; }
+    .m3-dialog-card {
+      position: relative;
+      width: 100%;
+      max-width: 100%;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 28px 28px 0 0;
+      box-shadow: 0 24px 64px rgba(15, 23, 42, 0.26), 0 4px 16px rgba(15, 23, 42, 0.12);
+      max-height: 92dvh;
+      color: var(--text-primary);
+      overflow-wrap: break-word;
+      animation: m3SheetUp 0.24s var(--ease-m3);
     }
+    html[data-theme="dark"] .m3-dialog-card { box-shadow: 0 28px 72px rgba(0, 0, 0, 0.72), 0 4px 18px rgba(0, 0, 0, 0.4); }
+    .m3-dialog-card::before { content: ''; display: block; width: 38px; height: 4px; border-radius: 999px; background: var(--border-strong); margin: 10px auto 0; opacity: 0.9; flex-shrink: 0; }
+    .dialog-header { display: flex; align-items: flex-start; gap: 12px; padding: 16px 18px 12px; flex-shrink: 0; }
+    .dialog-header-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 14px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid var(--accent-border);
+    }
+    .dialog-header-icon.dialog-icon-danger { background: rgba(220, 38, 38, 0.10); color: #dc2626; border-color: rgba(220, 38, 38, 0.22); }
+    html[data-theme="dark"] .dialog-header-icon.dialog-icon-danger { background: rgba(248, 113, 113, 0.14); color: #f87171; border-color: rgba(248, 113, 113, 0.28); }
+    .dialog-header-icon.dialog-icon-warn { background: var(--gold-soft); color: var(--gold); border-color: rgba(180, 83, 9, 0.22); }
+    .dialog-header-text { min-width: 0; flex: 1; }
+    .dialog-title { font-size: 1rem; line-height: 1.45; font-weight: 750; letter-spacing: -0.01em; color: var(--text-primary); margin: 0; overflow-wrap: break-word; }
+    .dialog-subtitle { font-size: 0.78rem; line-height: 1.55; color: var(--text-muted); margin: 2px 0 0; }
+    .dialog-close {
+      width: 36px;
+      height: 36px;
+      border-radius: 12px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: var(--text-muted);
+      background: var(--bg-elevated);
+      border: 1px solid transparent;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease, transform 0.12s ease;
+    }
+    .dialog-close:hover { background: var(--bg-surface); color: var(--text-primary); border-color: var(--border-subtle); }
+    .dialog-close:active { transform: scale(0.95); }
+    .dialog-body { flex: 1 1 auto; min-height: 0; overflow-y: auto; padding: 4px 18px 16px; display: flex; flex-direction: column; gap: 14px; overscroll-behavior: contain; }
+    .dialog-footer {
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 18px calc(14px + env(safe-area-inset-bottom));
+      border-top: 1px solid var(--border-subtle);
+      background: var(--bg-surface);
+    }
+    .dialog-actions { display: flex; align-items: center; gap: 8px; margin-inline-start: auto; }
+    .dialog-btn {
+      height: 40px;
+      padding: 0 16px;
+      border-radius: 12px;
+      font-size: 0.78rem;
+      font-weight: 650;
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-surface);
+      color: var(--text-secondary);
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.12s ease, box-shadow 0.15s ease;
+      white-space: nowrap;
+    }
+    .dialog-btn:hover { background: var(--bg-elevated); color: var(--text-primary); border-color: var(--border-strong); }
+    .dialog-btn:active { transform: scale(0.98); }
+    .dialog-btn-primary { background: var(--accent); border-color: var(--accent); color: #ffffff; box-shadow: 0 2px 8px rgba(15, 118, 110, 0.24); }
+    .dialog-btn-primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); color: #ffffff; }
+    .dialog-btn-danger { background: #dc2626; border-color: #dc2626; color: #ffffff; box-shadow: 0 2px 8px rgba(220, 38, 38, 0.22); }
+    .dialog-btn-danger:hover { background: #b91c1c; border-color: #b91c1c; color: #ffffff; }
+    .dialog-btn-ghost { border-color: transparent; background: transparent; color: var(--text-muted); }
+    .dialog-btn-ghost:hover { background: var(--bg-elevated); color: var(--text-primary); border-color: transparent; }
+    .dialog-btn-danger-ghost { border-color: rgba(220, 38, 38, 0.3); color: #dc2626; background: transparent; }
+    .dialog-btn-danger-ghost:hover { background: rgba(220, 38, 38, 0.08); color: #b91c1c; border-color: rgba(220, 38, 38, 0.45); }
+    .dialog-field-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--text-muted); margin-bottom: -4px; }
+    .dialog-input, .dialog-textarea {
+      width: 100%;
+      border-radius: 14px;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-elevated);
+      color: var(--text-primary);
+      padding: 12px 14px;
+      font-size: 0.875rem;
+      line-height: 1.6;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+    }
+    .dialog-input:focus, .dialog-textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 4px var(--accent-soft); background: var(--bg-surface); }
+    .dialog-textarea { min-height: 170px; resize: vertical; }
+    .dialog-segmented { display: flex; gap: 4px; padding: 4px; border-radius: 14px; background: var(--bg-elevated); border: 1px solid var(--border-subtle); }
+    .dialog-seg-btn { flex: 1; min-height: 36px; padding: 8px 10px; border-radius: 10px; font-size: 0.76rem; font-weight: 650; color: var(--text-muted); border: 1px solid transparent; transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease; }
+    .dialog-seg-btn:hover { color: var(--text-primary); }
+    .dialog-seg-btn.is-active { background: var(--bg-surface); color: var(--accent); border-color: var(--accent-border); box-shadow: var(--shadow-xs); }
+    .dialog-hint { font-size: 0.74rem; line-height: 1.6; color: var(--text-muted); }
+    .dialog-info-panel { border-radius: 16px; border: 1px solid var(--border-subtle); background: var(--bg-elevated); padding: 14px; }
+    .dialog-info-panel.dialog-info-warn { background: var(--gold-soft); border-color: rgba(180, 83, 9, 0.20); }
+    .dialog-page-input { height: 52px; text-align: center; font-size: 1.15rem; font-weight: 750; font-variant-numeric: tabular-nums; }
+    .dialog-search-input { height: 42px; padding-inline-start: 38px; padding-inline-end: 12px; font-size: 0.8rem; }
+    .dialog-search-icon { position: absolute; inset-inline-start: 12px; top: 50%; transform: translateY(-50%); width: 16px; height: 16px; color: var(--text-muted); pointer-events: none; }
+    .cite-card { border-radius: 16px; border: 1px solid var(--border-subtle); background: var(--bg-elevated); padding: 14px; display: flex; flex-direction: column; gap: 10px; transition: border-color 0.15s ease; }
+    .cite-card:hover { border-color: var(--accent-border); }
+    .cite-card-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    .cite-card-label { font-size: 0.7rem; font-weight: 750; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted); }
+    .cite-card-text { font-size: 0.86rem; line-height: 1.8; color: var(--text-primary); user-select: all; }
+    .cite-copy-btn { height: 32px; padding: 0 12px; border-radius: 10px; background: var(--accent); color: #ffffff; font-size: 0.72rem; font-weight: 650; display: inline-flex; align-items: center; justify-content: center; gap: 6px; flex-shrink: 0; transition: background-color 0.15s ease, transform 0.12s ease; }
+    .cite-copy-btn:hover { background: var(--accent-hover); }
+    .cite-copy-btn:active { transform: scale(0.97); }
+    .shortcuts-split { display: grid; grid-template-columns: 1fr; gap: 18px; }
+    .shortcuts-split.shortcuts-no-left { grid-template-columns: 1fr; }
+    .shortcuts-column { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+    .shortcuts-groups { display: flex; flex-direction: column; gap: 18px; }
+    .shortcuts-group { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+    .shortcuts-group-title { font-size: 0.68rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); display: flex; align-items: center; gap: 8px; }
+    .shortcuts-group-title::after { content: ''; height: 1px; flex: 1; background: var(--border-subtle); }
+    .shortcuts-items { display: flex; flex-direction: column; gap: 6px; }
+    .shortcut-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 10px; border-radius: 10px; background: var(--bg-elevated); border: 1px solid transparent; transition: background-color 0.14s ease, border-color 0.14s ease; }
+    .shortcut-row:hover { background: var(--bg-surface); border-color: var(--border-subtle); }
+    .shortcut-label { min-width: 0; font-size: 0.78rem; line-height: 1.45; color: var(--text-secondary); overflow-wrap: break-word; }
+    .shortcut-kbd { padding: 3px 8px; border-radius: 8px; background: var(--bg-surface); border: 1px solid var(--border-subtle); box-shadow: 0 1px 0 var(--border-subtle); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.68rem; font-weight: 650; color: var(--text-primary); white-space: nowrap; flex-shrink: 0; }
+    #tocDrawer:not(.hidden) { display: flex; }
+    .toc-drawer-panel { width: min(92vw, 460px); max-width: 100%; height: 100%; display: flex; flex-direction: column; background: var(--bg-surface); border-inline-start: 1px solid var(--border-subtle); box-shadow: -24px 0 64px rgba(15, 23, 42, 0.22); animation: tocDrawerIn 0.24s var(--ease-m3); }
+    html[dir="rtl"] .toc-drawer-panel { box-shadow: 24px 0 64px rgba(15, 23, 42, 0.22); }
+    html[data-theme="dark"] .toc-drawer-panel { box-shadow: -28px 0 72px rgba(0, 0, 0, 0.62); }
+    html[data-theme="dark"][dir="rtl"] .toc-drawer-panel { box-shadow: 28px 0 72px rgba(0, 0, 0, 0.62); }
+    .toc-drawer-sub { font-size: 0.78rem; line-height: 1.4; }
+    @keyframes tocDrawerIn { from { transform: translateX(28px); opacity: 0.6; } to { transform: translateX(0); opacity: 1; } }
+    html[dir="rtl"] .toc-drawer-panel { animation-name: tocDrawerInRtl; }
+    @keyframes tocDrawerInRtl { from { transform: translateX(-28px); opacity: 0.6; } to { transform: translateX(0); opacity: 1; } }
+    .toc-drawer-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 16px; border-bottom: 1px solid var(--border-subtle); flex-shrink: 0; }
+    .toc-drawer-search { padding: 12px 16px; border-bottom: 1px solid var(--border-subtle); flex-shrink: 0; }
+    .toc-filter-input { height: 44px; padding-inline-start: 40px; padding-inline-end: 12px; font-size: 0.8rem; }
+    .toc-search-icon { position: absolute; inset-inline-start: 12px; top: 50%; transform: translateY(-50%); width: 16px; height: 16px; color: var(--text-muted); pointer-events: none; }
+    .toc-item { border: 1px solid transparent; transition: background-color 0.14s ease, border-color 0.14s ease; }
+    .toc-item:hover { background: var(--bg-elevated); border-color: var(--border-subtle); }
+    .toc-item.is-active { background: var(--accent-soft); border-color: var(--accent-border); }
+    .toc-page-badge { min-width: 38px; text-align: center; padding: 4px 8px; border-radius: 999px; background: var(--bg-elevated); border: 1px solid var(--border-subtle); color: var(--text-secondary); font-size: 0.7rem; font-weight: 700; flex-shrink: 0; }
+    .toc-item.is-active .toc-page-badge { background: var(--accent); border-color: var(--accent); color: #ffffff; }
+    .dialog-message { font-size: 0.92rem; line-height: 1.7; color: var(--text-secondary); margin: 0; }
+    .dialog-close:focus-visible, .dialog-btn:focus-visible, .dialog-seg-btn:focus-visible, .cite-copy-btn:focus-visible, .toc-item:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .toc-drawer-title { font-size: 0.92rem; font-weight: 750; color: var(--text-primary); line-height: 1.4; }
+    .toc-item-title { font-size: 0.9rem; font-weight: 700; color: var(--text-primary); line-height: 1.55; }
+    .toc-item-en { font-size: 0.82rem; color: var(--text-secondary); line-height: 1.45; }
+    .toc-item-ru { font-size: 0.76rem; color: var(--text-muted); line-height: 1.45; }
+    @media (min-width: 640px) {
+      .m3-dialog-backdrop:not(.hidden) { align-items: center; padding: 28px; }
+      .m3-dialog-card {
+        width: min(100%, var(--dialog-w, 500px));
+        max-width: min(100%, var(--dialog-w, 500px));
+        border-radius: 28px;
+        max-height: min(86dvh, 840px);
+        animation: m3DialogIn 0.18s var(--ease-m3);
+      }
+      .m3-dialog-card::before { display: none; }
+      .dialog-header { padding: 22px 24px 14px; gap: 14px; }
+      .dialog-header-icon { width: 46px; height: 46px; border-radius: 15px; }
+      .dialog-title { font-size: 1.18rem; }
+      .dialog-subtitle { font-size: 0.9rem; }
+      .dialog-body { padding: 6px 24px 22px; gap: 16px; font-size: 0.95rem; }
+      .dialog-footer { padding: 16px 24px; }
+      .dialog-btn { height: 42px; padding: 0 18px; font-size: 0.88rem; border-radius: 13px; }
+      .dialog-close { width: 38px; height: 38px; border-radius: 13px; }
+      .dialog-field-label { font-size: 0.78rem; }
+      .dialog-input, .dialog-textarea { font-size: 0.98rem; padding: 13px 15px; }
+      .dialog-input.dialog-page-input { font-size: 1.3rem; }
+      .dialog-seg-btn { min-height: 40px; font-size: 0.88rem; padding: 9px 12px; }
+      .dialog-hint { font-size: 0.84rem; }
+      .dialog-message { font-size: 0.98rem; line-height: 1.75; }
+      .dialog-info-panel { padding: 16px; }
+      .cite-card { padding: 16px; gap: 12px; }
+      .cite-card-label { font-size: 0.78rem; }
+      .cite-card-text { font-size: 1rem; line-height: 1.9; }
+      .cite-copy-btn { height: 36px; padding: 0 14px; font-size: 0.8rem; border-radius: 11px; }
+      .shortcuts-group-title { font-size: 0.76rem; }
+      .shortcuts-items { gap: 7px; }
+      .shortcut-row { padding: 10px 12px; border-radius: 11px; }
+      .shortcut-label { font-size: 0.92rem; }
+      .shortcut-kbd { font-size: 0.78rem; padding: 4px 10px; border-radius: 9px; }
+      .toc-drawer-header { padding: 18px 20px; }
+      .toc-drawer-search { padding: 14px 20px; }
+      .toc-drawer-title { font-size: 1.02rem; }
+      .toc-drawer-sub { font-size: 0.86rem; }
+      .toc-item-title { font-size: 1rem; }
+      .toc-item-en { font-size: 0.9rem; }
+      .toc-item-ru { font-size: 0.84rem; }
+      .toc-page-badge { font-size: 0.82rem; min-width: 42px; padding: 5px 9px; }
+    }
+    @media (min-width: 900px) {
+      .shortcuts-split { grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr); align-items: start; gap: 22px; }
+      .shortcuts-split.shortcuts-no-left { grid-template-columns: minmax(0, 1fr); }
+      .toc-drawer-panel { width: min(38vw, 500px); }
+      .m3-dialog-card.dialog-wide { --dialog-w: 880px; }
+    }
+    .dialog-card-narrow { --dialog-w: 430px; }
+    .dialog-card-medium { --dialog-w: 540px; }
+    .dialog-card-wide { --dialog-w: 880px; }
     #readerQuickToolbar.is-text-mode .scan-only-tool { display: none !important; }
     #pageScrubber { -webkit-appearance: none; appearance: none; background: transparent; cursor: pointer; }
     #pageScrubber::-webkit-slider-runnable-track { height: 5px; border-radius: 999px; background: var(--border-strong); }
@@ -595,7 +799,7 @@
       .xl\:text-xl { font-size: 1.25rem; line-height: 1.75rem; }
     }
     .bidi-iso { unicode-bidi: isolate; direction: ltr; display: inline-block; font-variant-numeric: tabular-nums; }
-    .m3-dialog-card { max-width: 100%; overflow-wrap: break-word; }
+    .m3-dialog-card { overflow-wrap: break-word; }
     #readerOverlay, .m3-dialog-card, #tocDrawer > div { contain: layout style paint; }
     #readerStage, .m3-dialog-backdrop, .m3-dialog-card, #tocDrawer, #drawerTocList { overscroll-behavior: contain; }
     @media (max-width: 767.98px) {
@@ -624,6 +828,12 @@
     }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+    }
+    html.reduce-motion *, html.reduce-motion *::before, html.reduce-motion *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
     }
     #readerBottomInner[dir="rtl"] #btnQuickFirst svg,
     #readerBottomInner[dir="rtl"] #btnQuickLast svg { transform: scaleX(-1); }
@@ -909,6 +1119,50 @@
       font-size: 0.74rem;
       line-height: 1.5;
     }
+    #matanCopyBar {
+      position: fixed;
+      z-index: 70;
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+      padding: 4px;
+      border-radius: 999px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      box-shadow: var(--shadow-lg);
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-touch-callout: none;
+      touch-action: manipulation;
+      opacity: 0;
+      transform: translateY(4px) scale(0.96);
+      transition: opacity 0.14s ease, transform 0.14s var(--ease-m3);
+      pointer-events: none;
+    }
+    #matanCopyBar.show {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      pointer-events: auto;
+    }
+    .matan-copy-btn {
+      width: 36px;
+      height: 36px;
+      padding: 0;
+      border: 0;
+      border-radius: 999px;
+      background: transparent;
+      color: var(--text-primary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background-color 0.12s ease, color 0.12s ease, transform 0.12s ease;
+      touch-action: manipulation;
+    }
+    .matan-copy-btn:hover { background: var(--accent-soft); color: var(--accent); }
+    .matan-copy-btn:active { transform: scale(0.92); }
+    .matan-copy-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+    .matan-copy-btn svg { width: 18px; height: 18px; }
     .inline-prog-card {
       padding: 12px 14px;
       border-radius: 14px;
@@ -1232,6 +1486,14 @@
 
                 <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t" style="border-color:var(--border-subtle)">
                   <div class="min-w-0 flex-1">
+                    <div class="text-sm font-semibold ink-primary" data-i18n="settings_reduce_motion">Reduce Motion</div>
+                    <div class="text-xs ink-muted" data-i18n="settings_reduce_motion_sub">Minimize animations and transitions for a calmer display</div>
+                  </div>
+                  <button id="btnToggleReduceMotion" type="button" class="h-9 px-3 rounded-lg text-xs font-semibold border"></button>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t" style="border-color:var(--border-subtle)">
+                  <div class="min-w-0 flex-1">
                     <div class="text-sm font-semibold ink-primary" data-i18n="settings_sfx">UI Sound Effects (SFX)</div>
                     <div class="text-xs ink-muted" data-i18n="settings_sfx_sub">Subtle tactile click &amp; page-turn audio</div>
                   </div>
@@ -1276,10 +1538,149 @@
                   <button id="btnRequestClearData" type="button" class="h-9 px-3.5 rounded-xl text-xs font-semibold border border-red-400/50 text-red-500 hover:bg-red-500/10 shrink-0">Clear All</button>
                 </div>
               </div>
+
+              <div class="rounded-2xl p-4 sm:p-5 border surface shadow-sm space-y-3">
+                <h2 class="text-base font-bold ink-primary" data-i18n="settings_reading_title">Reading Defaults</h2>
+                <p class="text-xs ink-secondary" data-i18n="settings_reading_sub">These settings are applied automatically whenever you open a book</p>
+
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                  <div class="min-w-0 flex-1">
+                    <div class="text-sm font-semibold ink-primary" data-i18n="settings_reader_mode">Default Reading Mode</div>
+                    <div class="text-xs ink-muted" data-i18n="settings_reader_mode_sub">Open books in Unicode text or original page scan mode</div>
+                  </div>
+                  <select id="selectSettingReaderMode" aria-label="Default reading mode" class="h-9 px-3 rounded-xl text-xs font-semibold border surface ink-primary focus:outline-none w-full sm:w-auto">
+                    <option value="text" data-i18n="settings_opt_text">Text</option>
+                    <option value="scan" data-i18n="settings_opt_scan">Scan</option>
+                  </select>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t" style="border-color:var(--border-subtle)">
+                  <div class="min-w-0 flex-1">
+                    <div class="text-sm font-semibold ink-primary" data-i18n="settings_reader_paper">Paper Tone</div>
+                    <div class="text-xs ink-muted" data-i18n="settings_reader_paper_sub">Choose the preferred background for reading text</div>
+                  </div>
+                  <select id="selectSettingReaderPaper" aria-label="Paper tone" class="h-9 px-3 rounded-xl text-xs font-semibold border surface ink-primary focus:outline-none w-full sm:w-auto">
+                    <option value="white" data-i18n="settings_opt_white">White</option>
+                    <option value="sepia" data-i18n="settings_opt_sepia">Sepia</option>
+                    <option value="dark" data-i18n="settings_opt_dark">Dark</option>
+                  </select>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t" style="border-color:var(--border-subtle)">
+                  <div class="min-w-0 flex-1">
+                    <div class="text-sm font-semibold ink-primary" data-i18n="settings_reader_zoom">Text &amp; Page Size</div>
+                    <div class="text-xs ink-muted" data-i18n="settings_reader_zoom_sub">Default zoom level for text and scanned pages</div>
+                  </div>
+                  <div class="flex items-center gap-2 shrink-0">
+                    <input id="rangeSettingReaderZoom" type="range" min="60" max="220" step="5" value="100" class="w-28 accent-teal-600" aria-label="Default text and page size" />
+                    <span id="lblSettingReaderZoom" class="text-xs font-semibold ink-primary min-w-[42px] text-center">100%</span>
+                  </div>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t" style="border-color:var(--border-subtle)">
+                  <div class="min-w-0 flex-1">
+                    <div class="text-sm font-semibold ink-primary" data-i18n="settings_reader_rich">Rich Text Formatting</div>
+                    <div class="text-xs ink-muted" data-i18n="settings_reader_rich_sub">Format headings, verses, poetry and Hadith blocks beautifully</div>
+                  </div>
+                  <button id="btnSettingMatanRich" type="button" class="h-9 px-3 rounded-lg text-xs font-semibold border"></button>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t" style="border-color:var(--border-subtle)">
+                  <div class="min-w-0 flex-1">
+                    <div class="text-sm font-semibold ink-primary" data-i18n="settings_reader_spacing">Line Spacing</div>
+                    <div class="text-xs ink-muted" data-i18n="settings_reader_spacing_sub">Choose the spacing between lines of text</div>
+                  </div>
+                  <select id="selectSettingMatanSpacing" aria-label="Line spacing" class="h-9 px-3 rounded-xl text-xs font-semibold border surface ink-primary focus:outline-none w-full sm:w-auto">
+                    <option value="compact" data-i18n="settings_opt_compact">Compact</option>
+                    <option value="normal" data-i18n="settings_opt_normal">Normal</option>
+                    <option value="spacious" data-i18n="settings_opt_spacious">Spacious</option>
+                  </select>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t" style="border-color:var(--border-subtle)">
+                  <div class="min-w-0 flex-1">
+                    <div class="text-sm font-semibold ink-primary" data-i18n="settings_reader_night">Night Scan Invert</div>
+                    <div class="text-xs ink-muted" data-i18n="settings_reader_night_sub">Invert scanned pages for comfortable night reading</div>
+                  </div>
+                  <button id="btnSettingNightInvert" type="button" class="h-9 px-3 rounded-lg text-xs font-semibold border"></button>
+                </div>
+              </div>
+
+              <div class="rounded-2xl p-4 sm:p-5 border surface shadow-sm space-y-3">
+                <h2 class="text-base font-bold ink-primary" data-i18n="settings_library_title">Library &amp; Search Defaults</h2>
+                <p class="text-xs ink-secondary" data-i18n="settings_library_sub">Configure library layout, sorting and default search behaviour</p>
+
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                  <div class="min-w-0 flex-1">
+                    <div class="text-sm font-semibold ink-primary" data-i18n="settings_display_lang">Book Display Language</div>
+                    <div class="text-xs ink-muted" data-i18n="settings_display_lang_sub">Choose the language used for book titles and indexes</div>
+                  </div>
+                  <select id="selectSettingDisplayLang" aria-label="Book display language" class="h-9 px-3 rounded-xl text-xs font-semibold border surface ink-primary focus:outline-none w-full sm:w-auto">
+                    <option value="ur" data-i18n="settings_opt_lang_ur">Urdu</option>
+                    <option value="en" data-i18n="settings_opt_lang_en">English</option>
+                    <option value="ar" data-i18n="settings_opt_lang_ar">Arabic</option>
+                    <option value="ru" data-i18n="settings_opt_lang_ru">Roman Urdu</option>
+                  </select>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t" style="border-color:var(--border-subtle)">
+                  <div class="min-w-0 flex-1">
+                    <div class="text-sm font-semibold ink-primary" data-i18n="settings_layout">Library Layout</div>
+                    <div class="text-xs ink-muted" data-i18n="settings_layout_sub">Display books as a grid or a list</div>
+                  </div>
+                  <select id="selectSettingLayout" aria-label="Library layout" class="h-9 px-3 rounded-xl text-xs font-semibold border surface ink-primary focus:outline-none w-full sm:w-auto">
+                    <option value="grid" data-i18n="settings_opt_grid">Grid</option>
+                    <option value="list" data-i18n="settings_opt_list">List</option>
+                  </select>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t" style="border-color:var(--border-subtle)">
+                  <div class="min-w-0 flex-1">
+                    <div class="text-sm font-semibold ink-primary" data-i18n="settings_sort">Default Sort Order</div>
+                    <div class="text-xs ink-muted" data-i18n="settings_sort_sub">How books are ordered when the library opens</div>
+                  </div>
+                  <select id="selectSettingSort" aria-label="Default sort order" class="h-9 px-3 rounded-xl text-xs font-semibold border surface ink-primary focus:outline-none w-full sm:w-auto sm:max-w-[220px]">
+                    <option value="default" data-i18n="settings_sort_default">Default</option>
+                    <option value="title" data-i18n="settings_sort_title">Title (A-Z)</option>
+                    <option value="pages_desc" data-i18n="settings_sort_pages_desc">Longest First</option>
+                    <option value="pages_asc" data-i18n="settings_sort_pages_asc">Shortest First</option>
+                    <option value="toc_desc" data-i18n="settings_sort_toc_desc">Most Chapters</option>
+                    <option value="recent" data-i18n="settings_sort_recent">Recently Read</option>
+                  </select>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t" style="border-color:var(--border-subtle)">
+                  <div class="min-w-0 flex-1">
+                    <div class="text-sm font-semibold ink-primary" data-i18n="settings_fulltext_default">Include Full Page Text</div>
+                    <div class="text-xs ink-muted" data-i18n="settings_fulltext_default_sub">Include full page text in search results by default</div>
+                  </div>
+                  <label class="inline-flex items-center gap-2 text-xs font-semibold ink-secondary cursor-pointer select-none shrink-0">
+                    <input id="chkSettingFullText" type="checkbox" class="rounded accent-teal-600 w-4 h-4" />
+                    <span id="lblSettingFullText" class="ink-secondary">Off</span>
+                  </label>
+                </div>
+              </div>
             </div>
 
             <!-- Column 2: Storage, Local Folder, Offline Cache, CDN & About -->
             <div class="settings-col">
+              <div class="rounded-2xl p-4 sm:p-5 border surface shadow-sm space-y-3">
+                <div class="flex flex-wrap items-start justify-between gap-2">
+                  <div class="min-w-0 flex-1">
+                    <h2 class="text-base font-bold ink-primary" data-i18n="settings_storage_title">Storage &amp; Offline Data</h2>
+                    <p class="text-xs ink-secondary mt-1" data-i18n="settings_storage_sub">View storage usage and clear saved data or offline books</p>
+                  </div>
+                </div>
+                <div id="settingsStorageStats" class="text-xs ink-secondary rounded-xl elevated px-3 py-2.5 break-words">...</div>
+                <div class="flex flex-wrap gap-2">
+                  <button id="btnSettingsRefreshStorage" type="button" class="h-9 px-3 rounded-xl text-xs font-semibold border surface ink-primary hover-row" data-i18n="settings_storage_refresh">Refresh Usage</button>
+                  <button id="btnSettingsManageDownloads" type="button" class="h-9 px-3 rounded-xl text-xs font-semibold accent-soft border" data-i18n="settings_manage_downloads">Manage Downloads</button>
+                  <button id="btnSettingsClearSearchHistory" type="button" class="h-9 px-3 rounded-xl text-xs font-semibold border surface ink-primary hover-row" data-i18n="settings_clear_search_history">Clear Search History</button>
+                  <button id="btnSettingsClearOffline" type="button" class="h-9 px-3 rounded-xl text-xs font-semibold border border-red-400/50 text-red-500 hover:bg-red-500/10" data-i18n="settings_clear_offline">Remove Offline Books</button>
+                  <button id="btnSettingsResetPrefs" type="button" class="h-9 px-3 rounded-xl text-xs font-semibold border border-amber-400/60 text-amber-600 hover:bg-amber-500/10" data-i18n="settings_reset_prefs">Reset Preferences</button>
+                </div>
+              </div>
+
               <div class="rounded-2xl p-4 sm:p-5 border surface shadow-sm space-y-3">
                 <div class="flex flex-wrap items-start justify-between gap-2">
                   <div class="min-w-0 flex-1">
@@ -1336,6 +1737,11 @@
                     <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
                     <span>GitHub Repository</span>
                   </a>
+                </div>
+                <div class="flex flex-wrap items-center gap-2 pt-2 border-t" style="border-color:var(--border-subtle)">
+                  <span class="text-xs font-semibold ink-secondary"><span data-i18n="settings_about_version">App Version</span>: <span id="settingsAppVersion" class="font-mono">v1.0.21</span></span>
+                  <button id="btnCheckUpdates" type="button" class="h-9 px-3 rounded-xl text-xs font-semibold border surface ink-primary hover-row" data-i18n="settings_check_updates">Check for Updates</button>
+                  <button id="btnInstallApp" type="button" class="hidden h-9 px-3 rounded-xl text-xs font-semibold accent-bg" data-i18n="settings_install_app">Install App</button>
                 </div>
                 <div class="text-xs ink-muted pt-1">Developed by Yasin Ullah — Bannu Software Solutions (WhatsApp: 0336-1593533)</div>
               </div>
@@ -1472,6 +1878,18 @@
       <!-- Floating Exit Immersive Button -->
       <button id="btnExitImmersive" type="button" class="hidden fixed safe-exit-immersive z-30 px-3.5 py-2 rounded-full bg-slate-900/85 text-white text-xs font-semibold shadow-lg backdrop-blur-sm">Show Controls</button>
 
+      <div id="matanCopyBar" class="hidden" role="toolbar" aria-label="Copy matan text">
+        <button id="btnMatanCopyLine" type="button" data-matan-copy="line" class="matan-copy-btn" title="Copy this line" aria-label="Copy this line">
+          <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="6.5" width="17" height="11" rx="2.5"/><path stroke-linecap="round" d="M7.5 12h9"/></svg>
+        </button>
+        <button id="btnMatanCopyPara" type="button" data-matan-copy="para" class="matan-copy-btn" title="Copy this paragraph" aria-label="Copy this paragraph">
+          <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="M4.5 6.5h15M4.5 12h15M4.5 17.5h10"/></svg>
+        </button>
+        <button id="btnMatanCopyPage" type="button" data-matan-copy="page" class="matan-copy-btn" title="Copy current page text" aria-label="Copy current page text">
+          <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linejoin="round" d="M7 3.5h6.5L18 8v12.5H7z"/><path stroke-linejoin="round" d="M13.5 3.5V8H18"/><path stroke-linecap="round" d="M9.5 12.5h5.5M9.5 16h4"/></svg>
+        </button>
+      </div>
+
       <!-- Reader Stage -->
       <div id="readerStage" class="flex-1 min-w-0 max-w-full overflow-auto overscroll-contain flex flex-col p-2 sm:p-5 relative"></div>
 
@@ -1529,116 +1947,185 @@
       </div>
     </div>
 
-    <!-- In-Reader TOC Drawer -->
     <div id="tocDrawer" role="dialog" aria-modal="true" aria-labelledby="tocDrawerTitle" data-modal-backdrop class="hidden fixed inset-0 z-50 flex justify-end sheet-backdrop">
-      <div class="w-[88vw] max-w-md surface h-full flex flex-col shadow-2xl safe-top safe-bottom">
-        <div class="h-14 px-4 border-b flex items-center justify-between gap-2 shrink-0" style="border-color:var(--border-subtle)">
-          <div id="tocDrawerTitle" class="font-bold text-sm ink-primary truncate">Table of Contents (4 Languages)</div>
-          <button id="btnCloseTocDrawer" type="button" class="w-9 h-9 rounded-lg elevated ink-primary flex items-center justify-center shrink-0" aria-label="Close TOC">
+      <div class="toc-drawer-panel safe-top safe-bottom">
+        <div class="toc-drawer-header">
+          <div class="flex items-center gap-3 min-w-0">
+            <span class="dialog-header-icon"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 6.75h12M8.25 12h12m-12 5.25h12M3.75 6.75h.008v.008H3.75V6.75zm0 5.25h.008v.008H3.75V12zm0 5.25h.008v.008H3.75v-.008z"/></svg></span>
+            <div class="min-w-0">
+              <div id="tocDrawerTitle" class="toc-drawer-title truncate">Table of Contents (4 Languages)</div>
+              <div class="toc-drawer-sub ink-muted truncate" data-i18n="toc_drawer_sub">Jump directly to any chapter</div>
+            </div>
+          </div>
+          <button id="btnCloseTocDrawer" type="button" class="dialog-close" aria-label="Close TOC">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
           </button>
         </div>
-        <div class="p-3 border-b shrink-0" style="border-color:var(--border-subtle)">
-          <input id="drawerTocFilter" type="search" placeholder="Filter chapters in any of 4 languages..." class="w-full h-10 px-3 text-xs rounded-xl border surface ink-primary focus:outline-none focus:ring-2 focus:ring-teal-500/40" />
+        <div class="toc-drawer-search">
+          <div class="relative">
+            <svg class="toc-search-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m1.85-5.15a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+            <input id="drawerTocFilter" type="search" placeholder="Filter chapters in any of 4 languages..." class="dialog-input toc-filter-input" />
+          </div>
         </div>
-        <div id="drawerTocList" class="flex-1 overflow-y-auto overscroll-contain p-2 space-y-1"></div>
+        <div id="drawerTocList" class="flex-1 overflow-y-auto overscroll-contain p-2.5 space-y-1.5"></div>
       </div>
     </div>
 
-    <!-- Study Note Modal -->
     <div id="noteModal" role="dialog" aria-modal="true" aria-labelledby="noteModalTitle" data-modal-backdrop class="hidden fixed inset-0 z-50 m3-dialog-backdrop sheet-backdrop">
-      <div class="m3-dialog-card sm:max-w-md max-h-[90dvh] overflow-y-auto surface border space-y-3">
-        <div class="flex items-center justify-between gap-2">
-          <h3 id="noteModalTitle" class="text-sm font-bold ink-primary truncate">Study Note</h3>
-          <button id="btnCloseNoteModal" type="button" class="w-8 h-8 rounded-lg elevated ink-muted flex items-center justify-center shrink-0" aria-label="Close note">
+      <div class="m3-dialog-card dialog-card-medium">
+        <div class="dialog-header">
+          <div class="dialog-header-icon">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L10.582 16.07a4.5 4.5 0 01-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 011.13-1.897l8.932-8.931zm0 0L19.5 7.125M18 14v4.75A2.25 2.25 0 0115.75 21H5.25A2.25 2.25 0 013 18.75V8.25A2.25 2.25 0 015.25 6H10"/></svg>
+          </div>
+          <div class="dialog-header-text">
+            <h3 id="noteModalTitle" class="dialog-title" dir="auto">Study Note</h3>
+            <p class="dialog-subtitle" data-i18n="dialog_note_sub">Saved privately on this device for this page</p>
+          </div>
+          <button id="btnCloseNoteModal" type="button" class="dialog-close" aria-label="Close note">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
           </button>
         </div>
-        <textarea id="noteTextarea" rows="5" placeholder="Write your reflection, fatwa reference, or study note for this page..." class="w-full p-3 text-sm rounded-xl border surface ink-primary focus:outline-none focus:ring-2 focus:ring-teal-500/40"></textarea>
-        <div class="flex items-center justify-between gap-2">
-          <button id="btnDeleteNote" type="button" class="hidden h-9 px-3 rounded-xl text-xs font-semibold text-red-500 border border-red-400/50 hover:bg-red-500/10">Delete</button>
-          <div class="flex gap-2 ms-auto">
-            <button id="btnCancelNote" type="button" class="h-9 px-4 rounded-xl text-xs font-semibold border surface ink-secondary">Cancel</button>
-            <button id="btnSaveNote" type="button" class="h-9 px-4 rounded-xl text-xs font-semibold accent-bg">Save Note</button>
+        <div class="dialog-body">
+          <label for="noteTextarea" class="dialog-field-label" data-i18n="dialog_note_label">Your note</label>
+          <textarea id="noteTextarea" rows="6" placeholder="Write your reflection, fatwa reference, or study note for this page..." class="dialog-textarea" dir="auto"></textarea>
+        </div>
+        <div class="dialog-footer">
+          <button id="btnDeleteNote" type="button" class="hidden dialog-btn dialog-btn-danger-ghost">Delete</button>
+          <div class="dialog-actions">
+            <button id="btnCancelNote" type="button" class="dialog-btn">Cancel</button>
+            <button id="btnSaveNote" type="button" class="dialog-btn dialog-btn-primary">Save Note</button>
           </div>
         </div>
       </div>
     </div>
 
-    <!-- Citation & Share Modal -->
     <div id="citeModal" role="dialog" aria-modal="true" aria-labelledby="citeModalTitle" data-modal-backdrop class="hidden fixed inset-0 z-50 m3-dialog-backdrop sheet-backdrop">
-      <div class="m3-dialog-card sm:max-w-md max-h-[90dvh] overflow-y-auto surface border space-y-3">
-        <div class="flex items-center justify-between gap-2">
-          <h3 id="citeModalTitle" class="text-sm font-bold ink-primary">Scholarly Citation</h3>
-          <button id="btnCloseCiteModal" type="button" class="w-8 h-8 rounded-lg elevated ink-muted flex items-center justify-center shrink-0" aria-label="Close citation">
+      <div class="m3-dialog-card dialog-card-medium">
+        <div class="dialog-header">
+          <div class="dialog-header-icon">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 3.104v5.714a2.25 2.25 0 01-.659 1.591L5 14.5M9.75 3.104c.251-.015.504-.023.757-.023 2.635 0 5.064.74 7.088 2.026m-7.845-2.003v.003m0 0c-.47.028-.937.08-1.397.157M3.75 8.25h16.5M4.5 19.5h15a2.25 2.25 0 002.25-2.25V6.75A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25v10.5A2.25 2.25 0 004.5 19.5z"/></svg>
+          </div>
+          <div class="dialog-header-text">
+            <h3 id="citeModalTitle" class="dialog-title" dir="auto">Scholarly Citation</h3>
+            <p class="dialog-subtitle" data-i18n="dialog_cite_sub">Ready-to-use references in Urdu, English and Arabic</p>
+          </div>
+          <button id="btnCloseCiteModal" type="button" class="dialog-close" aria-label="Close citation">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
           </button>
         </div>
-        <div id="citeModalBody" class="space-y-2.5 text-xs"></div>
+        <div id="citeModalBody" class="dialog-body"></div>
       </div>
     </div>
 
-    <!-- Direct Page Jump Modal -->
     <div id="jumpModal" role="dialog" aria-modal="true" aria-labelledby="jumpModalTitle" data-modal-backdrop class="hidden fixed inset-0 z-50 m3-dialog-backdrop sheet-backdrop">
-      <div class="m3-dialog-card sm:max-w-xs max-h-[90dvh] overflow-y-auto surface border space-y-3">
-        <h3 id="jumpModalTitle" class="text-sm font-bold ink-primary">Jump to Page</h3>
-        <div class="flex gap-1 p-1 rounded-xl elevated text-xs font-semibold">
-          <button id="btnJumpTypePdf" type="button" class="flex-1 py-1.5 rounded-lg">PDF Page</button>
-          <button id="btnJumpTypeBook" type="button" class="flex-1 py-1.5 rounded-lg">Printed Book Page</button>
+      <div class="m3-dialog-card dialog-card-narrow">
+        <div class="dialog-header">
+          <div class="dialog-header-icon">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+          </div>
+          <div class="dialog-header-text">
+            <h3 id="jumpModalTitle" class="dialog-title" dir="auto">Jump to Page</h3>
+            <p class="dialog-subtitle" data-i18n="dialog_jump_sub">Jump straight to a PDF or printed book page</p>
+          </div>
+          <button id="btnCloseJumpModal" type="button" class="dialog-close" aria-label="Close jump dialog">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
         </div>
-        <input id="jumpPageInput" type="number" inputmode="numeric" min="1" class="w-full h-11 px-3 text-sm rounded-xl border surface ink-primary focus:outline-none focus:ring-2 focus:ring-teal-500/40" />
-        <div id="jumpPageHint" class="text-xs ink-muted"></div>
-        <div class="flex justify-end gap-2">
-          <button id="btnCancelJump" type="button" class="h-9 px-3.5 rounded-xl text-xs font-semibold border surface ink-secondary">Cancel</button>
-          <button id="btnConfirmJump" type="button" class="h-9 px-4 rounded-xl text-xs font-semibold accent-bg">Go</button>
+        <div class="dialog-body">
+          <div class="dialog-segmented">
+            <button id="btnJumpTypePdf" type="button" class="dialog-seg-btn is-active">PDF Page</button>
+            <button id="btnJumpTypeBook" type="button" class="dialog-seg-btn">Printed Book Page</button>
+          </div>
+          <label for="jumpPageInput" class="dialog-field-label" data-i18n="dialog_jump_label">Page number</label>
+          <input id="jumpPageInput" type="number" inputmode="numeric" min="1" class="dialog-input dialog-page-input" />
+          <div id="jumpPageHint" class="dialog-hint"></div>
+        </div>
+        <div class="dialog-footer">
+          <div class="dialog-actions">
+            <button id="btnCancelJump" type="button" class="dialog-btn">Cancel</button>
+            <button id="btnConfirmJump" type="button" class="dialog-btn dialog-btn-primary">Go</button>
+          </div>
         </div>
       </div>
     </div>
 
-    <!-- Keyboard Shortcuts Modal -->
     <div id="shortcutsModal" role="dialog" aria-modal="true" aria-labelledby="shortcutsModalTitle" data-modal-backdrop class="hidden fixed inset-0 z-50 m3-dialog-backdrop sheet-backdrop">
-      <div class="m3-dialog-card sm:max-w-sm max-h-[90dvh] overflow-y-auto surface border space-y-3">
-        <div class="flex items-center justify-between gap-2">
-          <h3 id="shortcutsModalTitle" class="text-sm font-bold ink-primary">Keyboard Shortcuts</h3>
-          <button id="btnCloseShortcuts" type="button" class="w-8 h-8 rounded-lg elevated ink-muted flex items-center justify-center shrink-0" aria-label="Close shortcuts">
+      <div class="m3-dialog-card dialog-card-wide">
+        <div class="dialog-header">
+          <div class="dialog-header-icon">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6A2.25 2.25 0 016 3.75h12A2.25 2.25 0 0120.25 6v12A2.25 2.25 0 0118 20.25H6A2.25 2.25 0 013.75 18V6zm3 1.5h.008v.008H6.75V7.5zm3.75 0h.008v.008h-.008V7.5zm3.75 0h.008v.008h-.008V7.5zm3.75 0h.008v.008h-.008V7.5zM6.75 10.5h.008v.008H6.75V10.5zm3.75 0h.008v.008h-.008V10.5zm3.75 0h.008v.008h-.008V10.5zm3.75 0h.008v.008h-.008V10.5zM7.5 13.5h9m-9 3h5.25"/></svg>
+          </div>
+          <div class="dialog-header-text">
+            <h3 id="shortcutsModalTitle" class="dialog-title" dir="auto">Keyboard Shortcuts</h3>
+            <p class="dialog-subtitle" data-i18n="dialog_shortcuts_sub">Move faster with keyboard navigation</p>
+          </div>
+          <button id="btnCloseShortcuts" type="button" class="dialog-close" aria-label="Close shortcuts">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
           </button>
         </div>
-        <div class="space-y-2 text-xs ink-secondary">
-          <div class="flex justify-between gap-2"><span>Global 4-Language Search</span><kbd class="px-2 py-0.5 rounded elevated font-mono shrink-0">/</kbd></div>
-          <div class="flex justify-between gap-2"><span>Next / Previous Page (RTL-aware)</span><kbd class="px-2 py-0.5 rounded elevated font-mono shrink-0">Left / Right</kbd></div>
-          <div class="flex justify-between gap-2"><span>Toggle Table of Contents</span><kbd class="px-2 py-0.5 rounded elevated font-mono shrink-0">T</kbd></div>
-          <div class="flex justify-between gap-2"><span>Bookmark Current Page</span><kbd class="px-2 py-0.5 rounded elevated font-mono shrink-0">B</kbd></div>
-          <div class="flex justify-between gap-2"><span>Toggle Scan / Unicode Text</span><kbd class="px-2 py-0.5 rounded elevated font-mono shrink-0">M</kbd></div>
-          <div class="flex justify-between gap-2"><span>Close Reader / Modal</span><kbd class="px-2 py-0.5 rounded elevated font-mono shrink-0">Esc</kbd></div>
+        <div class="dialog-body">
+          <div class="relative">
+            <svg class="dialog-search-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m1.85-5.15a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+            <input id="shortcutsSearchInput" type="search" class="dialog-input dialog-search-input" placeholder="Search shortcuts..." autocomplete="off" />
+          </div>
+          <div id="shortcutsModalBody" class="text-xs"></div>
+          <p id="shortcutsModalHint" class="dialog-hint pt-3 border-t" style="border-color:var(--border-subtle)"></p>
         </div>
       </div>
     </div>
 
     <div id="betaDisclaimerModal" role="dialog" aria-modal="true" aria-labelledby="betaDisclaimerTitle" data-modal-backdrop class="hidden fixed inset-0 z-50 m3-dialog-backdrop sheet-backdrop">
-      <div class="m3-dialog-card sm:max-w-sm surface border space-y-3">
-        <div class="flex items-center justify-between gap-2">
-          <h3 id="betaDisclaimerTitle" class="text-sm font-bold ink-primary">Beta Disclaimer</h3>
-          <button id="btnCloseBetaDisclaimer" type="button" class="w-8 h-8 rounded-lg elevated ink-muted flex items-center justify-center shrink-0" aria-label="Close disclaimer">
+      <div class="m3-dialog-card dialog-card-narrow" style="--dialog-w:460px">
+        <div class="dialog-header">
+          <div class="dialog-header-icon dialog-icon-warn">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126zM12 15.75h.007v.008H12v-.008z"/></svg>
+          </div>
+          <div class="dialog-header-text">
+            <h3 id="betaDisclaimerTitle" class="dialog-title" dir="auto">Beta Disclaimer</h3>
+            <p class="dialog-subtitle" data-i18n="dialog_beta_sub">Experimental AI-generated text</p>
+          </div>
+          <button id="btnCloseBetaDisclaimer" type="button" class="dialog-close" aria-label="Close disclaimer">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
           </button>
         </div>
-        <p id="betaDisclaimerBody" class="text-xs leading-relaxed ink-secondary"></p>
-        <div class="flex items-center justify-between gap-2 pt-1">
-          <button id="btnDontShowDisclaimer" type="button" class="text-xs font-semibold underline decoration-dotted ink-muted hover-row px-1 py-0.5 rounded">Don't show again</button>
-          <button id="btnOkBetaDisclaimer" type="button" class="h-9 px-4 rounded-xl text-xs font-semibold accent-bg">OK</button>
+        <div class="dialog-body">
+          <div class="dialog-info-panel dialog-info-warn">
+            <p id="betaDisclaimerBody" class="dialog-message ink-primary"></p>
+          </div>
+        </div>
+        <div class="dialog-footer">
+          <button id="btnDontShowDisclaimer" type="button" class="dialog-btn dialog-btn-ghost">Don't show again</button>
+          <div class="dialog-actions">
+            <button id="btnOkBetaDisclaimer" type="button" class="dialog-btn dialog-btn-primary">OK</button>
+          </div>
         </div>
       </div>
     </div>
 
-    <!-- In-Page Confirmation Modal -->
     <div id="confirmModal" role="dialog" aria-modal="true" aria-labelledby="confirmModalTitle" data-modal-backdrop class="hidden fixed inset-0 z-50 m3-dialog-backdrop sheet-backdrop">
-      <div class="m3-dialog-card sm:max-w-sm max-h-[90dvh] overflow-y-auto surface border space-y-4">
-        <h3 id="confirmModalTitle" class="text-base font-bold ink-primary">Clear Saved Bookmarks, Notes &amp; History?</h3>
-        <p id="confirmModalBody" class="text-xs ink-secondary">This removes all bookmarked books, bookmarked pages, study notes, and reading progress stored in this browser.</p>
-        <div class="flex justify-end gap-2">
-          <button id="btnCancelClear" type="button" class="h-9 px-4 rounded-xl text-xs font-semibold border surface ink-secondary">Cancel</button>
-          <button id="btnConfirmClear" type="button" class="h-9 px-4 rounded-xl text-xs font-semibold bg-red-600 text-white hover:bg-red-700">Clear All</button>
+      <div class="m3-dialog-card dialog-card-narrow" style="--dialog-w:440px">
+        <div class="dialog-header">
+          <div id="confirmModalIcon" class="dialog-header-icon dialog-icon-danger">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126zM12 15.75h.007v.008H12v-.008z"/></svg>
+          </div>
+          <div class="dialog-header-text">
+            <h3 id="confirmModalTitle" class="dialog-title" dir="auto">Clear Saved Bookmarks, Notes &amp; History?</h3>
+            <p class="dialog-subtitle" data-i18n="dialog_confirm_sub">Please confirm this action</p>
+          </div>
+          <button id="btnCloseConfirmModal" type="button" class="dialog-close" aria-label="Close confirmation">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+        <div class="dialog-body">
+          <div class="dialog-info-panel">
+            <p id="confirmModalBody" class="dialog-message"></p>
+          </div>
+        </div>
+        <div class="dialog-footer">
+          <div class="dialog-actions">
+            <button id="btnCancelClear" type="button" class="dialog-btn">Cancel</button>
+            <button id="btnConfirmClear" type="button" class="dialog-btn dialog-btn-danger">Clear All</button>
+          </div>
         </div>
       </div>
     </div>
@@ -1651,11 +2138,18 @@
 
     (function () {
       'use strict';
+      window.addEventListener('beforeinstallprompt', function (e) {
+        e.preventDefault();
+        window.__maktabaInstallPrompt = e;
+        try { window.dispatchEvent(new Event('maktaba-install-available')); } catch (err) {}
+      });
       function bootApp() {
         if (window.__appBooted) return;
         if (!window.__APP_DATA__) return;
         window.__appBooted = true;
         const APP_DATA = window.__APP_DATA__;
+        const APP_VERSION = '1.0.21';
+        let deferredInstallPrompt = window.__maktabaInstallPrompt || null;
 
       // Safe localStorage wrapper
       const storage = {
@@ -1982,8 +2476,19 @@
         if (bodyEl) bodyEl.textContent = opts.body || '';
         if (okBtn) okBtn.textContent = opts.confirmText || (ur ? 'تصدیق کریں' : 'Confirm');
         if (cancelBtn) cancelBtn.textContent = opts.cancelText || (ur ? 'منسوخ' : 'Cancel');
+        const danger = opts.danger !== false;
+        const iconEl = document.getElementById('confirmModalIcon');
+        if (iconEl) {
+          iconEl.classList.toggle('dialog-icon-danger', danger);
+          iconEl.classList.toggle('dialog-icon-warn', !danger);
+        }
+        if (okBtn) {
+          okBtn.classList.toggle('dialog-btn-danger', danger);
+          okBtn.classList.toggle('dialog-btn-primary', !danger);
+        }
         activeConfirmHandler = typeof opts.onConfirm === 'function' ? opts.onConfirm : null;
         document.getElementById('confirmModal').classList.remove('hidden');
+        if (cancelBtn) setTimeout(() => { try { cancelBtn.focus(); } catch (e) {} }, 40);
       }
 
       function fmtEta(sec) {
@@ -2222,6 +2727,7 @@
         sfxEnabled: storage.get('sfxEnabled', true),
         sfxVolume: storage.get('sfxVolume', 0.25),
         showTextDisclaimer: storage.get('showTextDisclaimer', true),
+        reduceMotion: storage.get('reduceMotion', false),
         baseUrl: storage.get('baseUrl', ''),
         selectedCategory: 'All',
         libLangFilter: 'all',
@@ -2231,7 +2737,8 @@
         searchQuery: '',
         searchLang: 'all',
         searchBook: 'all',
-        searchFullText: false,
+        searchFullText: storage.get('searchFullText', false),
+        readerDefaultMode: storage.get('readerDefaultMode', 'text'),
         recentSearches: storage.get('recentSearches', []),
         savedTab: 'books',
         activeBookSlug: null,
@@ -2361,12 +2868,17 @@
         toastTimer = setTimeout(() => el.classList.add('hidden'), 2600);
       }
 
+      function applyMotionPref() {
+        document.documentElement.classList.toggle('reduce-motion', !!state.reduceMotion);
+      }
+
       function applyTheme() {
         let effective = state.theme;
         if (effective === 'auto') {
           effective = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
         }
         document.documentElement.setAttribute('data-theme', effective);
+        applyMotionPref();
         const metaTheme = document.getElementById('metaThemeColor');
         if (metaTheme) metaTheme.setAttribute('content', effective === 'dark' ? '#111827' : '#ffffff');
         document.getElementById('iconSun').classList.toggle('hidden', effective !== 'dark');
@@ -2487,7 +2999,75 @@
             settings_about: 'ویب ایپ اور ریپوزٹری',
             settings_about_sub: 'گٹ ہب پیجز پر مکمل اسکینز، یونیکوڈ متن اور 4-لسانی تلاش کے ساتھ لائیو دستیاب ہے۔',
             settings_offline_all_title: 'پوری لائبریری آف لائن محفوظ کریں',
-            settings_offline_all_sub: 'تمام صفحات کے اسکینز اور کتب ایک بار ڈاؤن لوڈ کریں تاکہ مکمل مکتبہ بغیر انٹرنیٹ کے بھی چلے۔ تقریباً 0.27 GB خالی اسٹوریج درکار ہے۔ کھولے جانے والے صفحات خودکار محفوظ ہوتے رہتے ہیں۔'
+            settings_offline_all_sub: 'تمام صفحات کے اسکینز اور کتب ایک بار ڈاؤن لوڈ کریں تاکہ مکمل مکتبہ بغیر انٹرنیٹ کے بھی چلے۔ تقریباً 0.27 GB خالی اسٹوریج درکار ہے۔ کھولے جانے والے صفحات خودکار محفوظ ہوتے رہتے ہیں۔',
+            settings_reduce_motion: 'اینیمیشن کم کریں',
+            settings_reduce_motion_sub: 'حرکات اور ٹرانزیشن کم کر کے ڈسپلے آرام دہ بنائیں',
+            settings_reading_title: 'مطالعے کی ڈیفالٹ ترتیبات',
+            settings_reading_sub: 'کوئی بھی کتاب کھولتے وقت یہ ترتیبات خودکار لاگو ہوں گی',
+            settings_reader_mode: 'ڈیفالٹ مطالعہ موڈ',
+            settings_reader_mode_sub: 'کتاب کھولنے پر متن یا اصل اسکین دکھائیں',
+            settings_reader_paper: 'صفحے کا رنگ',
+            settings_reader_paper_sub: 'متن پڑھنے کے لیے پسندیدہ پس منظر منتخب کریں',
+            settings_reader_zoom: 'متن کا سائز',
+            settings_reader_zoom_sub: 'کتابی متن اور اسکین کی ڈیفالٹ زوم سطح',
+            settings_reader_rich: 'خوبصورت متن کی فارمیٹنگ',
+            settings_reader_rich_sub: 'عنوانات، آیات، اشعار اور حدیث کے بلاکس کو فارمیٹ کریں',
+            settings_reader_spacing: 'سطروں کا فاصلہ',
+            settings_reader_spacing_sub: 'متن کی سطروں کے درمیان فاصلہ منتخب کریں',
+            settings_reader_night: 'رات کے لیے اسکین انورٹ',
+            settings_reader_night_sub: 'اسکین صفحات کو رات میں پڑھنے کے لیے رنگ بدلیں',
+            settings_library_title: 'لائبریری اور تلاش کی ترتیبات',
+            settings_library_sub: 'لائبریری کے انداز، ترتیب اور تلاش کے ڈیفالٹ رویے کو ترتیب دیں',
+            settings_display_lang: 'کتابوں کی زبان',
+            settings_display_lang_sub: 'کتب کے عنوانات اور فہرست کے لیے زبان منتخب کریں',
+            settings_layout: 'لائبریری کا انداز',
+            settings_layout_sub: 'کتابوں کو گرڈ یا فہرست کی صورت میں دکھائیں',
+            settings_sort: 'ڈیفالٹ ترتیب',
+            settings_sort_sub: 'لائبریری کھلتے وقت کتابوں کی ترتیب',
+            settings_fulltext_default: 'صفحات کا مکمل متن شامل کریں',
+            settings_fulltext_default_sub: 'تلاش میں بطور ڈیفالٹ تمام صفحات کا متن بھی شامل کریں',
+            settings_storage_title: 'اسٹوریج اور آف لائن ڈیٹا',
+            settings_storage_sub: 'اسٹوریج کا استعمال دیکھیں اور محفوظ ڈیٹا یا آف لائن کتابیں صاف کریں',
+            settings_storage_refresh: 'استعمال تازہ کریں',
+            settings_manage_downloads: 'ڈاؤن لوڈز کا انتظام',
+            settings_clear_search_history: 'تلاش کی تاریخ صاف کریں',
+            settings_clear_offline: 'آف لائن کتب ہٹائیں',
+            settings_reset_prefs: 'ترتیبات ڈیفالٹ کریں',
+            settings_about_version: 'ایپ ورژن',
+            settings_check_updates: 'اپ ڈیٹ چیک کریں',
+            settings_install_app: 'ایپ انسٹال کریں',
+            settings_opt_text: 'متن',
+            settings_opt_scan: 'اسکین',
+            settings_opt_white: 'سفید',
+            settings_opt_sepia: 'سیپیا',
+            settings_opt_dark: 'گہرا',
+            settings_opt_compact: 'تنگ',
+            settings_opt_normal: 'معیاری',
+            settings_opt_spacious: 'کشادہ',
+            settings_opt_grid: 'گرڈ',
+            settings_opt_list: 'فہرست',
+            settings_opt_lang_ur: 'اردو',
+            settings_opt_lang_en: 'انگریزی',
+            settings_opt_lang_ar: 'عربی',
+            settings_opt_lang_ru: 'رومن اردو',
+            settings_sort_default: 'ڈیفالٹ',
+            settings_sort_title: 'نام کے مطابق',
+            settings_sort_pages_desc: 'زیادہ صفحات',
+            settings_sort_pages_asc: 'کم صفحات',
+            settings_sort_toc_desc: 'زیادہ عنوانات',
+            settings_sort_recent: 'حالیہ مطالعہ',
+            dialog_note_sub: 'اسی صفحے کے لیے اسی ڈیوائس پر نجی طور پر محفوظ',
+            dialog_note_label: 'آپ کا نوٹ',
+            dialog_note_ph: 'اس صفحے کے لیے اپنا تاثر، حوالہ یا مطالعاتی نوٹ لکھیں...',
+            dialog_cite_sub: 'اردو، انگریزی اور عربی میں تیار شدہ حوالہ جات',
+            dialog_jump_sub: 'براہ راست پی ڈی ایف یا کتابی صفحے پر جائیں',
+            dialog_jump_label: 'صفحہ نمبر',
+            dialog_shortcuts_sub: 'کی بورڈ سے تیز اور آسان نیویگیشن',
+            dialog_shortcuts_search_ph: 'شارٹ کٹ تلاش کریں...',
+            dialog_shortcuts_empty: 'کوئی شارٹ کٹ نہیں ملا',
+            dialog_beta_sub: 'تجرباتی AI سے تیار کردہ متن',
+            dialog_confirm_sub: 'براہ کرم اس عمل کی تصدیق کریں',
+            toc_drawer_sub: 'کسی بھی باب پر براہ راست جائیں'
           }
         },
         en: {
@@ -2571,7 +3151,75 @@
             settings_about: 'Live Web App & Repository',
             settings_about_sub: 'Hosted live on GitHub Pages with full WebP scans, Unicode text, and 4-language TOC search.',
             settings_offline_all_title: 'Keep the Whole Library Offline',
-            settings_offline_all_sub: 'Download every page scan and book file once, so the complete library keeps working with no internet at all. About 0.27 GB of free storage is needed. Pages you open are always saved automatically.'
+            settings_offline_all_sub: 'Download every page scan and book file once, so the complete library keeps working with no internet at all. About 0.27 GB of free storage is needed. Pages you open are always saved automatically.',
+            settings_reduce_motion: 'Reduce Motion',
+            settings_reduce_motion_sub: 'Minimize animations and transitions for a calmer display',
+            settings_reading_title: 'Reading Defaults',
+            settings_reading_sub: 'These settings are applied automatically whenever you open a book',
+            settings_reader_mode: 'Default Reading Mode',
+            settings_reader_mode_sub: 'Open books in Unicode text or original page scan mode',
+            settings_reader_paper: 'Paper Tone',
+            settings_reader_paper_sub: 'Choose the preferred background for reading text',
+            settings_reader_zoom: 'Text & Page Size',
+            settings_reader_zoom_sub: 'Default zoom level for text and scanned pages',
+            settings_reader_rich: 'Rich Text Formatting',
+            settings_reader_rich_sub: 'Format headings, verses, poetry and Hadith blocks beautifully',
+            settings_reader_spacing: 'Line Spacing',
+            settings_reader_spacing_sub: 'Choose the spacing between lines of text',
+            settings_reader_night: 'Night Scan Invert',
+            settings_reader_night_sub: 'Invert scanned pages for comfortable night reading',
+            settings_library_title: 'Library & Search Defaults',
+            settings_library_sub: 'Configure library layout, sorting and default search behaviour',
+            settings_display_lang: 'Book Display Language',
+            settings_display_lang_sub: 'Choose the language used for book titles and indexes',
+            settings_layout: 'Library Layout',
+            settings_layout_sub: 'Display books as a grid or a list',
+            settings_sort: 'Default Sort Order',
+            settings_sort_sub: 'How books are ordered when the library opens',
+            settings_fulltext_default: 'Include Full Page Text',
+            settings_fulltext_default_sub: 'Include full page text in search results by default',
+            settings_storage_title: 'Storage & Offline Data',
+            settings_storage_sub: 'View storage usage and clear saved data or offline books',
+            settings_storage_refresh: 'Refresh Usage',
+            settings_manage_downloads: 'Manage Downloads',
+            settings_clear_search_history: 'Clear Search History',
+            settings_clear_offline: 'Remove Offline Books',
+            settings_reset_prefs: 'Reset Preferences',
+            settings_about_version: 'App Version',
+            settings_check_updates: 'Check for Updates',
+            settings_install_app: 'Install App',
+            settings_opt_text: 'Text',
+            settings_opt_scan: 'Scan',
+            settings_opt_white: 'White',
+            settings_opt_sepia: 'Sepia',
+            settings_opt_dark: 'Dark',
+            settings_opt_compact: 'Compact',
+            settings_opt_normal: 'Normal',
+            settings_opt_spacious: 'Spacious',
+            settings_opt_grid: 'Grid',
+            settings_opt_list: 'List',
+            settings_opt_lang_ur: 'Urdu',
+            settings_opt_lang_en: 'English',
+            settings_opt_lang_ar: 'Arabic',
+            settings_opt_lang_ru: 'Roman Urdu',
+            settings_sort_default: 'Default',
+            settings_sort_title: 'Title (A-Z)',
+            settings_sort_pages_desc: 'Longest First',
+            settings_sort_pages_asc: 'Shortest First',
+            settings_sort_toc_desc: 'Most Chapters',
+            settings_sort_recent: 'Recently Read',
+            dialog_note_sub: 'Saved privately on this device for this page',
+            dialog_note_label: 'Your note',
+            dialog_note_ph: 'Write your reflection, fatwa reference, or study note for this page...',
+            dialog_cite_sub: 'Ready-to-use references in Urdu, English and Arabic',
+            dialog_jump_sub: 'Jump straight to a PDF or printed book page',
+            dialog_jump_label: 'Page number',
+            dialog_shortcuts_sub: 'Move faster with keyboard navigation',
+            dialog_shortcuts_search_ph: 'Search shortcuts...',
+            dialog_shortcuts_empty: 'No matching shortcuts',
+            dialog_beta_sub: 'Experimental AI-generated text',
+            dialog_confirm_sub: 'Please confirm this action',
+            toc_drawer_sub: 'Jump directly to any chapter'
           }
         }
       };
@@ -2682,6 +3330,9 @@
         setTxt('btnSaveNote', c.saveNote);
         setTxt('btnDeleteNote', c.delete);
         setTxt('shortcutsModalTitle', c.shortcutsTitle);
+        setPh('shortcutsSearchInput', c.i18n.dialog_shortcuts_search_ph);
+        setPh('noteTextarea', c.i18n.dialog_note_ph);
+        renderShortcutsModal();
 
         document.querySelectorAll('[data-i18n]').forEach(el => {
           const k = el.getAttribute('data-i18n');
@@ -3253,6 +3904,8 @@
 
       function renderSearchControls() {
         const ur = isUrUi();
+        const chkFull = document.getElementById('chkFullTextSearch');
+        if (chkFull) chkFull.checked = !!state.searchFullText;
         const qtWrap = document.getElementById('quickTopicsWrap');
         qtWrap.innerHTML = `<span class="text-xs font-semibold ink-muted shrink-0">${ur ? 'موضوعات:' : 'Topics:'}</span>` + QUICK_TOPICS.map(t => `
           <button type="button" data-qtopic="${escHtml(t.q)}" class="h-8 px-3 rounded-full text-xs font-medium border surface ink-secondary hover:border-teal-400 shrink-0">${escHtml(t.label)}</button>
@@ -3626,8 +4279,8 @@
           </div>
         `;
 
-        document.getElementById('btnDetailRead').addEventListener('click', () => { playSfx('click'); state.readerMode = 'text'; openReader(b.slug, lastHist ? lastHist.page : 1); });
-        document.getElementById('btnDetailReadText').addEventListener('click', () => { playSfx('click'); state.readerMode = 'scan'; openReader(b.slug, lastHist ? lastHist.page : 1); });
+        document.getElementById('btnDetailRead').addEventListener('click', () => { playSfx('click'); openReader(b.slug, lastHist ? lastHist.page : 1, 'text'); });
+        document.getElementById('btnDetailReadText').addEventListener('click', () => { playSfx('click'); openReader(b.slug, lastHist ? lastHist.page : 1, 'scan'); });
         document.getElementById('btnDetailOffline').addEventListener('click', async () => {
           playSfx('click');
           if (state.offlineBooks[b.slug]) {
@@ -3827,14 +4480,43 @@
       function renderSettings() {
         applyTheme();
         const ur = isUrUi();
+        const setSelect = (id, val) => { const el = document.getElementById(id); if (el) el.value = val; };
+        const setToggle = (id, on) => {
+          const el = document.getElementById(id);
+          if (!el) return;
+          el.textContent = on ? (ur ? 'آن' : 'On') : (ur ? 'آف' : 'Off');
+          el.className = 'h-9 px-3 rounded-lg text-xs font-semibold border ' + (on ? 'accent-bg' : 'surface ink-muted');
+        };
         document.getElementById('inputBaseUrl').value = state.baseUrl || '';
         document.getElementById('sfxVolume').value = state.sfxVolume;
-        const sfxBtn = document.getElementById('btnToggleSfx');
-        sfxBtn.textContent = state.sfxEnabled ? (ur ? 'آن' : 'On') : (ur ? 'آف' : 'Off');
-        sfxBtn.className = 'h-9 px-3 rounded-lg text-xs font-semibold border ' + (state.sfxEnabled ? 'accent-bg' : 'surface ink-muted');
-        const disclaimerBtn = document.getElementById('btnToggleTextDisclaimer');
-        disclaimerBtn.textContent = state.showTextDisclaimer ? (ur ? 'آن' : 'On') : (ur ? 'آف' : 'Off');
-        disclaimerBtn.className = 'h-9 px-3 rounded-lg text-xs font-semibold border ' + (state.showTextDisclaimer ? 'accent-bg' : 'surface ink-muted');
+        setToggle('btnToggleSfx', state.sfxEnabled);
+        setToggle('btnToggleTextDisclaimer', state.showTextDisclaimer);
+        setToggle('btnToggleReduceMotion', state.reduceMotion);
+        setToggle('btnSettingMatanRich', state.readerMatanRich);
+        setToggle('btnSettingNightInvert', state.readerNightInvert);
+        setSelect('selectSettingReaderMode', state.readerDefaultMode === 'scan' ? 'scan' : 'text');
+        setSelect('selectSettingReaderPaper', state.readerPaper);
+        const rz = document.getElementById('rangeSettingReaderZoom');
+        if (rz) rz.value = state.readerZoom;
+        const rzl = document.getElementById('lblSettingReaderZoom');
+        if (rzl) rzl.textContent = Math.round(state.readerZoom) + '%';
+        setSelect('selectSettingMatanSpacing', state.readerMatanSpacing);
+        setSelect('selectSettingDisplayLang', state.displayLang);
+        setSelect('selectSettingLayout', state.libLayout === 'list' ? 'list' : 'grid');
+        setSelect('selectSettingSort', state.libSort || 'default');
+        setSelect('langSelectTop', state.displayLang);
+        const chkSet = document.getElementById('chkSettingFullText');
+        if (chkSet) chkSet.checked = !!state.searchFullText;
+        const chkSearch = document.getElementById('chkFullTextSearch');
+        if (chkSearch) chkSearch.checked = !!state.searchFullText;
+        const lblFull = document.getElementById('lblSettingFullText');
+        if (lblFull) lblFull.textContent = state.searchFullText ? (ur ? 'آن' : 'On') : (ur ? 'آف' : 'Off');
+        const verEl = document.getElementById('settingsAppVersion');
+        if (verEl) verEl.textContent = 'v' + APP_VERSION;
+        const installBtn = document.getElementById('btnInstallApp');
+        if (installBtn) installBtn.classList.toggle('hidden', !deferredInstallPrompt);
+        const updBtn = document.getElementById('btnCheckUpdates');
+        if (updBtn && updBtn.dataset.updateReady !== '1') updBtn.textContent = ur ? 'اپ ڈیٹ چیک کریں' : 'Check for Updates';
 
         const statusBadge = document.getElementById('settingsFolderStatus');
         const detail = document.getElementById('folderStatsDetail');
@@ -3851,6 +4533,30 @@
           detail.classList.add('hidden');
           discBtn.classList.add('hidden');
         }
+        updateSettingsStorageStats();
+      }
+
+      async function updateSettingsStorageStats() {
+        const el = document.getElementById('settingsStorageStats');
+        if (!el) return;
+        const ur = isUrUi();
+        const slugs = Object.keys(state.offlineBooks || {});
+        let offlineBytes = 0;
+        slugs.forEach(s => { offlineBytes += Number(state.offlineBooks[s] && state.offlineBooks[s].bytes) || 0; });
+        let usage = 0;
+        let quota = 0;
+        try {
+          if (navigator.storage && typeof navigator.storage.estimate === 'function') {
+            const est = await navigator.storage.estimate();
+            usage = est.usage || 0;
+            quota = est.quota || 0;
+          }
+        } catch (e) {}
+        const usageTxt = fmtMB(usage);
+        const quotaTxt = quota ? fmtMB(quota) : '—';
+        const offlineTxt = ur ? `${slugs.length} کتابیں (${fmtMB(offlineBytes)})` : `${slugs.length} book(s) (${fmtMB(offlineBytes)})`;
+        const recentCount = (state.recentSearches || []).length;
+        el.innerHTML = `<div class="flex flex-wrap gap-x-4 gap-y-1"><span>${ur ? 'براؤزر اسٹوریج' : 'Browser storage'}: <b>${usageTxt}</b> / ${quotaTxt}</span><span>${ur ? 'آف لائن کتابیں' : 'Offline books'}: <b>${offlineTxt}</b></span><span>${ur ? 'تلاش کی تاریخ' : 'Search history'}: <b>${recentCount}</b></span></div>`;
       }
 
       async function ensureLocalBookLoaded(slug, opts) {
@@ -3933,12 +4639,16 @@
       }
 
       // DUAL-MODE READER
-      function openReader(slug, pageNum) {
+      function openReader(slug, pageNum, mode) {
         const b = booksBySlug[slug];
         if (!b) return;
         const wasOpen = state.readerOpen;
         state.readerOpen = true;
         state.readerSlug = slug;
+        state.readerPaper = storage.get('readerPaper', state.readerPaper);
+        state.readerZoom = storage.get('readerZoom', state.readerZoom);
+        if (mode === 'text' || mode === 'scan') state.readerMode = mode;
+        else state.readerMode = state.readerDefaultMode === 'scan' ? 'scan' : 'text';
         state.readerPage = Math.max(1, Math.min(b.page_count, pageNum || 1));
         state.readerImmersive = false;
         lastRenderedReaderSlug = null;
@@ -3956,6 +4666,7 @@
         state.readerImmersive = false;
         state.activeHighlightQuery = '';
         state.activeHighlightSyns = [];
+        hideMatanCopyBar();
         if (currentFullscreenElement()) {
           try {
             if (document.exitFullscreen) document.exitFullscreen();
@@ -3976,6 +4687,16 @@
       }
       function goPrevPage() {
         if (state.readerPage > 1) { playSfx('page'); state.readerPage--; renderReader(); }
+      }
+      function jumpReaderPages(delta) {
+        const b = booksBySlug[state.readerSlug];
+        if (!b) return;
+        const target = Math.max(1, Math.min(b.page_count, state.readerPage + delta));
+        if (target !== state.readerPage) {
+          playSfx('page');
+          state.readerPage = target;
+          renderReader();
+        }
       }
 
       function applyScanZoomDom() {
@@ -4260,6 +4981,7 @@
       }
 
       async function renderReader() {
+        hideMatanCopyBar();
         const seq = ++readerRenderSeq;
         const slug = state.readerSlug;
         const b = booksBySlug[slug];
@@ -4517,9 +5239,14 @@
           const paperEl = stage.querySelector('[data-text-paper]');
           if (paperEl) {
             paperEl.addEventListener('click', (e) => {
-              if (e.target.closest('button, a, input, select, textarea')) return;
+              if (e.target.closest('button, a, input, select, textarea, #matanCopyBar')) return;
               const sel = window.getSelection ? window.getSelection() : null;
-              if (sel && String(sel).trim().length) return;
+              if (sel && !sel.isCollapsed && String(sel).trim().length) { hideMatanCopyBar(); return; }
+              const bodyEl = document.getElementById('readerMatanBody');
+              if (bodyEl && bodyEl.contains(e.target)) {
+                if (handleMatanBodyClick(e)) return;
+              }
+              hideMatanCopyBar();
               toggleImmersive();
             });
           }
@@ -4536,6 +5263,7 @@
       }
 
       function toggleImmersive() {
+        hideMatanCopyBar();
         state.readerImmersive = !state.readerImmersive;
         if (state.readerImmersive) document.getElementById('readerOptsBar').classList.add('hidden');
         document.getElementById('readerOverlay').classList.toggle('reader-immersive', state.readerImmersive);
@@ -4626,6 +5354,222 @@
         ta.select();
         try { document.execCommand('copy'); showToast(toastMsg || 'Copied'); } catch (e) {}
         document.body.removeChild(ta);
+      }
+
+      let matanCopyState = null;
+
+      function hideMatanCopyBar() {
+        const bar = document.getElementById('matanCopyBar');
+        if (bar) {
+          bar.classList.add('hidden');
+          bar.classList.remove('show');
+          bar.style.left = '';
+          bar.style.top = '';
+          bar.style.visibility = '';
+        }
+        matanCopyState = null;
+      }
+
+      function extractReadableText(node) {
+        let out = '';
+        const blockTags = /^(P|DIV|H[1-6]|BLOCKQUOTE|LI|TR|SECTION|ARTICLE)$/;
+        const walk = n => {
+          if (!n) return;
+          if (n.nodeType === 3) { out += n.nodeValue; return; }
+          if (n.nodeType !== 1) return;
+          if (n.tagName === 'BR') { out += '\n'; return; }
+          if (n.classList && n.classList.contains('matan-toc-item')) {
+            const t = n.querySelector('.matan-toc-item-title');
+            const p = n.querySelector('.matan-toc-item-pg');
+            const parts = [];
+            if (t) parts.push(t.textContent.trim());
+            if (p) parts.push(p.textContent.trim());
+            if (out && !out.endsWith('\n')) out += '\n';
+            out += parts.filter(Boolean).join(' — ');
+            if (!out.endsWith('\n')) out += '\n';
+            return;
+          }
+          const isBlock = blockTags.test(n.tagName);
+          if (isBlock && out && !out.endsWith('\n')) out += '\n';
+          Array.from(n.childNodes).forEach(walk);
+          if (isBlock && out && !out.endsWith('\n')) out += '\n';
+        };
+        walk(node);
+        return out.replace(/[ \t]+\n/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
+      }
+
+      function resolveMatanBlock(target, root) {
+        if (!target || !root) return root;
+        if (root.classList.contains('matan-plain')) return root;
+        const el = target.nodeType === 1 ? target : target.parentElement;
+        if (!el) return root;
+        const sel = '.matan-p, .matan-h1, .matan-h2, .matan-h3, .matan-bismillah, .matan-ayah-block, .matan-blockquote, .matan-verse-line, .matan-toc-item, .matan-toc-h, .matan-toc-sub, .matan-running-head, .matan-salutation, .matan-meta-title, .matan-meta-author, .matan-meta-subtitle, .matan-meta-footer';
+        const found = el.closest(sel);
+        if (found && root.contains(found)) return found;
+        let cur = el;
+        while (cur && cur.parentElement && cur.parentElement !== root) cur = cur.parentElement;
+        return (cur && root.contains(cur)) ? cur : root;
+      }
+
+      function getMatanLineTokens(block) {
+        const tokens = [];
+        if (!block) return tokens;
+        const walker = document.createTreeWalker(block, NodeFilter.SHOW_TEXT, null);
+        let node;
+        while ((node = walker.nextNode())) {
+          const val = node.nodeValue || '';
+          if (!val || !/\S/.test(val)) continue;
+          const re = /\S+/g;
+          let m;
+          while ((m = re.exec(val)) !== null) {
+            const range = document.createRange();
+            range.setStart(node, m.index);
+            range.setEnd(node, m.index + m[0].length);
+            const rect = range.getBoundingClientRect();
+            if (!rect || (rect.width === 0 && rect.height === 0)) continue;
+            tokens.push({ node, start: m.index, end: m.index + m[0].length, rect });
+          }
+        }
+        return tokens;
+      }
+
+      function getMatanLineAtPoint(block, x, y) {
+        const tokens = getMatanLineTokens(block);
+        if (!tokens.length) return null;
+        let best = null;
+        let bestScore = Infinity;
+        for (let i = 0; i < tokens.length; i++) {
+          const r = tokens[i].rect;
+          const dx = x < r.left ? r.left - x : (x > r.right ? x - r.right : 0);
+          const dy = y < r.top ? r.top - y : (y > r.bottom ? y - r.bottom : 0);
+          const cy = (r.top + r.bottom) / 2;
+          const score = dy * 1000 + dx + Math.abs(cy - y) * 2;
+          if (score < bestScore) { bestScore = score; best = tokens[i]; }
+        }
+        if (!best) return null;
+        const tr = best.rect;
+        const lineTokens = tokens.filter(t => {
+          const r = t.rect;
+          return r.top < tr.bottom && r.bottom > tr.top;
+        });
+        if (!lineTokens.length) return null;
+        let text = '';
+        if (block.classList && block.classList.contains('matan-toc-item')) {
+          text = lineTokens.map(t => t.node.nodeValue.slice(t.start, t.end)).join(' ').trim();
+        } else {
+          const range = document.createRange();
+          try {
+            range.setStart(lineTokens[0].node, lineTokens[0].start);
+            range.setEnd(lineTokens[lineTokens.length - 1].node, lineTokens[lineTokens.length - 1].end);
+            text = range.toString().replace(/\s+/g, ' ').trim();
+          } catch (err) {
+            text = lineTokens.map(t => t.node.nodeValue.slice(t.start, t.end)).join(' ').trim();
+          }
+        }
+        let top = Infinity, bottom = -Infinity, left = Infinity, right = -Infinity;
+        lineTokens.forEach(t => {
+          const r = t.rect;
+          if (r.top < top) top = r.top;
+          if (r.bottom > bottom) bottom = r.bottom;
+          if (r.left < left) left = r.left;
+          if (r.right > right) right = r.right;
+        });
+        return { text, rect: { top, bottom, left, right }, token: best };
+      }
+
+      function getMatanPlainParagraph(body, token) {
+        const raw = body.textContent || '';
+        if (!raw) return '';
+        let offset = -1;
+        if (token && token.node) {
+          const walker = document.createTreeWalker(body, NodeFilter.SHOW_TEXT, null);
+          let total = 0;
+          let n;
+          while ((n = walker.nextNode())) {
+            if (n === token.node) { offset = total + token.start; break; }
+            total += (n.nodeValue || '').length;
+          }
+        }
+        if (offset < 0) return raw.trim();
+        const lineStart = raw.lastIndexOf('\n', offset - 1) + 1;
+        let lineEnd = raw.indexOf('\n', offset);
+        if (lineEnd < 0) lineEnd = raw.length;
+        return raw.slice(lineStart, lineEnd).trim();
+      }
+
+      function getMatanPageCopyText() {
+        const body = document.getElementById('readerMatanBody');
+        if (body) {
+          const t = extractReadableText(body);
+          if (t) return t;
+        }
+        return String(currentPageTextCache || '').trim();
+      }
+
+      function showMatanCopyBarAt(x, y, anchorRect) {
+        const bar = document.getElementById('matanCopyBar');
+        if (!bar) return;
+        const ur = isUrUi();
+        const lineBtn = document.getElementById('btnMatanCopyLine');
+        const paraBtn = document.getElementById('btnMatanCopyPara');
+        const pageBtn = document.getElementById('btnMatanCopyPage');
+        if (lineBtn) { const t = ur ? 'اس سطر کو کاپی کریں' : 'Copy this line'; lineBtn.title = t; lineBtn.setAttribute('aria-label', t); }
+        if (paraBtn) { const t = ur ? 'اس پیراگراف کو کاپی کریں' : 'Copy this paragraph'; paraBtn.title = t; paraBtn.setAttribute('aria-label', t); }
+        if (pageBtn) { const t = ur ? 'صفحے کا متن کاپی کریں' : 'Copy current page text'; pageBtn.title = t; pageBtn.setAttribute('aria-label', t); }
+        bar.classList.remove('hidden');
+        bar.style.visibility = 'hidden';
+        bar.classList.add('show');
+        const bw = bar.offsetWidth || 132;
+        const bh = bar.offsetHeight || 44;
+        const vw = window.innerWidth || document.documentElement.clientWidth;
+        const vh = window.innerHeight || document.documentElement.clientHeight;
+        const stage = document.getElementById('readerStage');
+        const sr = stage ? stage.getBoundingClientRect() : { top: 0, bottom: vh, left: 0, right: vw };
+        const pad = 8;
+        const minLeft = Math.max(pad, sr.left + pad);
+        const maxLeft = Math.min(vw - pad, sr.right - pad) - bw;
+        let left = x - bw / 2;
+        if (maxLeft >= minLeft) left = Math.max(minLeft, Math.min(maxLeft, left));
+        else left = Math.max(pad, (vw - bw) / 2);
+        const anchor = anchorRect || { top: y - 10, bottom: y + 10 };
+        const minTop = Math.max(pad, sr.top + pad);
+        const maxTop = Math.min(vh - pad, sr.bottom - pad) - bh;
+        let top = anchor.top - bh - 10;
+        if (top < minTop) top = anchor.bottom + 10;
+        if (maxTop >= minTop) top = Math.max(minTop, Math.min(maxTop, top));
+        else top = Math.max(pad, Math.min(vh - bh - pad, top));
+        bar.style.left = Math.round(left) + 'px';
+        bar.style.top = Math.round(top) + 'px';
+        bar.style.visibility = 'visible';
+      }
+
+      function handleMatanBodyClick(e) {
+        const body = document.getElementById('readerMatanBody');
+        if (!body || !body.contains(e.target)) return false;
+        const sel = window.getSelection ? window.getSelection() : null;
+        if (sel && !sel.isCollapsed && String(sel).trim().length) {
+          hideMatanCopyBar();
+          return true;
+        }
+        const x = e.clientX;
+        const y = e.clientY;
+        const block = resolveMatanBlock(e.target, body);
+        const lineInfo = getMatanLineAtPoint(block, x, y);
+        const isPlain = body.classList.contains('matan-plain');
+        const paraText = isPlain
+          ? getMatanPlainParagraph(body, lineInfo && lineInfo.token)
+          : extractReadableText(block);
+        const lineText = lineInfo && lineInfo.text ? lineInfo.text : '';
+        if (!lineText && !paraText) {
+          hideMatanCopyBar();
+          return true;
+        }
+        matanCopyState = {
+          lineText: lineText || paraText,
+          paraText: paraText || lineText
+        };
+        showMatanCopyBarAt(x, y, lineInfo && lineInfo.rect);
+        return true;
       }
 
       function blobToBase64(blob) {
@@ -5229,12 +6173,15 @@
           { label: ur ? 'انگریزی حوالہ' : 'English Citation', text: citeEn, dir: 'ltr', cls: '' },
           { label: ur ? 'عربی حوالہ' : 'Arabic Citation', text: citeAr, dir: 'rtl', cls: 'font-arabic' }
         ].map((c, i) => `
-          <div class="p-3 rounded-xl elevated space-y-1.5">
-            <div class="flex items-center justify-between gap-2">
-              <span class="font-bold ink-muted">${c.label}</span>
-              <button type="button" data-copy-cite="${i}" class="h-8 px-3 rounded-lg accent-bg text-xs font-semibold shrink-0">${ur ? 'کاپی' : 'Copy'}</button>
+          <div class="cite-card">
+            <div class="cite-card-head">
+              <span class="cite-card-label">${c.label}</span>
+              <button type="button" data-copy-cite="${i}" class="cite-copy-btn">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 17.25v3.375c0 .621-.504 1.125-1.125 1.125h-9.75a1.125 1.125 0 01-1.125-1.125V7.875c0-.621.504-1.125 1.125-1.125H6.75a9.06 9.06 0 011.5.124m7.5 10.376h3.375c.621 0 1.125-.504 1.125-1.125V11.25c0-4.46-3.243-8.161-7.5-8.876"/></svg>
+                ${ur ? 'کاپی' : 'Copy'}
+              </button>
             </div>
-            <p class="${c.cls} ink-primary break-words select-all" dir="${c.dir}">${escHtml(c.text)}</p>
+            <p class="cite-card-text ${c.cls} break-words" dir="${c.dir}">${escHtml(c.text)}</p>
           </div>
         `).join('');
         const cites = [citeUr, citeEn, citeAr];
@@ -5250,8 +6197,10 @@
         if (!b) return;
         const ur = isUrUi();
         const updateJumpUi = () => {
-          document.getElementById('btnJumpTypePdf').className = 'flex-1 py-1.5 rounded-lg ' + (state.jumpType === 'pdf' ? 'surface shadow-sm ink-primary' : 'ink-muted');
-          document.getElementById('btnJumpTypeBook').className = 'flex-1 py-1.5 rounded-lg ' + (state.jumpType === 'book' ? 'surface shadow-sm ink-primary' : 'ink-muted');
+          const pdfTypeBtn = document.getElementById('btnJumpTypePdf');
+          const bookTypeBtn = document.getElementById('btnJumpTypeBook');
+          if (pdfTypeBtn) pdfTypeBtn.classList.toggle('is-active', state.jumpType === 'pdf');
+          if (bookTypeBtn) bookTypeBtn.classList.toggle('is-active', state.jumpType === 'book');
           const inp = document.getElementById('jumpPageInput');
           if (state.jumpType === 'pdf') {
             inp.value = state.readerPage;
@@ -5300,7 +6249,7 @@
           const toks = normText(q).split(' ').filter(Boolean);
           const rows = toc.filter(t => !toks.length || toks.every(tok => t.nAll.includes(tok)));
           if (!rows.length) {
-            list.innerHTML = `<div class="p-6 text-center text-xs ink-muted">${isUrUi() ? 'کوئی باب نہیں ملا' : 'No matching chapters'}</div>`;
+            list.innerHTML = `<div class="p-8 text-center text-sm ink-muted">${isUrUi() ? 'کوئی باب نہیں ملا' : 'No matching chapters'}</div>`;
             return;
           }
           const slice = rows.slice(0, drawerTocLimit);
@@ -5308,18 +6257,18 @@
             const isActive = t.id === activeId;
             const indent = t.level >= 3 ? '2rem' : t.level === 2 ? '1.35rem' : '0.75rem';
             return `
-              <button type="button" data-dr-page="${t.pdf || 1}" ${isActive ? 'data-active-toc="1"' : ''} class="w-full min-w-0 max-w-full overflow-hidden text-start pe-3 py-2.5 rounded-xl hover-row flex items-start justify-between gap-2 ${isActive ? 'accent-soft border' : ''}" style="padding-inline-start:${indent}">
-                <div class="min-w-0 flex-1">
-                  <div class="font-urdu text-xs font-bold ink-primary break-words" dir="rtl">${escHtml(t.ur)}</div>
-                  <div class="text-xs ink-secondary truncate" dir="ltr">${escHtml(t.en)}</div>
-                  <div class="text-xs ink-muted truncate" dir="ltr">${escHtml(t.ru)}</div>
+              <button type="button" data-dr-page="${t.pdf || 1}" ${isActive ? 'data-active-toc="1"' : ''} class="toc-item w-full min-w-0 max-w-full overflow-hidden text-start pe-3 py-2.5 rounded-xl flex items-start justify-between gap-3 ${isActive ? 'is-active' : ''}" style="padding-inline-start:${indent}">
+                <div class="min-w-0 flex-1 space-y-0.5">
+                  <div class="toc-item-title font-urdu break-words" dir="rtl">${escHtml(t.ur)}</div>
+                  <div class="toc-item-en truncate" dir="ltr">${escHtml(t.en)}</div>
+                  <div class="toc-item-ru truncate" dir="ltr">${escHtml(t.ru)}</div>
                 </div>
-                <span class="text-xs font-semibold px-2 py-0.5 rounded-md elevated ink-primary shrink-0 bidi-iso">${t.pdf || 1}</span>
+                <span class="toc-page-badge bidi-iso">${t.pdf || 1}</span>
               </button>
             `;
           }).join('');
           if (rows.length > drawerTocLimit) {
-            html += `<div class="p-2 text-center"><button type="button" data-dr-more="1" class="h-9 px-4 rounded-xl text-xs font-semibold border surface ink-primary hover-row">${isUrUi() ? `مزید (${rows.length - drawerTocLimit})` : `Show More (${rows.length - drawerTocLimit})`}</button></div>`;
+            html += `<div class="p-2 text-center"><button type="button" data-dr-more="1" class="dialog-btn mx-auto">${isUrUi() ? `مزید (${rows.length - drawerTocLimit})` : `Show More (${rows.length - drawerTocLimit})`}</button></div>`;
           }
           list.innerHTML = html;
           if (!q) {
@@ -5495,6 +6444,7 @@
             ? `تمام ${slugs.length} کتابوں کی آرکائیوز (تقریباً ${(totalMb / 1024).toFixed(2)} GB) ڈاؤن لوڈ کی جائیں گی۔`
             : `This will download all ${slugs.length} book .zip archives (about ${(totalMb / 1024).toFixed(2)} GB).`,
           confirmText: ur ? 'ڈاؤن لوڈ شروع کریں' : 'Download All',
+          danger: false,
           onConfirm: () => runArchiveBatch(slugs)
         });
       });
@@ -5666,8 +6616,7 @@
         if (lastSearchQueryRaw) saveRecentSearch(lastSearchQueryRaw);
         state.activeHighlightQuery = lastSearchQueryRaw || '';
         state.activeHighlightSyns = lastSearchQueryRaw ? lastSearchJumpSyns : [];
-        state.readerMode = btn.dataset.jumpMode || 'text';
-        openReader(btn.dataset.jumpSlug, parseInt(btn.dataset.jumpPage, 10) || 1);
+        openReader(btn.dataset.jumpSlug, parseInt(btn.dataset.jumpPage, 10) || 1, btn.dataset.jumpMode || 'text');
       });
 
       document.getElementById('libSearchInput').addEventListener('input', e => {
@@ -5727,6 +6676,11 @@
       });
       document.getElementById('chkFullTextSearch').addEventListener('change', async e => {
         state.searchFullText = e.target.checked;
+        storage.set('searchFullText', state.searchFullText);
+        const settingChk = document.getElementById('chkSettingFullText');
+        if (settingChk) settingChk.checked = !!state.searchFullText;
+        const settingLbl = document.getElementById('lblSettingFullText');
+        if (settingLbl) settingLbl.textContent = state.searchFullText ? (isUrUi() ? 'آن' : 'On') : (isUrUi() ? 'آف' : 'Off');
         if (state.searchFullText && state.searchBook !== 'all' && !localFiles.loadedBooks[state.searchBook]) {
           await ensureLocalBookLoaded(state.searchBook);
         }
@@ -5760,7 +6714,257 @@
       });
       document.getElementById('sfxVolume').addEventListener('input', e => { state.sfxVolume = parseFloat(e.target.value); storage.set('sfxVolume', state.sfxVolume); });
 
-      const PREF_KEYS = ['uiLang', 'displayLang', 'theme', 'sidebarCollapsed', 'sfxEnabled', 'sfxVolume', 'showTextDisclaimer', 'baseUrl', 'libSort', 'libLayout', 'recentSearches', 'readerPaper', 'readerZoom', 'readerNightInvert', 'readerTextFont', 'readerMatanRich', 'readerMatanSpacing'];
+      document.getElementById('btnToggleReduceMotion').addEventListener('click', () => {
+        state.reduceMotion = !state.reduceMotion;
+        storage.set('reduceMotion', state.reduceMotion);
+        applyMotionPref();
+        playSfx('click');
+        renderSettings();
+      });
+      document.getElementById('selectSettingReaderMode').addEventListener('change', e => {
+        playSfx('click');
+        state.readerDefaultMode = e.target.value === 'scan' ? 'scan' : 'text';
+        storage.set('readerDefaultMode', state.readerDefaultMode);
+        showToast(isUrUi() ? 'ڈیفالٹ مطالعہ موڈ محفوظ ہو گیا' : 'Default reading mode saved');
+      });
+      document.getElementById('selectSettingReaderPaper').addEventListener('change', e => {
+        playSfx('click');
+        state.readerPaper = ['white', 'sepia', 'dark'].includes(e.target.value) ? e.target.value : 'white';
+        storage.set('readerPaper', state.readerPaper);
+        if (state.readerOpen) renderReader();
+        showToast(isUrUi() ? 'صفحے کا رنگ محفوظ ہو گیا' : 'Paper tone saved');
+      });
+      const rangeSettingZoom = document.getElementById('rangeSettingReaderZoom');
+      rangeSettingZoom.addEventListener('input', e => {
+        state.readerZoom = Math.max(60, Math.min(220, parseFloat(e.target.value) || 100));
+        storage.set('readerZoom', state.readerZoom);
+        const lbl = document.getElementById('lblSettingReaderZoom');
+        if (lbl) lbl.textContent = Math.round(state.readerZoom) + '%';
+      });
+      rangeSettingZoom.addEventListener('change', () => {
+        if (state.readerOpen) renderReader();
+      });
+      document.getElementById('btnSettingMatanRich').addEventListener('click', () => {
+        state.readerMatanRich = !state.readerMatanRich;
+        storage.set('readerMatanRich', state.readerMatanRich);
+        applyMatanSpacing();
+        playSfx('click');
+        renderSettings();
+        if (state.readerOpen && state.readerMode === 'text') renderReader();
+      });
+      document.getElementById('selectSettingMatanSpacing').addEventListener('change', e => {
+        playSfx('click');
+        state.readerMatanSpacing = ['compact', 'normal', 'spacious'].includes(e.target.value) ? e.target.value : 'normal';
+        storage.set('readerMatanSpacing', state.readerMatanSpacing);
+        applyMatanSpacing();
+        if (state.readerOpen && state.readerMode === 'text') renderReader();
+      });
+      document.getElementById('btnSettingNightInvert').addEventListener('click', () => {
+        state.readerNightInvert = !state.readerNightInvert;
+        storage.set('readerNightInvert', state.readerNightInvert);
+        playSfx('click');
+        renderSettings();
+        if (state.readerOpen) renderReader();
+      });
+      document.getElementById('selectSettingDisplayLang').addEventListener('change', e => {
+        playSfx('click');
+        state.displayLang = ['ur', 'en', 'ar', 'ru'].includes(e.target.value) ? e.target.value : 'ur';
+        storage.set('displayLang', state.displayLang);
+        const langSel = document.getElementById('langSelectTop');
+        if (langSel) langSel.value = state.displayLang;
+        showToast(isUrUi() ? 'کتابوں کی زبان تبدیل ہو گئی' : 'Book display language updated');
+        renderActiveView();
+      });
+      document.getElementById('selectSettingLayout').addEventListener('change', e => {
+        playSfx('click');
+        state.libLayout = e.target.value === 'list' ? 'list' : 'grid';
+        storage.set('libLayout', state.libLayout);
+        showToast(isUrUi() ? 'لائبریری کا انداز محفوظ ہو گیا' : 'Library layout saved');
+      });
+      document.getElementById('selectSettingSort').addEventListener('change', e => {
+        playSfx('click');
+        state.libSort = e.target.value || 'default';
+        storage.set('libSort', state.libSort);
+        const libSortSel = document.getElementById('libSortSelect');
+        if (libSortSel) libSortSel.value = state.libSort;
+        showToast(isUrUi() ? 'ڈیفالٹ ترتیب محفوظ ہو گئی' : 'Default sort order saved');
+      });
+      document.getElementById('chkSettingFullText').addEventListener('change', async e => {
+        state.searchFullText = !!e.target.checked;
+        storage.set('searchFullText', state.searchFullText);
+        const chk = document.getElementById('chkFullTextSearch');
+        if (chk) chk.checked = !!state.searchFullText;
+        const lbl = document.getElementById('lblSettingFullText');
+        if (lbl) lbl.textContent = state.searchFullText ? (isUrUi() ? 'آن' : 'On') : (isUrUi() ? 'آف' : 'Off');
+        playSfx('click');
+        if (state.searchFullText && state.searchBook !== 'all' && !localFiles.loadedBooks[state.searchBook]) {
+          await ensureLocalBookLoaded(state.searchBook);
+        }
+      });
+      document.getElementById('btnSettingsRefreshStorage').addEventListener('click', () => {
+        playSfx('click');
+        updateSettingsStorageStats();
+        showToast(isUrUi() ? 'اسٹوریج کا استعمال تازہ کر دیا گیا' : 'Storage usage refreshed');
+      });
+      document.getElementById('btnSettingsManageDownloads').addEventListener('click', () => {
+        playSfx('click');
+        dlPanelOpen = true;
+        dlListOpen = true;
+        setView('library');
+        renderDownloadManager();
+        setTimeout(() => {
+          const card = document.getElementById('downloadManagerCard');
+          if (card && card.scrollIntoView) card.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }, 150);
+      });
+      document.getElementById('btnSettingsClearSearchHistory').addEventListener('click', () => {
+        playSfx('click');
+        const ur = isUrUi();
+        if (!state.recentSearches.length) {
+          showToast(ur ? 'تلاش کی تاریخ پہلے سے خالی ہے' : 'Search history is already empty');
+          return;
+        }
+        openConfirmModal({
+          title: ur ? 'تلاش کی تاریخ صاف کریں؟' : 'Clear Search History?',
+          body: ur ? 'اس سے حالیہ تلاش کی گئی عبارتیں حذف ہو جائیں گی۔' : 'This removes your recent search queries.',
+          confirmText: ur ? 'تاریخ صاف کریں' : 'Clear History',
+          onConfirm: () => {
+            state.recentSearches = [];
+            storage.set('recentSearches', []);
+            updateSettingsStorageStats();
+            showToast(ur ? 'تلاش کی تاریخ صاف کر دی گئی' : 'Search history cleared');
+          }
+        });
+      });
+      document.getElementById('btnSettingsClearOffline').addEventListener('click', () => {
+        playSfx('click');
+        const ur = isUrUi();
+        const slugs = Object.keys(state.offlineBooks || {});
+        if (!slugs.length) {
+          showToast(ur ? 'کوئی آف لائن کتاب محفوظ نہیں ہے' : 'No offline books are saved');
+          return;
+        }
+        openConfirmModal({
+          title: ur ? 'تمام آف لائن کتابیں ہٹا دیں؟' : 'Remove All Offline Books?',
+          body: ur ? `اس سے ${slugs.length} محفوظ شدہ آف لائن کتابیں ایپ اسٹوریج سے حذف ہو جائیں گی۔ آپ انہیں دوبارہ ڈاؤن لوڈ کر سکتے ہیں۔` : `This removes ${slugs.length} saved offline book(s) from app storage. You can download them again later.`,
+          confirmText: ur ? 'سب ہٹا دیں' : 'Remove All',
+          onConfirm: async () => {
+            for (const slug of slugs) {
+              try { await removeBookOffline(slug); } catch (e) {}
+            }
+            state.offlineBooks = {};
+            storage.set('offlineBooks', {});
+            renderDownloadManager();
+            renderSettings();
+            showToast(ur ? 'تمام آف لائن کتابیں ہٹا دی گئیں' : 'All offline books removed');
+          }
+        });
+      });
+      document.getElementById('btnSettingsResetPrefs').addEventListener('click', () => {
+        playSfx('click');
+        const ur = isUrUi();
+        openConfirmModal({
+          title: ur ? 'تمام ترتیبات ڈیفالٹ پر لے جائیں؟' : 'Reset All Preferences to Defaults?',
+          body: ur ? 'اس سے ظاہری شکل، فونٹ، ریڈر اور لائبریری کی تمام ترتیبات ڈیفالٹ ہو جائیں گی۔ بک مارکس، نوٹس اور مطالعے کا ریکارڈ محفوظ رہے گا۔' : 'This restores appearance, font, reader and library preferences to defaults. Bookmarks, notes, and reading history are kept.',
+          confirmText: ur ? 'ڈیفالٹ کریں' : 'Reset Preferences',
+          onConfirm: () => {
+            const defaults = {
+              uiLang: 'ur', displayLang: 'ur', theme: 'light', sidebarCollapsed: false,
+              sfxEnabled: true, sfxVolume: 0.25, showTextDisclaimer: true, reduceMotion: false, baseUrl: '',
+              libSort: 'default', libLayout: 'grid', searchFullText: false, readerDefaultMode: 'text',
+              readerPaper: 'white', readerZoom: 100, readerNightInvert: false, readerTextFont: 'calibri',
+              readerMatanRich: true, readerMatanSpacing: 'normal'
+            };
+            Object.keys(defaults).forEach(k => { state[k] = defaults[k]; storage.set(k, defaults[k]); });
+            const langSel = document.getElementById('langSelectTop');
+            if (langSel) langSel.value = state.displayLang;
+            const chk = document.getElementById('chkFullTextSearch');
+            if (chk) chk.checked = false;
+            applyTheme();
+            applyUiLang();
+            applySidebar();
+            applyUrduFont();
+            applyMatanSpacing();
+            renderActiveView();
+            if (state.readerOpen) renderReader();
+            showToast(isUrUi() ? 'تمام ترتیبات ڈیفالٹ ہو گئیں' : 'All preferences reset to defaults');
+          }
+        });
+      });
+      document.getElementById('btnCheckUpdates').addEventListener('click', async () => {
+        playSfx('click');
+        const btn = document.getElementById('btnCheckUpdates');
+        const ur = isUrUi();
+        if (btn.dataset.updateReady === '1') {
+          window.location.reload();
+          return;
+        }
+        btn.disabled = true;
+        btn.textContent = ur ? 'چیک ہو رہا ہے...' : 'Checking...';
+        let reloading = false;
+        try {
+          if ('serviceWorker' in navigator) {
+            const reg = await navigator.serviceWorker.getRegistration();
+            if (reg) {
+              await reg.update();
+              if (reg.waiting) {
+                reg.waiting.postMessage({ type: 'SKIP_WAITING' });
+                reloading = true;
+                setTimeout(() => window.location.reload(), 900);
+                return;
+              }
+            }
+          }
+          const resp = await fetch('./version.json?ts=' + Date.now(), { cache: 'no-store' });
+          if (!resp.ok) throw new Error('version unavailable');
+          const info = await resp.json();
+          const latest = String(info.version || '');
+          if (latest && latest !== APP_VERSION) {
+            btn.dataset.updateReady = '1';
+            btn.textContent = ur ? `نیا ورژن ${latest} — ری لوڈ کریں` : `Update ${latest} — Reload`;
+            btn.disabled = false;
+            showToast(ur ? `نیا ورژن ${latest} دستیاب ہے — ری لوڈ کریں` : `Version ${latest} is available — reload to update`);
+            return;
+          }
+          showToast(ur ? 'آپ تازہ ترین ورژن استعمال کر رہے ہیں' : 'You are using the latest version');
+        } catch (e) {
+          showToast(ur ? 'اپ ڈیٹ چیک نہیں ہو سکا — انٹرنیٹ دیکھیں' : 'Could not check for updates — check your connection');
+        } finally {
+          if (!reloading) btn.disabled = false;
+        }
+        if (!reloading && btn.dataset.updateReady !== '1') btn.textContent = ur ? 'اپ ڈیٹ چیک کریں' : 'Check for Updates';
+      });
+      const syncInstallButton = () => {
+        deferredInstallPrompt = deferredInstallPrompt || window.__maktabaInstallPrompt || null;
+        const btn = document.getElementById('btnInstallApp');
+        if (btn) btn.classList.toggle('hidden', !deferredInstallPrompt);
+      };
+      window.addEventListener('maktaba-install-available', syncInstallButton);
+      window.addEventListener('appinstalled', () => {
+        deferredInstallPrompt = null;
+        window.__maktabaInstallPrompt = null;
+        const btn = document.getElementById('btnInstallApp');
+        if (btn) btn.classList.add('hidden');
+        showToast(isUrUi() ? 'ایپ انسٹال ہو گئی' : 'App installed');
+      });
+      document.getElementById('btnInstallApp').addEventListener('click', async () => {
+        playSfx('click');
+        const ur = isUrUi();
+        const promptEvent = deferredInstallPrompt || window.__maktabaInstallPrompt;
+        if (!promptEvent) {
+          showToast(ur ? 'براؤزر مینو سے "ایپ انسٹال کریں" منتخب کریں' : 'Use your browser menu → Install app');
+          return;
+        }
+        deferredInstallPrompt = null;
+        window.__maktabaInstallPrompt = null;
+        promptEvent.prompt();
+        try { await promptEvent.userChoice; } catch (e) {}
+        const btn = document.getElementById('btnInstallApp');
+        if (btn) btn.classList.add('hidden');
+      });
+      syncInstallButton();
+
+      const PREF_KEYS = ['uiLang', 'displayLang', 'theme', 'sidebarCollapsed', 'sfxEnabled', 'sfxVolume', 'showTextDisclaimer', 'reduceMotion', 'baseUrl', 'libSort', 'libLayout', 'recentSearches', 'searchFullText', 'readerDefaultMode', 'readerPaper', 'readerZoom', 'readerNightInvert', 'readerTextFont', 'readerMatanRich', 'readerMatanSpacing'];
 
       function collectBackupPreferences() {
         const prefs = {};
@@ -5812,10 +7016,13 @@
             sfxEnabled: v => typeof v === 'boolean',
             sfxVolume: v => typeof v === 'number' && isFinite(v) && v >= 0 && v <= 1,
             showTextDisclaimer: v => typeof v === 'boolean',
+            reduceMotion: v => typeof v === 'boolean',
             baseUrl: v => typeof v === 'string',
             libSort: v => typeof v === 'string',
             libLayout: v => v === 'grid' || v === 'list',
             recentSearches: v => Array.isArray(v),
+            searchFullText: v => typeof v === 'boolean',
+            readerDefaultMode: v => v === 'text' || v === 'scan',
             readerPaper: v => ['white', 'sepia', 'dark'].indexOf(v) >= 0,
             readerZoom: v => typeof v === 'number' && isFinite(v) && v >= 60 && v <= 220,
             readerNightInvert: v => typeof v === 'boolean',
@@ -5845,6 +7052,7 @@
           applyUiLang();
           applySidebar();
           applyUrduFont();
+          applyMatanSpacing();
           renderDownloadManager();
           renderActiveView();
           if (toRedownload.length && maktabaBaseUrl()) {
@@ -5858,8 +7066,10 @@
         e.target.value = '';
       });
 
-      document.getElementById('btnShowShortcuts').addEventListener('click', () => document.getElementById('shortcutsModal').classList.remove('hidden'));
+      document.getElementById('btnShowShortcuts').addEventListener('click', openShortcutsModal);
       document.getElementById('btnCloseShortcuts').addEventListener('click', () => document.getElementById('shortcutsModal').classList.add('hidden'));
+      const shortcutsSearchEl = document.getElementById('shortcutsSearchInput');
+      if (shortcutsSearchEl) shortcutsSearchEl.addEventListener('input', e => renderShortcutsList(e.target.value));
       document.getElementById('btnRequestClearData').addEventListener('click', () => {
         const ur = isUrUi();
         openConfirmModal({
@@ -5880,10 +7090,12 @@
           }
         });
       });
-      document.getElementById('btnCancelClear').addEventListener('click', () => {
+      function closeConfirmModal() {
         activeConfirmHandler = null;
         document.getElementById('confirmModal').classList.add('hidden');
-      });
+      }
+      document.getElementById('btnCancelClear').addEventListener('click', closeConfirmModal);
+      document.getElementById('btnCloseConfirmModal').addEventListener('click', closeConfirmModal);
       document.getElementById('btnConfirmClear').addEventListener('click', () => {
         const fn = activeConfirmHandler;
         activeConfirmHandler = null;
@@ -5894,7 +7106,10 @@
       // Backdrop click-outside to close all modals & TOC drawer
       document.querySelectorAll('[data-modal-backdrop]').forEach(el => {
         el.addEventListener('click', e => {
-          if (e.target === el) el.classList.add('hidden');
+          if (e.target === el) {
+            if (el.id === 'confirmModal') activeConfirmHandler = null;
+            el.classList.add('hidden');
+          }
         });
       });
 
@@ -6150,6 +7365,7 @@
       syncFullscreenUi();
 
       document.getElementById('btnOpenPageJump').addEventListener('click', () => { playSfx('click'); openJumpModal(); });
+      document.getElementById('btnCloseJumpModal').addEventListener('click', () => document.getElementById('jumpModal').classList.add('hidden'));
       document.getElementById('btnCancelJump').addEventListener('click', () => document.getElementById('jumpModal').classList.add('hidden'));
       document.getElementById('btnConfirmJump').addEventListener('click', confirmJumpPage);
       document.getElementById('jumpPageInput').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); confirmJumpPage(); } });
@@ -6172,6 +7388,121 @@
         renderReader();
       });
 
+      let shortcutsData = [];
+      function renderShortcutsModal() {
+        const hint = document.getElementById('shortcutsModalHint');
+        if (!hint) return;
+        const ur = isUrUi();
+        shortcutsData = [
+          {
+            key: 'general',
+            title: ur ? 'عام' : 'General',
+            items: [
+              [ur ? 'عالمی 4-لسانی تلاش' : 'Global 4-Language Search', '/  or  Ctrl+K'],
+              [ur ? 'شارٹ کٹس کی فہرست' : 'Toggle Shortcuts Help', '?'],
+              [ur ? 'لائبریری' : 'Library', '1'],
+              [ur ? 'تلاش' : 'Search', '2'],
+              [ur ? 'محفوظ و ریکارڈ' : 'Saved & History', '3'],
+              [ur ? 'سیٹنگز' : 'Settings', '4'],
+              [ur ? 'لائٹ / ڈارک تھیم' : 'Toggle Light / Dark Theme', 'D'],
+              [ur ? 'انٹرفیس زبان (اردو/English)' : 'Toggle Interface Language', 'U'],
+              [ur ? 'سائیڈبار کھولیں / بند کریں' : 'Toggle Sidebar', 'Shift+L'],
+              [ur ? 'ریڈر یا ڈائیلاگ بند کریں' : 'Close Reader / Modal', 'Esc'],
+              [ur ? 'نوٹ محفوظ کریں (نوٹ ڈائیلاگ میں)' : 'Save Note (Note dialog)', 'Ctrl+Enter']
+            ]
+          },
+          {
+            key: 'library',
+            title: ur ? 'لائبریری' : 'Library',
+            items: [
+              [ur ? 'لائبریری فلٹر پر جائیں' : 'Focus Library Filter', 'F'],
+              [ur ? 'گرڈ / فہرست کا انداز' : 'Toggle Grid / List View', 'G'],
+              [ur ? 'ترتیب کا مینو کھولیں' : 'Focus Sort Menu', 'S'],
+              [ur ? 'منتخب کتاب کھولیں' : 'Open Focused Book', 'Enter']
+            ]
+          },
+          {
+            key: 'reader',
+            title: ur ? 'مطالعہ (ریڈر)' : 'Reader',
+            items: [
+              [ur ? 'اگلا / پچھلا صفحہ (RTL کے مطابق)' : 'Next / Previous Page (RTL-aware)', '← / →'],
+              [ur ? 'اگلا / پچھلا صفحہ' : 'Next / Previous Page', 'PgDn / PgUp'],
+              [ur ? 'اگلا / پچھلا صفحہ یا متن اسکرول' : 'Next / Previous Page or Scroll Text', 'Space / Shift+Space'],
+              [ur ? 'پہلا / آخری صفحہ' : 'First / Last Page', 'Home / End'],
+              [ur ? '10 صفحات آگے / پیچھے' : 'Jump 10 Pages (RTL-aware)', 'Shift+→ / Shift+←'],
+              [ur ? 'متن / اسکین موڈ' : 'Toggle Text / Scan Mode', 'M'],
+              [ur ? 'فہرست مضامین کھولیں / بند کریں' : 'Toggle Table of Contents', 'T'],
+              [ur ? 'موجودہ صفحہ بک مارک کریں' : 'Bookmark Current Page', 'B'],
+              [ur ? 'ذاتی نوٹ کھولیں' : 'Open Study Note', 'N'],
+              [ur ? 'علمی حوالہ کھولیں' : 'Open Scholarly Citation', 'C'],
+              [ur ? 'صفحہ پر جائیں' : 'Go to Page', 'J'],
+              [ur ? 'زوم بڑھائیں / کم کریں' : 'Zoom In / Out', '+ / -'],
+              [ur ? 'زوم اور گردش ری سیٹ' : 'Reset Zoom & Rotation', '0'],
+              [ur ? 'فل اسکرین / امیزیو موڈ' : 'Toggle Fullscreen / Immersive', 'F'],
+              [ur ? 'امیزیو موڈ' : 'Toggle Immersive Mode', 'V'],
+              [ur ? 'مکمل چوڑائی / اسکرین فٹ' : 'Cycle Fit Width / Fit Screen (Scan)', 'Shift+F'],
+              [ur ? 'اسکین 90 ڈگری موڑیں' : 'Rotate Scan 90°', 'R'],
+              [ur ? 'رات کے لیے اسکین انورٹ' : 'Toggle Night Scan Invert', 'I'],
+              [ur ? 'صفحے کا رنگ بدلیں' : 'Cycle Paper Tone (White / Sepia / Dark)', 'P'],
+              [ur ? 'خوبصورت متن فارمیٹنگ' : 'Toggle Rich Text Formatting (Text)', 'A'],
+              [ur ? 'سطروں کا فاصلہ بدلیں' : 'Cycle Line Spacing (Text)', 'S'],
+              [ur ? 'ریڈر آپشنز بار دکھائیں / چھپائیں' : 'Toggle Reader Tools Bar', 'O'],
+              [ur ? 'موجودہ صفحے کا متن کاپی کریں' : 'Copy Current Page Text', 'Y']
+            ]
+          }
+        ];
+        hint.textContent = ur
+          ? 'ٹپ: لکھتے وقت شارٹ کٹس بند رہتے ہیں۔ ? دبانے سے یہ فہرست کبھی بھی کھلتی ہے۔'
+          : 'Tip: shortcuts are paused while typing. Press ? anytime to open this list.';
+        const search = document.getElementById('shortcutsSearchInput');
+        if (search) search.value = '';
+        renderShortcutsList('');
+      }
+
+      function openShortcutsModal() {
+        renderShortcutsModal();
+        document.getElementById('shortcutsModal').classList.remove('hidden');
+        const search = document.getElementById('shortcutsSearchInput');
+        if (search) setTimeout(() => { try { search.focus(); } catch (e) {} }, 40);
+      }
+
+      function renderShortcutsList(query) {
+        const body = document.getElementById('shortcutsModalBody');
+        if (!body) return;
+        const ur = isUrUi();
+        const copy = UI_COPY[ur ? 'ur' : 'en'].i18n;
+        const q = String(query || '').trim().toLowerCase();
+        const filtered = shortcutsData.map(g => ({
+          ...g,
+          items: g.items.filter(([label, key]) => !q || label.toLowerCase().includes(q) || key.toLowerCase().includes(q))
+        })).filter(g => g.items.length);
+        body.classList.remove('shortcuts-split', 'shortcuts-no-left');
+        if (!filtered.length) {
+          body.innerHTML = `<div class="py-10 px-4 text-center space-y-2"><div class="w-12 h-12 rounded-2xl elevated border mx-auto flex items-center justify-center ink-muted" style="border-color:var(--border-subtle)"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m1.85-5.15a7 7 0 11-14 0 7 7 0 0114 0z"/></svg></div><div class="text-sm font-semibold ink-primary">${escHtml(copy.dialog_shortcuts_empty)}</div><div class="text-xs ink-muted">${escHtml(ur ? 'کوئی دوسرا لفظ آزمائیں' : 'Try a different keyword')}</div></div>`;
+          return;
+        }
+        const groupHtml = g => `
+          <section class="shortcuts-group" data-group="${g.key}">
+            <div class="shortcuts-group-title">${escHtml(g.title)}</div>
+            <div class="shortcuts-items">
+              ${g.items.map(([label, key]) => `<div class="shortcut-row"><span class="shortcut-label">${escHtml(label)}</span><kbd class="shortcut-kbd">${escHtml(key)}</kbd></div>`).join('')}
+            </div>
+          </section>`;
+        const leftKeys = ['general', 'library'];
+        const leftGroups = filtered.filter(g => leftKeys.includes(g.key));
+        const rightGroups = filtered.filter(g => !leftKeys.includes(g.key));
+        if (q || !rightGroups.length) {
+          body.innerHTML = `<div class="shortcuts-groups">${filtered.map(groupHtml).join('')}</div>`;
+          return;
+        }
+        body.classList.add('shortcuts-split');
+        body.classList.toggle('shortcuts-no-left', !leftGroups.length);
+        body.innerHTML = `
+          ${leftGroups.length ? `<div class="shortcuts-column">${leftGroups.map(groupHtml).join('')}</div>` : ''}
+          <div class="shortcuts-column">${rightGroups.map(groupHtml).join('')}</div>
+        `;
+      }
+
       // Native Hardware Back Button / Browser Back Handler
       const MODAL_IDS = ['noteModal', 'citeModal', 'jumpModal', 'shortcutsModal', 'betaDisclaimerModal', 'confirmModal', 'tocDrawer'];
       function closeAnyOpenModal() {
@@ -6180,6 +7511,7 @@
           const el = document.getElementById(id);
           if (el && !el.classList.contains('hidden')) {
             el.classList.add('hidden');
+            if (id === 'confirmModal') activeConfirmHandler = null;
             closed = true;
           }
         });
@@ -6198,13 +7530,94 @@
         }
       });
 
+      function cycleReaderPaperTone() {
+        const order = ['white', 'sepia', 'dark'];
+        const next = order[(order.indexOf(state.readerPaper) + 1) % order.length] || 'white';
+        state.readerPaper = next;
+        storage.set('readerPaper', state.readerPaper);
+        syncReaderFlagsUi(state.readerSlug, state.readerPage);
+        const ur = isUrUi();
+        const label = next === 'sepia' ? (ur ? 'سیپیا' : 'Sepia') : next === 'dark' ? (ur ? 'ڈارک' : 'Dark') : (ur ? 'سفید' : 'White');
+        showToast((ur ? 'صفحے کا رنگ: ' : 'Paper tone: ') + label);
+        playSfx('click');
+      }
+
+      function cycleReaderLineSpacing() {
+        const order = ['compact', 'normal', 'spacious'];
+        const next = order[(order.indexOf(state.readerMatanSpacing) + 1) % order.length] || 'normal';
+        state.readerMatanSpacing = next;
+        storage.set('readerMatanSpacing', state.readerMatanSpacing);
+        applyMatanSpacing();
+        const sel = document.getElementById('selectSettingMatanSpacing');
+        if (sel) sel.value = state.readerMatanSpacing;
+        if (state.readerOpen && state.readerMode === 'text') renderReader();
+        const ur = isUrUi();
+        const label = next === 'compact' ? (ur ? 'تنگ' : 'Compact') : next === 'spacious' ? (ur ? 'کشادہ' : 'Spacious') : (ur ? 'معیاری' : 'Normal');
+        showToast((ur ? 'سطروں کا فاصلہ: ' : 'Line spacing: ') + label);
+        playSfx('click');
+      }
+
+      function toggleReaderRichFormatting() {
+        state.readerMatanRich = !state.readerMatanRich;
+        storage.set('readerMatanRich', state.readerMatanRich);
+        applyMatanSpacing();
+        const btn = document.getElementById('btnSettingMatanRich');
+        if (btn) {
+          const ur = isUrUi();
+          btn.textContent = state.readerMatanRich ? (ur ? 'آن' : 'On') : (ur ? 'آف' : 'Off');
+          btn.className = 'h-9 px-3 rounded-lg text-xs font-semibold border ' + (state.readerMatanRich ? 'accent-bg' : 'surface ink-muted');
+        }
+        if (state.readerOpen && state.readerMode === 'text') renderReader();
+        const ur = isUrUi();
+        showToast(ur ? ('خوبصورت متن: ' + (state.readerMatanRich ? 'آن' : 'آف')) : ('Rich formatting: ' + (state.readerMatanRich ? 'On' : 'Off')));
+        playSfx('click');
+      }
+
+      function readerStepOrScroll(direction) {
+        const stage = document.getElementById('readerStage');
+        if (state.readerMode === 'text' && stage && stage.scrollHeight > stage.clientHeight + 4) {
+          if (direction > 0 && stage.scrollTop + stage.clientHeight < stage.scrollHeight - 4) {
+            stage.scrollBy({ top: Math.max(120, stage.clientHeight * 0.85), behavior: state.reduceMotion ? 'auto' : 'smooth' });
+            return;
+          }
+          if (direction < 0 && stage.scrollTop > 4) {
+            stage.scrollBy({ top: -Math.max(120, stage.clientHeight * 0.85), behavior: state.reduceMotion ? 'auto' : 'smooth' });
+            return;
+          }
+        }
+        if (direction > 0) goNextPage();
+        else goPrevPage();
+      }
+
       // Global & RTL-Aware Reader Keyboard Shortcuts
       document.addEventListener('keydown', e => {
-        const tag = (e.target && e.target.tagName) || '';
-        const isTyping = tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT';
+        const tag = ((e.target && e.target.tagName) || '').toUpperCase();
+        const isTyping = tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || !!(e.target && e.target.isContentEditable);
+        const isButtonLike = tag === 'BUTTON' || tag === 'A';
         if (e.key === 'Escape') {
           if (closeAnyOpenModal()) return;
           if (state.readerOpen) closeReader();
+          return;
+        }
+        const noteModalEl = document.getElementById('noteModal');
+        if (e.key === 'Enter' && (e.ctrlKey || e.metaKey) && noteModalEl && !noteModalEl.classList.contains('hidden')) {
+          e.preventDefault();
+          const saveBtn = document.getElementById('btnSaveNote');
+          if (saveBtn) saveBtn.click();
+          return;
+        }
+        const anyModalOpen = MODAL_IDS.some(id => {
+          const el = document.getElementById(id);
+          return el && !el.classList.contains('hidden');
+        });
+        if (anyModalOpen) return;
+        const keyLower = String(e.key || '').toLowerCase();
+        if ((e.ctrlKey || e.metaKey) && keyLower === 'k') {
+          e.preventDefault();
+          if (state.readerOpen) closeReader();
+          setView('search');
+          const gi = document.getElementById('globalSearchInput');
+          if (gi) { gi.focus(); if (gi.select) gi.select(); }
           return;
         }
         if (isTyping) return;
@@ -6212,21 +7625,174 @@
           e.preventDefault();
           if (state.readerOpen) closeReader();
           setView('search');
-          document.getElementById('globalSearchInput').focus();
+          const gi = document.getElementById('globalSearchInput');
+          if (gi) { gi.focus(); if (gi.select) gi.select(); }
           return;
         }
         if (e.key === '?') {
-          document.getElementById('shortcutsModal').classList.remove('hidden');
+          e.preventDefault();
+          openShortcutsModal();
           return;
         }
-        if (!state.readerOpen) return;
-        const b = booksBySlug[state.readerSlug];
-        const isRtl = b && b.direction === 'rtl';
-        if (e.key === 'ArrowRight') { isRtl ? goPrevPage() : goNextPage(); }
-        else if (e.key === 'ArrowLeft') { isRtl ? goNextPage() : goPrevPage(); }
-        else if (e.key.toLowerCase() === 't') { openTocDrawer(); }
-        else if (e.key.toLowerCase() === 'b') { togglePageBookmark(); }
-        else if (e.key.toLowerCase() === 'm') { state.readerMode = state.readerMode === 'scan' ? 'text' : 'scan'; renderReader(); }
+        if (e.ctrlKey || e.metaKey || e.altKey) return;
+        if (e.key >= '1' && e.key <= '4') {
+          const viewMap = { '1': 'library', '2': 'search', '3': 'saved', '4': 'settings' };
+          const target = viewMap[e.key];
+          if (state.readerOpen) closeReader();
+          playSfx('click');
+          setView(target);
+          return;
+        }
+        if (keyLower === 'd') {
+          const themeBtn = document.getElementById('btnThemeToggle');
+          if (themeBtn) themeBtn.click();
+          return;
+        }
+        if (keyLower === 'u') {
+          const langBtn = document.getElementById('btnUiLangToggle');
+          if (langBtn) langBtn.click();
+          return;
+        }
+        if (e.shiftKey && keyLower === 'l') {
+          const sbBtn = document.getElementById('btnCollapseSidebar');
+          if (sbBtn) sbBtn.click();
+          return;
+        }
+        if (state.readerOpen) {
+          const b = booksBySlug[state.readerSlug];
+          if (!b) return;
+          const isRtl = b.direction === 'rtl';
+          if (e.key === 'ArrowRight') {
+            e.preventDefault();
+            if (e.shiftKey) jumpReaderPages(isRtl ? -10 : 10);
+            else if (isRtl) goPrevPage();
+            else goNextPage();
+            return;
+          }
+          if (e.key === 'ArrowLeft') {
+            e.preventDefault();
+            if (e.shiftKey) jumpReaderPages(isRtl ? 10 : -10);
+            else if (isRtl) goNextPage();
+            else goPrevPage();
+            return;
+          }
+          if (e.key === 'PageDown' || (e.key === ' ' && !e.shiftKey)) {
+            if (e.key === ' ' && isButtonLike) return;
+            e.preventDefault();
+            readerStepOrScroll(1);
+            return;
+          }
+          if (e.key === 'PageUp' || (e.key === ' ' && e.shiftKey)) {
+            if (e.key === ' ' && isButtonLike) return;
+            e.preventDefault();
+            readerStepOrScroll(-1);
+            return;
+          }
+          if (e.key === 'Home') {
+            e.preventDefault();
+            if (state.readerPage !== 1) { playSfx('page'); state.readerPage = 1; renderReader(); }
+            return;
+          }
+          if (e.key === 'End') {
+            e.preventDefault();
+            if (state.readerPage !== b.page_count) { playSfx('page'); state.readerPage = b.page_count; renderReader(); }
+            return;
+          }
+          if (e.key === '+' || e.key === '=') {
+            e.preventDefault();
+            const zi = document.getElementById('btnQuickZoomIn');
+            if (zi) zi.click();
+            return;
+          }
+          if (e.key === '-' || e.key === '_') {
+            e.preventDefault();
+            const zo = document.getElementById('btnQuickZoomOut');
+            if (zo) zo.click();
+            return;
+          }
+          if (e.key === '0') {
+            const zr = document.getElementById('btnQuickZoomReset');
+            if (zr) zr.click();
+            return;
+          }
+          if (e.shiftKey && keyLower === 'f') {
+            if (state.readerMode !== 'scan') return;
+            const fit = state.readerFitMode === 'screen' ? document.getElementById('btnQuickFitWidth') : document.getElementById('btnQuickFitScreen');
+            if (fit) fit.click();
+            return;
+          }
+          if (keyLower === 't') { openTocDrawer(); return; }
+          if (keyLower === 'b') { togglePageBookmark(); return; }
+          if (keyLower === 'm') { state.readerMode = state.readerMode === 'scan' ? 'text' : 'scan'; renderReader(); return; }
+          if (keyLower === 'n') { openNoteModal(); return; }
+          if (keyLower === 'c') { openCitationModal(state.readerSlug, state.readerPage); return; }
+          if (keyLower === 'j') { openJumpModal(); return; }
+          if (keyLower === 'f') {
+            if (browserFullscreenSupported()) toggleBrowserFullscreen();
+            else toggleImmersive();
+            return;
+          }
+          if (keyLower === 'v') { toggleImmersive(); return; }
+          if (keyLower === 'r') {
+            if (state.readerMode !== 'scan') return;
+            const rot = document.getElementById('btnQuickRotate');
+            if (rot) rot.click();
+            return;
+          }
+          if (keyLower === 'i') {
+            if (state.readerMode !== 'scan') return;
+            const inv = document.getElementById('btnQuickInvert');
+            if (inv) inv.click();
+            return;
+          }
+          if (keyLower === 'p') { cycleReaderPaperTone(); return; }
+          if (keyLower === 'a') {
+            if (state.readerMode !== 'text') return;
+            toggleReaderRichFormatting();
+            return;
+          }
+          if (keyLower === 's') {
+            if (state.readerMode !== 'text') return;
+            cycleReaderLineSpacing();
+            return;
+          }
+          if (keyLower === 'o') {
+            const bar = document.getElementById('readerOptsBar');
+            if (bar) bar.classList.toggle('hidden');
+            return;
+          }
+          if (keyLower === 'y') {
+            const txt = getMatanPageCopyText();
+            if (txt) {
+              copyText(txt, isUrUi() ? 'صفحہ کا متن کاپی ہو گیا' : 'Page text copied');
+              playSfx('click');
+            } else {
+              showToast(isUrUi() ? 'اس صفحے کا متن دستیاب نہیں' : 'Page text is not available');
+            }
+            return;
+          }
+          return;
+        }
+        if (state.view === 'library') {
+          if (keyLower === 'f') {
+            e.preventDefault();
+            const inp = document.getElementById('libSearchInput');
+            if (inp) { inp.focus(); if (inp.select) inp.select(); }
+            return;
+          }
+          if (keyLower === 'g') {
+            const btn = document.getElementById('btnToggleLayout');
+            if (btn) btn.click();
+            showToast(state.libLayout === 'grid' ? (isUrUi() ? 'گرڈ ویو' : 'Grid view') : (isUrUi() ? 'فہرست ویو' : 'List view'));
+            return;
+          }
+          if (keyLower === 's') {
+            e.preventDefault();
+            const sortSel = document.getElementById('libSortSelect');
+            if (sortSel) sortSel.focus();
+            return;
+          }
+        }
       });
 
       // RTL-Aware Touch Swipe + Two-Finger Pinch Zoom in Reader
@@ -6236,6 +7802,48 @@
       let pinchStartDist = 0;
       let pinchStartZoom = 100;
       const stageEl = document.getElementById('readerStage');
+      const matanCopyBarEl = document.getElementById('matanCopyBar');
+      if (matanCopyBarEl) {
+        matanCopyBarEl.addEventListener('click', e => {
+          const btn = e.target.closest('button[data-matan-copy]');
+          if (!btn) return;
+          e.preventDefault();
+          e.stopPropagation();
+          if (!matanCopyState) return;
+          const kind = btn.dataset.matanCopy;
+          const ur = isUrUi();
+          if (kind === 'line') copyText(matanCopyState.lineText, ur ? 'سطر کاپی ہو گئی' : 'Line copied');
+          else if (kind === 'para') copyText(matanCopyState.paraText, ur ? 'پیراگراف کاپی ہو گیا' : 'Paragraph copied');
+          else copyText(getMatanPageCopyText(), ur ? 'صفحہ کا متن کاپی ہو گیا' : 'Page text copied');
+          playSfx('click');
+          hideMatanCopyBar();
+        });
+        matanCopyBarEl.addEventListener('mousedown', e => e.stopPropagation());
+        matanCopyBarEl.addEventListener('touchstart', e => e.stopPropagation(), { passive: true });
+      }
+      document.addEventListener('pointerdown', e => {
+        if (!matanCopyState) return;
+        const bar = document.getElementById('matanCopyBar');
+        if (bar && bar.contains(e.target)) return;
+        hideMatanCopyBar();
+      }, { passive: true });
+      document.addEventListener('selectionchange', () => {
+        if (!matanCopyState) return;
+        const sel = window.getSelection ? window.getSelection() : null;
+        if (!sel || sel.isCollapsed || !String(sel).trim().length) return;
+        const body = document.getElementById('readerMatanBody');
+        if (!body) { hideMatanCopyBar(); return; }
+        const a = sel.anchorNode;
+        const f = sel.focusNode;
+        if ((a && body.contains(a)) || (f && body.contains(f))) hideMatanCopyBar();
+      });
+      stageEl.addEventListener('scroll', () => { if (matanCopyState) hideMatanCopyBar(); }, { passive: true });
+      stageEl.addEventListener('contextmenu', e => {
+        const body = document.getElementById('readerMatanBody');
+        if (body && body.contains(e.target)) hideMatanCopyBar();
+      });
+      window.addEventListener('resize', () => { if (matanCopyState) hideMatanCopyBar(); }, { passive: true });
+      window.addEventListener('orientationchange', () => { if (matanCopyState) hideMatanCopyBar(); }, { passive: true });
       stageEl.addEventListener('touchstart', e => {
         if (e.touches.length === 2 && state.readerMode === 'scan') {
           touchMulti = true;
