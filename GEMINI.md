@@ -84,7 +84,7 @@ This project (`C:\phpserver\www\muftiSB`) and **`C:\phpserver\www\PeerZulfiqarSB
 8. **Bilingual `offline.html`:** Urdu RTL + English LTR dark-mode-aware offline fallback card.
 9. **Backup / Restore v3.0 & Modal Safety:** Saves all 17 preferences (including `readerMatanRich` & `readerMatanSpacing`), `autoDownloadDone`, and offline books (auto re-download on restore). Confirmation modals stay strictly hidden until opened.
 10. **CI Release Fix (`.github/workflows/release.yml`):** Explicitly copies `app_data.js` into both offline Android APK (`android/app/src/bundled/assets/app_data.js`) and embedded Tauri Windows EXE (`www/app_data.js`).
-11. **v1.0.21 Feature Sync (`2027-01-01` from `PeerZulfiqarSB` v1.0.24–v1.0.27):** Matan line/paragraph/page quick copy toolbar; redesigned responsive modal dialogs, citation cards & TOC drawer; expanded keyboard shortcuts with searchable shortcut help; new settings controls for reading defaults, library/search defaults, storage & offline data, reduce motion, update check, and app install prompt. All muftiSB-specific identity, data, namespaces, URLs, and branding preserved (0 cross-brand leftovers).
+11. **v1.0.21 Feature Sync (`2027-01-01` from `PeerZulfiqarSB`):** Matan line/paragraph/page quick copy toolbar; redesigned responsive modal dialogs, citation cards & TOC drawer; expanded keyboard shortcuts with searchable shortcut help; new settings controls for reading defaults, library/search defaults, storage & offline data, reduce motion, update check, and app install prompt. All muftiSB-specific identity, data, namespaces, URLs, and branding preserved (0 cross-brand leftovers).
 
 ---
 
