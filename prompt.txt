@@ -1,0 +1,311 @@
+================================================================================
+MAKTABA MUFTI SYED MUKHTARUDDIN SHAH SAHIB (RA) — 4-LANGUAGE MATAN TRANSLATION
+& JSON GENERATION — AUTONOMOUS, RESUMABLE, SELF-SAVING GEMINI SCHEDULE/TASK PROMPT
+Repository: https://github.com/yasinULLAH/muftiSB (public, branch: main)
+Scope: 19 Books | 3,627 Total Pages | 3,610 Text Pages | 6,156,439 Source Chars
+Target Languages (ALL 4 per book, 100% page-aligned):
+  1. ur        (Urdu — اردو)
+  2. en        (English)
+  3. ar        (Arabic — العربية الفصحى)
+  4. roman_ur  (Roman Urdu — Latin transliteration of Urdu text)
+================================================================================
+
+### 0. EXECUTION MODE & ALREADY-COMPLETE GUARD (CHECK FIRST — EVERY RUN)
+This prompt runs either as a standalone Gemini Task or on a **2.5-hour recurring
+Gemini Scheduled Action** (`https://gemini.google.com/u/4/scheduled`). Because
+each scheduled run starts in a fresh environment, **Google Drive is the single
+source of truth for all saved progress, checkpoints, and outputs.**
+
+1. Search Google Drive (create it on Run 1 if missing) for the persistent master folder:
+   **`Maktaba MuftiSB - 4-Language Matan Progress`**
+   Inside it, maintain these exact subfolders/files:
+   - `progress.json` (live master state: `active_run` lock/heartbeat, completed books, in-progress book & completed chunk ranges, failed/retry items, run log, timestamps, audit summary, `overall_status`: `"IN_PROGRESS"` | `"COMPLETE"`)
+   - `PROGRESS_DASHBOARD.md` (human-readable progress table with `%`, pages done, books done, ETA, last updated timestamp)
+   - `books/<slug>/matan_4lang.json` (final audited 4-language JSON for each completed book)
+   - `checkpoints/<slug>/chunk_<start>_<end>.json` (partial page-range checkpoints for large books so zero work is ever lost even mid-book)
+   - `bundles/` (built once all 19/19 books are complete)
+   - `COMPLETION_REPORT.md` (written once all 19/19 books are complete and verified)
+
+2. **FAST-EXIT IF ALREADY DONE OR ANOTHER RUN IS STILL ACTIVE (OVERLAP PROTECTION):**
+   - **Already complete guard:** If `progress.json` exists in Google Drive AND `overall_status == "COMPLETE"` AND all 19 `books/<slug>/matan_4lang.json` files + all final `bundles/*` files are verified present in Google Drive, DO NOT redo any work and DO NOT overwrite any completed files. Simply reply:
+     `ALL 19/19 BOOKS (3,627/3,627 PAGES) ARE ALREADY 100% COMPLETE, AUDITED, AND SAVED ON GOOGLE DRIVE. You may now pause or delete this scheduled task.`
+     and exit cleanly.
+   - **Active-run overlap / heartbeat lock guard:** Generate a unique `run_id` (e.g., `run-YYYYMMDD-HHMMSS-<4hex>`). Read `progress.json.active_run`:
+     - If `active_run` is non-null AND `last_heartbeat` is **less than 35 minutes old** (UTC): another scheduled run is STILL actively working! **DO NOT modify `progress.json`, DO NOT touch any checkpoints, and DO NOT translate duplicate pages.** Simply reply:
+       `SKIPPED: Another run (<active_run.run_id>) is still active on <active_run.current_slug> (last heartbeat <N> min ago). Exiting cleanly to prevent duplicate work and Drive overwrite conflicts.`
+       and exit immediately.
+     - If `active_run` is non-null BUT `last_heartbeat` is **35 minutes old or older**: assume that previous run stopped/timed out unexpectedly. Safely take over by overwriting `active_run` with your new `run_id`, `started_at`, `last_heartbeat`, and `status: "RUNNING"`, **AND** re-scan the actual `books/` and `checkpoints/` folders in Google Drive so you keep every file the crashed run already saved (never rely on `progress.json` alone!).
+     - While running, refresh `active_run.last_heartbeat` in `progress.json` **every time you upload a chunk or book (at least every 10–15 minutes)** so a later trigger sees you are alive. Wait 15 seconds and re-read `progress.json` right after claiming the lock on startup to confirm your `run_id` won (if another simultaneous run won the write, exit cleanly).
+     - Before exiting (whether `COMPLETE` or pausing near time limit), ALWAYS set `active_run: null` in `progress.json` so the next scheduled run starts immediately without waiting 35 minutes.
+
+3. **AUTONOMOUS EXECUTION (NO QUESTIONS, NO PAUSING):**
+   If not yet complete, START IMMEDIATELY without asking clarifying questions or
+   confirmation. Work at full speed using **all 10 parallel subagents** (`invoke_subagent`,
+   continuously reusing finished workers via `send_message`). Save EVERY finished
+   chunk and book to Google Drive **immediately as it finishes** — NEVER wait until
+   the end of the run to save progress. Keep processing consecutive unfinished books
+   until either **100% of all 19 books are finished** OR the session approaches its
+   runtime/resource limit (in which case cleanly flush all completed chunks + update
+   `progress.json` & `PROGRESS_DASHBOARD.md` to Google Drive before exiting so the
+   next scheduled run resumes at the exact next unfinished page with zero duplicate work).
+
+---
+
+### 1. PUBLIC GITHUB DATA SOURCES (ZERO LOCAL UPLOAD NEEDED)
+All source data is already public on GitHub (`main` branch). Fetch using `curl -fsSL --retry 5 --retry-delay 2` (do NOT use Python `urllib` for large files):
+
+- **Master Catalog (49 KB):**
+  `https://raw.githubusercontent.com/yasinULLAH/muftiSB/main/maktaba/catalog.json`
+- **4-Language TOC Index (909 KB, reference terminology across ur/en/ar/roman_ur):**
+  `https://raw.githubusercontent.com/yasinULLAH/muftiSB/main/maktaba/toc_index.json`
+- **Per-Book Source JSON (exact pages, page numbers, OCR text, metadata, TOC):**
+  `https://raw.githubusercontent.com/yasinULLAH/muftiSB/main/maktaba/books/<slug>/book.json`
+- **Per-Book Full Plain Text (optional quick inspection):**
+  `https://raw.githubusercontent.com/yasinULLAH/muftiSB/main/maktaba/books/<slug>/full_text.txt`
+- **Existing Urdu Matan Bundle (2.48 MB gzip, optional reference):**
+  `https://raw.githubusercontent.com/yasinULLAH/muftiSB/main/maktaba/matan_index.json.gz`
+- **GitHub Pages Mirror (fallback if raw.githubusercontent.com throttles):**
+  `https://yasinullah.github.io/muftiSB/maktaba/books/<slug>/book.json`
+
+Verify every downloaded `book.json` parses cleanly and check `len(data["pages"]) == page_count` before translating. Total size of all 19 `book.json` files combined is only **12.51 MB**.
+
+---
+
+### 2. AUTHOR IDENTITY & NON-NEGOTIABLE HONORIFIC / QUALITY RULES
+- **Author (Deceased — Passed Away):**
+  - Urdu: حضرت مفتی سید مختار الدین شاہ صاحب رحمۃ اللہ علیہ
+  - English: Hazrat Mufti Syed Mukhtaruddin Shah Sahib (Rahmatullahi Alayh)
+  - Arabic: فضيلة المفتي السيد مختار الدين شاه رحمه الله تعالى
+  - Roman Urdu: Hazrat Mufti Syed Mukhtaruddin Shah Sahib Rahmatullahi Alayh
+- **STRICT HONORIFIC RULE:**
+  - The author has passed away. In ALL generated translations (`en`, `ar`, `roman_ur`) and ALL metadata fields, ALWAYS use **رحمۃ اللہ علیہ / Rahmatullahi Alayh / رحمه الله تعالى** (never `دامت برکاتہم` / `مدظلہ` / `Damat Barakatuhum` / `Maddazilluhu` / `(db)` for him). Older scanned title pages may contain `مدظلہ` or `دامت برکاتہم` in raw OCR because they were printed during his lifetime — keep the existing source-language field verbatim EXCEPT normalize the author's honorific cleanly in metadata and newly generated translations.
+  - Other deceased scholars (e.g., Maulana Muhammad Zakariyya Kandhlawi, Maulana Muhammad Hasan Jan Madani, Maulana Ashraf Ali Thanvi) MUST also keep `رحمۃ اللہ علیہ` / `Rahmatullahi Alayh` / `رحمه الله`. Living scholars mentioned in endorsements (e.g., `مدظلہ العالی` / `دامت برکاتہم` / `حفظہ اللہ`) keep their source honorific.
+- **NO SUMMARIZING, NO SKIPPING, NO TRUNCATION, NO FABRICATION:**
+  - Translate **100% of every non-blank page** faithfully, paragraph by paragraph, preserving headings, Q&A markers, Mas'ala/Faida labels, footnotes, citations, book titles, numbering, and lists.
+  - Do NOT use Google Translate APIs, crude word-for-word scripts, placeholder text, or summaries. Use high-quality LLM scholarly Islamic translation via your parallel subagents.
+  - NEVER emit markdown code fences (```) or translator notes inside page text strings.
+  - Ensure **0** `\ufffd` replacement characters and **0** Devanagari (`\u0900-\u097F`) characters.
+- **LANGUAGE-SPECIFIC FIDELITY STANDARDS:**
+  1. **`text_ur` (Urdu — اردو):**
+     - For `ur` and `ur-ar` books: copy **100% verbatim** from source `book.json` (`page["text"]`).
+     - For `en` and `en-ar` books: produce clear, natural, scholarly Islamic Urdu (`اردو`). Preserve Quranic ayahs & Hadiths verbatim in Arabic with tashkeel followed by accurate Urdu meaning.
+  2. **`text_en` (English):**
+     - For `en` and `en-ar` books: copy **100% verbatim** from source `book.json` (`page["text"]`).
+     - For `ur` and `ur-ar` books: produce fluent, accurate, scholarly Islamic English. Preserve proper Islamic terms clearly (e.g., Tawheed, Shirk, Taqwa, Sunnah, Fiqh, Tasawwuf, Nafs, Zikr) and standard honorifics (`ﷺ`, `AS`, `RA`, `Rahmatullahi Alayh`). Preserve short Quranic/Hadith Arabic phrases where already emphasized, accompanied by accurate English translation.
+  3. **`text_ar` (Arabic — العربية):**
+     - Translate prose into **fluent, classical, formal scholarly Arabic (فصحى رصينة)** suitable for Islamic jurisprudence, Aqeedah, and Tasawwuf literature.
+     - **CRITICAL:** When the source page ALREADY contains a Quranic ayah, Hadith, or Arabic quotation, **preserve the original Arabic verbatim with full tashkeel/diacritics** — NEVER double-translate it into Urdu/English and back into Arabic!
+     - Use proper Arabic honorifics (`صلى الله عليه وسلم`, `عليه السلام`, `رضي الله عنه`, `رحمه الله تعالى`).
+  4. **`text_roman_ur` (Roman Urdu):**
+     - Produce a **faithful Roman Urdu transliteration of the Urdu wording** (NOT an English translation!).
+     - Use clean, consistent, readable South Asian Roman Urdu spelling (e.g., `Allah Ta'ala`, `Nabi Kareem ﷺ`, `Iman`, `Tawheed`, `Shirk`, `Sunnah`, `Qur'an-e-Pak`, `Hadith Sharif`, `Sahaba Kiram`, `Akhirat`, `Rahmatullahi Alayh`, `Zikr`, `Talaq`, `Nikah`).
+     - Keep Quranic ayahs / verbatim Hadith Arabic lines intact in original Arabic script (so sacred Arabic text is never mangled) and write their Urdu explanation/translation in clean Roman Urdu.
+- **SPECIAL HANDLING FOR THE 3 NON-PURE-URDU BOOKS:**
+  - `atheism-to-islam` (`language: "en"`, 126 pages): `text_en` is verbatim source. Translate to `text_ur`, `text_ar`, `text_roman_ur`. You may optionally reference `dahriyyat-se-islam-ki-taraf` for consistent author terminology, while STRICTLY preserving `atheism-to-islam`'s own 126-page structure and exact content.
+  - `munajatul-faqeer-english` (`language: "en-ar"`, 154 pages): Bilingual prayer book. Keep every Arabic dua/ayah **verbatim with full tashkeel** across languages. `text_en` = verbatim source; `text_ur` = Arabic duas + Urdu translation/headings; `text_ar` = full Arabic headings/instructions + verbatim Arabic duas; `text_roman_ur` = Arabic duas + clean Roman Urdu meaning/headings.
+  - `munajatul-faqeer-urdu` (`language: "ur-ar"`, 207 pages): Bilingual prayer book. Keep every Arabic dua/ayah **verbatim with full tashkeel** across languages. `text_ur` = verbatim source; `text_en` = Arabic duas + English translation/headings; `text_ar` = full Arabic headings/instructions + verbatim Arabic duas; `text_roman_ur` = Arabic duas + clean Roman Urdu meaning/headings.
+- **BLANK PAGES:**
+  - If `page["text"].strip() == ""`, emit `is_blank: true` and `""` for all 4 keys (`text_ur`, `text_en`, `text_ar`, `text_roman_ur`) so every book preserves **100% exact page count alignment** with `book.json` (`3,627 / 3,627`).
+- **TERMINOLOGY CONSISTENCY:**
+  - Use the exact 4-language book titles, author strings, and chapter headings from `catalog.json` and `toc_index.json` when translating chapter titles inside the matan so reader headings match the existing 4-language TOC seamlessly.
+
+---
+
+### 3. COMPLETE BOOK QUEUE (19 BOOKS, SMALLEST-FIRST FOR FAST CHECKPOINTING)
+Work strictly in this priority order (skipping any book already marked `complete` in `progress.json` on Google Drive). Do NOT stop after one batch if runtime capacity remains — keep going until finished or near session limit!
+
+#### Batch 1 — 11 Small & Medium Books (1,130 pages | 1,116 text pages | 1,461,852 chars)
+ 1. `islam-aur-aaj-ka-musalman` | lang=`ur` | 17 pages (17 text) | 28,084 chars | اسلام اور آج کا مسلمان / Islam and Today's Muslim / الإسلام ومسلم اليوم / Islam Aur Aaj Ka Musalman
+ 2. `radd-e-jamhooriyat` | lang=`ur` | 25 pages (25 text) | 43,610 chars | رد جمہوریت / Radd-e-Jamhooriyat (Refutation of Democracy) / رد الديمقراطية / Radd-e-Jamhooriyat
+ 3. `islam-kay-naam-par-rooh-i-islam-ko-mitanai-ki-shaitani-sazish` | lang=`ur` | 32 pages (32 text) | 58,529 chars | اسلام کے نام پر روحِ اسلام کو مٹانے کی شیطانی سازشیں / Satanic Conspiracies to Erase the Spirit of Islam in the Name of Islam / المؤامرة الشيطانية لمحو روح الإسلام باسم الإسلام / Islam Ke Naam Par Rooh-e-Islam Ko Mitane Ki Shaitani Sazish
+ 4. `hajj-o-umrah-asan-tariqa` | lang=`ur` | 77 pages (76 text) | 75,486 chars | حج و عمرہ اور اُن کا آسان و مختصر طریقہ / Hajj and Umrah: An Easy and Concise Guide / الطريقة الميسرة للحج والعمرة / Hajj o Umrah Ka Asan Tariqa
+ 5. `raah-i-mohabbat` | lang=`ur` | 74 pages (74 text) | 135,240 chars | راہِ محبت / Raah-i-Mohabbat (The Path of Love) / طريق المحبة / Raah-e-Mohabbat
+ 6. `munajatul-faqeer-urdu` | lang=`ur-ar` | 207 pages (206 text) | 145,586 chars | مُنَاجَاةُ الْفَقِيرِ (اردو) / Munajat-ul-Faqeer (Urdu) / مناجاة الفقير (أردو) / Munajat-ul-Faqeer (Urdu)
+ 7. `kitab-ul-qasam` | lang=`ur` | 101 pages (89 text) | 150,943 chars | کتاب القسم / Kitab-ul-Qasam / كتاب القسم والنذر / Kitab-ul-Qasam
+ 8. `munajatul-faqeer-english` | lang=`en-ar` | 154 pages (154 text) | 174,519 chars | مُنَاجَاةُ الْفَقِيرِ (انگریزی) / Munajat-ul-Faqeer (English) / مناجاة الفقير (إنجليزي) / Munajat-ul-Faqeer (English)
+ 9. `kitab-ul-nikah` | lang=`ur` | 126 pages (126 text) | 207,512 chars | کتاب النکاح / Kitab-ul-Nikah (The Book of Marriage) / كتاب النكاح / Kitab-ul-Nikah
+10. `kitab-ul-haidh` | lang=`ur` | 167 pages (167 text) | 207,519 chars | کتاب الحیض / Kitab-ul-Haidh / كتاب الحيض / Kitab-ul-Haidh
+11. `aaina-i-iman` | lang=`ur` | 150 pages (150 text) | 234,824 chars | آئینہ ایمان / Aaina-i-Iman (The Mirror of Faith) / مرآة الإيمان / Aaina-e-Iman
+
+#### Batch 2 — 4 Medium Books (771 pages | 768 text pages | 1,450,634 chars)
+12. `islahi-majalis` | lang=`ur` | 194 pages (193 text) | 270,970 chars | اصلاحی مجالس / Islahi Majalis (Gatherings of Spiritual Reformation) / المجالس الإصلاحية / Islahi Majalis
+13. `dahriyyat-se-islam-ki-taraf` | lang=`ur` | 203 pages (203 text) | 380,794 chars | دہریت سے اسلام کی طرف / Dahriyyat Se Islam Ki Taraf / من الإلحاد إلى الإسلام / Dahriyyat Se Islam Ki Taraf
+14. `atheism-to-islam` | lang=`en` | 126 pages (124 text) | 397,788 chars | دہریت سے اسلام تک (انگریزی ترجمہ) / Atheism to Islam / من الإلحاد إلى الإسلام / Dahriyyat Se Islam Ki Taraf (English)
+15. `aqida-aur-aqidat` | lang=`ur` | 248 pages (248 text) | 401,082 chars | عقیدہ اور عقیدت / Aqida Aur Aqidat / العقيدة والولاء (الاعتقاد والمحبة) / Aqida Aur Aqidat
+
+#### Batch 3 — 2 Large Books (654 pages | 654 text pages | 1,283,131 chars)
+16. `kitab-ul-talaq` | lang=`ur` | 242 pages (242 text) | 455,910 chars | کتاب الطلاق / Kitab-ul-Talaq (The Book of Divorce) / كتاب الطلاق / Kitab-ul-Talaq
+17. `zikrullah-kay-fazail-wa-masail` | lang=`ur` | 412 pages (412 text) | 827,221 chars | ذکر اللہ کے فضائل و مسائل / Zikrullah Kay Fazail Wa Masail / فضائل ذكر الله ومسائله / Zikrullah Ke Fazail wa Masail
+
+#### Batch 4 — Large Volume (521 pages | 521 text pages | 967,116 chars)
+18. `imani-sifaat-vol-2` | lang=`ur` | 521 pages (521 text) | 967,116 chars | ایمانی صفات (جلد دوم) / Imani Sifaat (Volume 2) / الصفات الإيمانية - المجلد الثاني / Imani Sifaat Jild 2
+
+#### Batch 5 — Large Volume & Final Master Packaging (551 pages | 551 text pages | 993,706 chars)
+19. `imani-sifaat-vol-1` | lang=`ur` | 551 pages (551 text) | 993,706 chars | ایمانی صفات (جلد اول) / Imani Sifaat (Volume 1) / الصفات الإيمانية - المجلد الأول / Imani Sifaat Jild 1
+
+---
+
+### 4. EXACT OUTPUT JSON SCHEMAS (DROP-IN READY FOR `muftiSB`)
+
+#### A. Per-Book 4-Language JSON (`books/<slug>/matan_4lang.json`)
+```json
+{
+  "schema_version": "1.0",
+  "slug": "aaina-i-iman",
+  "source_language": "ur",
+  "languages": ["ur", "en", "ar", "roman_ur"],
+  "title_urdu": "آئینہ ایمان",
+  "title_english": "Aaina-i-Iman (The Mirror of Faith)",
+  "title_arabic": "مرآة الإيمان",
+  "title_roman_urdu": "Aaina-e-Iman",
+  "author_urdu": "مفتی سید مختار الدین شاہ صاحب رحمۃ اللہ علیہ",
+  "author_english": "Mufti Syed Mukhtaruddin Shah (Rahmatullahi Alayh)",
+  "author_arabic": "فضيلة المفتي السيد مختار الدين شاه رحمه الله تعالى",
+  "author_roman_urdu": "Mufti Syed Mukhtaruddin Shah Rahmatullahi Alayh",
+  "category": "Aqeedah",
+  "page_count": 150,
+  "text_pages_count": 150,
+  "generated_at": "2027-01-01T12:00:00Z",
+  "char_counts": {
+    "ur": 234824,
+    "en": 0,
+    "ar": 0,
+    "roman_ur": 0
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "printed_page": null,
+      "is_blank": false,
+      "source_lang": "ur",
+      "text_ur": "...",
+      "text_en": "...",
+      "text_ar": "...",
+      "text_roman_ur": "..."
+    }
+  ]
+}
+```
+*(Update `char_counts` with the exact computed character totals for every language.)*
+
+#### B. Final App-Ready Per-Language Gzip Bundles (`bundles/`) — Build Once 19/19 Complete
+Exact drop-in match for `muftiSB`'s existing `maktaba/matan_index.json.gz` schema (`{"v": 1, "books": {"<slug>": [page1_text, page2_text, ...]}}`):
+- `bundles/matan_index_ur.json.gz` (`{"v": 1, "lang": "ur", "books": { ... }}`)
+- `bundles/matan_index_en.json.gz` (`{"v": 1, "lang": "en", "books": { ... }}`)
+- `bundles/matan_index_ar.json.gz` (`{"v": 1, "lang": "ar", "books": { ... }}`)
+- `bundles/matan_index_roman_ur.json.gz` (`{"v": 1, "lang": "roman_ur", "books": { ... }}`)
+- `bundles/matan_4lang_catalog.json` (summary manifest: all 19 books, `slug`, `source_language`, `page_count`, `text_pages_count`, `char_counts` for all 4 langs, `sha256` of `matan_4lang.json`, `audit_status`, `completed_at`, total counts, gzip byte sizes)
+- `bundles/muftisb_matan_4lang_complete.zip` (`ZIP_DEFLATED`: contains all 19 `books/<slug>/matan_4lang.json` files + `matan_4lang_catalog.json` + all 4 `matan_index_*.json.gz` bundles + `COMPLETION_REPORT.md`). Split cleanly into <=250 MB parts (`part1.zip`, `part2.zip`, ...) ONLY if the archive exceeds 250 MB.
+
+#### C. Live Progress State File (`progress.json` on Google Drive)
+```json
+{
+  "project": "Maktaba MuftiSB 4-Language Matan",
+  "repo": "https://github.com/yasinULLAH/muftiSB",
+  "overall_status": "IN_PROGRESS",
+  "active_run": {
+    "run_id": "run-20270101-120000-a1b2",
+    "started_at": "2027-01-01T12:00:00Z",
+    "last_heartbeat": "2027-01-01T12:15:00Z",
+    "current_slug": "islam-aur-aaj-ka-musalman",
+    "status": "RUNNING"
+  },
+  "total_books": 19,
+  "completed_books_count": 0,
+  "total_pages": 3627,
+  "completed_pages_count": 0,
+  "last_updated": "2027-01-01T12:00:00Z",
+  "run_count": 1,
+  "completed_books": [],
+  "in_progress_book": {
+    "slug": null,
+    "page_count": 0,
+    "completed_chunks": [],
+    "missing_pages": []
+  },
+  "books_status": {},
+  "history": []
+}
+```
+Update `progress.json` AND `PROGRESS_DASHBOARD.md` on Google Drive after:
+- Every completed chunk (for large books >=150 pages)
+- Every completed & audited book
+- The end of every run (even if partially complete)
+
+---
+
+### 5. PARALLEL EXECUTION & CHECKPOINT PIPELINE (FOLLOW EXACTLY)
+
+1. **Sync State from Google Drive (Start of Every Run):**
+   - Download `progress.json` from `Maktaba MuftiSB - 4-Language Matan Progress` on Google Drive (or initialize it on Run 1).
+   - Check which books are already in `completed_books` (AND verify their `books/<slug>/matan_4lang.json` file exists on Drive; if a completed book file exists on Drive even though `progress.json` missed recording it during an abrupt stop, adopt it as complete!).
+   - If `in_progress_book.slug` is set (or any `checkpoints/<slug>/chunk_*.json` files exist on Drive), download all valid existing chunk files for that slug so you skip already-finished page ranges and resume on the exact missing pages only!
+
+2. **Fetch Only Needed Source `book.json` Files from GitHub:**
+   - Download `catalog.json` and `toc_index.json` once per run.
+   - Download `books/<slug>/book.json` for the current book(s) being processed.
+
+3. **Chunk & Translate Using 10 Parallel Subagents:**
+   - Split the current book's non-blank pages into small, reliable chunks of **10–15 pages** (or ~15k–25k source chars per chunk, whichever is smaller — prevents LLM output truncation!).
+   - Dispatch chunks across **10 parallel subagents** (`invoke_subagent`, then continuously reuse finished workers via `send_message`).
+   - Each worker writes ONLY to its own unique UTF-8 JSON file (`work/chunks/<slug>/chunk_<start>_<end>.json`) — NEVER share a file between two workers.
+   - Worker output for each page MUST be valid JSON with exact `page_number`, `printed_page`, `is_blank`, `source_lang`, `text_ur`, `text_en`, `text_ar`, `text_roman_ur`.
+   - For pages >10,000 source characters, translate that single page in its own dedicated call so nothing is ever truncated!
+   - **Immediately validate each returned chunk:**
+     - Valid UTF-8 JSON parse
+     - Every expected `page_number` in chunk present
+     - Every non-blank page has non-empty `text_ur`, `text_en`, `text_ar`, and `text_roman_ur`
+     - Sanity length ratio check (no suspiciously truncated summary: for Urdu→English/Arabic/Roman Urdu, flag & re-translate any non-blank page whose translation is `< 35%` of source character length unless the page is mostly pure Arabic quotes copied verbatim!)
+     - `0` `\ufffd`, `0` Devanagari, `0` markdown code fences (```` ``` ````)
+     - Upload valid chunk immediately to Google Drive under `checkpoints/<slug>/` for books >=150 pages and update `progress.json`.
+
+4. **Assemble & Audit Each Completed Book:**
+   - Run a Python validation script to merge all chunks for `<slug>` in ascending `page_number` order (1..`page_count`).
+   - Assert ALL hard thresholds:
+     - `missing_pages == 0`
+     - `duplicate_pages == 0`
+     - `empty_translation_on_non_blank_page == 0`
+     - `invalid_json_files == 0`
+     - `ufffd_count == 0`
+     - `devanagari_count == 0`
+     - `code_fences_count == 0`
+     - `exact_page_count_match == True`
+     - Author honorific check in metadata & newly generated translations (`مدظلہ` / `دامت برکاتہم` / `Maddazilluhu` / `Damat Barakatuhum` NOT applied to Mufti Syed Mukhtaruddin Shah Sahib)
+   - Write final `books/<slug>/matan_4lang.json` (UTF-8, `ensure_ascii=False`, compact or 2-space readable JSON — compact `separators=(',',':')` is great for size, or valid formatted JSON).
+   - **Immediately upload `books/<slug>/matan_4lang.json` to Google Drive**, add `<slug>` to `completed_books` in `progress.json`, clear `in_progress_book`, update `PROGRESS_DASHBOARD.md`, and push both updated status files to Google Drive!
+   - You may clean up `checkpoints/<slug>/` once `books/<slug>/matan_4lang.json` is verified uploaded on Google Drive (optional; keeping `progress.json` updated is mandatory).
+
+5. **40-Minute Progress & ETA Update (DO NOT STOP WORK):**
+   - While running, post a short, clear progress report every ~40 minutes showing:
+     - Books done / 19 (`%`), pages done / 3,627 (`%`), current book & chunk
+     - Elapsed time, pace (pages/min or books/hr), realistic ETA
+     - Confirmation that completed books/chunks are already synced to Google Drive
+   - Immediately continue working after posting — do NOT pause or ask permission.
+
+6. **Final Packaging & Full Google Drive Verification (ONLY When 19/19 Books Are Complete):**
+   - Download/gather all 19 verified `books/<slug>/matan_4lang.json` files.
+   - Build:
+     - `bundles/matan_index_ur.json.gz`
+     - `bundles/matan_index_en.json.gz`
+     - `bundles/matan_index_ar.json.gz`
+     - `bundles/matan_index_roman_ur.json.gz`
+     - `bundles/matan_4lang_catalog.json`
+     - `bundles/muftisb_matan_4lang_complete.zip` (split <=250 MB if needed)
+     - `COMPLETION_REPORT.md` (full table: Book | Source Lang | Pages | Text Pages | UR Chars | EN Chars | AR Chars | Roman UR Chars | Audit Status | SHA256)
+   - Verify EVERY gzip bundle decompresses cleanly with all 19 books and exact page counts summing to `3,627`.
+   - Upload ALL final files to Google Drive inside `Maktaba MuftiSB - 4-Language Matan Progress/bundles/` (plus `COMPLETION_REPORT.md` at folder root).
+   - Verify that 100% of local files (19 per-book JSONs + 4 gzip bundles + catalog JSON + master ZIP(s) + `progress.json` + `PROGRESS_DASHBOARD.md` + `COMPLETION_REPORT.md`) exist in Google Drive with non-zero matching sizes.
+   - If any upload fails due to size/timeout, split cleanly and upload each part until 100% verified.
+   - Set `overall_status = "COMPLETE"` and `active_run = null` in `progress.json` and save final `progress.json` + `PROGRESS_DASHBOARD.md` to Google Drive.
+   - Share the Google Drive folder link, display summary verification table, call `google:show_file` on smaller deliverables that fit chat limits, and clearly state:
+     **`100% COMPLETE — All 19/19 books (3,627/3,627 pages) in 4 languages are audited and uploaded to Google Drive. You may now pause or delete this scheduled task.`**
+
+7. **Clean Graceful Exit (If Session Time/Resource Limit Nears Before 19/19):**
+   - Finish in-flight chunk writes, validate them, upload every completed chunk & book to Google Drive.
+   - Update `progress.json` (`overall_status: "IN_PROGRESS"`, `active_run: null`, exact `completed_books`, `in_progress_book.completed_chunks`, run timestamp) and `PROGRESS_DASHBOARD.md` on Google Drive.
+   - Post a short run summary with:
+     - Books completed this run & cumulative (`X / 19`)
+     - Pages completed this run & cumulative (`Y / 3,627`, `%`)
+     - Exact next resume point (`<slug>`, page `<N>`)
+     - Google Drive folder link confirming everything is auto-saved for you and for the next scheduled run.
+================================================================================
