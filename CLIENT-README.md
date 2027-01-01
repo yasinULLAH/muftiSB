@@ -9,11 +9,11 @@
 <!-- DOWNLOADS:START -->
 ## 📥 ایپ ڈاؤن لوڈ کریں
 
-Latest release: [v1.0.20](https://github.com/yasinULLAH/muftiSB/releases/tag/v1.0.20)
+Latest release: [v1.0.21](https://github.com/yasinULLAH/muftiSB/releases/tag/v1.0.21)
 
 | ڈاؤن لوڈ | پلیٹ فارم | تفصیل |
 |---|---|---|
-| [**Maktaba-v1.0.20-offline.apk**](https://github.com/yasinULLAH/muftiSB/releases/download/v1.0.20/Maktaba-v1.0.20-offline.apk) | اینڈرائیڈ | **آف لائن APK** - پوری ایپ اور تمام 19 کتابیں فائل کے اندر ہیں۔ انٹرنیٹ کے بغیر ہمیشہ چلتی ہے۔ نیا ورژن اسی کے اوپر انسٹال کریں، آپ کا ڈیٹا محفوظ رہتا ہے۔ |
+| [**Maktaba-v1.0.21-offline.apk**](https://github.com/yasinULLAH/muftiSB/releases/download/v1.0.21/Maktaba-v1.0.21-offline.apk) | اینڈرائیڈ | **آف لائن APK** - پوری ایپ اور تمام 19 کتابیں فائل کے اندر ہیں۔ انٹرنیٹ کے بغیر ہمیشہ چلتی ہے۔ نیا ورژن اسی کے اوپر انسٹال کریں، آپ کا ڈیٹا محفوظ رہتا ہے۔ |
 | [**Maktaba-live.apk**](https://github.com/yasinULLAH/muftiSB/releases/latest/download/Maktaba-live.apk) | اینڈرائیڈ | **لائیو APK** - ایک بار انسٹال کریں اور بھول جائیں۔ صرف پہلی بار انٹرنیٹ چاہیے، پھر خود اپ ڈیٹ ہوتی رہتی ہے۔ **روزانہ استعمال کے لیے بہترین۔** |
 | [**Maktaba-portable.exe**](https://github.com/yasinULLAH/muftiSB/releases/latest/download/Maktaba-portable.exe) | ونڈوز 10 / 11 | **پورٹیبل EXE** - صرف ایک فائل، انسٹال کی ضرورت نہیں، انٹرنیٹ کے بغیر چلتی ہے، USB سے بھی چلتی ہے۔ |
 | [**براؤزر میں کھولیں (PWA)**](https://yasinullah.github.io/muftiSB/) | ہر ڈیوائس | ویب ایپ کھول کر *Install app* یا *Add to Home screen* دبائیں۔ پہلی وزٹ کے بعد انٹرنیٹ کے بغیر بھی چلتی ہے۔ |
