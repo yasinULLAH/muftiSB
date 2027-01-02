@@ -1,1 +1,7 @@
-{"name":"Maktaba","version":"1.0.21","version_code":121,"commit":"9a337dd6920370160a01e48d97f6bb861e9f989d","built":"2027-01-01T04:40:53Z"}
+{
+  "name": "Maktaba",
+  "version": "1.0.22",
+  "version_code": 122,
+  "commit": "df49ddc",
+  "built": "2027-01-02T04:01:15Z"
+}

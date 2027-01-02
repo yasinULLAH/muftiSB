@@ -1,4 +1,4 @@
-const APP_VERSION = '1.0.21';
+const APP_VERSION = '1.0.22';
 const PRECACHE_URLS = [
   "index.html",
   "manifest.json",
@@ -31,16 +31,24 @@ self.addEventListener('install', (event) => {
         } catch (error) {}
       }));
     }
+    const indexCached = await cache.match(new Request('index.html'), { ignoreSearch: true });
+    if (!indexCached) {
+      throw new Error('Critical shell index.html not cached');
+    }
     await self.skipWaiting();
   })());
 });
 
 self.addEventListener('activate', (event) => {
   event.waitUntil((async () => {
-    const keys = await caches.keys();
-    await Promise.all(keys
-      .filter((key) => key.startsWith('pwa-cache-') && key !== CACHE_NAME)
-      .map((key) => caches.delete(key)));
+    const cache = await caches.open(CACHE_NAME);
+    const hasShell = await cache.match(new Request('index.html'), { ignoreSearch: true });
+    if (hasShell) {
+      const keys = await caches.keys();
+      await Promise.all(keys
+        .filter((key) => key.startsWith('pwa-cache-') && key !== CACHE_NAME)
+        .map((key) => caches.delete(key)));
+    }
     await self.clients.claim();
   })());
 });
@@ -61,11 +69,27 @@ async function matchAny(request) {
   const rtCache = await caches.open(RUNTIME_CACHE);
   const rt = await rtCache.match(request, { ignoreSearch: true });
   if (rt) return rt;
+  let indexUrl = null;
   try {
     const url = new URL(request.url);
     if (url.pathname.endsWith('/')) {
-      const indexUrl = url.origin + url.pathname + 'index.html';
-      return (await shellCache.match(indexUrl, { ignoreSearch: true })) || null;
+      indexUrl = url.origin + url.pathname + 'index.html';
+      const idx = await shellCache.match(indexUrl, { ignoreSearch: true });
+      if (idx) return idx;
+    }
+  } catch (error) {}
+  try {
+    const keys = await caches.keys();
+    for (const key of keys) {
+      if (key.startsWith('pwa-cache-') && key !== CACHE_NAME) {
+        const oldCache = await caches.open(key);
+        const hit = await oldCache.match(request, { ignoreSearch: true });
+        if (hit) return hit;
+        if (indexUrl) {
+          const oldIdx = await oldCache.match(indexUrl, { ignoreSearch: true });
+          if (oldIdx) return oldIdx;
+        }
+      }
     }
   } catch (error) {}
   return null;
@@ -110,11 +134,14 @@ self.addEventListener('fetch', (event) => {
         }
         return response;
       }).catch(() => null);
-      if (cached) return cached;
+      if (cached) {
+        event.waitUntil(refresh);
+        return cached;
+      }
       const response = await refresh;
       if (response && response.ok) return response;
       const scopeIndex = new URL('index.html', self.registration.scope).toString();
-      return (await cache.match(scopeIndex, { ignoreSearch: true })) || (await offlineFallback());
+      return (await matchAny(new Request(scopeIndex))) || (await offlineFallback());
     })());
     return;
   }

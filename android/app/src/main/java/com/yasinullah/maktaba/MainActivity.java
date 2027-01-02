@@ -9,6 +9,9 @@ import android.content.Context;
 import android.content.Intent;
 import android.graphics.Color;
 import android.graphics.Typeface;
+import android.net.ConnectivityManager;
+import android.net.Network;
+import android.net.NetworkCapabilities;
 import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
@@ -64,6 +67,8 @@ public class MainActivity extends Activity {
     private static final int REQ_FILE_CHOOSER = 4711;
     private ValueCallback<Uri[]> filePathCallback;
     private boolean backPressedOnce = false;
+    private int coldStartRetries = 0;
+    private boolean showingErrorPage = false;
     private final Handler uiHandler = new Handler(Looper.getMainLooper());
 
     private boolean isBundled() {
@@ -138,10 +143,45 @@ public class MainActivity extends Activity {
             }
 
             @Override
-            public void onReceivedError(WebView view, WebResourceRequest request, WebResourceError error) {
-                if (request.isForMainFrame()) {
-                    showErrorPage(error == null ? "Unknown error" : String.valueOf(error.getDescription()));
+            public void onPageFinished(WebView view, String url) {
+                super.onPageFinished(view, url);
+                if (!showingErrorPage && url != null && !url.startsWith("data:") && !url.startsWith("about:")) {
+                    coldStartRetries = 0;
+                    if (!isBundled() && isNetworkAvailable()) {
+                        try {
+                            view.getSettings().setCacheMode(WebSettings.LOAD_DEFAULT);
+                        } catch (Throwable ignored) {
+                        }
+                    }
                 }
+            }
+
+            @Override
+            public void onReceivedError(WebView view, WebResourceRequest request, WebResourceError error) {
+                if (!request.isForMainFrame()) {
+                    return;
+                }
+                int code = error == null ? -1 : error.getErrorCode();
+                String desc = error == null ? "Unknown error" : String.valueOf(error.getDescription());
+                if (!isBundled() && coldStartRetries < 2 && isRecoverableNetworkError(code)) {
+                    coldStartRetries++;
+                    try {
+                        view.getSettings().setCacheMode(WebSettings.LOAD_CACHE_ELSE_NETWORK);
+                    } catch (Throwable ignored) {
+                    }
+                    long delay = coldStartRetries == 1 ? 350L : 900L;
+                    uiHandler.postDelayed(new Runnable() {
+                        @Override
+                        public void run() {
+                            if (webView != null) {
+                                showingErrorPage = false;
+                                webView.loadUrl(startUrl());
+                            }
+                        }
+                    }, delay);
+                    return;
+                }
+                showErrorPage(desc);
             }
 
             @Override
@@ -167,9 +207,11 @@ public class MainActivity extends Activity {
             }
         });
 
+        applyCacheModeForNetwork();
         if (savedInstanceState != null) {
             webView.restoreState(savedInstanceState);
         } else {
+            showingErrorPage = false;
             webView.loadUrl(startUrl());
         }
 
@@ -380,8 +422,39 @@ public class MainActivity extends Activity {
                 || mime.contains("svg+xml");
     }
 
+    private boolean isNetworkAvailable() {
+        try {
+            ConnectivityManager cm = (ConnectivityManager) getSystemService(Context.CONNECTIVITY_SERVICE);
+            if (cm == null) return false;
+            Network network = cm.getActiveNetwork();
+            if (network == null) return false;
+            NetworkCapabilities caps = cm.getNetworkCapabilities(network);
+            return caps != null && caps.hasCapability(NetworkCapabilities.NET_CAPABILITY_INTERNET);
+        } catch (Throwable ignored) {
+            return true;
+        }
+    }
+
+    private void applyCacheModeForNetwork() {
+        try {
+            if (webView == null || isBundled()) return;
+            webView.getSettings().setCacheMode(isNetworkAvailable()
+                    ? WebSettings.LOAD_DEFAULT
+                    : WebSettings.LOAD_CACHE_ELSE_NETWORK);
+        } catch (Throwable ignored) {
+        }
+    }
+
+    private boolean isRecoverableNetworkError(int code) {
+        return code == WebViewClient.ERROR_HOST_LOOKUP
+                || code == WebViewClient.ERROR_CONNECT
+                || code == WebViewClient.ERROR_IO
+                || code == WebViewClient.ERROR_TIMEOUT;
+    }
+
     private void showErrorPage(String detail) {
         if (webView == null) return;
+        showingErrorPage = true;
         try {
             StringBuilder sb = new StringBuilder();
             sb.append("<!DOCTYPE html><html><head><meta charset='utf-8'>")
@@ -526,6 +599,9 @@ public class MainActivity extends Activity {
                 public void run() {
                     try {
                         if (webView != null) {
+                            coldStartRetries = 0;
+                            showingErrorPage = false;
+                            applyCacheModeForNetwork();
                             webView.loadUrl(startUrl());
                         }
                     } catch (Throwable ignored) {
@@ -548,10 +624,17 @@ public class MainActivity extends Activity {
     @Override
     protected void onResume() {
         super.onResume();
+        applyCacheModeForNetwork();
         try {
             hideSystemBars();
         } catch (Throwable ignored) {
         }
+    }
+
+    @Override
+    protected void onDestroy() {
+        uiHandler.removeCallbacksAndMessages(null);
+        super.onDestroy();
     }
 
     @Override
