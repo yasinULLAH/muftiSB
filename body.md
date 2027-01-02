@@ -1,25 +1,23 @@
-## Maktaba v1.0.21
+## Maktaba v1.0.22
 
 Digital Islamic library of Hazrat Mufti Syed Mukhtaruddin Shah Sahib (Rahmatullahi Alayh): 19 books, 3,627 compact WebP scans, 6.16M+ Unicode characters, 4-language search, per-book offline downloads and complete backup. Everything runs on the device, with no account and no tracking.
 
-**versionCode:** 121  |  **commit:** `9a337dd`  |  **built:** 2027-01-01 04:46 UTC
+**versionCode:** 122  |  **commit:** `1b5e5da`  |  **built:** 2027-01-02 04:10 UTC
 
 ### Downloads
 
 | File | Platform | What it is |
 |---|---|---|
-| [Maktaba-v1.0.21-offline.apk](https://github.com/yasinULLAH/muftiSB/releases/download/v1.0.21/Maktaba-v1.0.21-offline.apk) | Android | **Offline APK**: the full app and all books are inside the file, works with no internet ever. Install the newer APK to update (your data is kept). |
+| [Maktaba-v1.0.22-offline.apk](https://github.com/yasinULLAH/muftiSB/releases/download/v1.0.22/Maktaba-v1.0.22-offline.apk) | Android | **Offline APK**: the full app and all books are inside the file, works with no internet ever. Install the newer APK to update (your data is kept). |
 | [Maktaba-live.apk](https://github.com/yasinULLAH/muftiSB/releases/latest/download/Maktaba-live.apk) | Android | **Live APK**: install once and forget. Needs internet only for the first launch, then updates itself from the web. |
 | [Maktaba-portable.exe](https://github.com/yasinULLAH/muftiSB/releases/latest/download/Maktaba-portable.exe) | Windows 10/11 | **Portable EXE**: one single file, no install, works offline, runs from a USB stick. |
-| [SHA256SUMS.txt](https://github.com/yasinULLAH/muftiSB/releases/download/v1.0.21/SHA256SUMS.txt) | All | SHA-256 checksums of every file above. |
+| [SHA256SUMS.txt](https://github.com/yasinULLAH/muftiSB/releases/download/v1.0.22/SHA256SUMS.txt) | All | SHA-256 checksums of every file above. |
 
 ### What's changed
 
-- docs: refine GEMINI feature sync note (9a337dd)
-- feat: sync latest PeerZulfiqarSB features (copy toolbar, settings, shortcuts, dialogs) (3a94367)
-- fix(pwa-builder): generate cache-first service worker (7fc5510)
-- fix(pwa): cache-first navigation so the app opens offline (d74fd24)
-- docs: download links for v1.0.20 (70ab9fe)
+- Fix offline cold-start in live APK WebView and harden SW cache (1b5e5da)
+- Add autonomous 4-language matan translation Gemini prompt with overlap lock (df49ddc)
+- docs: download links for v1.0.21 (510f8d1)
 
 ### Which APK should I install?
 
